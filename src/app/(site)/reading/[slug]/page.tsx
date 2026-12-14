@@ -9,6 +9,7 @@ import { PassageDetail } from "@/components/passages/passage-detail";
 import { formatLabel, getPassage } from "@/lib/content/passages";
 import { getCurrentUser } from "@/lib/dal/auth";
 import { stripFurigana } from "@/lib/japanese/furigana";
+import { pageOpenGraph } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/reading/[slug]">): Promise<Metadata> {
   const { slug } = await params;
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/reading/[slug]">)
   if (!p) return { title: "Không tìm thấy bài đọc" };
   const title = `${stripFurigana(p.title)} (Đọc hiểu ${p.jlpt_level})`;
   const description = `Bài đọc JLPT ${p.jlpt_level} dạng ${formatLabel("reading", p.format).toLowerCase()}: có furigana, tra nghĩa từng từ, câu hỏi kèm giải thích và bản dịch tiếng Việt.`;
-  return { title, description, alternates: { canonical: `/reading/${p.slug}` }, openGraph: { title, description } };
+  return { title, description, alternates: { canonical: `/reading/${p.slug}` }, openGraph: pageOpenGraph(title, description, `/reading/${p.slug}`) };
 }
 
 async function View({ params }: { params: PageProps<"/reading/[slug]">["params"] }) {

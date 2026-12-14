@@ -13,7 +13,12 @@ const nextConfig: NextConfig = {
   typedRoutes: true,
   poweredByHeader: false,
   // `next dev` keeps the docs block in AGENTS.md current; do not let it add upgrade reminders.
-  experimental: { agentUpgrade: false },
+  experimental: {
+    agentUpgrade: false,
+    // Detects lost connectivity, retries blocked navigations and Server Actions (a review answered
+    // on a train keeps its grade), and powers the offline banner.
+    useOffline: true,
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

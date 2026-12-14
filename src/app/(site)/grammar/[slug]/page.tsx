@@ -15,6 +15,7 @@ import { AskAiSkeleton, AskAiSlot } from "@/components/ai/ask-ai-slot";
 import { ExerciseSet } from "@/components/practice/exercise-set";
 import { getGrammar } from "@/lib/content/grammar";
 import { stripFurigana } from "@/lib/japanese/furigana";
+import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export async function generateMetadata({ params }: PageProps<"/grammar/[slug]">): Promise<Metadata> {
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/grammar/[slug]">)
   const pattern = stripFurigana(g.pattern);
   const title = `Ngữ pháp ${pattern}: ${g.meaning_vi}`;
   const description = `Mẫu ngữ pháp JLPT ${g.jlpt_level} ${pattern} (${g.meaning_vi}): cách dùng, ví dụ có furigana, lưu ý và bài tập.`;
-  return { title, description, alternates: { canonical: `/grammar/${g.slug}` }, openGraph: { title, description } };
+  return { title, description, alternates: { canonical: `/grammar/${g.slug}` }, openGraph: pageOpenGraph(title, description, `/grammar/${g.slug}`) };
 }
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {

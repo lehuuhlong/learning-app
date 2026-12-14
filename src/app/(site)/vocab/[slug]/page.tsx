@@ -13,6 +13,7 @@ import { Furigana, WordRuby } from "@/components/japanese/furigana";
 import { SpeakButton } from "@/components/japanese/speak-button";
 import { posLabel, topicLabel } from "@/lib/content/labels";
 import { getWord } from "@/lib/content/queries";
+import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export async function generateMetadata({ params }: PageProps<"/vocab/[slug]">): Promise<Metadata> {
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/vocab/[slug]">): 
   if (!word) return { title: "Không tìm thấy từ" };
   const title = `${word.headword} (${word.reading}) nghĩa là gì?`;
   const description = `${word.headword} (${word.reading})${word.han_viet ? `, Hán Việt ${word.han_viet}` : ""}: ${word.meaning_vi}. Từ vựng JLPT ${word.jlpt_level ?? ""} kèm phát âm và câu ví dụ.`;
-  return { title, description, alternates: { canonical: `/vocab/${word.slug}` }, openGraph: { title, description } };
+  return { title, description, alternates: { canonical: `/vocab/${word.slug}` }, openGraph: pageOpenGraph(title, description, `/vocab/${word.slug}`) };
 }
 
 async function WordView({ params }: { params: PageProps<"/vocab/[slug]">["params"] }) {

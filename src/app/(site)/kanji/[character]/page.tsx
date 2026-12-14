@@ -13,6 +13,7 @@ import { WordRuby } from "@/components/japanese/furigana";
 import { SpeakButton } from "@/components/japanese/speak-button";
 import { StrokeOrder } from "@/components/japanese/stroke-order";
 import { getKanji } from "@/lib/content/queries";
+import { pageOpenGraph } from "@/lib/seo";
 
 function decode(raw: string) {
   try {
@@ -27,10 +28,9 @@ export async function generateMetadata({ params }: PageProps<"/kanji/[character]
   const k = await getKanji(character);
   if (!k) return { title: "Không tìm thấy kanji" };
   const title = `Kanji ${k.character} (${k.han_viet.join(", ")}): ${k.meaning_vi}`;
-  return {
-    title,
-    description: `Chữ ${k.character} âm Hán Việt ${k.han_viet.join(", ")}, nghĩa ${k.meaning_vi}. Âm On: ${k.onyomi.join("、")}. Âm Kun: ${k.kunyomi.join("、")}. Thứ tự nét và từ vựng liên quan.`,
-  };
+  const description = `Chữ ${k.character} âm Hán Việt ${k.han_viet.join(", ")}, nghĩa ${k.meaning_vi}. Âm On: ${k.onyomi.join("、")}. Âm Kun: ${k.kunyomi.join("、")}. Thứ tự nét và từ vựng liên quan.`;
+  const path = `/kanji/${encodeURIComponent(k.character)}`;
+  return { title, description, alternates: { canonical: path }, openGraph: pageOpenGraph(title, description, path) };
 }
 
 function Readings({ label, values }: { label: string; values: string[] }) {

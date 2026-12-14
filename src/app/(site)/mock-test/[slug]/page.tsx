@@ -12,13 +12,14 @@ import { getCurrentUser } from "@/lib/dal/auth";
 import { getAttempts } from "@/lib/dal/mock-tests";
 import { startMockTest } from "@/lib/mock-tests/actions";
 import { SCORING_LABELS, sectionMinimum } from "@/lib/mock-tests/shared";
+import { pageOpenGraph } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/mock-test/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const t = await getMockTest(slug);
   if (!t) return { title: "Không tìm thấy đề thi" };
   const description = `${t.title}: ${t.questionCount} câu, ${t.minutes} phút, chấm điểm theo thang JLPT và giải thích tiếng Việt cho từng câu.`;
-  return { title: t.title, description, alternates: { canonical: `/mock-test/${t.slug}` }, openGraph: { title: t.title, description } };
+  return { title: t.title, description, alternates: { canonical: `/mock-test/${t.slug}` }, openGraph: pageOpenGraph(t.title, description, `/mock-test/${t.slug}`) };
 }
 
 const dateFormat = new Intl.DateTimeFormat("vi-VN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
