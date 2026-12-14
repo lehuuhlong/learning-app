@@ -44,6 +44,8 @@ function inlines(nodes: Inline[]): ReactNode[] {
         );
       case "em":
         return <em key={i}>{inlines(n.children)}</em>;
+      case "break":
+        return <br key={i} />;
     }
   });
 }
@@ -66,7 +68,11 @@ export function RichText({ source, className }: { source: string; className?: st
           case "list": {
             const Tag = b.ordered ? "ol" : "ul";
             return (
-              <Tag key={i} className={cn("grid gap-1.5 pl-5", b.ordered ? "list-decimal" : "list-disc")}>
+              <Tag
+                key={i}
+                start={b.ordered && b.start !== 1 ? b.start : undefined}
+                className={cn("grid gap-1.5 pl-5", b.ordered ? "list-decimal" : "list-disc")}
+              >
                 {b.items.map((item, j) => (
                   <li key={j}>{inlines(item)}</li>
                 ))}

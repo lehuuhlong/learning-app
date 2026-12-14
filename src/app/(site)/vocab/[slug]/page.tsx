@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
+import { AskAiSkeleton, AskAiSlot } from "@/components/ai/ask-ai-slot";
 import { LevelBadge } from "@/components/content/level-badge";
 import { Container } from "@/components/content/page-header";
 import { ReportButton } from "@/components/content/report-button";
@@ -134,6 +135,9 @@ async function WordView({ params }: { params: PageProps<"/vocab/[slug]">["params
           ))}
         </p>
       )}
+      <Suspense fallback={<AskAiSkeleton />}>
+        <AskAiSlot context={{ type: "word", key: word.slug }} itemLabel={word.headword} next={`/vocab/${word.slug}`} />
+      </Suspense>
       {word.meaning_en && (
         <p className="text-xs text-muted-foreground">
           Tiếng Anh (JMdict): {word.meaning_en}. Dữ liệu từ điển JMdict © EDRDG, giấy phép CC BY-SA 4.0.

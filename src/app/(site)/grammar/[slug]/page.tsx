@@ -11,6 +11,7 @@ import { ReviewSlot } from "@/components/content/review-slot";
 import { RichText } from "@/components/content/rich-text";
 import { Furigana } from "@/components/japanese/furigana";
 import { SpeakButton } from "@/components/japanese/speak-button";
+import { AskAiSkeleton, AskAiSlot } from "@/components/ai/ask-ai-slot";
 import { ExerciseSet } from "@/components/practice/exercise-set";
 import { getGrammar } from "@/lib/content/grammar";
 import { stripFurigana } from "@/lib/japanese/furigana";
@@ -124,6 +125,10 @@ async function GrammarView({ params }: { params: PageProps<"/grammar/[slug]">["p
           <ExerciseSet kind="grammar" lessonId={g.id} questions={g.exercises} loginHref={`/login?next=${encodeURIComponent(path)}`} />
         </Section>
       )}
+
+      <Suspense fallback={<AskAiSkeleton />}>
+        <AskAiSlot context={{ type: "grammar", key: g.slug }} itemLabel={stripFurigana(g.pattern)} next={path} />
+      </Suspense>
 
       <nav aria-label="Bài trước và bài sau" className="grid gap-3 sm:grid-cols-2">
         {g.prev ? (

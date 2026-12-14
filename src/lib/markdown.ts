@@ -2,18 +2,22 @@
  * A deliberately small Markdown subset for authored explanations: paragraphs, "### " headings,
  * "- " and "1. " lists, pipe tables, **bold**, *italic* and furigana {漢字|かんじ}. It returns a
  * tree that React renders as elements, so authored text can never inject HTML.
+ *
+ * Line breaks inside a paragraph are kept, and an indented line under a list item continues that
+ * item (a translation under an example sentence), as AI answers often write them.
  */
 
 export type Inline =
   | { type: "text"; text: string }
   | { type: "ruby"; base: string; ruby: string }
   | { type: "strong"; children: Inline[] }
-  | { type: "em"; children: Inline[] };
+  | { type: "em"; children: Inline[] }
+  | { type: "break" };
 
 export type Block =
   | { type: "paragraph"; children: Inline[] }
   | { type: "heading"; children: Inline[] }
-  | { type: "list"; ordered: boolean; items: Inline[][] }
+  | { type: "list"; ordered: boolean; start: number; items: Inline[][] }
   | { type: "table"; head: Inline[][]; rows: Inline[][][] };
 
 const RUBY_RE = /\{([^|{}]+)\|([^{}]+)\}/g;
@@ -89,14 +93,28 @@ export function parseMarkdown(source: string): Block[] {
     const listMatch = LIST_RE.exec(line);
     if (listMatch) {
       const ordered = listMatch[2] !== "-";
+      const sameKind = (l: string | undefined) => {
+        const m = l === undefined ? null : LIST_RE.exec(l);
+        return m !== null && (m[2] !== "-") === ordered && m[1]!.length <= listMatch[1]!.length;
+      };
       const items: Inline[][] = [];
       while (i < lines.length) {
         const m = LIST_RE.exec(lines[i]!);
-        if (!m || (m[2] !== "-") === !ordered) break;
-        items.push(parseInline(m[3]!));
+        if (!m || !sameKind(lines[i])) break;
+        const item = parseInline(m[3]!);
         i += 1;
+        // Indented lines continue the item.
+        while (i < lines.length && /^\s{2,}\S/.test(lines[i]!) && !sameKind(lines[i])) {
+          item.push({ type: "break" }, ...parseInline(lines[i]!.trim()));
+          i += 1;
+        }
+        items.push(item);
+        // A blank line between two items of the same list does not end the list.
+        let j = i;
+        while (j < lines.length && !lines[j]!.trim()) j += 1;
+        if (j > i && sameKind(lines[j])) i = j;
       }
-      blocks.push({ type: "list", ordered, items });
+      blocks.push({ type: "list", ordered, start: ordered ? Number.parseInt(listMatch[2]!, 10) : 1, items });
       continue;
     }
     const para: string[] = [];
@@ -110,7 +128,10 @@ export function parseMarkdown(source: string): Block[] {
       para.push(lines[i]!.trim());
       i += 1;
     }
-    blocks.push({ type: "paragraph", children: parseInline(para.join(" ")) });
+    blocks.push({
+      type: "paragraph",
+      children: para.flatMap((l, k) => (k === 0 ? parseInline(l) : [{ type: "break" as const }, ...parseInline(l)])),
+    });
   }
   return blocks;
 }

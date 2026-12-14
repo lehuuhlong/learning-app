@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
+import { AskAiSkeleton, AskAiSlot } from "@/components/ai/ask-ai-slot";
 import { LevelBadge } from "@/components/content/level-badge";
 import { Container } from "@/components/content/page-header";
 import { ReportButton } from "@/components/content/report-button";
@@ -111,6 +112,13 @@ async function KanjiView({ params }: { params: PageProps<"/kanji/[character]">["
           </ul>
         </section>
       )}
+      <Suspense fallback={<AskAiSkeleton />}>
+        <AskAiSlot
+          context={{ type: "kanji", key: k.character }}
+          itemLabel={k.character}
+          next={`/kanji/${encodeURIComponent(k.character)}`}
+        />
+      </Suspense>
       <p className="text-xs text-muted-foreground">
         Tiếng Anh (KANJIDIC2): {k.meaning_en.join(", ")}. Nét viết từ KanjiVG © Ulrich Apel, CC BY-SA 3.0.
       </p>
