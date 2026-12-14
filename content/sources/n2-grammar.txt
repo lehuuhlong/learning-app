@@ -1,0 +1,116 @@
+# Mẫu ngữ pháp N2 cần soạn. Mỗi dòng: mẫu ;; ghi chú để phân biệt nghĩa (không bắt buộc)
+# npm run content:generate -- grammar --level N2 --from content/sources/n2-grammar.txt
+〜あげく ;; rốt cuộc, sau khi … mãi (kết quả xấu)
+〜あまり ;; vì quá
+〜以上(は) ;; một khi đã
+〜一方(で) ;; mặt khác; trong khi
+〜一方だ ;; ngày càng
+〜上で ;; sau khi; về mặt
+〜上は ;; một khi đã
+〜得る / 〜得ない ;; có thể / không thể
+〜かぎり ;; chừng nào còn; trong phạm vi
+〜かぎりでは ;; theo như (phạm vi hiểu biết)
+〜に限って ;; riêng … thì; đúng lúc
+〜に限らず ;; không chỉ
+〜に限る ;; … là nhất
+〜がたい ;; khó mà
+〜かねる ;; khó có thể (từ chối lịch sự)
+〜かねない ;; có thể sẽ (điều xấu)
+〜かのように ;; như thể
+〜からこそ ;; chính vì
+〜からして ;; ngay từ
+〜からすると / 〜からすれば ;; xét từ
+〜からには ;; một khi đã
+〜からといって ;; dù nói là … nhưng không hẳn
+〜きり ;; chỉ; từ khi … thì không
+〜げ ;; có vẻ
+〜ことか ;; biết bao
+〜ことから ;; vì (căn cứ)
+〜ことだから ;; vì là … nên (đánh giá người)
+〜ことなく ;; mà không
+〜ことに ;; thật là (cảm xúc)
+〜ないことには ;; nếu không … thì không
+〜ざるを得ない ;; buộc phải
+〜次第 ;; ngay sau khi
+〜次第だ / 〜次第で ;; tùy thuộc vào
+〜末(に) ;; sau khi … mãi
+〜ずにはいられない / 〜ないではいられない ;; không thể không
+〜ずにすむ / 〜ないですむ ;; khỏi phải
+〜すら ;; ngay cả
+〜せいか ;; có lẽ vì
+〜だけあって / 〜だけに ;; đúng là, vì là … nên
+〜だけの ;; đủ để
+〜たところ ;; sau khi làm thì (kết quả)
+〜たところで ;; dù có … cũng
+〜っこない ;; không đời nào
+〜つつ / 〜つつも ;; vừa … vừa; mặc dù
+〜つつある ;; đang dần
+〜っぱなし ;; để nguyên
+〜てならない ;; vô cùng (cảm xúc tự nhiên)
+〜てはじめて ;; phải đến khi … mới
+〜て当然だ / 〜のも当然だ ;; đương nhiên
+〜ても差し支えない ;; cũng không sao
+〜でしかない ;; chẳng qua là
+〜どころか ;; chẳng những không … mà còn
+〜どころではない ;; không phải lúc để
+〜といっても ;; dù nói là
+〜というものだ ;; chính là (nhận định)
+〜というものではない ;; không phải cứ … là
+〜といった ;; như là (liệt kê)
+〜とはいえ ;; tuy nói vậy
+〜ながら(も) ;; mặc dù
+〜にあたって / 〜にあたり ;; khi, nhân dịp
+〜において / 〜における ;; tại, trong
+〜に応じて ;; tùy theo, đáp ứng
+〜にかかわらず ;; bất kể
+〜にかかわる ;; liên quan đến
+〜にかけては ;; về khoản (giỏi)
+〜に先立って ;; trước khi
+〜にしても ;; dù là
+〜にしろ / 〜にせよ ;; dù … hay
+〜にすれば / 〜にしたら ;; đối với (lập trường người khác)
+〜に沿って ;; theo, dọc theo
+〜につき ;; vì; mỗi
+〜につけ ;; mỗi khi
+〜に反して ;; trái với
+〜に基づいて ;; dựa trên
+〜にほかならない ;; chính là
+〜に過ぎない ;; chẳng qua chỉ là
+〜に越したことはない ;; tốt nhất là
+〜にこたえて ;; đáp ứng
+〜に伴って ;; cùng với
+〜にわたって ;; suốt, trải khắp
+〜を抜きにして / 〜抜きで ;; bỏ qua, không có
+〜ぬく ;; làm đến cùng
+〜のみならず ;; không chỉ
+〜ばかりに ;; chỉ vì
+〜ばかりだ ;; ngày càng (xấu đi)
+〜はともかく ;; khoan bàn đến
+〜はさておき ;; gác lại
+〜はもとより ;; đương nhiên
+〜反面 ;; ngược lại
+〜ほかない ;; chỉ còn cách
+〜まい ;; quyết không; có lẽ không
+〜までもない ;; không cần phải
+〜もかまわず ;; bất chấp
+〜ものか ;; không đời nào
+〜ものがある ;; thật là (cảm nhận)
+〜ものだから / 〜もので ;; vì (biện minh)
+〜ものなら ;; nếu có thể thì; nếu lỡ … thì
+〜ものの ;; tuy … nhưng
+〜も〜ば〜も ;; vừa … vừa
+〜やら〜やら ;; nào là … nào là
+〜ようがない ;; không có cách nào
+〜をこめて ;; gửi gắm, chan chứa
+〜を問わず ;; không kể
+〜をめぐって ;; xoay quanh
+〜をもとに ;; dựa trên
+〜を除いて ;; ngoại trừ
+〜を契機に ;; nhân dịp, lấy làm bước ngoặt
+〜かと思うと / 〜かと思ったら ;; vừa mới … thì đã
+〜か〜ないかのうちに ;; vừa mới … thì
+〜おそれがある / 〜恐れのある ;; e rằng (văn viết, tin tức)
+〜わけだから ;; vì vậy đương nhiên
+〜ことになる ;; tức là, rốt cuộc là (tổng kết)
+〜とみえる / 〜とみえて ;; có vẻ như
+〜ものとする ;; coi như (văn bản quy định)

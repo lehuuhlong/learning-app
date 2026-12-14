@@ -1,0 +1,17 @@
+# Bài nghe N1 cần soạn. Mỗi dòng: dạng (task | point | summary | response | integrated) ;; tình huống
+# npm run content:generate -- listening --level N1 --from content/sources/n1-listening.txt
+task ;; Trưởng dự án và nhân viên rà soát kế hoạch sự kiện, nhân viên phải làm gì trước tiên
+task ;; Giáo sư góp ý luận văn cho sinh viên, sinh viên sẽ sửa gì
+task ;; Biên tập viên và tác giả bàn sửa bản thảo, tác giả sẽ làm gì
+point ;; Nhà văn nói điều khó nhất khi viết tiểu thuyết lịch sử
+point ;; Hai nhà nghiên cứu bàn về kết quả thí nghiệm, điểm nào còn nghi vấn
+point ;; Người quản lý nói lý do công ty bỏ chế độ đánh giá theo năm
+summary ;; Diễn giả nói về giá trị của sự nhàm chán đối với sáng tạo
+summary ;; Kiến trúc sư nói về thiết kế không gian công cộng cho người già
+summary ;; Nhà kinh tế nói về thói quen tiêu dùng của người trẻ
+response ;; Đáp lại khi cấp trên nói bóng gió về sai sót của mình
+response ;; Đáp lại lời khen xã giao của đối tác
+response ;; Đáp lại khi đồng nghiệp nhờ việc vào phút chót
+integrated ;; Phát thanh giới thiệu ba cuốn sách mới, hai người nghe chọn cuốn nào
+integrated ;; Ba người trong ban tổ chức bàn chọn địa điểm hội thảo
+integrated ;; Giảng viên trình bày bốn phương pháp học, hai sinh viên mỗi người chọn phương pháp nào

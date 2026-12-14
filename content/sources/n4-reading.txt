@@ -10,3 +10,8 @@ medium ;; Bài viết về thói quen đọc sách trên tàu điện của ngư
 info ;; Bảng giá và giờ mở cửa của hồ bơi thành phố, có giá ưu đãi cho học sinh
 info ;; Lịch các lớp học nấu ăn ở trung tâm cộng đồng, có điều kiện đăng ký
 info ;; Thông báo tuyển người làm thêm ở nhà hàng, có giờ làm và mức lương
+short ;; Tin nhắn của bạn cùng lớp hỏi mượn vở ghi và hẹn chỗ trả
+medium ;; Bài văn của học sinh về ông bà ở quê và kỳ nghỉ hè
+medium ;; Bài viết giới thiệu thư viện thành phố cho người mới chuyển đến
+info ;; Thời gian biểu xe buýt đến sân bay, có giá vé người lớn và trẻ em
+info ;; Tờ rơi lớp học tiếng Nhật miễn phí cho người nước ngoài, có ngày giờ và cách đăng ký

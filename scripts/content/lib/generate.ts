@@ -147,10 +147,18 @@ const SPECS: Record<GenerateKind, KindSpec> = {
     rules: `Nhiệm vụ: soạn một bài đọc hiểu theo dạng và chủ đề được yêu cầu, giống đề JLPT.
 - slug: chữ thường không dấu nối bằng gạch ngang, bắt đầu bằng cấp độ và "doc", ví dụ n4-doc-thu-gui-ban.
 - title: tiêu đề tiếng Nhật ngắn có furigana. topic: một chủ đề tiếng Anh viết thường (family, school, work, travel…). format: giữ đúng dạng được yêu cầu, một trong short, medium, long, integrated, opinion, info.
-- Độ dài theo dạng: short khoảng 80 đến 200 chữ, medium 250 đến 450 chữ, long 500 đến 700 chữ, info là thông báo, lịch, bảng giá có số liệu cụ thể.
+- Độ dài (số chữ tiếng Nhật, không tính furigana) theo cấp và dạng:
+  N5, N4: short 80 đến 200, medium 250 đến 450, long 500 đến 700.
+  N3: short 150 đến 250, medium 350 đến 550, long 700 đến 1000.
+  N2: short 200 đến 250, medium 450 đến 550, opinion 900 đến 1100.
+  N1: short 200 đến 300, medium 450 đến 600, long 1000 đến 1300, opinion 900 đến 1200.
+  integrated (N2, N1): hai bài ngắn Ａ và Ｂ cùng chủ đề, mỗi bài 300 đến 450 chữ, quan điểm khác nhau; đoạn đầu tiên của mỗi bài bắt đầu bằng "Ａ" hoặc "Ｂ" trên một dòng riêng.
+  info: thông báo, lịch, bảng giá có số liệu cụ thể (ngày, giờ, giá, điều kiện); có thể dùng dòng gạch đầu "・" và "　" để canh hàng.
+- Văn phong theo cấp: N3 trở lên dùng thể thông thường (だ・である) cho bài luận và báo, thể lịch sự cho thư và thông báo. N2, N1 có lập luận, ví dụ, câu phức như đề thật; người viết có quan điểm rõ.
 - paragraphs: các đoạn văn, mọi kanji có furigana.
 - translation_vi: bản dịch trọn bài, tự nhiên, giữ chia đoạn (cách đoạn bằng dòng trống).
-- questions: 1 câu với short, 2 đến 3 câu với medium và long, 1 đến 2 câu với info; mondai_type "comprehension"; 4 lựa chọn; explanation_vi chỉ ra câu nào trong bài cho đáp án.
+- questions: mondai_type "comprehension"; 4 lựa chọn; explanation_vi chỉ ra câu nào trong bài cho đáp án. Số câu: short 1; medium 2 đến 3; long 3 đến 4; integrated 2 (so sánh hai ý kiến: điểm chung, khác biệt, ý của Ａ/Ｂ); opinion 3 đến 4 (ý chính của người viết ở câu cuối); info 2.
+- Câu hỏi hỏi ý nghĩa, lý do, ý định của người viết, nội dung một cụm từ được gạch chân (đánh dấu bằng 「」 trong câu hỏi); các lựa chọn sai dùng chi tiết có trong bài nhưng không trả lời đúng câu hỏi.
 - estimated_minutes: số phút đọc hợp lý.`,
   },
   listening: {
@@ -165,10 +173,13 @@ const SPECS: Record<GenerateKind, KindSpec> = {
 - slug: chữ thường không dấu nối bằng gạch ngang, bắt đầu bằng cấp độ và "nghe", ví dụ n4-nghe-hen-gap.
 - title: tiêu đề tiếng Nhật ngắn có furigana. topic: chủ đề tiếng Anh viết thường. format: giữ đúng dạng được yêu cầu, một trong task, point, summary, expression, response, integrated.
 - lines: lời thoại theo thứ tự. Dòng đầu là ナレーター (voice "narrator") giới thiệu tình huống và nêu câu hỏi; dòng cuối ナレーター nhắc lại câu hỏi. Người nói đặt tên vai (男の人, 女の人, 先生, 学生, 店員…) với voice "male" hoặc "female" đúng giới tính. Hội thoại có thông tin gây nhiễu như đề thật (đổi ý, loại trừ).
+- Độ dài và văn phong theo cấp: N5, N4 khoảng 6 đến 10 lượt lời ngắn; N3 khoảng 8 đến 12 lượt; N2, N1 khoảng 10 đến 16 lượt, câu dài hơn, có kính ngữ ở nơi làm việc, khẩu ngữ tự nhiên (けど, じゃない, っていう…) giữa bạn bè.
 - translation_vi: bản dịch trọn lời thoại, mỗi lượt lời một dòng "Vai: lời".
-- questions: 1 câu. mondai_type theo dạng: task → "listening_task", point → "listening_point", summary → "listening_summary", expression → "listening_expression", response → "listening_response". Dạng task, point, summary có 4 lựa chọn; expression có 3 câu nói để chọn; response có 3 câu đáp. explanation_vi dẫn lại câu thoại quyết định đáp án.
+- questions: mondai_type theo dạng: task → "listening_task", point → "listening_point", summary → "listening_summary", expression → "listening_expression", response → "listening_response", integrated → "listening_integrated". Dạng task, point, summary, integrated có 4 lựa chọn; expression có 3 câu nói để chọn; response có 3 câu đáp. explanation_vi dẫn lại câu thoại quyết định đáp án. Số câu: 1, riêng integrated 1 đến 2.
+- Dạng summary: một người nói liên tục (bài nói, phát thanh, bài giảng), ナレーター không nêu câu hỏi trước mà chỉ hỏi ở cuối (ví dụ: 話のテーマは何ですか, 話した人は何について話していますか); các lựa chọn tóm tắt ý chính.
 - Dạng expression: lời thoại chỉ gồm ナレーター mô tả tình huống và hỏi "何と言いますか". Dạng response: một người nói một câu, ナレーター không cần nhắc lại câu hỏi.
-- estimated_minutes: thường 1 đến 3.`,
+- Dạng integrated (N2, N1): ba người bàn bạc để chọn một phương án, hoặc ナレーター/một người giới thiệu 3 đến 4 lựa chọn rồi hai người nghe trao đổi; câu hỏi là họ chọn gì (với 2 câu: mỗi người chọn gì).
+- estimated_minutes: thường 1 đến 3 (N2, N1 integrated có thể 4).`,
   },
   examples: {
     dir: "sources/vocab",

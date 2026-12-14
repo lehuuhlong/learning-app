@@ -1,0 +1,17 @@
+# Bài nghe N3 cần soạn. Mỗi dòng: dạng (task | point | summary | expression | response) ;; tình huống
+# npm run content:generate -- listening --level N3 --from content/sources/n3-listening.txt
+task ;; Trưởng nhóm phân công việc chuẩn bị tiệc chia tay, người đàn ông phải làm gì trước
+task ;; Nhân viên cửa hàng hướng dẫn thủ tục đổi hàng, khách cần mang theo gì
+task ;; Sinh viên hỏi giáo viên về bài báo cáo, sinh viên sẽ sửa phần nào
+point ;; Người phụ nữ nói vì sao chuyển nhà ra ngoại ô
+point ;; Hai người bạn nói về bộ phim, người đàn ông thấy điểm nào không hay
+point ;; Người đàn ông giải thích lý do bỏ câu lạc bộ thể thao
+summary ;; Phát thanh viên giới thiệu một lễ hội địa phương mới
+summary ;; Giáo viên nói về cách ghi chép hiệu quả khi nghe giảng
+summary ;; Nhân viên công ty nói về kinh nghiệm làm việc ở nước ngoài
+expression ;; Muốn nhờ đồng nghiệp xem giúp tài liệu, nên nói gì
+expression ;; Muốn từ chối lời mời đi nhậu của cấp trên một cách lịch sự
+expression ;; Thấy người lạ đánh rơi ví, nên nói gì
+response ;; Đáp lại khi bạn xin lỗi vì đến muộn
+response ;; Đáp lại khi cấp trên hỏi tài liệu đã xong chưa
+response ;; Đáp lại khi hàng xóm nhờ trông nhà giúp

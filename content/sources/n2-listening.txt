@@ -1,0 +1,17 @@
+# Bài nghe N2 cần soạn. Mỗi dòng: dạng (task | point | summary | response | integrated) ;; tình huống
+# npm run content:generate -- listening --level N2 --from content/sources/n2-listening.txt
+task ;; Nhân viên mới hỏi cấp trên về thủ tục thanh toán chi phí, sẽ làm gì tiếp theo
+task ;; Hai sinh viên chuẩn bị bài thuyết trình nhóm, người phụ nữ cần làm gì
+task ;; Khách gọi điện đến khách sạn thay đổi đặt phòng, nhân viên sẽ làm gì
+point ;; Người đàn ông nói vì sao chọn công việc hiện tại
+point ;; Hai đồng nghiệp bàn về dự án bị hoãn, nguyên nhân chính là gì
+point ;; Người phụ nữ nói điều bà lo nhất khi con đi du học
+summary ;; Chuyên gia nói về thói quen ăn sáng và sức khỏe
+summary ;; Giám đốc nói về chính sách mới khuyến khích nhân viên nghỉ phép
+summary ;; Giảng viên nói về lý do người trẻ ít đọc báo giấy
+response ;; Đáp lại khi đồng nghiệp than công việc quá nhiều
+response ;; Đáp lại khi khách hàng phàn nàn về chất lượng sản phẩm
+response ;; Đáp lại khi cấp trên khen bản báo cáo
+integrated ;; Ba người trong gia đình bàn chọn nơi du lịch, cuối cùng chọn nơi nào
+integrated ;; Nhân viên giới thiệu bốn khóa học tại trung tâm, hai người chọn khóa nào
+integrated ;; Ba đồng nghiệp bàn cách giảm giờ làm thêm trong phòng

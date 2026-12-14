@@ -1,0 +1,17 @@
+# Bài đọc N2 cần soạn. Mỗi dòng: dạng (short | medium | integrated | opinion | info) ;; chủ đề, ý tưởng
+# npm run content:generate -- reading --level N2 --from content/sources/n2-reading.txt
+short ;; Thông báo nội bộ về việc áp dụng chế độ làm việc từ xa thử nghiệm
+short ;; Đoạn văn về ý nghĩa của việc nghỉ ngơi đúng cách
+short ;; Email trả lời khách hàng về sản phẩm giao chậm và cách bồi thường
+short ;; Đoạn văn nhận xét về thói quen dùng điện thoại trong bữa ăn
+medium ;; Bài viết về sự thay đổi của cửa hàng tiện lợi trong xã hội Nhật
+medium ;; Bài luận về giá trị của thất bại khi học một kỹ năng mới
+medium ;; Bài báo về các thành phố nhỏ thu hút người trẻ chuyển về sống
+medium ;; Bài viết của nhà nghiên cứu về giấc ngủ và hiệu quả học tập
+integrated ;; Hai ý kiến A và B về việc cho trẻ em dùng điện thoại thông minh
+integrated ;; Hai ý kiến A và B về làm thêm khi còn là sinh viên
+opinion ;; Bài xã luận về ý nghĩa của việc đọc sách giấy trong thời đại số
+opinion ;; Bài luận về cách giao tiếp giữa các thế hệ ở nơi làm việc
+info ;; Bảng giá và điều kiện các gói thuê căn hộ cho sinh viên
+info ;; Quy định đăng ký và lịch các hội thảo nghề nghiệp của trường đại học
+info ;; Thông tin cuộc thi ảnh của thành phố, có điều kiện tham gia và giải thưởng

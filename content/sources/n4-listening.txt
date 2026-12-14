@@ -10,3 +10,8 @@ response ;; Đáp lại lời mời đi ăn tối của đồng nghiệp
 response ;; Đáp lại khi người khác cảm ơn vì đã giúp đỡ
 expression ;; Muốn hỏi đường đến nhà ga, nên nói gì
 expression ;; Bị ốm, muốn xin phép về sớm, nên nói gì
+task ;; Người phụ nữ gọi điện đặt bàn nhà hàng, cuối cùng chọn giờ nào và mấy người
+point ;; Học sinh nói với giáo viên vì sao không nộp bài tập đúng hạn
+expression ;; Đến muộn buổi học, muốn xin lỗi giáo viên, nên nói gì
+response ;; Đáp lại khi đồng nghiệp hỏi mượn bút
+response ;; Đáp lại khi chủ nhà mời ăn thêm
