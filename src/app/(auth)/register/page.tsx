@@ -1,23 +1,32 @@
 import type { Metadata } from "next";
-import RegisterForm from "@/components/auth/RegisterForm";
+import Link from "next/link";
+
+import { AuthCard } from "@/components/auth/auth-card";
+import { RegisterForm } from "@/components/auth/auth-forms";
+import { GoogleButton } from "@/components/auth/google-button";
+import { t } from "@/i18n";
 
 export const metadata: Metadata = {
-  title: "Create Account — JLPT Master",
-  description: "Create a free JLPT Master account and start mastering N2",
+  title: t.common.signUp,
+  description: "Tạo tài khoản Longtime miễn phí để lưu tiến độ học tiếng Nhật.",
 };
 
 export default function RegisterPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-background via-background to-accent/20 p-4">
-      {/* Decorative background elements */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
-      </div>
-
-      <div className="relative z-10 w-full max-w-md">
-        <RegisterForm />
-      </div>
-    </div>
+    <AuthCard
+      title="Tạo tài khoản miễn phí"
+      description="Lưu tiến độ, ôn tập đúng lúc và theo dõi chuỗi ngày học."
+      footer={
+        <>
+          {t.auth.haveAccount}{" "}
+          <Link href="/login" className="font-medium text-primary hover:underline">
+            {t.common.signIn}
+          </Link>
+        </>
+      }
+    >
+      <GoogleButton next="/onboarding" />
+      <RegisterForm />
+    </AuthCard>
   );
 }

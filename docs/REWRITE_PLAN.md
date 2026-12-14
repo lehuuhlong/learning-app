@@ -1,13 +1,13 @@
 # Kế hoạch viết lại web học tiếng Nhật (v2)
 
-> Lập ngày 14/12/2026. Trạng thái: **bản nháp**, chờ chốt các câu hỏi ở [mục 10](#10-câu-hỏi-còn-mở).
+> Lập ngày 14/12/2026. Trạng thái: **đã chốt** (xem [mục 10](#10-quyết-định-bổ-sung-ngày-14122026)). Đang triển khai.
 
 ## 0. Tóm tắt
 
 Viết lại hoàn toàn web học tiếng Nhật thành **sản phẩm công khai cho người Việt học JLPT N5 → N1**. Bản này có 4 nhóm tính năng: Từ vựng + Kanji (ôn ngắt quãng), Ngữ pháp, Đọc hiểu & Nghe, Thi thử JLPT.
 Nền tảng: **Next.js 16 + Supabase + Claude**. Nội dung lấy từ **dữ liệu mở**, được **AI soạn nháp** rồi **người duyệt** trước khi xuất bản.
 
-Với 1 người làm 10–20 giờ/tuần, ước tính **5–7 tháng** để có đủ 4 nhóm tính năng. Kế hoạch đề xuất **ra beta công khai sớm sau khoảng 2,5 tháng**, khi đã có Từ vựng + Kanji, rồi bổ sung dần các nhóm còn lại. Khâu chậm nhất sẽ là **duyệt nội dung**, không phải viết code.
+Tên sản phẩm: **Longtime**. Miễn phí. Giao diện tiếng Việt trước. **Làm hoàn thiện đủ 4 nhóm tính năng rồi mới ra mắt**, không ra beta sớm. Nội dung do AI soạn, kiểm tra chất lượng tự động; người chỉ sửa khi có báo lỗi.
 
 ## 1. Quyết định đã chốt
 
@@ -21,6 +21,14 @@ Với 1 người làm 10–20 giờ/tuần, ước tính **5–7 tháng** để 
 | Nguồn nội dung | Dữ liệu mở + AI soạn + người duyệt |
 | AI | Claude, dùng cả khi soạn nội dung lẫn khi người học hỏi |
 | Nhân lực | 1 người, bán thời gian (10–20 giờ/tuần) |
+| Kinh doanh | Miễn phí hoàn toàn (chưa thu phí); vẫn giới hạn lượt "Hỏi AI" để kiểm soát chi phí |
+| Thương hiệu | **Longtime** (đặt ở một chỗ cấu hình, đổi dễ) |
+| Repo | Viết lại trong repo này; code cũ giữ ở tag `v1-legacy` |
+| Ngôn ngữ giao diện | Tiếng Việt trước, tiếng Anh sau |
+| Dữ liệu cũ | Không có người dùng, không cần chuyển |
+| Phát hành | Làm đủ rồi mới ra mắt |
+| Model AI | Claude Opus 5.5 mặc định, đổi được bằng biến môi trường |
+| Phát âm | Bản đầu dùng giọng đọc tiếng Nhật có sẵn trong trình duyệt (Web Speech API, miễn phí); cột `audio_path` để sau này thay bằng audio tạo sẵn |
 
 ## 2. Rút kinh nghiệm từ bản cũ
 
@@ -175,9 +183,11 @@ Ghi chú:
 | JMdict (EDRDG) | Từ vựng, cách đọc, nghĩa tiếng Anh, từ loại | CC BY-SA | Không có tiếng Việt. Nghĩa tiếng Việt dịch từ JMdict nên coi là bản phái sinh: giữ cùng giấy phép và ghi nguồn. Code của app không bị ảnh hưởng |
 | KANJIDIC2 (EDRDG) | Kanji: On/Kun, số nét, bộ thủ | CC BY-SA | Cấp JLPT trong file là hệ 4 cấp cũ, không dùng trực tiếp |
 | KanjiVG | SVG thứ tự nét | CC BY-SA 3.0 | Dùng cho hoạt hình nét viết |
-| Unihan (Unicode), trường `kVietnamese` | Âm Hán Việt | Unicode License | Có chữ nhiều âm, cần duyệt |
-| Danh sách JLPT cộng đồng (tanos.co.uk) | Gán cấp N5–N1 cho từ và kanji | CC BY | JLPT không công bố danh sách chính thức từ 2010, nên cấp độ chỉ là ước lượng |
+| Danh sách JLPT của Jonathan Waller (tanos.co.uk) | Cấp N5–N1 cho **kanji** | CC BY | JLPT không công bố danh sách chính thức từ 2010, nên cấp độ chỉ là ước lượng |
+| AI (Claude) | Âm Hán Việt, nghĩa tiếng Việt, **cấp JLPT cho từ vựng**, câu ví dụ, ngữ pháp, bài đọc/nghe, câu hỏi | Nội dung của mình | Không tải được danh sách từ vựng theo cấp, nên AI chọn và phân cấp từ dựa trên JMdict, độ phổ biến và cấp kanji |
 | Tatoeba | Câu ví dụ Nhật–Anh (một số có tiếng Việt) | CC BY 2.0 FR | Chất lượng không đều, cần lọc |
+
+Trong môi trường phát triển, các bộ dữ liệu trên được lấy qua gói npm `@johnmorrisdotca/jisho` (code MIT; dữ liệu giữ nguyên giấy phép gốc, có ghi nguồn chi tiết trong `NOTICE.md` của gói).
 
 **Kiểm tra lại giấy phép ở thời điểm tải về**, và làm trang "Nguồn dữ liệu" ghi nguồn đầy đủ.
 
@@ -199,7 +209,7 @@ Ghi chú:
 6. **Người duyệt** trong CMS, ưu tiên mục `flagged` → `reviewed` → `published`.
 7. **Người học báo lỗi** → mục đó quay lại hàng đợi duyệt.
 
-**Chính sách duyệt đề xuất** (cần chốt, xem mục 10):
+**Chính sách duyệt (đã chốt):** nội dung do AI soạn được xuất bản khi **qua kiểm tra tự động** (đúng schema, AI tự giải lại khớp đáp án, nghĩa tiếng Việt khớp nghĩa gốc, văn phong tự nhiên). Người chỉ sửa khi có báo lỗi hoặc mục bị gắn cờ. Bảng dưới là phương án cũ, giữ để tham khảo:
 
 | Loại nội dung | Mức duyệt |
 |---|---|
@@ -275,7 +285,7 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 |---|---|---|---|
 | **0. Nền móng** | 1–2 tuần | Tag `v1-legacy`. Khởi tạo dự án mới, TS strict, ESLint, Vitest, Playwright, CI. Tạo 2 project Supabase. Auth (Google + email), `profiles`, onboarding. `proxy.ts` + DAL. Đa ngôn ngữ, design system cơ bản. README, `.env.example` | Đăng nhập được, onboarding lưu cấp mục tiêu, CI xanh, deploy preview chạy |
 | **1. Dữ liệu nền** | 3–4 tuần | Schema nội dung. Script import JMdict, KANJIDIC2, KanjiVG, Unihan, danh sách JLPT. Pipeline AI theo lô (đo chi phí trên 100 từ trước). CMS duyệt tối thiểu. Trang "Nguồn dữ liệu" | Từ vựng và kanji N5–N4 có nghĩa tiếng Việt đã duyệt. N3–N1 có bản AI |
-| **2. Từ vựng + Kanji + SRS** | 3–4 tuần | Trang tra từ và kanji (công khai, tốt cho SEO). Thẻ FSRS hai chiều, phiên ôn tập. Chọn nhà cung cấp TTS, tạo audio cho từ. Hoạt hình nét viết. Dashboard: thẻ đến hạn, streak, mục tiêu ngày. Nút báo lỗi | **🚀 Beta công khai #1** (khoảng tuần 8–10) |
+| **2. Từ vựng + Kanji + SRS** | 3–4 tuần | Trang tra từ và kanji (công khai, tốt cho SEO). Thẻ FSRS hai chiều, phiên ôn tập. Phát âm bằng Web Speech API. Hoạt hình nét viết. Dashboard: thẻ đến hạn, streak, mục tiêu ngày. Nút báo lỗi | Học và ôn từ vựng, kanji chạy trọn vẹn |
 | **3. Ngữ pháp** | 4–5 tuần | Soạn và duyệt bài N5–N3 trước. Trang bài học, bài tập (chọn đáp án, sắp xếp ★), giải thích soạn sẵn. "Hỏi AI" đầu tiên, kèm hạn mức và trần ngân sách. Mẫu ngữ pháp vào SRS | Đủ ngữ pháp N5–N3 đã duyệt, "Hỏi AI" chạy có giới hạn |
 | **4. Đọc hiểu & Nghe** | 5–6 tuần | Pipeline bài đọc (AI soạn → tách từ → nối từ điển → duyệt). Trình đọc (furigana, chạm để tra, câu hỏi). Pipeline nghe (kịch bản → TTS nhiều giọng → Storage). Trình nghe | 15–20 bài đọc và 15–20 bài nghe cho mỗi cấp N5–N3 |
 | **5. Thi thử JLPT** | 4–5 tuần | Cấu hình cấu trúc đề từng cấp. Ngân hàng câu hỏi theo dạng đề. Chế độ thi bấm giờ, tự lưu bài. Chấm điểm theo phần và điểm sàn. Xem lại và giải thích. Lịch sử điểm | 1 đề thi thử đã duyệt cho mỗi cấp N5–N3 |
@@ -299,7 +309,12 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 | Phụ thuộc vào Supabase | SQL chuẩn, migration nằm trong repo → chuyển sang Postgres khác được |
 | TTS đọc sai cách đọc hoặc ngữ điệu | Nghe thử khi duyệt, sửa bằng SSML hoặc ghi đè cách đọc |
 
-## 10. Câu hỏi còn mở
+## 10. Quyết định bổ sung (ngày 14/12/2026)
+
+Các câu hỏi dưới đây đã được trả lời; kết quả ghi ở [mục 1](#1-quyết-định-đã-chốt).
+
+<details><summary>Câu hỏi ban đầu</summary>
+
 
 1. **Mô hình kinh doanh**: miễn phí hoàn toàn, freemium (giới hạn "Hỏi AI" hoặc thi thử) hay trả phí? Câu trả lời quyết định hạn mức AI và thời điểm làm thanh toán (cổng nội địa như PayOS / VNPay / MoMo, hay quốc tế).
 2. **Chính sách duyệt**: có chấp nhận xuất bản nghĩa từ vựng N3–N1 do AI soạn (kèm nhãn, duyệt mẫu) như mục 6.2 không?
@@ -309,6 +324,8 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 6. **Giao diện tiếng Anh**: cần ngay ở bản đầu, hay chỉ tiếng Việt trước?
 7. **Repo**: viết lại ngay trong repo này (tag `v1-legacy` rồi dọn sạch, khuyến nghị) hay tạo repo mới?
 8. **Beta sớm**: ra beta sau giai đoạn 2 (chỉ có Từ vựng + Kanji) có ổn không?
+
+</details>
 
 ## 11. Việc làm ngay (tuần 1)
 

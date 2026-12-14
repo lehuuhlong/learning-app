@@ -1,65 +1,60 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import AuthProvider from "@/components/providers/AuthProvider";
-import { ThemeProvider } from "@/components/providers/ThemeProvider";
-import { LanguageProvider } from "@/components/providers/LanguageProvider";
+import type { Metadata, Viewport } from "next";
+import { Be_Vietnam_Pro, Noto_Sans_JP } from "next/font/google";
+
+import { ThemeProvider } from "@/components/providers/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
+import { site } from "@/lib/site";
+
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const beVietnam = Be_Vietnam_Pro({
+  subsets: ["latin", "vietnamese"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-be-vietnam",
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// Japanese glyphs are split by unicode-range and fetched on demand, so do not preload.
+const notoJp = Noto_Sans_JP({
   subsets: ["latin"],
+  variable: "--font-noto-jp",
+  display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
-  title: {
-    default: "JLPT Master — N2 Learning Platform",
-    template: "%s — JLPT Master",
+  metadataBase: new URL(site.url),
+  title: { default: `${site.name}: ${site.tagline}`, template: `%s · ${site.name}` },
+  description: site.description,
+  applicationName: site.name,
+  openGraph: {
+    type: "website",
+    siteName: site.name,
+    locale: site.locale,
+    title: site.name,
+    description: site.description,
   },
-  description:
-    "A modern, focused learning platform for JLPT N2. Interactive flashcards, reading comprehension practice, and progress tracking.",
-  keywords: [
-    "JLPT",
-    "N2",
-    "Japanese",
-    "learning",
-    "flashcards",
-    "vocabulary",
-    "kanji",
-    "reading comprehension",
-  ],
+  twitter: { card: "summary_large_image" },
+  formatDetection: { telephone: false },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f8f6f1" },
+    { media: "(prefers-color-scheme: dark)", color: "#13151f" },
+  ],
+  width: "device-width",
+  initialScale: 1,
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-      suppressHydrationWarning
-    >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
-        <AuthProvider>
-          <LanguageProvider>
-            <ThemeProvider
-              attribute="class"
-              defaultTheme="dark"
-              enableSystem
-              disableTransitionOnChange
-            >
-              {children}
-              <Toaster />
-            </ThemeProvider>
-          </LanguageProvider>
-        </AuthProvider>
+    <html lang="vi" suppressHydrationWarning className={`${beVietnam.variable} ${notoJp.variable}`}>
+      <body className="min-h-dvh antialiased">
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          {children}
+          <Toaster richColors position="top-center" />
+        </ThemeProvider>
       </body>
     </html>
   );
