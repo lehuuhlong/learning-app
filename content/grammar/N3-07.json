@@ -696,7 +696,7 @@
           "しなくても"
         ],
         "answer": 3,
-        "explanation_vi": "V ても + V なくても: 出席しても しなくても."
+        "explanation_vi": "Dù có mặt hay không: 出席しても しなくても."
       },
       {
         "mondai_type": "sentence_order",
@@ -771,7 +771,7 @@
           "ないで"
         ],
         "answer": 2,
-        "explanation_vi": "なくては → なくちゃ: 勉強しなくちゃ いけない."
+        "explanation_vi": "Khẩu ngữ của なくては: 勉強しなくちゃ いけない (phải học)."
       },
       {
         "mondai_type": "grammar_form",

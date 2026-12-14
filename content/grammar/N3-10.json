@@ -1,0 +1,902 @@
+[
+  {
+    "slug": "n3-kara-miru-to",
+    "pattern": "〜から見ると / 〜から言うと",
+    "meaning_vi": "Nhìn từ góc độ …, xét về …",
+    "formation": "N + から見ると / から見れば / から見て / から言うと",
+    "explanation_md": "**〜から見ると** nghĩa là **đánh giá từ lập trường, góc nhìn của ai hay của điều gì**: {子|こ}ども**から見ると**、{大人|おとな}の {世界|せかい}は {不思議|ふしぎ}だ (Nhìn từ góc độ trẻ con, thế giới người lớn thật khó hiểu).\n\n**〜から言うと** thiên về **xét theo tiêu chuẩn, lập trường** để đưa ra nhận định: {値段|ねだん}**から言うと**、こちらの ほうが いい.",
+    "nuance_md": "から見て cũng dùng để nêu căn cứ phán đoán: {空|そら}の {色|いろ}から {見|み}て、{明日|あした}は {晴|は}れるだろう. Không dùng から言うと với danh từ chỉ người.",
+    "examples": [
+      {
+        "ja": "{外国人|がいこくじん}から {見|み}ると、{日本|にほん}の {習慣|しゅうかん}は {面白|おもしろ}い ものが {多|おお}い。",
+        "vi": "Nhìn từ góc độ người nước ngoài, phong tục Nhật có nhiều điều thú vị."
+      },
+      {
+        "ja": "{親|おや}から {見|み}れば、{子|こ}どもは いつまでも {子|こ}どもだ。",
+        "vi": "Trong mắt cha mẹ, con cái mãi là con cái."
+      },
+      {
+        "ja": "{経験|けいけん}から {言|い}うと、{彼|かれ}の ほうが リーダーに {向|む}いて いる。",
+        "vi": "Xét về kinh nghiệm thì anh ấy hợp làm trưởng nhóm hơn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-totte",
+        "pattern": "〜にとって",
+        "note_vi": "にとって là đối với ai (đánh giá giá trị); から見ると nhấn vào góc nhìn, lập trường quan sát."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本人|にほんじん}（　）、この {漢字|かんじ}の {使|つか}い{方|かた}は {少|すこ}し {変|へん}だ。",
+        "options": [
+          "に つれて",
+          "から {見|み}ると",
+          "に {比|くら}べて",
+          "に かわって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nhìn từ góc độ người Nhật: 日本人から 見ると."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}の {表情|ひょうじょう}から（　）、{試験|しけん}は うまく いったようだ。",
+        "options": [
+          "{見|み}せて",
+          "{見|み}え",
+          "{見|み}る",
+          "{見|み}て"
+        ],
+        "answer": 3,
+        "explanation_vi": "Căn cứ phán đoán: 表情から 見て."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{品質|ひんしつ}から（　）、この {店|みせ}の {商品|しょうひん}が いちばんだ。",
+        "options": [
+          "{言|い}うと",
+          "{言|い}われて",
+          "{言|い}って",
+          "{言|い}おう"
+        ],
+        "answer": 0,
+        "explanation_vi": "Xét theo tiêu chuẩn chất lượng: 品質から 言うと."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{犬|いぬ}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {大|おお}きな {音|おと}だろう。",
+        "options": [
+          "から {見|み}れば",
+          "{耳|みみ}",
+          "{花火|はなび}は",
+          "かなり"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 犬の 耳 から 見れば 花火は かなり 大きな 音だろう (Với tai chó thì pháo hoa hẳn là tiếng rất lớn). Ô ★ là 花火は.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ue-ni",
+    "pattern": "〜うえに",
+    "meaning_vi": "Hơn nữa …, không những … mà còn …",
+    "formation": "V / A thường + うえに; A な + な / N + の・である + うえに",
+    "explanation_md": "**〜うえに** dùng để **thêm một điều cùng chiều** (tốt thêm tốt, xấu thêm xấu): この {店|みせ}は {安|やす}い**うえに**、おいしい (Quán này đã rẻ lại còn ngon).",
+    "nuance_md": "Hai vế cùng hướng đánh giá; không dùng cho một tốt một xấu. Vế sau không dùng mệnh lệnh, rủ rê. Đừng nhầm với 〜うえで (sau khi, khi làm …) ở N2.",
+    "examples": [
+      {
+        "ja": "{今日|きょう}は {寒|さむ}い うえに、{風|かぜ}も {強|つよ}い。",
+        "vi": "Hôm nay đã lạnh lại còn gió to."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {美人|びじん}な うえに、{性格|せいかく}も いい。",
+        "vi": "Cô ấy đã đẹp lại còn tính tình tốt."
+      },
+      {
+        "ja": "{道|みち}に {迷|まよ}った うえに、{雨|あめ}まで {降|ふ}って きた。",
+        "vi": "Đã lạc đường lại còn mưa nữa."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-dake-de-naku",
+        "pattern": "〜だけでなく",
+        "note_vi": "だけでなく trung tính; うえに nhấn mạnh sự chồng chất, thêm vào."
+      },
+      {
+        "slug": "n4-shi",
+        "pattern": "〜し、〜し",
+        "note_vi": "し liệt kê lý do; うえに chồng thêm một điều cùng chiều."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {人|ひと}は {親切|しんせつ}な（　）、{仕事|しごと}も できる。",
+        "options": [
+          "くせに",
+          "せいで",
+          "うえに",
+          "わりに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Hai điều tốt chồng lên nhau: 親切な うえに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{財布|さいふ}を なくした うえに、（　）。",
+        "options": [
+          "{携帯|けいたい}も {壊|こわ}れて しまった",
+          "{財布|さいふ}が {見|み}つかった",
+          "いい ことが あった",
+          "{気分|きぶん}が よかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hai điều xấu cùng chiều: mất ví lại còn hỏng điện thoại."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {部屋|へや}は {狭|せま}い（　）、{駅|えき}から {遠|とお}い。",
+        "options": [
+          "わりに",
+          "おかげで",
+          "にしては",
+          "うえに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Hai điểm xấu chồng lên nhau: 狭い うえに."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{昨日|きのう}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {疲|つか}れた。",
+        "options": [
+          "{残業|ざんぎょう}した",
+          "{電車|でんしゃ}も",
+          "うえに",
+          "{混|こ}んで いて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 昨日は 残業した うえに 電車も 混んで いて 疲れた (Hôm qua đã phải tăng ca lại còn tàu đông nên mệt). Ô ★ là 電車も.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-muki-muke",
+    "pattern": "〜向き / 〜向け",
+    "meaning_vi": "Phù hợp với … / Dành cho …",
+    "formation": "N + 向き / 向けだ / 向けの + N / 向けに",
+    "explanation_md": "**〜向き**: **phù hợp với** (tự nhiên thích hợp): この {料理|りょうり}は {子|こ}ども**向き**だ (Món này hợp với trẻ con).\n\n**〜向け**: **được làm ra nhắm vào** đối tượng đó: {子|こ}ども**向け**の {番組|ばんぐみ} (chương trình dành cho trẻ em).",
+    "nuance_md": "向き nhấn vào tính chất phù hợp (có thể ngẫu nhiên); 向け nhấn vào chủ đích của người làm. Phủ định: 〜{向|む}きでは ない / {不向|ふむ}き.",
+    "examples": [
+      {
+        "ja": "この {山|やま}は {初心者|しょしんしゃ}{向|む}きの コースが {多|おお}い。",
+        "vi": "Ngọn núi này có nhiều tuyến phù hợp cho người mới."
+      },
+      {
+        "ja": "{外国人|がいこくじん}{向|む}けの {日本語|にほんご}の {新聞|しんぶん}が ある。",
+        "vi": "Có báo tiếng Nhật dành cho người nước ngoài."
+      },
+      {
+        "ja": "この {部屋|へや}は {南向|みなみむ}きで、{日当|ひあ}たりが いい。",
+        "vi": "Phòng này hướng nam, nhiều nắng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-totte",
+        "pattern": "〜にとって",
+        "note_vi": "にとって là đối với ai; 向け là được làm ra dành cho ai."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "これは {高齢者|こうれいしゃ}（　）に {作|つく}られた、{文字|もじ}の {大|おお}きい スマホです。",
+        "options": [
+          "{向|む}け",
+          "{向|む}き",
+          "っぽい",
+          "らしい"
+        ],
+        "answer": 0,
+        "explanation_vi": "Được làm ra nhắm vào người cao tuổi: 高齢者向けに 作られた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {人|ひと}と {話|はな}すのが {好|す}きで、{営業|えいぎょう}（　）の {性格|せいかく}だ。",
+        "options": [
+          "がち",
+          "{気味|ぎみ}",
+          "{向|む}き",
+          "{向|む}け"
+        ],
+        "answer": 2,
+        "explanation_vi": "Tính cách phù hợp với nghề bán hàng: 営業向きの 性格 (tính cách không phải thứ “làm ra dành cho” nên không dùng 向け)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}ども{向|む}けの {本|ほん}だが、（　）も {楽|たの}しめる。",
+        "options": [
+          "{本|ほん}",
+          "{大人|おとな}",
+          "{子|こ}ども",
+          "{赤|あか}ちゃん"
+        ],
+        "answer": 1,
+        "explanation_vi": "Dành cho trẻ con nhưng người lớn cũng thích được."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {町|まち}には ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+        "options": [
+          "{向|む}けの",
+          "{多|おお}い",
+          "{学生|がくせい}",
+          "{安|やす}い {部屋|へや}が"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この 町には 学生 向けの 安い 部屋が 多い (Thị trấn này có nhiều phòng rẻ dành cho sinh viên). Ô ★ là 安い 部屋が.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-gachi",
+    "pattern": "〜がち",
+    "meaning_vi": "Hay …, thường dễ … (khuynh hướng xấu)",
+    "formation": "V ます bỏ ます + がち; N + がち",
+    "explanation_md": "**〜がち** nói về **khuynh hướng hay xảy ra một điều không tốt**: {冬|ふゆ}は {風邪|かぜ}を ひき**がち**だ (Mùa đông hay bị cảm). {最近|さいきん}、{曇|くも}り**がち**の {天気|てんき}が {続|つづ}く.",
+    "nuance_md": "Chia như tính từ な: がちだ, がちな + N, がちに なる. Hay gặp: {忘|わす}れがち, {遅|おく}れがち, {病気|びょうき}がち, {留守|るす}がち. Không dùng cho khuynh hướng tốt.",
+    "examples": [
+      {
+        "ja": "{忙|いそが}しいと、{食事|しょくじ}が {不規則|ふきそく}に なりがちだ。",
+        "vi": "Khi bận thì bữa ăn hay bị thất thường."
+      },
+      {
+        "ja": "{子|こ}どもの ころ、{私|わたし}は {病気|びょうき}がちだった。",
+        "vi": "Hồi nhỏ tôi hay ốm vặt."
+      },
+      {
+        "ja": "{若|わか}い {人|ひと}は {失敗|しっぱい}を {恐|おそ}れがちだが、{挑戦|ちょうせん}する ことが {大切|たいせつ}だ。",
+        "vi": "Người trẻ hay sợ thất bại, nhưng dám thử thách mới quan trọng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-gimi",
+        "pattern": "〜気味",
+        "note_vi": "気味 là hơi có dấu hiệu (trạng thái hiện tại); がち là hay xảy ra (lặp lại nhiều lần)."
+      },
+      {
+        "slug": "n3-ppoi",
+        "pattern": "〜っぽい",
+        "note_vi": "っぽい là có tính chất (khẩu ngữ); がち là khuynh hướng hay xảy ra điều xấu."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{一人暮|ひとりぐ}らしを すると、{野菜|やさい}が {不足|ふそく}し（　）だ。",
+        "options": [
+          "{向|む}き",
+          "がち",
+          "ごと",
+          "だらけ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Khuynh hướng hay xảy ra điều không tốt: 不足しがちだ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {最近|さいきん}、{学校|がっこう}を {休|やす}み（　）なので、{心配|しんぱい}だ。",
+        "options": [
+          "{向|む}け",
+          "っぽさ",
+          "ごと",
+          "がち"
+        ],
+        "answer": 3,
+        "explanation_vi": "Hay nghỉ học: 休みがちな ので (がち chia như tính từ な)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}の {日|ひ}は、{電車|でんしゃ}が（　）がちだ。",
+        "options": [
+          "{遅|おく}れ",
+          "{遅|おく}れる",
+          "{遅|おく}れて",
+          "{遅|おく}れた"
+        ],
+        "answer": 0,
+        "explanation_vi": "V ます bỏ ます + がち: 遅れがち."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{年|とし}を ＿＿＿ ＿＿＿ ★ ＿＿＿ に なる。",
+        "options": [
+          "{人|ひと}の {名前|なまえ}を",
+          "{取|と}ると",
+          "{忘|わす}れ",
+          "がち"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 年を 取ると 人の 名前を 忘れ がち に なる (Có tuổi thì hay quên tên người). Ô ★ là 忘れ.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-gimi",
+    "pattern": "〜気味",
+    "meaning_vi": "Hơi có vẻ …, hơi bị …",
+    "formation": "N / V ます bỏ ます + 気味",
+    "explanation_md": "**〜気味** nói rằng **có chút dấu hiệu của một trạng thái (thường là không tốt)**: {風邪|かぜ}**気味**なので、{早|はや}く {寝|ね}ます (Hơi bị cảm nên tôi đi ngủ sớm). {最近|さいきん}、{太|ふと}り**気味**だ.",
+    "nuance_md": "Đọc là ぎみ. Chia như tính từ な: 気味だ, 気味の + N, 気味に. Hay gặp: {疲|つか}れ{気味|ぎみ}, {遅|おく}れ{気味|ぎみ}, {緊張|きんちょう}{気味|ぎみ}.",
+    "examples": [
+      {
+        "ja": "{最近|さいきん}、{仕事|しごと}が {忙|いそが}しくて {疲|つか}れ{気味|ぎみ}だ。",
+        "vi": "Dạo này công việc bận nên hơi mệt."
+      },
+      {
+        "ja": "{計画|けいかく}が {少|すこ}し {遅|おく}れ{気味|ぎみ}なので、{急|いそ}ぎましょう。",
+        "vi": "Kế hoạch hơi bị chậm, mình nhanh lên thôi."
+      },
+      {
+        "ja": "{面接|めんせつ}で {緊張|きんちょう}{気味|ぎみ}の {学生|がくせい}に、{先生|せんせい}が {声|こえ}を かけた。",
+        "vi": "Thầy bắt chuyện với sinh viên có vẻ hơi căng thẳng khi phỏng vấn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-gachi",
+        "pattern": "〜がち",
+        "note_vi": "がち là hay xảy ra lặp lại; 気味 là hiện đang hơi có dấu hiệu."
+      },
+      {
+        "slug": "n3-ppoi",
+        "pattern": "〜っぽい",
+        "note_vi": "っぽい là có tính chất giống; 気味 là hơi có triệu chứng, dấu hiệu."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今朝|けさ}から ちょっと {風邪|かぜ}（　）で、{喉|のど}が {痛|いた}い。",
+        "options": [
+          "だらけ",
+          "{向|む}け",
+          "{気味|ぎみ}",
+          "がち"
+        ],
+        "answer": 2,
+        "explanation_vi": "Hơi có triệu chứng cảm: 風邪気味."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今月|こんげつ}は {食|た}べ{過|す}ぎて、{少|すこ}し {太|ふと}り（　）だ。",
+        "options": [
+          "{気味|ぎみ}",
+          "{向|む}き",
+          "だらけ",
+          "ごと"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hơi bị béo lên: 太り気味."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {緊張|きんちょう}{気味|ぎみ}（　）{顔|かお}で {話|はな}し{始|はじ}めた。",
+        "options": [
+          "な",
+          "に",
+          "で",
+          "の"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bổ nghĩa cho danh từ dùng の: 緊張気味の 顔 (gương mặt hơi căng thẳng)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{最近|さいきん} ＿＿＿ ＿＿＿ ★ ＿＿＿ {早|はや}く {寝|ね}る ように して いる。",
+        "options": [
+          "{寝不足|ねぶそく}",
+          "なので",
+          "{気味|ぎみ}",
+          "なるべく"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 最近 寝不足 気味 なので なるべく 早く 寝る ように して いる (Dạo này hơi thiếu ngủ nên tôi cố gắng ngủ sớm). Ô ★ là なので.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-darake",
+    "pattern": "〜だらけ",
+    "meaning_vi": "Đầy …, toàn là … (không tốt)",
+    "formation": "N + だらけ",
+    "explanation_md": "**N + だらけ** nghĩa là **có quá nhiều thứ không mong muốn**, phủ kín hay tràn ngập: {部屋|へや}が ごみ**だらけ**だ (Phòng toàn rác). {間違|まちが}い**だらけ**の {作文|さくぶん} (bài văn đầy lỗi).",
+    "nuance_md": "Hầu như luôn mang nghĩa tiêu cực, gây cảm giác khó chịu. Hay gặp: {泥|どろ}だらけ, {傷|きず}だらけ, {血|ち}だらけ, {借金|しゃっきん}だらけ. Khác 〜ばかり: ばかり là toàn một loại; だらけ là phủ kín, ngập tràn.",
+    "examples": [
+      {
+        "ja": "{子|こ}どもたちは {泥|どろ}だらけに なって {遊|あそ}んで いる。",
+        "vi": "Bọn trẻ chơi đến lấm lem bùn đất."
+      },
+      {
+        "ja": "{古|ふる}い {車|くるま}は {傷|きず}だらけだった。",
+        "vi": "Chiếc xe cũ đầy vết trầy."
+      },
+      {
+        "ja": "{彼|かれ}の レポートは {間違|まちが}いだらけで、{読|よ}みにくい。",
+        "vi": "Báo cáo của anh ấy đầy lỗi, khó đọc."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-bakari",
+        "pattern": "〜ばかり",
+        "note_vi": "ばかり là toàn là một loại (về số lượng, lặp lại); だらけ là phủ đầy bề mặt, tràn ngập điều xấu."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}の {中|なか}で サッカーを したので、ユニフォームが {泥|どろ}（　）に なった。",
+        "options": [
+          "だらけ",
+          "{気味|ぎみ}",
+          "がち",
+          "{向|む}き"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phủ đầy bùn: 泥だらけ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {部屋|へや}は ほこり（　）だから、{掃除|そうじ}しないと。",
+        "options": [
+          "ごと",
+          "おき",
+          "だらけ",
+          "{向|む}け"
+        ],
+        "answer": 2,
+        "explanation_vi": "Đầy bụi: ほこりだらけ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{転|ころ}んで、{足|あし}が（　）だらけに なった。",
+        "options": [
+          "{笑顔|えがお}",
+          "{傷|きず}",
+          "{元気|げんき}",
+          "{幸|しあわ}せ"
+        ],
+        "answer": 1,
+        "explanation_vi": "だらけ đi với điều không tốt: 傷だらけ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{弟|おとうと}の {部屋|へや}は ＿＿＿ ＿＿＿ ★ ＿＿＿ ない。",
+        "options": [
+          "だらけで",
+          "も",
+          "{漫画|まんが}や {服|ふく}",
+          "{座|すわ}る {場所|ばしょ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 弟の 部屋は 漫画や 服 だらけで 座る 場所 も ない (Phòng em trai toàn truyện tranh với quần áo, chẳng có chỗ ngồi). Ô ★ là 座る 場所.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-oki-ni",
+    "pattern": "〜おきに",
+    "meaning_vi": "Cách …, cứ cách … một lần",
+    "formation": "Số lượng + おきに",
+    "explanation_md": "**Số lượng + おきに** nghĩa là **cứ cách một khoảng như vậy thì lặp lại**: {一日|いちにち}**おきに** {運動|うんどう}する (Cách một ngày tập thể dục một lần, tức là ngày tập ngày nghỉ).",
+    "nuance_md": "Với thời gian ngắn hoặc khoảng cách ({十分|じっぷん}おきに, {五|ご}メートルおきに), おきに và ごとに gần như cùng nghĩa. Với đơn vị như 日, 年, 週: 一日おき = 2 ngày một lần, còn 一日ごと = mỗi ngày.",
+    "examples": [
+      {
+        "ja": "この バスは {十五分|じゅうごふん}おきに {来|き}ます。",
+        "vi": "Xe buýt này cứ 15 phút có một chuyến."
+      },
+      {
+        "ja": "{祖母|そぼ}の {家|いえ}には {一週間|いっしゅうかん}おきに {行|い}って いる。",
+        "vi": "Tôi cách một tuần đến nhà bà một lần (hai tuần một lần)."
+      },
+      {
+        "ja": "{道|みち}の {両側|りょうがわ}に、{十|じゅう}メートルおきに {木|き}が {植|う}えて ある。",
+        "vi": "Hai bên đường, cứ cách 10 mét lại trồng một cây."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-goto-ni",
+        "pattern": "〜ごとに",
+        "note_vi": "ごとに là mỗi (mỗi lần, mỗi đơn vị); おきに là cách ra một khoảng. Với ngày, tuần: 一日おき = 2 ngày một lần."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{月曜日|げつようび}、{水曜日|すいようび}、{金曜日|きんようび}と、{一日|いちにち}（　）{泳|およ}ぎに {行|い}って いる。",
+        "options": [
+          "ぶりに",
+          "おきに",
+          "ごとに",
+          "ずつ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Ngày đi ngày nghỉ: 一日おきに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{薬|くすり}は {六時間|ろくじかん}（　）{飲|の}んで ください。",
+        "options": [
+          "ぶりに",
+          "までに",
+          "うちに",
+          "おきに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Cứ 6 tiếng uống một lần: 六時間おきに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{一日|いちにち}おきに {掃除|そうじ}を する」と いうのは、{何日|なんにち}に {一回|いっかい}ですか。",
+        "options": [
+          "{二日|ふつか}に {一回|いっかい}",
+          "{一日|いちにち}に {一回|いっかい}",
+          "{一日|いちにち}に {二回|にかい}",
+          "{三日|みっか}に {一回|いっかい}"
+        ],
+        "answer": 0,
+        "explanation_vi": "一日おき = cách một ngày, tức là hai ngày một lần."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {道|みち}には ＿＿＿ ＿＿＿ ★ ＿＿＿ {立|た}って いる。",
+        "options": [
+          "おきに",
+          "{五十|ごじゅう}メートル",
+          "{街灯|がいとう}が",
+          "{一本|いっぽん}ずつ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: この 道には 五十メートル おきに 街灯が 一本ずつ 立って いる (Con đường này cứ cách 50 mét có một cột đèn). Ô ★ là 街灯が.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-goto-ni",
+    "pattern": "〜ごとに",
+    "meaning_vi": "Mỗi …, cứ mỗi …",
+    "formation": "N + ごとに; V る + ごとに",
+    "explanation_md": "**〜ごとに** nghĩa là **mỗi một (lần, đơn vị) thì lặp lại hoặc thay đổi**: {一時間|いちじかん}**ごとに** {休憩|きゅうけい}する (Cứ mỗi tiếng nghỉ một lần). {会|あ}う**ごとに**、{彼|かれ}は {背|せ}が {伸|の}びて いる (Mỗi lần gặp, cậu ấy lại cao thêm).",
+    "nuance_md": "V る + ごとに: mỗi khi làm gì thì (dần dần) thay đổi; gần với 〜たびに nhưng nhấn sự biến đổi theo từng lần. N ごとに còn có nghĩa “theo từng …”: クラスごとに {集|あつ}まる (tập trung theo từng lớp).",
+    "examples": [
+      {
+        "ja": "この {大会|たいかい}は {四年|よねん}ごとに {開|ひら}かれる。",
+        "vi": "Giải đấu này cứ bốn năm tổ chức một lần."
+      },
+      {
+        "ja": "{雨|あめ}が {降|ふ}る ごとに、{暖|あたた}かく なって いく。",
+        "vi": "Mỗi lần mưa xuống là trời lại ấm dần lên."
+      },
+      {
+        "ja": "グループごとに {発表|はっぴょう}して ください。",
+        "vi": "Hãy trình bày theo từng nhóm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-oki-ni",
+        "pattern": "〜おきに",
+        "note_vi": "おきに là cách ra; ごとに là mỗi. 一日ごと = mỗi ngày, 一日おき = cách ngày."
+      },
+      {
+        "slug": "n3-tabi-ni",
+        "pattern": "〜たびに",
+        "note_vi": "たびに là mỗi khi (sự việc lặp lại); ごとに nhấn vào sự thay đổi theo từng lần hoặc theo đơn vị."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "オリンピックは {四年|よねん}（　）{開|ひら}かれる。",
+        "options": [
+          "までに",
+          "うちに",
+          "ごとに",
+          "ぶりに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cứ mỗi bốn năm: 四年ごとに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本語|にほんご}は {勉強|べんきょう}する（　）、{面白|おもしろ}く なる。",
+        "options": [
+          "ごとに",
+          "おきに",
+          "ばかりに",
+          "までに"
+        ],
+        "answer": 0,
+        "explanation_vi": "V る + ごとに: mỗi lần học lại thấy thú vị hơn."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}の {結果|けっか}は クラス（　）{発表|はっぴょう}します。",
+        "options": [
+          "おきに",
+          "ぶりに",
+          "までに",
+          "ごとに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Theo từng lớp: クラスごとに."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもは ＿＿＿ ＿＿＿ ★ ＿＿＿ なって いく。",
+        "options": [
+          "{一日|いちにち}",
+          "{少|すこ}しずつ",
+          "ごとに",
+          "{大|おお}きく"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 子どもは 一日 ごとに 少しずつ 大きく なって いく (Trẻ con mỗi ngày lại lớn lên từng chút một). Ô ★ là 少しずつ.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-to-wa-kagiranai",
+    "pattern": "〜とは限らない",
+    "meaning_vi": "Không hẳn là …, chưa chắc đã …",
+    "formation": "V / A thường + とは限らない; N / A な + (だ) + とは限らない",
+    "explanation_md": "**〜とは限らない** nói rằng **điều thường được cho là đúng không phải lúc nào cũng đúng**: {高|たか}い {物|もの}が いい {物|もの}**とは限らない** (Đồ đắt chưa chắc đã là đồ tốt).",
+    "nuance_md": "Hay đi với 必ずしも (không nhất thiết), いつも, 誰でも, 全部: 必ずしも 〜とは限らない. Gần nghĩa 〜わけではない.",
+    "examples": [
+      {
+        "ja": "{有名|ゆうめい}な {店|みせ}が おいしい とは {限|かぎ}らない。",
+        "vi": "Quán nổi tiếng chưa chắc đã ngon."
+      },
+      {
+        "ja": "{日本人|にほんじん}だからと いって、{誰|だれ}でも {敬語|けいご}が {上手|じょうず}だ とは {限|かぎ}らない。",
+        "vi": "Là người Nhật không có nghĩa ai cũng giỏi kính ngữ."
+      },
+      {
+        "ja": "{天気予報|てんきよほう}が いつも {当|あ}たる とは {限|かぎ}らない。",
+        "vi": "Dự báo thời tiết không phải lúc nào cũng đúng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wake-dewa-nai",
+        "pattern": "〜わけではない",
+        "note_vi": "わけではない là đính chính một hiểu lầm; とは限らない nhấn vào việc có ngoại lệ, không phải luôn đúng."
+      },
+      {
+        "slug": "n3-nai-koto-wa-nai",
+        "pattern": "〜ないことはない",
+        "note_vi": "ないことはない là vẫn có khả năng; とは限らない là chưa chắc đúng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{値段|ねだん}が {安|やす}いからと いって、{品質|ひんしつ}が {悪|わる}い（　）。",
+        "options": [
+          "とは {限|かぎ}らない",
+          "に {違|ちが}いない",
+          "に {決|き}まって いる",
+          "はずだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Không hẳn đồ rẻ là chất lượng kém: とは 限らない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{必|かなら}ずしも {努力|どりょく}が（　）とは {限|かぎ}らない。",
+        "options": [
+          "{報|むく}われよう",
+          "{報|むく}われて",
+          "{報|むく}われる",
+          "{報|むく}われろ"
+        ],
+        "answer": 2,
+        "explanation_vi": "必ずしも … とは 限らない: không phải lúc nào nỗ lực cũng được đền đáp."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大学|だいがく}を {出|で}たからと いって、いい {会社|かいしゃ}に {入|はい}れる とは（　）。",
+        "options": [
+          "{限|かぎ}られる",
+          "{限|かぎ}らない",
+          "{限|かぎ}る",
+          "{限|かぎ}って いる"
+        ],
+        "answer": 1,
+        "explanation_vi": "Dạng cố định: とは 限らない."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{専門家|せんもんか}の ＿＿＿ ＿＿＿ ★ ＿＿＿ とは {限|かぎ}らない。",
+        "options": [
+          "いつも",
+          "{答|こた}えだ",
+          "{意見|いけん}が",
+          "{正|ただ}しい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 専門家の 意見が いつも 正しい 答えだ とは 限らない (Ý kiến chuyên gia chưa chắc lúc nào cũng là câu trả lời đúng). Ô ★ là 正しい.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-nai-koto-wa-nai",
+    "pattern": "〜ないことはない",
+    "meaning_vi": "Không phải là không …",
+    "formation": "V ない / A くない / A な・N でない + ことはない",
+    "explanation_md": "**〜ないことはない** là **phủ định hai lần**, nghĩa là **có khả năng, nhưng không hoàn toàn tích cực**: {辛|から}い {物|もの}は {食|た}べられ**ないことはない**が、あまり {好|す}きじゃ ない (Đồ cay thì không phải là không ăn được, nhưng tôi không thích lắm).",
+    "nuance_md": "Mang ý dè dặt, miễn cưỡng. Văn nói: 〜ないことも ない. Khác 〜ことはない (không cần phải).",
+    "examples": [
+      {
+        "ja": "{急|いそ}げば、{間|ま}に{合|あ}わない ことは ない。",
+        "vi": "Nếu nhanh lên thì không phải là không kịp."
+      },
+      {
+        "ja": "{彼|かれ}の {気持|きも}ちも {分|わ}からない ことは ない。",
+        "vi": "Tôi không phải là không hiểu cảm giác của anh ấy."
+      },
+      {
+        "ja": "{一人|ひとり}で できない ことは ないが、{手伝|てつだ}って もらえると {助|たす}かる。",
+        "vi": "Một mình không phải là không làm được, nhưng được giúp thì đỡ hơn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-wa-nai",
+        "pattern": "〜ことはない",
+        "note_vi": "ことはない là không cần phải; ないことはない là không phải là không (vẫn có khả năng)."
+      },
+      {
+        "slug": "n3-to-wa-kagiranai",
+        "pattern": "〜とは限らない",
+        "note_vi": "とは限らない là chưa chắc đúng; ないことはない là vẫn có thể, dù không hoàn toàn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{明日|あした}までに できますか。」「{徹夜|てつや}すれば、でき（　）が…。」",
+        "options": [
+          "ない はずだ",
+          "ない ことは ない",
+          "る ことは ない",
+          "る わけが ない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Dè dặt: thức đêm thì không phải là không làm được."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{納豆|なっとう}は {食|た}べられない ことは ないが、（　）。",
+        "options": [
+          "{大好|だいす}きだ",
+          "{毎日|まいにち} {食|た}べて いる",
+          "{全然|ぜんぜん} {食|た}べられない",
+          "あまり {好|す}きでは ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Sau ないことはないが là ý không hoàn toàn tích cực."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {料理|りょうり}は {少|すこ}し {辛|から}いが、{食|た}べられない こと（　）ない。",
+        "options": [
+          "は",
+          "で",
+          "を",
+          "に"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cấu trúc cố định: ない ことは ない."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{車|くるま}で ＿＿＿ ＿＿＿ ★ ＿＿＿、{電車|でんしゃ}の ほうが {速|はや}い。",
+        "options": [
+          "ことは",
+          "{行|い}けない",
+          "ない",
+          "が"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 車で 行けない ことは ない が、電車の ほうが 速い (Đi ô tô thì không phải là không được, nhưng tàu nhanh hơn). Ô ★ là ない.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
