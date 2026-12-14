@@ -1,0 +1,355 @@
+[
+  {
+    "slug": "n5-doc-chu-nhat",
+    "title": "わたしの {日曜日|にちようび}",
+    "topic": "family",
+    "format": "short",
+    "estimated_minutes": 2,
+    "paragraphs": [
+      "わたしは {毎週|まいしゅう} {日曜日|にちようび}に {母|はは}と スーパーへ {行|い}きます。{一週間|いっしゅうかん}の {食|た}べ{物|もの}を {買|か}います。",
+      "でも、きのうは {雨|あめ}でしたから、どこへも {行|い}きませんでした。{家|いえ}で {母|はは}と いっしょに カレーを {作|つく}りました。とても おいしかったです。"
+    ],
+    "translation_vi": "Chủ nhật hằng tuần, tôi cùng mẹ đi siêu thị để mua đồ ăn cho cả tuần.\n\nNhưng hôm qua trời mưa nên chúng tôi không đi đâu cả. Tôi ở nhà nấu cà ri cùng mẹ. Món cà ri ngon lắm.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "きのう、「わたし」は {何|なに}を しましたか。",
+        "options": [
+          "{母|はは}と スーパーへ {行|い}きました。",
+          "{家|いえ}で カレーを {作|つく}りました。",
+          "{一人|ひとり}で {食|た}べ{物|もの}を {買|か}いました。",
+          "{雨|あめ}の {中|なか}を {散歩|さんぽ}しました。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu 「きのうは雨でしたから、どこへも行きませんでした」 cho biết hôm qua hai mẹ con không đi siêu thị. Câu tiếp theo nói ở nhà cùng mẹ nấu cà ri (家で母といっしょにカレーを作りました)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-loi-nhan",
+    "title": "マイさんへの メモ",
+    "topic": "school",
+    "format": "short",
+    "estimated_minutes": 2,
+    "paragraphs": [
+      "マイさんへ",
+      "{山田|やまだ}{先生|せんせい}から {電話|でんわ}が ありました。あしたの テストは {九時|くじ}からでは なくて、{十時半|じゅうじはん}からです。{教室|きょうしつ}も {三階|さんがい}の 302では なくて、{二階|にかい}の 205です。{辞書|じしょ}を {持|も}って きて ください。",
+      "{六月|ろくがつ}{三日|みっか} {午後|ごご}{四時|よじ}　キム"
+    ],
+    "translation_vi": "Gửi Mai,\n\nThầy Yamada vừa gọi điện. Bài kiểm tra ngày mai không bắt đầu lúc 9 giờ mà lúc 10 giờ rưỡi. Phòng học cũng không phải phòng 302 ở tầng ba mà là phòng 205 ở tầng hai. Bạn nhớ mang theo từ điển nhé.\n\nNgày 3 tháng 6, 4 giờ chiều. Kim",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "マイさんは あした、{何時|なんじ}に どこへ {行|い}きますか。",
+        "options": [
+          "{九時|くじ}に 302の {教室|きょうしつ}",
+          "{九時|くじ}に 205の {教室|きょうしつ}",
+          "{十時半|じゅうじはん}に 302の {教室|きょうしつ}",
+          "{十時半|じゅうじはん}に 205の {教室|きょうしつ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Mẫu 「AではなくてB」 nghĩa là “không phải A mà là B”. Giờ thi đổi thành 十時半 và phòng đổi thành 205, nên Mai phải đến phòng 205 lúc 10 giờ rưỡi."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "マイさんは あした {何|なに}を {持|も}って いきますか。",
+        "options": ["{辞書|じしょ}", "かさ", "ノート", "{写真|しゃしん}"],
+        "answer": 0,
+        "explanation_vi": "Cuối lời nhắn có câu 「辞書を持ってきてください」: hãy mang theo từ điển."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-thu-tu-osaka",
+    "title": "{大阪|おおさか}からの メール",
+    "topic": "work",
+    "format": "short",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "ナムさん、お{元気|げんき}ですか。",
+      "わたしは {先月|せんげつ}から {大阪|おおさか}の {会社|かいしゃ}で {働|はたら}いて います。{仕事|しごと}は {少|すこ}し {大変|たいへん}ですが、{会社|かいしゃ}の {人|ひと}は みんな やさしいです。{週末|しゅうまつ}は よく {友|とも}だちと {町|まち}を {歩|ある}きます。{大阪|おおさか}の {食|た}べ{物|もの}は {安|やす}くて おいしいですよ。",
+      "{来月|らいげつ}、ナムさんも {大阪|おおさか}へ {来|き}ませんか。いっしょに おいしい ものを {食|た}べましょう。",
+      "アン"
+    ],
+    "translation_vi": "Nam ơi, bạn có khỏe không?\n\nTừ tháng trước mình làm việc ở một công ty tại Osaka. Công việc hơi vất vả nhưng mọi người trong công ty đều tốt bụng. Cuối tuần mình hay cùng bạn bè đi dạo phố. Đồ ăn ở Osaka rẻ mà ngon lắm đấy.\n\nTháng sau Nam cũng đến Osaka chơi nhé? Mình cùng đi ăn món ngon nào.\n\nAn",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "アンさんは ナムさんに いちばん {何|なに}を {言|い}いたいですか。",
+        "options": [
+          "{大阪|おおさか}の {仕事|しごと}は {大変|たいへん}です。",
+          "{会社|かいしゃ}の {人|ひと}は みんな やさしいです。",
+          "{大阪|おおさか}へ あそびに {来|き}ませんか。",
+          "{週末|しゅうまつ}は {友|とも}だちと {町|まち}を {歩|ある}きます。"
+        ],
+        "answer": 2,
+        "explanation_vi": "Các câu đầu chỉ kể chuyện. Ý chính nằm ở đoạn cuối: 「来月、ナムさんも大阪へ来ませんか」, tức là An rủ Nam đến Osaka chơi. Mẫu 「〜ませんか」 dùng để mời, rủ."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-thu-vien-nghi",
+    "title": "としょかんからの お{知|し}らせ",
+    "topic": "town",
+    "format": "short",
+    "estimated_minutes": 2,
+    "paragraphs": [
+      "{八月|はちがつ}{一日|ついたち}（{月|げつ}）から {八月|はちがつ}{七日|なのか}（{日|にち}）まで、としょかんは {休|やす}みです。",
+      "この あいだに {本|ほん}を {返|かえ}したい {人|ひと}は、{入|い}り{口|ぐち}の {右|みぎ}に ある ポストに {入|い}れて ください。",
+      "{八日|ようか}から また {本|ほん}を {借|か}りる ことが できます。"
+    ],
+    "translation_vi": "Thư viện đóng cửa từ thứ Hai ngày 1 tháng 8 đến Chủ nhật ngày 7 tháng 8.\n\nTrong thời gian này, ai muốn trả sách xin bỏ vào hộp thư ở bên phải lối vào.\n\nTừ ngày 8 có thể mượn sách trở lại.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{八月|はちがつ}{五日|いつか}に {本|ほん}を {返|かえ}したいです。どう しますか。",
+        "options": [
+          "としょかんの {人|ひと}に わたします。",
+          "{入|い}り{口|ぐち}の {右|みぎ}の ポストに {入|い}れます。",
+          "{入|い}り{口|ぐち}の {左|ひだり}の ポストに {入|い}れます。",
+          "{新|あたら}しい {本|ほん}を {借|か}りてから {返|かえ}します。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Ngày 5 tháng 8 nằm trong thời gian thư viện nghỉ (1–7/8), nên không có ai để đưa sách. Thông báo hướng dẫn bỏ sách vào hộp thư bên phải lối vào (入り口の右)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-so-thich-chup-anh",
+    "title": "わたしの しゅみ",
+    "topic": "hobby",
+    "format": "short",
+    "estimated_minutes": 2,
+    "paragraphs": [
+      "わたしの しゅみは {写真|しゃしん}を とる ことです。{休|やす}みの {日|ひ}は カメラを {持|も}って、{公園|こうえん}や {山|やま}へ {行|い}きます。{花|はな}や {鳥|とり}の {写真|しゃしん}を たくさん とります。",
+      "{去年|きょねん}の {夏|なつ}は {北海道|ほっかいどう}へ {行|い}って、きれいな {湖|みずうみ}の {写真|しゃしん}を とりました。こんどは {冬|ふゆ}の {北海道|ほっかいどう}へ {行|い}きたいです。"
+    ],
+    "translation_vi": "Sở thích của tôi là chụp ảnh. Vào ngày nghỉ, tôi mang máy ảnh đi công viên hoặc lên núi, chụp thật nhiều ảnh hoa và chim.\n\nMùa hè năm ngoái tôi đã đến Hokkaido và chụp ảnh một cái hồ rất đẹp. Lần tới tôi muốn đến Hokkaido vào mùa đông.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}は こんど どこへ {行|い}きたいですか。",
+        "options": [
+          "{夏|なつ}の {北海道|ほっかいどう}",
+          "{冬|ふゆ}の {北海道|ほっかいどう}",
+          "{家|いえ}の {近|ちか}くの {公園|こうえん}",
+          "{花|はな}が きれいな {山|やま}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Mùa hè năm ngoái người này đã đi Hokkaido rồi (去年の夏). Câu cuối 「こんどは冬の北海道へ行きたいです」 cho biết lần tới muốn đi Hokkaido vào mùa đông."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-cuoc-song-o-nhat",
+    "title": "{日本|にほん}の {生活|せいかつ}",
+    "topic": "life",
+    "format": "medium",
+    "estimated_minutes": 4,
+    "paragraphs": [
+      "{日本|にほん}の {生活|せいかつ}　グエン・ラン",
+      "わたしは {三|さん}か{月|げつ}{前|まえ}に ベトナムから {日本|にほん}へ {来|き}ました。{今|いま}、{東京|とうきょう}の {日本語学校|にほんごがっこう}で {勉強|べんきょう}して います。",
+      "{日本|にほん}へ {来|き}た とき、いちばん {大変|たいへん}だったのは {電車|でんしゃ}でした。{駅|えき}が {大|おお}きくて、{人|ひと}が とても {多|おお}かったです。{電車|でんしゃ}に {乗|の}る ときは、いつも {駅|えき}の {人|ひと}に {聞|き}きました。{今|いま}は {一人|ひとり}で {電車|でんしゃ}に {乗|の}る ことが できます。",
+      "{学校|がっこう}の {近|ちか}くに {小|ちい}さい ベトナム{料理|りょうり}の {店|みせ}が あります。わたしは {一週間|いっしゅうかん}に {一回|いっかい} その {店|みせ}で フォーを {食|た}べます。{国|くに}の フォーと {同|おな}じぐらい おいしいです。",
+      "{来年|らいねん}は {日本|にほん}の {大学|だいがく}に {入|はい}りたいです。もっと {日本語|にほんご}を {勉強|べんきょう}して、{日本|にほん}の {友|とも}だちを たくさん {作|つく}りたいです。"
+    ],
+    "translation_vi": "Cuộc sống ở Nhật — Nguyễn Lan\n\nTôi từ Việt Nam sang Nhật ba tháng trước. Hiện giờ tôi đang học ở một trường Nhật ngữ tại Tokyo.\n\nLúc mới sang Nhật, khó khăn nhất với tôi là đi tàu điện. Nhà ga rất lớn và người thì rất đông. Mỗi lần đi tàu, tôi đều phải hỏi nhân viên nhà ga. Bây giờ tôi đã có thể tự đi tàu một mình.\n\nGần trường có một quán ăn Việt Nam nhỏ. Mỗi tuần một lần tôi đến quán ấy ăn phở. Phở ở đó ngon chẳng kém phở quê nhà.\n\nNăm sau tôi muốn vào đại học ở Nhật. Tôi muốn học tiếng Nhật nhiều hơn nữa và kết thật nhiều bạn người Nhật.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{日本|にほん}へ {来|き}た とき、この {人|ひと}は {何|なに}が いちばん {大変|たいへん}でしたか。",
+        "options": [
+          "{日本語学校|にほんごがっこう}の {勉強|べんきょう}",
+          "{電車|でんしゃ}に {乗|の}る こと",
+          "{日本|にほん}の {食|た}べ{物|もの}",
+          "{友|とも}だちを {作|つく}る こと"
+        ],
+        "answer": 1,
+        "explanation_vi": "Đoạn hai nói rõ 「いちばん大変だったのは電車でした」: khó khăn nhất là đi tàu điện, vì nhà ga lớn và đông người."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}は どのぐらい ベトナム{料理|りょうり}の {店|みせ}へ {行|い}きますか。",
+        "options": [
+          "{毎日|まいにち}",
+          "{一週間|いっしゅうかん}に {一回|いっかい}",
+          "{一週間|いっしゅうかん}に {二回|にかい}",
+          "{一|いっ}か{月|げつ}に {一回|いっかい}"
+        ],
+        "answer": 1,
+        "explanation_vi": "「一週間に一回その店でフォーを食べます」: mỗi tuần một lần. 「〜に〜回」 diễn tả tần suất."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}は {来年|らいねん} {何|なに}を したいですか。",
+        "options": [
+          "ベトナムへ {帰|かえ}りたいです。",
+          "{日本|にほん}の {大学|だいがく}に {入|はい}りたいです。",
+          "ベトナム{料理|りょうり}の {店|みせ}で {働|はたら}きたいです。",
+          "{一人|ひとり}で {旅行|りょこう}したいです。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Đoạn cuối: 「来年は日本の大学に入りたいです」. Mẫu 「〜に入る」 là vào (trường, công ty…)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-chiec-o",
+    "title": "かさ",
+    "topic": "life",
+    "format": "medium",
+    "estimated_minutes": 4,
+    "paragraphs": [
+      "{先週|せんしゅう}の {金曜日|きんようび}、{会社|かいしゃ}の {帰|かえ}りに {雨|あめ}が {降|ふ}りました。わたしは かさを {持|も}って いませんでしたから、{駅|えき}の {前|まえ}の コンビニで {青|あお}い かさを {買|か}いました。",
+      "{次|つぎ}の {日|ひ}の {朝|あさ}は いい {天気|てんき}でした。わたしは かさを {持|も}たないで {出|で}かけました。でも、{夕方|ゆうがた} また {雨|あめ}が {降|ふ}りました。それで、また コンビニで かさを {買|か}いました。{今度|こんど}は {黒|くろ}い かさです。",
+      "{家|いえ}に {帰|かえ}って、げんかんを {見|み}ました。かさが {五本|ごほん} ありました。{全部|ぜんぶ} コンビニの かさでした。これからは、{出|で}かける {前|まえ}に {天気予報|てんきよほう}を {見|み}ます。"
+    ],
+    "translation_vi": "Thứ Sáu tuần trước, trên đường đi làm về thì trời mưa. Tôi không mang ô nên đã mua một chiếc ô màu xanh ở cửa hàng tiện lợi trước nhà ga.\n\nSáng hôm sau trời đẹp. Tôi ra ngoài mà không mang ô. Nhưng đến chiều tối trời lại mưa. Thế là tôi lại mua ô ở cửa hàng tiện lợi. Lần này là một chiếc ô màu đen.\n\nVề đến nhà, tôi nhìn ra chỗ cửa ra vào thì thấy có năm chiếc ô, tất cả đều là ô mua ở cửa hàng tiện lợi. Từ giờ, trước khi ra ngoài tôi sẽ xem dự báo thời tiết.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}は {先週|せんしゅう}の {金曜日|きんようび}、どうして かさを {買|か}いましたか。",
+        "options": [
+          "{青|あお}い かさが ほしかったから",
+          "かさを {持|も}って いなかったから",
+          "{古|ふる}い かさが こわれたから",
+          "コンビニの かさが {安|やす}かったから"
+        ],
+        "answer": 1,
+        "explanation_vi": "「かさを持っていませんでしたから」: vì không mang ô. 「〜から」 ở cuối vế câu chỉ lý do."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}の {家|いえ}には コンビニの かさが {何本|なんぼん} ありますか。",
+        "options": ["{一本|いっぽん}", "{二本|にほん}", "{四本|よんほん}", "{五本|ごほん}"],
+        "answer": 3,
+        "explanation_vi": "Cuối bài: 「かさが五本ありました。全部コンビニのかさでした」, tức cả năm chiếc đều là ô mua ở cửa hàng tiện lợi. Đừng chỉ đếm hai chiếc mua trong câu chuyện."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}は これから どう しますか。",
+        "options": [
+          "{毎日|まいにち} かさを {持|も}って {出|で}かけます。",
+          "{出|で}かける {前|まえ}に {天気予報|てんきよほう}を {見|み}ます。",
+          "コンビニで かさを {買|か}いません。",
+          "{黒|くろ}い かさだけ {使|つか}います。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu cuối: 「これからは、出かける前に天気予報を見ます」. Mẫu 「Vる前に」: trước khi làm V."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-du-lich-kyoto",
+    "title": "{京都|きょうと}{旅行|りょこう}",
+    "topic": "travel",
+    "format": "medium",
+    "estimated_minutes": 4,
+    "paragraphs": [
+      "{冬休|ふゆやす}みに、{友|とも}だちの ハナさんと {京都|きょうと}へ {行|い}きました。{東京|とうきょう}から {新幹線|しんかんせん}で {二時間半|にじかんはん}ぐらいでした。",
+      "{一日目|いちにちめ}は お{寺|てら}を {三|みっ}つ {見|み}ました。どの お{寺|てら}も {古|ふる}くて、とても しずかでした。{夜|よる}は {旅館|りょかん}に {泊|と}まりました。{旅館|りょかん}の {部屋|へや}は {広|ひろ}くて、{晩|ばん}ごはんも おいしかったです。",
+      "{二日目|ふつかめ}は {朝|あさ} {早|はや}く {起|お}きて、{山|やま}の {上|うえ}の {神社|じんじゃ}へ {行|い}きました。とても {寒|さむ}かったですが、{上|うえ}から {見|み}た {町|まち}は きれいでした。ハナさんは {写真|しゃしん}を たくさん とりました。わたしは {家族|かぞく}に おかしを {買|か}いました。",
+      "また {春|はる}に {来|き}たいです。こんどは さくらを {見|み}たいです。"
+    ],
+    "translation_vi": "Kỳ nghỉ đông, tôi cùng bạn là Hana đi Kyoto. Từ Tokyo đi tàu Shinkansen mất khoảng hai tiếng rưỡi.\n\nNgày thứ nhất, chúng tôi tham quan ba ngôi chùa. Ngôi chùa nào cũng cổ kính và rất yên tĩnh. Buổi tối chúng tôi nghỉ ở một nhà trọ kiểu Nhật (ryokan). Phòng rộng, bữa tối cũng ngon.\n\nNgày thứ hai, chúng tôi dậy sớm rồi lên ngôi đền trên núi. Trời rất lạnh nhưng thành phố nhìn từ trên cao thật đẹp. Hana chụp rất nhiều ảnh. Tôi mua bánh kẹo làm quà cho gia đình.\n\nTôi muốn quay lại vào mùa xuân. Lần tới tôi muốn ngắm hoa anh đào.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{二人|ふたり}は {京都|きょうと}まで {何|なに}で {行|い}きましたか。",
+        "options": ["バス", "{新幹線|しんかんせん}", "{飛行機|ひこうき}", "{車|くるま}"],
+        "answer": 1,
+        "explanation_vi": "「東京から新幹線で二時間半ぐらいでした」. Trợ từ 「で」 chỉ phương tiện: đi bằng tàu Shinkansen."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{二日目|ふつかめ}に {二人|ふたり}は {何|なに}を しましたか。",
+        "options": [
+          "{古|ふる}い お{寺|てら}を {三|みっ}つ {見|み}ました。",
+          "{旅館|りょかん}で {晩|ばん}ごはんを {食|た}べました。",
+          "{山|やま}の {上|うえ}の {神社|じんじゃ}へ {行|い}きました。",
+          "さくらを {見|み}に {行|い}きました。"
+        ],
+        "answer": 2,
+        "explanation_vi": "Xem chùa và ăn tối ở ryokan là chuyện của ngày thứ nhất. Ngày thứ hai (二日目) hai người lên ngôi đền trên núi. Còn ngắm hoa anh đào là dự định cho lần sau."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-lop-the-thao",
+    "title": "スポーツセンターの {教室|きょうしつ}",
+    "topic": "hobby",
+    "format": "info",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "さくら{市|し} スポーツセンター　{教室|きょうしつ}の {案内|あんない}",
+      "・{水泳|すいえい}：{月曜日|げつようび}と {木曜日|もくようび}　{午後|ごご}6{時|じ}～7{時|じ}　{一|いっ}か{月|げつ} 3,000{円|えん}",
+      "・テニス：{火曜日|かようび}　{午前|ごぜん}10{時|じ}～12{時|じ}　{一|いっ}か{月|げつ} 4,000{円|えん}",
+      "・ヨガ：{水曜日|すいようび}と {土曜日|どようび}　{午前|ごぜん}9{時|じ}～10{時|じ}　{一|いっ}か{月|げつ} 3,500{円|えん}",
+      "・サッカー（{子|こ}ども）：{土曜日|どようび}　{午後|ごご}2{時|じ}～4{時|じ}　{一|いっ}か{月|げつ} 2,000{円|えん}",
+      "もうしこみは スポーツセンターの {受付|うけつけ}で して ください。"
+    ],
+    "translation_vi": "Trung tâm thể thao thành phố Sakura — Giới thiệu các lớp học\n\n- Bơi: thứ Hai và thứ Năm, 6–7 giờ tối, 3.000 yên/tháng\n- Quần vợt: thứ Ba, 10–12 giờ sáng, 4.000 yên/tháng\n- Yoga: thứ Tư và thứ Bảy, 9–10 giờ sáng, 3.500 yên/tháng\n- Bóng đá (trẻ em): thứ Bảy, 2–4 giờ chiều, 2.000 yên/tháng\n\nĐăng ký tại quầy lễ tân của trung tâm.",
+    "questions": [
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "ジョンさんは {会社員|かいしゃいん}です。{月曜日|げつようび}から {金曜日|きんようび}まで {午後|ごご}5{時|じ}まで {働|はたら}きます。ジョンさんが {入|はい}る ことが できる {教室|きょうしつ}は どれですか。",
+        "options": ["{水泳|すいえい}", "テニス", "ヨガ", "サッカー"],
+        "answer": 0,
+        "explanation_vi": "John làm việc đến 5 giờ chiều các ngày thường. Lớp quần vợt học sáng thứ Ba nên không được. Lớp yoga có buổi sáng thứ Tư, cũng không được. Bóng đá dành cho trẻ em. Lớp bơi học lúc 6–7 giờ tối thứ Hai và thứ Năm, sau giờ làm, nên John học được."
+      },
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "{一|いっ}か{月|げつ} 4,000{円|えん}の {教室|きょうしつ}は いつ ありますか。",
+        "options": [
+          "{月曜日|げつようび}と {木曜日|もくようび}の {夜|よる}",
+          "{火曜日|かようび}の {午前|ごぜん}",
+          "{水曜日|すいようび}と {土曜日|どようび}の {午前|ごぜん}",
+          "{土曜日|どようび}の {午後|ごご}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Lớp 4.000 yên/tháng là lớp quần vợt (テニス), học vào sáng thứ Ba (火曜日 午前10時～12時)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-doc-tiem-banh-mi",
+    "title": "パン{屋|や}「こむぎ」の お{知|し}らせ",
+    "topic": "shopping",
+    "format": "info",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "パン{屋|や}「こむぎ」が オープンします！",
+      "{四月|しがつ}{十日|とおか}（{金|きん}）、{駅|えき}の {前|まえ}に {新|あたら}しい パン{屋|や}が できます。",
+      "・{朝|あさ}7{時|じ}から {夜|よる}8{時|じ}まで（{水曜日|すいようび}は {休|やす}み）",
+      "・{四月|しがつ}{十日|とおか}から {十二日|じゅうににち}までは、パンが {全部|ぜんぶ} 10% {安|やす}く なります。",
+      "・{十日|とおか}は、はじめに {来|き}た 50{人|にん}に コーヒーを {一|いっ}ぱい あげます。"
+    ],
+    "translation_vi": "Tiệm bánh mì “Komugi” khai trương!\n\nThứ Sáu ngày 10 tháng 4, một tiệm bánh mì mới sẽ mở trước nhà ga.\n\n- Mở cửa từ 7 giờ sáng đến 8 giờ tối (nghỉ thứ Tư).\n- Từ ngày 10 đến ngày 12 tháng 4, tất cả các loại bánh giảm giá 10%.\n- Ngày 10, 50 khách đến đầu tiên được tặng một cốc cà phê.",
+    "questions": [
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "パンが {安|やす}く なるのは いつですか。",
+        "options": [
+          "{四月|しがつ}{十日|とおか}だけ",
+          "{四月|しがつ}{十日|とおか}から {十二日|じゅうににち}まで",
+          "{毎週|まいしゅう} {水曜日|すいようび}",
+          "{四月|しがつ}{十二日|じゅうににち}から"
+        ],
+        "answer": 1,
+        "explanation_vi": "「四月十日から十二日までは、パンが全部10%安くなります」: giảm giá trong ba ngày, từ 10 đến 12 tháng 4. Thứ Tư là ngày tiệm nghỉ."
+      },
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "コーヒーを もらう ことが できるのは だれですか。",
+        "options": [
+          "{四月|しがつ}{十日|とおか}に はじめに {来|き}た 50{人|にん}",
+          "{四月|しがつ}{十日|とおか}から {十二日|じゅうににち}までに {来|き}た {人|ひと}",
+          "パンを {十|とお}こ {買|か}った {人|ひと}",
+          "{朝|あさ}7{時|じ}に {来|き}た {人|ひと}"
+        ],
+        "answer": 0,
+        "explanation_vi": "Dòng cuối: 「十日は、はじめに来た50人にコーヒーを一ぱいあげます」, nghĩa là chỉ ngày 10 và chỉ 50 người đến đầu tiên mới được tặng cà phê."
+      }
+    ]
+  }
+]

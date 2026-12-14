@@ -2,7 +2,7 @@
  * Shared between the "Hỏi AI" route handler and the browser panel. The route answers with
  * newline-delimited JSON: one `AskEvent` per line.
  */
-export const AI_CONTEXT_TYPES = ["grammar", "word", "kanji"] as const;
+export const AI_CONTEXT_TYPES = ["grammar", "word", "kanji", "passage"] as const;
 export type AiContextType = (typeof AI_CONTEXT_TYPES)[number];
 export type AiContext = { type: AiContextType; key: string };
 

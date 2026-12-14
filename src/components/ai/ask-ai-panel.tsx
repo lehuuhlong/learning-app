@@ -28,6 +28,7 @@ const SUGGESTIONS: Record<AiContextType, string[]> = {
   ],
   word: ["Đặt 3 câu ví dụ với từ này", "Từ này khác từ gần nghĩa thế nào?", "Có mẹo nào để nhớ từ này không?"],
   kanji: ["Mẹo nhớ chữ này", "Khi nào đọc âm On, khi nào đọc âm Kun?", "Những từ thông dụng có chữ này"],
+  passage: ["Tóm tắt nội dung bài", "Giải thích câu khó nhất trong bài", "Có mẫu ngữ pháp nào đáng chú ý?"],
 };
 
 type Pending = { question: string; answer: string };

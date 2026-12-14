@@ -1,0 +1,325 @@
+[
+  {
+    "slug": "n5-nghe-do-mang-theo",
+    "title": "あした {持|も}って くる もの",
+    "topic": "school",
+    "format": "task",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{教室|きょうしつ}で {先生|せんせい}が {話|はな}して います。{学生|がくせい}は あした {何|なに}を {持|も}って きますか。" },
+      { "speaker": "先生", "voice": "female", "text": "みなさん、あしたは {公園|こうえん}で {絵|え}を かきます。えんぴつと ノートを {持|も}って きて ください。{絵|え}の{具|ぐ}は {学校|がっこう}に ありますから、いりません。" },
+      { "speaker": "先生", "voice": "female", "text": "それから、お{昼|ひる}ごはんは {公園|こうえん}で {食|た}べますから、お{弁当|べんとう}を {持|も}って きて ください。" },
+      { "speaker": "学生", "voice": "male", "text": "{先生|せんせい}、{飲|の}み{物|もの}も いりますか。" },
+      { "speaker": "先生", "voice": "female", "text": "はい、{水|みず}を {持|も}って きて ください。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{学生|がくせい}は あした {何|なに}を {持|も}って きますか。" }
+    ],
+    "translation_vi": "Cô giáo đang nói chuyện trong lớp. Ngày mai học sinh phải mang theo những gì?\n\nCô giáo: Các em, ngày mai chúng ta sẽ vẽ tranh ở công viên. Các em mang bút chì và vở nhé. Màu vẽ thì trường có rồi nên không cần mang.\nCô giáo: Ngoài ra, bữa trưa chúng ta sẽ ăn ở công viên, nên các em mang theo cơm hộp nhé.\nHọc sinh: Thưa cô, có cần mang đồ uống không ạ?\nCô giáo: Có, các em mang nước nhé.",
+    "questions": [
+      {
+        "mondai_type": "listening_task",
+        "stem": "{学生|がくせい}は あした {何|なに}を {持|も}って きますか。",
+        "options": [
+          "えんぴつ、ノート、{絵|え}の{具|ぐ}、お{弁当|べんとう}",
+          "えんぴつ、ノート、お{弁当|べんとう}、{水|みず}",
+          "ノート、{絵|え}の{具|ぐ}、{水|みず}",
+          "えんぴつ、お{弁当|べんとう}、{水|みず}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cô giáo dặn mang bút chì và vở, cơm hộp, và nước (khi học sinh hỏi về đồ uống). Màu vẽ thì trường có nên không cần (いりません)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-chuyen-tau",
+    "title": "{何時|なんじ}の {電車|でんしゃ}",
+    "topic": "transport",
+    "format": "task",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{駅|えき}で {男|おとこ}の {人|ひと}と {駅|えき}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}は {何時|なんじ}の {電車|でんしゃ}に {乗|の}りますか。" },
+      { "speaker": "男", "voice": "male", "text": "すみません。{横浜|よこはま}まで {行|い}きたいです。{次|つぎ}の {電車|でんしゃ}は {何時|なんじ}ですか。" },
+      { "speaker": "駅の人", "voice": "female", "text": "{次|つぎ}は {十時五分|じゅうじごふん}です。でも、それは ふつうの {電車|でんしゃ}ですから、{横浜|よこはま}まで {五十分|ごじゅっぷん} かかりますよ。" },
+      { "speaker": "男", "voice": "male", "text": "そうですか。{急行|きゅうこう}は ありますか。" },
+      { "speaker": "駅の人", "voice": "female", "text": "はい。{十時十五分|じゅうじじゅうごふん}の {急行|きゅうこう}は {三十分|さんじゅっぷん}で {着|つ}きます。" },
+      { "speaker": "男", "voice": "male", "text": "じゃあ、{急行|きゅうこう}に します。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{男|おとこ}の {人|ひと}は {何時|なんじ}の {電車|でんしゃ}に {乗|の}りますか。" }
+    ],
+    "translation_vi": "Ở nhà ga, một người đàn ông đang nói chuyện với nhân viên nhà ga. Người đàn ông sẽ đi chuyến tàu lúc mấy giờ?\n\nNam: Xin lỗi. Tôi muốn đi Yokohama. Chuyến tàu tiếp theo là mấy giờ ạ?\nNhân viên: Chuyến tiếp theo là 10 giờ 5 phút. Nhưng đó là tàu thường nên đến Yokohama mất 50 phút đấy.\nNam: Vậy à. Có tàu tốc hành không ạ?\nNhân viên: Có. Chuyến tốc hành lúc 10 giờ 15 phút chỉ mất 30 phút là tới.\nNam: Vậy tôi đi tàu tốc hành.",
+    "questions": [
+      {
+        "mondai_type": "listening_task",
+        "stem": "{男|おとこ}の {人|ひと}は {何時|なんじ}の {電車|でんしゃ}に {乗|の}りますか。",
+        "options": [
+          "{十時五分|じゅうじごふん}",
+          "{十時十五分|じゅうじじゅうごふん}",
+          "{十時三十分|じゅうじさんじゅっぷん}",
+          "{十時五十分|じゅうじごじゅっぷん}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Người đàn ông chọn tàu tốc hành (急行にします), và chuyến tốc hành chạy lúc 十時十五分. 50 phút và 30 phút là thời gian đi tàu, không phải giờ tàu chạy."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-mua-ao",
+    "title": "{店|みせ}で シャツを {買|か}う",
+    "topic": "shopping",
+    "format": "task",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{店|みせ}で {女|おんな}の {人|ひと}と {店|みせ}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は {何|なに}を {買|か}いますか。" },
+      { "speaker": "女", "voice": "female", "text": "すみません。この {白|しろ}い シャツ、もう {少|すこ}し {大|おお}きいのは ありますか。" },
+      { "speaker": "店の人", "voice": "male", "text": "はい、L サイズが あります。どうぞ。" },
+      { "speaker": "女", "voice": "female", "text": "ああ、ちょうど いいです。あの、{青|あお}いのも ありますか。" },
+      { "speaker": "店の人", "voice": "male", "text": "{青|あお}は M サイズだけです。" },
+      { "speaker": "女", "voice": "female", "text": "そうですか。じゃあ、{白|しろ}いのを ください。それから、この くつしたも {二|ふた}つ ください。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{女|おんな}の {人|ひと}は {何|なに}を {買|か}いますか。" }
+    ],
+    "translation_vi": "Trong cửa hàng, một người phụ nữ đang nói chuyện với nhân viên. Người phụ nữ sẽ mua gì?\n\nNữ: Xin lỗi, chiếc áo sơ mi trắng này có cỡ lớn hơn một chút không ạ?\nNhân viên: Có, có cỡ L đây ạ. Mời chị.\nNữ: À, vừa khít. À này, có màu xanh không ạ?\nNhân viên: Màu xanh thì chỉ còn cỡ M thôi ạ.\nNữ: Vậy à. Thế cho tôi chiếc màu trắng. Và cho tôi thêm hai đôi tất này nữa.",
+    "questions": [
+      {
+        "mondai_type": "listening_task",
+        "stem": "{女|おんな}の {人|ひと}は {何|なに}を {買|か}いますか。",
+        "options": [
+          "{白|しろ}い シャツ（M）と くつした {一|ひと}つ",
+          "{白|しろ}い シャツ（L）と くつした {二|ふた}つ",
+          "{青|あお}い シャツ（M）と くつした {二|ふた}つ",
+          "{青|あお}い シャツ（L）だけ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Áo trắng cỡ L vừa khít (ちょうどいい). Áo xanh chỉ có cỡ M nên chị chọn áo trắng (白いのをください) và mua thêm hai đôi tất (くつしたも二つ)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-chuan-bi-tiec",
+    "title": "パーティーの {準備|じゅんび}",
+    "topic": "school",
+    "format": "task",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{学校|がっこう}で {男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は まず {何|なに}を しますか。" },
+      { "speaker": "男", "voice": "male", "text": "キムさん、あしたの パーティーの {準備|じゅんび}を {手伝|てつだ}って ください。" },
+      { "speaker": "女", "voice": "female", "text": "はい。{何|なに}を しましょうか。" },
+      { "speaker": "男", "voice": "male", "text": "まず、{教室|きょうしつ}の つくえを {後|うし}ろに {運|はこ}んで ください。それから、いすを {二十|にじゅう} ならべて ください。" },
+      { "speaker": "女", "voice": "female", "text": "{飲|の}み{物|もの}は どう しますか。" },
+      { "speaker": "男", "voice": "male", "text": "{飲|の}み{物|もの}は あした わたしが {買|か}って きます。" },
+      { "speaker": "女", "voice": "female", "text": "わかりました。じゃあ、すぐ つくえを {運|はこ}びます。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{女|おんな}の {人|ひと}は まず {何|なに}を しますか。" }
+    ],
+    "translation_vi": "Ở trường, một người đàn ông và một người phụ nữ đang nói chuyện. Việc đầu tiên người phụ nữ sẽ làm là gì?\n\nNam: Kim ơi, giúp mình chuẩn bị cho bữa tiệc ngày mai nhé.\nNữ: Vâng. Mình làm gì đây?\nNam: Trước tiên, bạn chuyển bàn trong lớp ra phía sau. Sau đó xếp hai mươi chiếc ghế.\nNữ: Còn đồ uống thì sao?\nNam: Đồ uống thì ngày mai mình sẽ đi mua.\nNữ: Mình hiểu rồi. Vậy mình đi chuyển bàn ngay đây.",
+    "questions": [
+      {
+        "mondai_type": "listening_task",
+        "stem": "{女|おんな}の {人|ひと}は まず {何|なに}を しますか。",
+        "options": [
+          "つくえを {後|うし}ろに {運|はこ}ぶ",
+          "いすを ならべる",
+          "{飲|の}み{物|もの}を {買|か}いに {行|い}く",
+          "パーティーの {料理|りょうり}を {作|つく}る"
+        ],
+        "answer": 0,
+        "explanation_vi": "「まず、教室のつくえを後ろに運んでください」: việc đầu tiên là chuyển bàn. Xếp ghế là việc làm sau (それから). Đồ uống thì người đàn ông tự đi mua."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-cho-hen",
+    "title": "どこで {会|あ}いますか",
+    "topic": "town",
+    "format": "task",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {電話|でんわ}で {話|はな}して います。{二人|ふたり}は どこで {会|あ}いますか。" },
+      { "speaker": "女", "voice": "female", "text": "もしもし、{田中|たなか}さん。{今|いま}、どこですか。" },
+      { "speaker": "男", "voice": "male", "text": "すみません。{今|いま}、{駅|えき}の {北口|きたぐち}に います。" },
+      { "speaker": "女", "voice": "female", "text": "わたしは {東口|ひがしぐち}の {本屋|ほんや}の {前|まえ}に います。" },
+      { "speaker": "男", "voice": "male", "text": "あ、{東口|ひがしぐち}ですか。すみません。すぐ {行|い}きます。" },
+      { "speaker": "女", "voice": "female", "text": "じゃあ、{本屋|ほんや}の {中|なか}で {待|ま}って いますね。{外|そと}は {寒|さむ}いですから。" },
+      { "speaker": "男", "voice": "male", "text": "わかりました。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{二人|ふたり}は どこで {会|あ}いますか。" }
+    ],
+    "translation_vi": "Một người phụ nữ và một người đàn ông đang nói chuyện điện thoại. Hai người sẽ gặp nhau ở đâu?\n\nNữ: A lô, anh Tanaka. Anh đang ở đâu thế?\nNam: Xin lỗi. Tôi đang ở cửa Bắc nhà ga.\nNữ: Tôi đang ở trước hiệu sách ở cửa Đông.\nNam: À, cửa Đông à. Xin lỗi nhé. Tôi đến ngay.\nNữ: Vậy tôi đợi trong hiệu sách nhé. Ngoài trời lạnh quá.\nNam: Tôi hiểu rồi.",
+    "questions": [
+      {
+        "mondai_type": "listening_task",
+        "stem": "{二人|ふたり}は どこで {会|あ}いますか。",
+        "options": [
+          "{駅|えき}の {北口|きたぐち}",
+          "{東口|ひがしぐち}の {本屋|ほんや}の {前|まえ}",
+          "{東口|ひがしぐち}の {本屋|ほんや}の {中|なか}",
+          "{駅|えき}の {南口|みなみぐち}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lúc đầu người phụ nữ đứng trước hiệu sách, nhưng sau đó nói 「本屋の中で待っていますね」 vì ngoài trời lạnh. Dạng bài này hay đổi ý ở cuối, nên phải nghe đến hết."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-vi-sao-nghi-hoc",
+    "title": "どうして {休|やす}みましたか",
+    "topic": "school",
+    "format": "point",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は どうして きのう {学校|がっこう}を {休|やす}みましたか。" },
+      { "speaker": "男", "voice": "male", "text": "リサさん、きのう {学校|がっこう}を {休|やす}みましたね。かぜですか。" },
+      { "speaker": "女", "voice": "female", "text": "いいえ、かぜじゃ ありません。" },
+      { "speaker": "男", "voice": "male", "text": "じゃあ、どう しましたか。" },
+      { "speaker": "女", "voice": "female", "text": "{国|くに}から {母|はは}が {来|き}ましたから、{空港|くうこう}へ {迎|むか}えに {行|い}きました。" },
+      { "speaker": "男", "voice": "male", "text": "そうですか。お{母|かあ}さんは いつまで {日本|にほん}に いますか。" },
+      { "speaker": "女", "voice": "female", "text": "{来週|らいしゅう}の {日曜日|にちようび}までです。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{女|おんな}の {人|ひと}は どうして きのう {学校|がっこう}を {休|やす}みましたか。" }
+    ],
+    "translation_vi": "Một người đàn ông và một người phụ nữ đang nói chuyện. Vì sao hôm qua người phụ nữ nghỉ học?\n\nNam: Lisa, hôm qua bạn nghỉ học nhỉ. Bị cảm à?\nNữ: Không, mình không bị cảm.\nNam: Thế có chuyện gì vậy?\nNữ: Mẹ mình từ quê sang nên mình ra sân bay đón.\nNam: Vậy à. Mẹ bạn ở Nhật đến bao giờ?\nNữ: Đến Chủ nhật tuần sau.",
+    "questions": [
+      {
+        "mondai_type": "listening_point",
+        "stem": "{女|おんな}の {人|ひと}は どうして きのう {学校|がっこう}を {休|やす}みましたか。",
+        "options": [
+          "かぜを ひいたから",
+          "お{母|かあ}さんを {迎|むか}えに {行|い}ったから",
+          "{国|くに}へ {帰|かえ}ったから",
+          "{来週|らいしゅう} {旅行|りょこう}に {行|い}くから"
+        ],
+        "answer": 1,
+        "explanation_vi": "Lisa phủ nhận bị cảm (かぜじゃありません). Lý do thật là 「空港へ迎えに行きました」: ra sân bay đón mẹ. 「〜に行く」 là đi để làm gì đó."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-cuoi-tuan",
+    "title": "{週末|しゅうまつ}の こと",
+    "topic": "hobby",
+    "format": "point",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は {日曜日|にちようび}に {何|なに}を しましたか。" },
+      { "speaker": "男", "voice": "male", "text": "{週末|しゅうまつ}は {何|なに}を しましたか。" },
+      { "speaker": "女", "voice": "female", "text": "{土曜日|どようび}は {雨|あめ}でしたから、うちで {本|ほん}を {読|よ}みました。" },
+      { "speaker": "男", "voice": "male", "text": "{日曜日|にちようび}は？" },
+      { "speaker": "女", "voice": "female", "text": "{日曜日|にちようび}は {天気|てんき}が よかったですから、{妹|いもうと}と テニスを しました。それから、いっしょに {買|か}い{物|もの}を しました。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{女|おんな}の {人|ひと}は {日曜日|にちようび}に {何|なに}を しましたか。" }
+    ],
+    "translation_vi": "Một người đàn ông và một người phụ nữ đang nói chuyện. Chủ nhật người phụ nữ đã làm gì?\n\nNam: Cuối tuần chị làm gì?\nNữ: Thứ Bảy trời mưa nên tôi ở nhà đọc sách.\nNam: Còn Chủ nhật?\nNữ: Chủ nhật trời đẹp nên tôi chơi quần vợt với em gái. Sau đó hai chị em cùng đi mua sắm.",
+    "questions": [
+      {
+        "mondai_type": "listening_point",
+        "stem": "{女|おんな}の {人|ひと}は {日曜日|にちようび}に {何|なに}を しましたか。",
+        "options": [
+          "うちで {本|ほん}を {読|よ}みました。",
+          "{妹|いもうと}と テニスを して、{買|か}い{物|もの}を しました。",
+          "{友|とも}だちと {映画|えいが}を {見|み}ました。",
+          "{雨|あめ}でしたから、どこへも {行|い}きませんでした。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Đọc sách ở nhà là chuyện thứ Bảy (trời mưa). Câu hỏi hỏi về Chủ nhật: chơi quần vợt với em gái rồi đi mua sắm."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-can-phong-moi",
+    "title": "{新|あたら}しい {部屋|へや}",
+    "topic": "life",
+    "format": "point",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}の {新|あたら}しい {部屋|へや}は どんな {部屋|へや}ですか。" },
+      { "speaker": "女", "voice": "female", "text": "{新|あたら}しい {部屋|へや}は どうですか。" },
+      { "speaker": "男", "voice": "male", "text": "{前|まえ}の {部屋|へや}より {少|すこ}し せまいですが、{駅|えき}から {近|ちか}いです。{歩|ある}いて {五分|ごふん}です。" },
+      { "speaker": "女", "voice": "female", "text": "いいですね。しずかですか。" },
+      { "speaker": "男", "voice": "male", "text": "{前|まえ}の {部屋|へや}は しずかでしたが、{新|あたら}しい {部屋|へや}は {大|おお}きい {道|みち}の そばですから、ちょっと うるさいです。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{男|おとこ}の {人|ひと}の {新|あたら}しい {部屋|へや}は どんな {部屋|へや}ですか。" }
+    ],
+    "translation_vi": "Một người phụ nữ và một người đàn ông đang nói chuyện. Căn phòng mới của người đàn ông như thế nào?\n\nNữ: Phòng mới thế nào?\nNam: Hơi chật hơn phòng cũ một chút nhưng gần ga. Đi bộ năm phút.\nNữ: Thích nhỉ. Có yên tĩnh không?\nNam: Phòng cũ thì yên tĩnh, nhưng phòng mới ở cạnh đường lớn nên hơi ồn.",
+    "questions": [
+      {
+        "mondai_type": "listening_point",
+        "stem": "{男|おとこ}の {人|ひと}の {新|あたら}しい {部屋|へや}は どんな {部屋|へや}ですか。",
+        "options": [
+          "{広|ひろ}くて、しずかな {部屋|へや}",
+          "{駅|えき}から {近|ちか}くて、{少|すこ}し うるさい {部屋|へや}",
+          "{駅|えき}から {遠|とお}くて、しずかな {部屋|へや}",
+          "せまくて、{駅|えき}から {遠|とお}い {部屋|へや}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Phòng mới gần ga (歩いて五分) và hơi ồn vì ở cạnh đường lớn (ちょっとうるさい). Yên tĩnh là phòng cũ. Mẫu 「AよりB」 dùng để so sánh với phòng cũ."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-mua-tao",
+    "title": "くだもの{屋|や}で",
+    "topic": "shopping",
+    "format": "point",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "くだもの{屋|や}で {男|おとこ}の {人|ひと}と {店|みせ}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}は {全部|ぜんぶ}で いくら はらいますか。" },
+      { "speaker": "男", "voice": "male", "text": "すみません、この りんご、{一|ひと}つ いくらですか。" },
+      { "speaker": "店の人", "voice": "female", "text": "{一|ひと}つ {百五十円|ひゃくごじゅうえん}です。{三|みっ}つで {四百円|よんひゃくえん}ですよ。" },
+      { "speaker": "男", "voice": "male", "text": "じゃあ、{三|みっ}つ ください。それと、この バナナも ください。" },
+      { "speaker": "店の人", "voice": "female", "text": "バナナは {二百円|にひゃくえん}です。ありがとうございます。" },
+      { "speaker": "ナレーター", "voice": "narrator", "text": "{男|おとこ}の {人|ひと}は {全部|ぜんぶ}で いくら はらいますか。" }
+    ],
+    "translation_vi": "Ở hàng hoa quả, một người đàn ông đang nói chuyện với người bán hàng. Người đàn ông trả tất cả bao nhiêu tiền?\n\nNam: Xin lỗi, táo này bao nhiêu tiền một quả?\nNgười bán: Một quả 150 yên. Ba quả thì 400 yên thôi.\nNam: Vậy cho tôi ba quả. Cho tôi thêm nải chuối này nữa.\nNgười bán: Chuối 200 yên. Cảm ơn anh.",
+    "questions": [
+      {
+        "mondai_type": "listening_point",
+        "stem": "{男|おとこ}の {人|ひと}は {全部|ぜんぶ}で いくら はらいますか。",
+        "options": [
+          "{四百五十円|よんひゃくごじゅうえん}",
+          "{四百円|よんひゃくえん}",
+          "{六百円|ろっぴゃくえん}",
+          "{六百五十円|ろっぴゃくごじゅうえん}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Mua ba quả táo được giá 400 yên (không phải 150 × 3 = 450 yên), cộng thêm chuối 200 yên, tổng cộng 600 yên."
+      }
+    ]
+  },
+  {
+    "slug": "n5-nghe-tra-loi-nhanh-1",
+    "title": "すぐに こたえましょう",
+    "topic": "expressions",
+    "format": "response",
+    "estimated_minutes": 2,
+    "lines": [
+      { "speaker": "ナレーター", "voice": "narrator", "text": "この もんだいでは、まず ぶんを {聞|き}いて ください。それから、その へんじを {聞|き}いて、いちばん いい ものを {一|ひと}つ えらんで ください。" }
+    ],
+    "translation_vi": "Ở dạng bài này, trước tiên hãy nghe một câu nói, sau đó nghe các câu đáp và chọn câu đáp phù hợp nhất.",
+    "questions": [
+      {
+        "mondai_type": "listening_response",
+        "stem": "いちばん いい へんじを えらんで ください。",
+        "audio_script": [{ "speaker": "男", "voice": "male", "text": "お{先|さき}に {失礼|しつれい}します。" }],
+        "options": ["いってらっしゃい。", "おつかれさまでした。", "おかえりなさい。"],
+        "answer": 1,
+        "explanation_vi": "「お先に失礼します」 là câu chào khi về trước đồng nghiệp. Người ở lại đáp 「おつかれさまでした」 (anh/chị vất vả rồi). 「いってらっしゃい」 dùng khi tiễn ai ra ngoài rồi sẽ quay lại, còn 「おかえりなさい」 để đón người về nhà."
+      },
+      {
+        "mondai_type": "listening_response",
+        "stem": "いちばん いい へんじを えらんで ください。",
+        "audio_script": [{ "speaker": "女", "voice": "female", "text": "この ペン、ちょっと {借|か}りても いいですか。" }],
+        "options": ["はい、どうぞ。", "はい、{借|か}りました。", "どういたしまして。"],
+        "answer": 0,
+        "explanation_vi": "Câu hỏi xin phép 「〜てもいいですか」 (mượn bút được không?). Cách đáp tự nhiên khi đồng ý là 「はい、どうぞ」. 「どういたしまして」 là đáp lại lời cảm ơn."
+      },
+      {
+        "mondai_type": "listening_response",
+        "stem": "いちばん いい へんじを えらんで ください。",
+        "audio_script": [{ "speaker": "男", "voice": "male", "text": "すみません、トイレは どこですか。" }],
+        "options": ["はい、トイレです。", "あそこの {右|みぎ}です。", "いいえ、ありません。"],
+        "answer": 1,
+        "explanation_vi": "Câu hỏi 「どこですか」 hỏi vị trí, nên câu đáp phải nói chỗ: 「あそこの右です」 (ở bên phải đằng kia). Hai câu còn lại không trả lời được “ở đâu”."
+      },
+      {
+        "mondai_type": "listening_response",
+        "stem": "いちばん いい へんじを えらんで ください。",
+        "audio_script": [{ "speaker": "女", "voice": "female", "text": "いっしょに お{茶|ちゃ}を {飲|の}みませんか。" }],
+        "options": ["ええ、{飲|の}みましょう。", "いいえ、{飲|の}みました。", "はい、お{茶|ちゃ}です。"],
+        "answer": 0,
+        "explanation_vi": "「〜ませんか」 là lời mời. Đồng ý thì đáp 「ええ、〜ましょう」 (vâng, cùng uống nào). 「飲みました」 chỉ kể chuyện đã uống rồi, không đáp lại lời mời."
+      }
+    ]
+  }
+]

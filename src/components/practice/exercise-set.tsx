@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useState, useTransition } from "react";
 import { toast } from "sonner";
 
+import { QuestionAudio } from "@/components/passages/script-player";
 import { Button } from "@/components/ui/button";
 import type { PracticeQuestion } from "@/lib/content/questions";
 import { completeLesson, type LessonResult } from "@/lib/lessons/actions";
@@ -21,13 +22,14 @@ export function ExerciseSet({
   lessonId,
   questions,
   loginHref,
-  renderExtra,
+  speechRate = 1,
 }: {
   kind: "grammar" | "passage";
   lessonId: number;
   questions: PracticeQuestion[];
   loginHref: Route;
-  renderExtra?: (q: PracticeQuestion) => React.ReactNode;
+  /** Reading speed for questions with their own spoken prompt (listening). */
+  speechRate?: number;
 }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [attempt, setAttempt] = useState(0);
@@ -68,7 +70,7 @@ export function ExerciseSet({
           onChoose={(option) => choose(q.id, option)}
           reveal
         >
-          {renderExtra?.(q)}
+          {q.audio_script && q.audio_script.length > 0 && <QuestionAudio lines={q.audio_script} rate={speechRate} />}
         </ChoiceQuestion>
       ))}
       {done && (

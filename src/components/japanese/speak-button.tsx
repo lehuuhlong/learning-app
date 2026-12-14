@@ -6,30 +6,12 @@ import { useCallback, useEffect, useState } from "react";
 import { useBrowserValue } from "@/lib/hooks/browser";
 
 import { Button } from "@/components/ui/button";
-import { stripFurigana } from "@/lib/japanese/furigana";
 import { cn } from "@/lib/utils";
 
-function japaneseVoice(): SpeechSynthesisVoice | undefined {
-  const voices = window.speechSynthesis.getVoices();
-  return voices.find((v) => v.lang === "ja-JP" && /google|kyoko|otoya|haruka|nanami/i.test(v.name)) ??
-    voices.find((v) => v.lang.replace("_", "-").startsWith("ja"));
-}
+import { speakJapanese } from "./speech";
 
 export function speak(text: string, rate = 1, onEnd?: () => void) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  const synth = window.speechSynthesis;
-  synth.cancel();
-  const utterance = new SpeechSynthesisUtterance(stripFurigana(text));
-  utterance.lang = "ja-JP";
-  utterance.rate = rate;
-  const voice = japaneseVoice();
-  if (voice) utterance.voice = voice;
-  if (onEnd) {
-    utterance.onend = onEnd;
-    utterance.onerror = onEnd;
-  }
-  synth.speak(utterance);
-  return true;
+  return speakJapanese(text, { rate, onEnd });
 }
 
 export function useSpeechSupported() {
