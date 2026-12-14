@@ -1,0 +1,351 @@
+# N3 – phần 1. Dòng: từ[/cách đọc] ;; nghĩa tiếng Việt [;; HÁN VIỆT]
+相手 ;; đối phương, người cùng (làm việc gì); đối thủ
+明らか ;; rõ ràng, hiển nhiên
+新た ;; mới, mới mẻ
+委員 ;; ủy viên, thành viên ủy ban
+維持 ;; duy trì, giữ gìn
+一時 ;; tạm thời; một lúc; một giờ
+市場/いちば ;; chợ
+一般 ;; thông thường, phổ biến; nói chung
+一方 ;; mặt khác; trong khi đó; một phía
+違反 ;; vi phạm
+以来 ;; kể từ (khi), từ đó đến nay
+医療 ;; y tế, chữa bệnh
+言わば ;; có thể nói là, nói cách khác
+影響 ;; ảnh hưởng
+援助 ;; viện trợ, giúp đỡ
+会員 ;; hội viên
+海外 ;; nước ngoài, hải ngoại
+解決 ;; giải quyết
+外交 ;; ngoại giao
+回復 ;; hồi phục, phục hồi
+価格 ;; giá cả
+拡大 ;; mở rộng, phóng to
+過去 ;; quá khứ
+課題 ;; đề tài, nhiệm vụ, vấn đề cần giải quyết
+活動 ;; hoạt động
+可能 ;; có thể, khả năng
+考え ;; suy nghĩ, ý kiến
+環境 ;; môi trường
+患者 ;; bệnh nhân
+関心 ;; sự quan tâm, sự chú ý
+監督 ;; giám sát; đạo diễn; huấn luyện viên
+管理 ;; quản lý
+関連 ;; liên quan
+議員 ;; nghị sĩ
+議会 ;; nghị viện, quốc hội
+期間 ;; thời hạn, khoảng thời gian
+機関 ;; cơ quan; động cơ
+企業 ;; doanh nghiệp
+機構 ;; cơ cấu; tổ chức
+記事 ;; bài báo
+記者 ;; phóng viên, nhà báo
+規制 ;; quy chế, sự hạn chế (bằng quy định)
+期待 ;; kỳ vọng, mong đợi
+議長 ;; chủ tịch (hội nghị), chủ tọa ;; NGHỊ TRƯỞNG
+機能 ;; chức năng
+基本 ;; cơ bản
+協議 ;; bàn bạc, hiệp thương
+教授 ;; giáo sư; sự giảng dạy
+共同 ;; cùng nhau, chung (làm), hợp tác
+協力 ;; hợp tác, chung sức
+記録 ;; ghi chép; kỷ lục
+銀 ;; bạc (kim loại)
+金融 ;; tài chính, tiền tệ
+経営 ;; kinh doanh, điều hành
+景気 ;; tình hình kinh tế
+契約 ;; hợp đồng
+結果 ;; kết quả
+決定 ;; quyết định
+現在 ;; hiện tại, bây giờ
+現実 ;; hiện thực, thực tế
+建設 ;; xây dựng
+現場 ;; hiện trường
+憲法 ;; hiến pháp
+効果 ;; hiệu quả
+攻撃 ;; tấn công, công kích
+行動 ;; hành động
+工場/こうば ;; xưởng, nhà máy
+候補 ;; ứng cử viên, ứng viên
+国民 ;; quốc dân, nhân dân
+個人 ;; cá nhân
+国家 ;; quốc gia, nhà nước
+国会 ;; quốc hội
+今回 ;; lần này
+今後 ;; từ nay về sau
+最高 ;; cao nhất, tuyệt nhất
+最終 ;; cuối cùng, chót
+裁判 ;; xét xử, phiên tòa
+作業 ;; công việc, thao tác
+作品 ;; tác phẩm
+参加 ;; tham gia
+死 ;; cái chết
+時期 ;; thời kỳ, thời điểm
+事件 ;; vụ việc, sự kiện, vụ án
+事実 ;; sự thật
+事情 ;; tình hình, hoàn cảnh, lý do
+自身 ;; bản thân, tự mình
+自然 ;; tự nhiên, thiên nhiên
+実施 ;; thực thi, tiến hành
+指導 ;; chỉ đạo, hướng dẫn
+州 ;; bang, châu
+住宅 ;; nhà ở
+住民 ;; cư dân
+重要 ;; quan trọng
+首相 ;; thủ tướng ;; THỦ TƯỚNG
+出身 ;; xuất thân, quê quán
+状況 ;; tình hình, tình trạng
+条件 ;; điều kiện
+状態 ;; trạng thái, tình trạng
+商品 ;; hàng hóa, sản phẩm
+情報 ;; thông tin
+女子 ;; con gái, nữ
+姿 ;; dáng vẻ, hình dáng
+筋 ;; cơ bắp; gân; sợi; mạch (truyện)
+成長 ;; trưởng thành, tăng trưởng ;; THÀNH TRƯỞNG
+制度 ;; chế độ
+政府 ;; chính phủ
+責任 ;; trách nhiệm
+積極的 ;; tích cực, chủ động
+選挙 ;; bầu cử
+全国 ;; toàn quốc
+選手 ;; tuyển thủ, vận động viên
+全体 ;; toàn thể, tổng thể
+捜査 ;; điều tra (vụ án), lục soát
+組織 ;; tổ chức; cơ cấu; mô (sinh học)
+大会 ;; đại hội; giải đấu lớn
+対象 ;; đối tượng
+大統領 ;; tổng thống ;; ĐẠI THỐNG LĨNH
+代表 ;; đại diện, đại biểu
+立場 ;; lập trường, vị trí, hoàn cảnh
+男子 ;; con trai, nam
+団体 ;; đoàn thể, tổ chức
+地域 ;; khu vực, vùng
+地球 ;; trái đất
+地区 ;; khu, quận
+知事 ;; tỉnh trưởng, thống đốc tỉnh
+地方 ;; địa phương, vùng
+中央 ;; trung ương, trung tâm
+中心 ;; trung tâm
+調査 ;; điều tra, khảo sát
+通信 ;; thông tin liên lạc, truyền thông
+程度 ;; mức độ, trình độ
+当時 ;; lúc đó, hồi ấy
+同時 ;; đồng thời, cùng lúc
+投票 ;; bỏ phiếu
+都市 ;; đô thị, thành phố
+土地 ;; đất đai, mảnh đất
+努力 ;; nỗ lực, cố gắng
+内容 ;; nội dung
+人気 ;; được yêu thích, sự nổi tiếng
+人間 ;; con người
+年間 ;; (trong) một năm, hằng năm
+農業 ;; nông nghiệp
+判断 ;; phán đoán, đánh giá
+販売 ;; bán hàng, buôn bán
+批判 ;; phê phán, chỉ trích
+舞台 ;; sân khấu
+部分 ;; bộ phận, phần ;; BỘ PHẬN
+分野 ;; lĩnh vực
+平均 ;; trung bình, bình quân
+平和 ;; hòa bình
+変化 ;; biến đổi, thay đổi
+方向 ;; phương hướng
+報告 ;; báo cáo
+方法 ;; phương pháp, cách
+訪問 ;; thăm, viếng thăm
+保護 ;; bảo hộ, bảo vệ
+目的 ;; mục đích
+目標 ;; mục tiêu
+役割 ;; vai trò, phần việc
+野党 ;; đảng đối lập
+優勝 ;; vô địch, chiến thắng chung cuộc
+要求 ;; yêu cầu, đòi hỏi
+予算 ;; ngân sách, dự toán
+四/よん ;; bốn
+連続 ;; liên tục, liên tiếp
+労働 ;; lao động
+愛 ;; tình yêu
+安定 ;; ổn định
+医師 ;; bác sĩ, thầy thuốc
+意思 ;; ý định, ý muốn
+意識 ;; ý thức
+宇宙 ;; vũ trụ
+馬 ;; con ngựa
+営業 ;; kinh doanh, bán hàng; mở cửa buôn bán
+衛星 ;; vệ tinh
+演説 ;; diễn thuyết, bài phát biểu
+思わず ;; bất giác, buột (miệng), không kịp nghĩ
+会合 ;; cuộc họp, buổi gặp mặt
+開始 ;; bắt đầu, khai mạc
+改善 ;; cải thiện
+核 ;; hạt nhân, lõi
+確実 ;; chắc chắn, xác thực
+数/かず ;; số, số lượng
+観光 ;; tham quan, du lịch
+感じ ;; cảm giác, ấn tượng
+官僚 ;; quan chức, bộ máy quan liêu
+記念 ;; kỷ niệm
+希望 ;; hy vọng, nguyện vọng
+疑問 ;; nghi vấn, thắc mắc
+競技 ;; thi đấu (thể thao)
+共通 ;; chung, giống nhau ở nhiều bên
+議論 ;; tranh luận, thảo luận
+禁止 ;; cấm
+組合 ;; hiệp hội, công đoàn
+軍 ;; quân đội
+傾向 ;; khuynh hướng, xu hướng
+芸術 ;; nghệ thuật
+劇場 ;; nhà hát
+結局 ;; rốt cuộc, cuối cùng
+結論 ;; kết luận
+見解 ;; quan điểm, kiến giải
+健康 ;; sức khỏe; khỏe mạnh
+検査 ;; kiểm tra, xét nghiệm
+現状 ;; hiện trạng
+現代 ;; hiện đại, ngày nay
+検討 ;; xem xét, cân nhắc
+権利 ;; quyền lợi, quyền
+講演 ;; diễn thuyết, bài giảng
+公演 ;; công diễn, buổi biểu diễn
+交換 ;; trao đổi, đổi
+航空 ;; hàng không
+貢献 ;; cống hiến, đóng góp
+広告 ;; quảng cáo
+国籍 ;; quốc tịch
+国境 ;; biên giới quốc gia
+今日/こんにち ;; ngày nay, hiện nay
+混乱 ;; hỗn loạn, rối loạn
+差 ;; sự chênh lệch, khác biệt
+作家 ;; nhà văn, tác giả
+賛成 ;; tán thành
+自己 ;; bản thân, tự mình
+実験 ;; thí nghiệm, thực nghiệm
+実現 ;; thực hiện được, hiện thực hóa
+実際 ;; thực tế
+実力 ;; thực lực
+支店 ;; chi nhánh
+宗教 ;; tôn giáo
+修正 ;; sửa chữa, chỉnh sửa
+集団 ;; tập thể, nhóm
+収入 ;; thu nhập
+主義 ;; chủ nghĩa
+主張 ;; chủ trương, khẳng định
+出場 ;; tham gia (thi đấu), ra sân
+首都 ;; thủ đô
+主婦 ;; nội trợ, bà nội trợ
+主要 ;; chủ yếu, chính
+需要 ;; nhu cầu
+使用 ;; sử dụng
+障害 ;; chướng ngại; khuyết tật
+承認 ;; thừa nhận, phê duyệt
+少年 ;; thiếu niên, cậu bé ;; THIẾU NIÊN
+消費 ;; tiêu dùng, tiêu thụ
+処理 ;; xử lý
+深刻 ;; nghiêm trọng
+人生 ;; cuộc đời, nhân sinh
+人物 ;; nhân vật, con người
+水準 ;; tiêu chuẩn, mức
+推薦 ;; tiến cử, giới thiệu
+数字 ;; chữ số, con số
+すくなくとも ;; ít nhất, tối thiểu
+正式 ;; chính thức
+精神 ;; tinh thần
+製造 ;; chế tạo, sản xuất
+製品 ;; sản phẩm
+声明 ;; tuyên bố
+石油 ;; dầu mỏ
+設備 ;; thiết bị
+全員 ;; tất cả mọi người, toàn bộ thành viên
+増加 ;; tăng thêm, gia tăng
+装置 ;; thiết bị, máy móc
+存在 ;; tồn tại
+大使 ;; đại sứ
+態度 ;; thái độ
+逮捕 ;; bắt giữ
+担当 ;; phụ trách, đảm nhiệm
+違い ;; sự khác nhau
+父親 ;; cha, bố
+長期 ;; dài hạn, thời gian dài
+直接 ;; trực tiếp
+治療 ;; điều trị
+通貨 ;; tiền tệ
+提案 ;; đề xuất, đề án
+伝統 ;; truyền thống
+党 ;; đảng
+問う ;; hỏi; chất vấn
+同様 ;; tương tự, giống như
+道路 ;; đường sá
+特徴 ;; đặc trưng, đặc điểm
+独立 ;; độc lập
+名 ;; tên; danh tiếng
+仲間 ;; bạn bè, đồng bọn, người cùng nhóm
+流れ ;; dòng chảy; luồng
+年齢 ;; tuổi tác
+能力 ;; năng lực
+発行 ;; phát hành
+発展 ;; phát triển
+発表 ;; phát biểu, công bố, thuyết trình
+幅 ;; chiều rộng, bề ngang
+母親 ;; mẹ
+被害 ;; thiệt hại
+非常 ;; khẩn cấp; bất thường; (非常に: rất)
+費用 ;; chi phí
+評価 ;; đánh giá
+表現 ;; biểu hiện, diễn đạt
+表情 ;; nét mặt, biểu cảm
+不安 ;; bất an, lo lắng
+夫婦 ;; vợ chồng
+武器 ;; vũ khí
+夫人 ;; phu nhân, bà
+不足 ;; thiếu, không đủ
+再び ;; lại, một lần nữa
+不満 ;; bất mãn
+本当/ほんと ;; thật, sự thật (văn nói)
+本人 ;; chính người đó, đương sự
+身 ;; thân thể, bản thân
+胸 ;; ngực
+無料 ;; miễn phí
+明確 ;; rõ ràng, minh bạch
+有効 ;; có hiệu lực, hữu hiệu
+友人 ;; bạn bè
+豊か ;; phong phú, giàu có, sung túc
+夜/よ ;; đêm
+様子 ;; dáng vẻ, tình hình
+予想 ;; dự đoán
+利益 ;; lợi ích, lợi nhuận
+理解 ;; hiểu, lý giải
+料金 ;; phí, cước
+例 ;; ví dụ, trường hợp
+老人 ;; người già
+話題 ;; chủ đề (câu chuyện)
+我々 ;; chúng tôi, chúng ta
+跡 ;; dấu vết; di tích; vết sẹo
+勢い ;; khí thế, đà, sức mạnh
+以前 ;; trước đây
+一層 ;; càng thêm, hơn nữa
+印象 ;; ấn tượng
+魚/うお ;; cá
+演奏 ;; biểu diễn (nhạc), diễn tấu
+応援 ;; cổ vũ, ủng hộ
+汚染 ;; ô nhiễm
+絵画 ;; hội họa, tranh
+額/がく ;; số tiền; khung (tranh)
+学者 ;; học giả
+学習 ;; học tập
+確認 ;; xác nhận
+歌手 ;; ca sĩ
+肩 ;; vai
+価値 ;; giá trị
+過程 ;; quá trình
+株 ;; cổ phiếu; gốc cây
+神 ;; thần, thượng đế
+空/から ;; trống rỗng
+管/かん ;; ống
+感覚 ;; cảm giác, giác quan
+機械 ;; máy móc
+期限 ;; kỳ hạn, hạn chót
+義務 ;; nghĩa vụ
+急速 ;; nhanh chóng, cấp tốc
+供給 ;; cung cấp
+協調 ;; hợp tác, hòa hợp

@@ -23,3 +23,65 @@
 喉 ;; HẦU ;; cổ họng
 噌 ;; TĂNG ;; (trong 味噌: tương miso)
 濡 ;; NHU ;; ướt
+身 ;; THÂN ;; thân thể
+的 ;; ĐÍCH ;; đích, mục tiêu; (hậu tố tính từ "-tính")
+畑 ;; ĐIỀN ;; ruộng khô, nương (chữ Nhật tự tạo)
+粧 ;; TRANG ;; trang điểm
+鍋 ;; OA ;; nồi
+謎 ;; MÊ ;; câu đố, bí ẩn
+慌 ;; HOẢNG ;; hoảng hốt
+膳 ;; THIỆN ;; mâm cơm
+脇 ;; HIẾP ;; nách, bên cạnh
+炒 ;; SAO ;; xào, rang
+尻 ;; KHÀO ;; mông, đuôi
+癌 ;; NHAM ;; ung thư
+籠 ;; LUNG ;; lồng, giỏ
+噂 ;; TỖN ;; tin đồn
+諦 ;; ĐẾ ;; từ bỏ; chân lý
+羨 ;; TIỆN ;; ghen tị, thèm muốn
+喋 ;; ĐIỆP ;; nói nhiều
+洒 ;; SÁI ;; rửa; phóng khoáng
+溺 ;; NỊCH ;; chết đuối, đắm chìm
+罹 ;; LI ;; mắc (bệnh)
+掻 ;; TAO ;; gãi, cào
+嗅 ;; KHỨU ;; ngửi
+汲 ;; CẤP ;; múc nước
+蹴 ;; XÚC ;; đá
+椒 ;; TIÊU ;; cây tiêu
+諺 ;; NGẠN ;; tục ngữ
+柵 ;; SÁCH ;; hàng rào
+揃 ;; TIỄN ;; đủ, đồng đều
+焚 ;; PHẦN ;; đốt
+叩 ;; KHẤU ;; gõ, đánh
+騙 ;; PHIẾN ;; lừa gạt
+溜 ;; LỰU ;; đọng lại, tích tụ
+掴 ;; QUẶC ;; nắm, chộp
+繋 ;; HỆ ;; buộc, nối
+綴 ;; XUYẾT ;; khâu, đóng (sách); đánh vần
+覗 ;; TỨ ;; nhìn trộm
+莫 ;; MẠC ;; không; rất lớn
+拭 ;; THỨC ;; lau
+吠 ;; PHỆ ;; sủa
+埃 ;; AI ;; bụi
+撒 ;; TÁT ;; rải, rắc
+剥 ;; BÁC ;; bóc, lột
+捲 ;; QUYỂN ;; cuộn, lật
+茹 ;; NHƯ ;; luộc
+僅 ;; CẨN ;; chỉ, ít ỏi
+餌 ;; NHĨ ;; mồi
+袖 ;; TỤ ;; tay áo
+股 ;; CỔ ;; đùi, háng
+膝 ;; TẤT ;; đầu gối
+戚 ;; THÍCH ;; họ hàng
+兎 ;; THỐ ;; con thỏ
+頬 ;; GIÁP ;; má
+椀 ;; OẢN ;; bát gỗ
+或 ;; HOẶC ;; hoặc; nào đó
+鼠 ;; THỬ ;; chuột
+咳 ;; KHÁI ;; ho
+賭 ;; ĐỔ ;; đánh bạc, cá cược
+紐 ;; NỮU ;; dây
+贅 ;; CHUẾ ;; thừa, xa xỉ
+蕎 ;; KIỀU ;; kiều mạch
+咥 ;; ĐIỆT ;; ngậm, cắn
+宛 ;; UYỂN ;; gửi đến; giống như

@@ -1,0 +1,401 @@
+# N3 – phần 3
+賞 ;; giải thưởng
+上司 ;; cấp trên
+商売 ;; buôn bán, kinh doanh
+消防 ;; cứu hỏa, phòng cháy chữa cháy
+証明 ;; chứng minh
+女王 ;; nữ hoàng
+職 ;; công việc, chức vụ
+助手 ;; trợ lý, phụ tá
+進学 ;; học lên (cấp cao hơn)
+信号 ;; đèn giao thông, tín hiệu
+身長 ;; chiều cao (cơ thể)
+世間 ;; thế gian, xã hội, người đời
+節/せつ ;; khi, dịp; đoạn, tiết; mệnh đề
+先日 ;; hôm trước, mấy hôm trước
+全身 ;; toàn thân
+前進 ;; tiến lên, tiến bộ
+騒音 ;; tiếng ồn
+操縦 ;; điều khiển, lái
+玉 ;; viên, hòn, quả cầu
+単なる ;; đơn thuần, chỉ là
+単に ;; chỉ, đơn giản là
+知恵 ;; trí tuệ, sự khôn ngoan
+茶 ;; trà
+通過 ;; đi qua, thông qua
+通勤 ;; đi làm (hằng ngày)
+付き合い ;; giao du, quan hệ, sự qua lại
+出来事 ;; sự việc, chuyện xảy ra
+都会 ;; thành thị, đô thị
+登山 ;; leo núi
+虎 ;; con hổ
+布 ;; vải
+熱帯 ;; nhiệt đới
+肺 ;; phổi
+墓 ;; mộ
+拍手 ;; vỗ tay
+肌 ;; da
+働き ;; công việc; tác dụng, chức năng
+悲劇 ;; bi kịch
+票 ;; phiếu (bầu)
+福 ;; phúc, may mắn
+本物 ;; đồ thật, hàng thật
+祭 ;; lễ hội
+迷惑 ;; phiền phức, làm phiền
+飯 ;; cơm, bữa ăn
+屋根 ;; mái nhà
+世 ;; thế gian, đời
+世の中 ;; xã hội, thế gian
+離婚 ;; ly hôn
+流行 ;; thịnh hành, mốt; (bệnh) lan rộng
+相変わらず ;; vẫn như mọi khi
+当り ;; trúng, thành công
+誤り ;; lỗi, sai lầm
+胃 ;; dạ dày
+有無 ;; có hay không
+梅 ;; cây mơ (mai Nhật), quả mơ
+奥 ;; bên trong, sâu bên trong
+可 ;; được, đạt (mức điểm)
+覚悟 ;; sẵn sàng chấp nhận, quyết tâm
+囲む ;; bao quanh, vây quanh
+方々/かたがた ;; các vị, quý vị
+楽器 ;; nhạc cụ ;; NHẠC KHÍ
+柄/がら ;; hoa văn; vóc dáng; tính cách
+慣行 ;; tập quán, thông lệ
+岸 ;; bờ
+詳しい ;; chi tiết, tường tận
+計 ;; kế hoạch; tổng cộng
+経由 ;; qua, quá cảnh (đi qua ...)
+煙 ;; khói
+恋人 ;; người yêu
+公正 ;; công bằng, công chính
+誤解 ;; hiểu lầm
+個々 ;; từng cái, từng người
+故人 ;; người đã khuất
+作 ;; tác phẩm; mùa màng
+氏 ;; họ; ông (kính ngữ)
+収穫 ;; thu hoạch
+修理 ;; sửa chữa
+正直 ;; thật thà, trung thực
+印 ;; dấu, ký hiệu; bằng chứng
+進行 ;; tiến hành, diễn tiến
+新鮮 ;; tươi, mới mẻ
+進歩 ;; tiến bộ
+巣 ;; tổ (chim, ong...)
+睡眠 ;; giấc ngủ
+姓 ;; họ
+成人 ;; người trưởng thành
+想像 ;; tưởng tượng
+創造 ;; sáng tạo
+速度 ;; tốc độ
+多少 ;; ít nhiều, một chút
+通訳 ;; phiên dịch
+疲れ ;; sự mệt mỏi
+天然 ;; thiên nhiên, tự nhiên
+問い ;; câu hỏi
+塔 ;; tháp
+同志 ;; đồng chí, người cùng chí hướng
+突然 ;; đột nhiên
+共に ;; cùng với, cùng nhau
+仲 ;; quan hệ, mối quan hệ
+半ば ;; giữa chừng, một nửa
+生る ;; ra quả, kết trái
+何でも ;; bất cứ cái gì
+年代 ;; niên đại, thời kỳ, thế hệ
+始まり ;; sự bắt đầu, khởi đầu
+一言 ;; một lời, một câu
+平等 ;; bình đẳng
+広げる ;; mở rộng, trải ra
+瓶 ;; chai, lọ
+不自由 ;; bất tiện, khuyết tật
+普段 ;; thường ngày, bình thường
+弁当 ;; cơm hộp
+誇り ;; niềm tự hào
+堀 ;; hào, kênh
+間違い ;; lỗi, sai lầm
+妙 ;; kỳ lạ, khác thường
+面接 ;; phỏng vấn
+家賃 ;; tiền thuê nhà
+宿 ;; nhà trọ, chỗ ở
+勇気 ;; dũng khí, can đảm
+有機 ;; hữu cơ
+容器 ;; vật đựng, hộp, bình
+予報 ;; dự báo
+寮 ;; ký túc xá
+現れ ;; sự biểu hiện, dấu hiệu
+合わせる ;; gộp lại, kết hợp; làm cho khớp
+板 ;; tấm ván, tấm
+一帯 ;; cả vùng, toàn khu vực
+稲 ;; cây lúa
+衣料 ;; quần áo, hàng may mặc
+岩 ;; đá, tảng đá
+祝い ;; sự chúc mừng, lễ mừng
+王子 ;; hoàng tử
+押える ;; giữ, đè; kiềm chế
+鬼 ;; quỷ; người làm "quỷ" (trò chơi đuổi bắt)
+課 ;; phòng, ban; bài (học)
+抱える ;; ôm, cầm; gánh vác
+家具 ;; đồ nội thất
+菓子 ;; bánh kẹo
+皮 ;; da, vỏ
+刊行 ;; phát hành, xuất bản
+観察 ;; quan sát
+感謝 ;; cảm tạ, biết ơn
+歓声 ;; tiếng reo hò
+気候 ;; khí hậu
+気味 ;; cảm giác; có vẻ, hơi (bị)
+休憩 ;; nghỉ giải lao
+禁煙 ;; cấm hút thuốc
+筋肉 ;; cơ bắp
+下り ;; xuống; chuyến (tàu) đi xa thủ đô
+豪華 ;; xa hoa, lộng lẫy
+校舎 ;; tòa nhà trường học
+拘束 ;; câu thúc, ràng buộc
+後輩 ;; đàn em, hậu bối
+氷 ;; băng, nước đá
+国語 ;; quốc ngữ, môn tiếng Nhật
+好み ;; sở thích, khẩu vị
+才能 ;; tài năng
+境 ;; ranh giới
+座席 ;; chỗ ngồi
+様々 ;; đa dạng, nhiều loại
+酸性 ;; tính axit
+酸素 ;; ô-xy
+支払う ;; trả tiền, thanh toán
+姉妹 ;; chị em gái
+冗談 ;; câu đùa
+照明 ;; chiếu sáng, đèn chiếu
+図 ;; hình vẽ, sơ đồ
+正規 ;; chính quy
+絶滅 ;; tuyệt chủng
+尊重 ;; tôn trọng
+大部分 ;; phần lớn ;; ĐẠI BỘ PHẬN
+高まる ;; dâng cao, tăng lên
+通行 ;; đi lại, lưu thông
+出会い ;; cuộc gặp gỡ
+天候 ;; thời tiết
+到着 ;; đến nơi
+独身 ;; độc thân
+流す ;; cho chảy, xả, đổ (nước mắt)
+苦手 ;; kém, không giỏi; không thích
+発射 ;; phóng, bắn
+派手 ;; lòe loẹt, sặc sỡ
+針 ;; cây kim
+日付 ;; ngày tháng (ghi trên giấy)
+袋 ;; túi
+不幸 ;; bất hạnh
+不利 ;; bất lợi
+冒険 ;; phiêu lưu, mạo hiểm
+見送り ;; sự tiễn đưa
+向かい ;; đối diện
+結ぶ ;; buộc, nối, kết
+芽 ;; mầm
+面倒 ;; phiền phức
+文句 ;; lời phàn nàn
+良い ;; tốt
+読み ;; cách đọc, sự đọc
+列 ;; hàng, dãy
+別れ ;; chia tay, ly biệt
+愛情 ;; tình yêu thương
+集まり ;; buổi họp mặt, cuộc tụ tập
+偉大 ;; vĩ đại
+埋める ;; chôn, lấp
+運 ;; vận may
+驚き ;; sự ngạc nhiên
+快適 ;; dễ chịu, thoải mái
+学歴 ;; học lực, quá trình học vấn
+重ねる ;; chồng lên, lặp lại ;; TRÙNG
+語る ;; kể, nói
+科目 ;; môn học
+革 ;; da thuộc
+感じる ;; cảm thấy
+奇妙 ;; kỳ lạ
+救助 ;; cứu trợ, cứu hộ
+局 ;; cục; đài (truyền hình, phát thanh)
+金庫 ;; két sắt
+繰り返す ;; lặp lại
+航海 ;; hàng hải, chuyến đi biển
+小屋 ;; túp lều, chòi
+盛り ;; khẩu phần (đồ ăn); thời kỳ đỉnh cao
+幸せ ;; hạnh phúc
+視覚 ;; thị giác
+時刻 ;; thời khắc, giờ
+地味 ;; giản dị, mộc mạc
+渋滞 ;; tắc đường, ùn tắc
+女史 ;; bà (kính ngữ cho phụ nữ có địa vị)
+知り合い ;; người quen
+信仰 ;; tín ngưỡng, đức tin
+石炭 ;; than đá
+攻める ;; tấn công
+僧 ;; nhà sư
+備える ;; chuẩn bị, dự phòng; trang bị
+黙る ;; im lặng
+続き ;; phần tiếp theo
+強める ;; tăng cường
+釣 ;; câu cá
+典型 ;; điển hình
+図書 ;; sách vở
+納得 ;; hiểu ra và chấp nhận, thấy thỏa đáng
+破産 ;; phá sản
+裸 ;; trần truồng
+灯 ;; ánh đèn
+碑 ;; bia đá
+批評 ;; phê bình
+服装 ;; trang phục
+無事 ;; bình an, vô sự
+物理 ;; vật lý
+筆 ;; bút lông
+守る ;; bảo vệ; tuân thủ
+味方 ;; phe mình, đồng minh
+寄せる ;; dồn lại, đưa sát lại
+嫁 ;; cô dâu, con dâu
+悪魔 ;; ác quỷ
+当てる ;; đánh trúng; áp vào; đoán trúng
+永遠 ;; vĩnh viễn
+横断 ;; băng qua (đường)
+穏やか ;; êm đềm, ôn hòa
+外出 ;; ra ngoài
+係 ;; người phụ trách
+学問 ;; học vấn
+課程 ;; chương trình học
+感心 ;; thán phục, khâm phục
+技師 ;; kỹ sư
+帰宅 ;; về nhà
+逆 ;; ngược lại
+吸収 ;; hấp thụ
+切り ;; giới hạn, chỗ dừng
+区別 ;; phân biệt
+血管 ;; mạch máu
+欠席 ;; vắng mặt
+件 ;; vụ, việc
+後者 ;; cái sau, người sau
+公平 ;; công bằng
+語学 ;; học ngoại ngữ
+断る ;; từ chối
+誘う ;; mời, rủ
+皿 ;; đĩa
+四季 ;; bốn mùa
+脂肪 ;; mỡ, chất béo
+志望 ;; nguyện vọng
+自慢 ;; tự hào, khoe khoang
+情 ;; tình cảm
+食卓 ;; bàn ăn
+城 ;; lâu đài, thành
+新興 ;; mới nổi
+真理 ;; chân lý
+性質 ;; tính chất
+相続 ;; thừa kế
+高める ;; nâng cao
+通学 ;; đi học (hằng ngày)
+翼 ;; cánh
+手間 ;; công sức, thời gian
+毒 ;; độc, chất độc
+泥 ;; bùn
+望み ;; mong muốn, hy vọng
+便 ;; chuyến (bay); phương tiện, cách liên lạc
+名刺 ;; danh thiếp
+友情 ;; tình bạn
+分かれる ;; chia ra, rẽ nhánh
+愛する ;; yêu
+握手 ;; bắt tay
+争う ;; tranh giành, tranh cãi
+意地 ;; tính khí; sự bướng bỉnh
+異動 ;; thuyên chuyển (công tác)
+永久 ;; vĩnh cửu
+覆う ;; che phủ
+貝 ;; con sò, vỏ sò
+飾り ;; đồ trang trí
+雷 ;; sấm sét
+間隔 ;; khoảng cách
+勘定 ;; tính tiền, thanh toán; tính toán
+霧 ;; sương mù
+菌 ;; vi khuẩn, nấm
+苦痛 ;; đau đớn, thống khổ
+群 ;; nhóm, bầy
+碁 ;; cờ vây
+高価 ;; giá cao, đắt tiền
+交際 ;; giao tế, quan hệ, hẹn hò
+幸福 ;; hạnh phúc
+興奮 ;; hưng phấn, kích động
+越える ;; vượt qua
+穀物 ;; ngũ cốc
+混雑 ;; đông đúc, chen chúc
+婚約 ;; đính hôn
+舌 ;; lưỡi
+辞退 ;; từ chối, rút lui
+失望 ;; thất vọng
+順番 ;; thứ tự, lượt
+仕様 ;; cách làm; thông số kỹ thuật
+食物 ;; thức ăn
+頭痛 ;; đau đầu
+鋭い ;; sắc, nhọn; nhạy bén
+洗剤 ;; chất tẩy rửa
+盾 ;; cái khiên
+中古 ;; đồ cũ, đã qua sử dụng
+徹夜 ;; thức trắng đêm
+童謡 ;; đồng dao, bài hát thiếu nhi
+動揺 ;; dao động, xao động
+殴る ;; đánh, đấm
+鍋 ;; nồi
+難 ;; khó khăn, tai nạn; khuyết điểm
+日光 ;; ánh nắng mặt trời
+乗せる ;; chở, cho lên (xe); đặt lên
+配達 ;; giao hàng, phát (thư)
+発達 ;; phát triển
+話し合う ;; thảo luận, bàn bạc
+美人 ;; người đẹp
+深める ;; làm sâu sắc thêm
+宝石 ;; đá quý
+包装 ;; đóng gói, bao bì
+炎 ;; ngọn lửa
+膜 ;; màng
+見舞い ;; thăm (người bệnh, người gặp nạn)
+土産 ;; quà (mang về), đặc sản
+嵐 ;; bão
+医院 ;; phòng khám
+行き/いき ;; sự đi, chiều đi
+居間 ;; phòng khách (sinh hoạt chung)
+受け取る ;; nhận
+撃つ ;; bắn
+教え ;; lời dạy, giáo lý
+学 ;; học vấn, kiến thức
+隠す ;; giấu
+刀 ;; thanh kiếm
+活気 ;; sức sống, sinh khí
+鐘 ;; chuông
+勘 ;; trực giác, giác quan thứ sáu
+乾燥 ;; khô, sấy khô
+生地 ;; vải; bột nhào
+句 ;; câu, cụm từ
+敬意 ;; lòng kính trọng
+欠点 ;; khuyết điểm
+考慮 ;; cân nhắc, xem xét
+克服 ;; khắc phục
+骨折 ;; gãy xương
+小麦 ;; lúa mì
+叫ぶ ;; hét lên, kêu
+磁気 ;; từ tính
+重体 ;; nguy kịch (bệnh)
+奨学金 ;; học bổng
+清潔 ;; sạch sẽ
+節約 ;; tiết kiệm
+注 ;; chú thích
+駐車 ;; đỗ xe
+出 ;; sự ra; xuất thân
+停電 ;; mất điện
+手伝い ;; sự giúp đỡ; người giúp việc
+飛び出す ;; lao ra, chạy vụt ra
+並 ;; bình thường, loại vừa
+望む ;; mong muốn; nhìn ra (phong cảnh)
+図る ;; mưu tính, tìm cách
+引越し ;; chuyển nhà
+笛 ;; sáo, còi
+方 ;; phía, hướng
+歩道 ;; vỉa hè, đường đi bộ
+豆 ;; đậu
+行き/ゆき ;; sự đi, chiều đi (cách đọc khác)
+要するに ;; tóm lại
+空き ;; chỗ trống
+扱う ;; đối xử, xử lý
+泡 ;; bọt
+生き物 ;; sinh vật

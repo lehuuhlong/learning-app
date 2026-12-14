@@ -929,6 +929,7 @@ headword	reading	pos	note	en	jmdict	rank
 コーラス	コーラス	noun		chorus	1049340	12000
 凍える	こごえる	verb-2		to freeze, to be chilled, to be frozen	1446180	12000
 こしらえる	こしらえる	verb-2		to make, to manufacture	1567390	12000
+擦る	こする	verb-1		to rub, to chafe, to file, to frost (glass), to strike (match)	1298910	12000
 ごちそうさま	ごちそうさま	interjection		Thank you for the meal	1270520	12000
 こっそり	こっそり	adverb		stealthily, secretly	1004520	12000
 〜毎	ごと	suffix,noun,adverb		every ~, each ~	1524640	12000
@@ -998,7 +999,6 @@ headword	reading	pos	note	en	jmdict	rank
 ずらす	ずらす	verb-1		to put off, to delay	1006420	12000
 ずらり	ずらり	adverb		in a line, in a row	2008600	12000
 スリッパ	スリッパ	noun		slippers	1073900	12000
-刷る	する	verb-1		to print	1298670	12000
 狡い	ずるい	i-adj		sly, cunning	1569240	12000
 清書	せいしょ	noun,verb-3		clean copy	1378240	12000
 整数	せいすう	noun		integer	1376190	12000
@@ -1625,7 +1625,6 @@ headword	reading	pos	note	en	jmdict	rank
 形容動詞	けいようどうし	noun		adjectival noun, quasi-adjective	1250450	100000
 〜圏	けん	suffix		bloc, sphere, area	1257080	100000
 現〜	げん	prefix		present, incumbent	2056720	100000
-擦る	こ	verb-3		to rub, to chafe, to file, to frost (glass), to strike (match)		100000
 〜校	こう	counter,suffix		counter for school	2259610	100000
 〜港	こう	suffix		~ port	2085750	100000
 高〜	こう	noun,prefix		high (level) ~	2183260	100000

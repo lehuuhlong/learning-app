@@ -1,0 +1,401 @@
+# N3 – phần 2
+許可 ;; cho phép, sự cho phép
+金額 ;; số tiền
+近代 ;; cận đại, thời hiện đại
+緊張 ;; căng thẳng, hồi hộp
+具体 ;; cụ thể
+訓練 ;; huấn luyện, rèn luyện
+劇 ;; kịch, vở kịch
+現金 ;; tiền mặt
+現象 ;; hiện tượng
+減少 ;; giảm, sụt giảm
+建築 ;; kiến trúc, xây dựng
+合計 ;; tổng cộng
+構成 ;; cấu thành, cơ cấu
+最低 ;; thấp nhất, tệ nhất; tối thiểu
+材料 ;; nguyên liệu, vật liệu
+差別 ;; phân biệt đối xử, kỳ thị
+参考 ;; tham khảo
+資格 ;; tư cách, bằng cấp, chứng chỉ
+指揮 ;; chỉ huy
+資源 ;; tài nguyên
+思想 ;; tư tưởng
+失業 ;; thất nghiệp
+実行 ;; thực hiện, thi hành
+実は ;; thật ra là, thực ra
+児童 ;; nhi đồng, trẻ em
+支配 ;; thống trị, chi phối
+支払 ;; sự thanh toán, chi trả
+資本 ;; vốn, tư bản
+銃 ;; súng
+周囲 ;; xung quanh, chu vi
+就職 ;; tìm được việc, vào làm
+重大 ;; trọng đại, nghiêm trọng
+集中 ;; tập trung
+手術 ;; phẫu thuật
+手段 ;; phương tiện, cách thức, thủ đoạn
+出版 ;; xuất bản
+章 ;; chương; huy chương
+正午 ;; giữa trưa, 12 giờ trưa
+職業 ;; nghề nghiệp
+食品 ;; thực phẩm
+信用 ;; tín nhiệm, tin tưởng; tín dụng
+信頼 ;; tin cậy
+性格 ;; tính cách
+請求 ;; yêu cầu (thanh toán), đòi
+制限 ;; giới hạn, hạn chế
+成功 ;; thành công
+成績 ;; thành tích, kết quả học tập
+青年 ;; thanh niên
+生命 ;; sinh mệnh, sự sống
+設計 ;; thiết kế
+専攻 ;; chuyên ngành
+選考 ;; tuyển chọn, xét tuyển
+選択 ;; lựa chọn
+相当 ;; tương đương; khá, đáng kể
+損害 ;; tổn hại, thiệt hại
+他 ;; khác, cái khác
+体育 ;; thể dục, giáo dục thể chất
+大臣 ;; bộ trưởng
+大半 ;; phần lớn, đa số
+代理 ;; người thay mặt, đại lý
+戦い ;; trận chiến, cuộc chiến đấu
+谷 ;; thung lũng
+旅 ;; chuyến đi, du hành
+単位 ;; tín chỉ; đơn vị
+誕生 ;; ra đời, sinh ra
+地 ;; đất, mặt đất
+地位 ;; địa vị
+地下 ;; dưới lòng đất, tầng hầm
+中学 ;; trung học cơ sở
+中止 ;; đình chỉ, hủy bỏ
+注目 ;; chú ý, chú mục
+挑戦 ;; thử thách, khiêu chiến
+著者 ;; tác giả
+定期 ;; định kỳ
+抵抗 ;; chống cự, kháng cự
+提出 ;; nộp, đệ trình
+徹底 ;; triệt để, thấu đáo
+鉄道 ;; đường sắt
+同士 ;; người cùng (hội, cảnh), giữa những người với nhau
+当然 ;; đương nhiên
+何か ;; cái gì đó, một điều gì đó
+なにも ;; không ... gì cả
+日常 ;; thường ngày, hằng ngày
+脳 ;; não
+農家 ;; nhà nông, nông dân
+残り ;; phần còn lại
+俳優 ;; diễn viên
+場面 ;; cảnh, tình huống
+範囲 ;; phạm vi
+犯罪 ;; tội phạm, tội ác
+微妙 ;; tinh tế, tế nhị; khó nói
+物価 ;; vật giá, giá cả
+物質 ;; vật chất
+雰囲気 ;; bầu không khí
+分析 ;; phân tích
+変更 ;; thay đổi, sửa đổi
+保証 ;; bảo đảm, bảo hành
+補償 ;; bồi thường
+都 ;; kinh đô, thủ đô
+魅力 ;; sức hấp dẫn, sự quyến rũ
+文字/もじ ;; chữ, ký tự
+物語 ;; câu chuyện, truyện kể
+模様 ;; hoa văn; tình hình
+文字/もんじ ;; chữ, ký tự (cách đọc cổ)
+唯一 ;; duy nhất
+友好 ;; hữu hảo, hữu nghị
+余裕 ;; dư dả (thời gian, tiền); thong thả
+湾 ;; vịnh
+穴 ;; cái lỗ, hố
+油 ;; dầu
+意外 ;; bất ngờ, ngoài dự tính
+怒り ;; sự giận dữ
+依然 ;; vẫn, vẫn như cũ
+位置 ;; vị trí
+一家 ;; cả nhà, một gia đình
+一体 ;; một khối; rốt cuộc là ... (nhấn mạnh câu hỏi)
+一致 ;; nhất trí, khớp nhau
+移動 ;; di chuyển
+命 ;; sinh mạng, tính mạng
+笑顔 ;; khuôn mặt tươi cười
+王 ;; vua
+丘 ;; đồi
+遅れ ;; sự chậm trễ
+化学 ;; hóa học
+影 ;; bóng, bóng râm
+勝ち ;; chiến thắng
+活躍 ;; hoạt động tích cực, thể hiện xuất sắc
+観客 ;; khán giả
+歓迎 ;; hoan nghênh, chào đón
+感情 ;; cảm xúc, tình cảm
+完成 ;; hoàn thành
+完全 ;; hoàn toàn, hoàn hảo
+感想 ;; cảm tưởng, cảm nghĩ
+記憶 ;; trí nhớ, ký ức
+貴重 ;; quý giá
+寄付 ;; quyên góp, đóng góp
+球 ;; quả cầu, quả bóng
+教科書 ;; sách giáo khoa
+強力 ;; mạnh mẽ, hùng mạnh
+巨大 ;; khổng lồ
+金属 ;; kim loại
+暮らし ;; cuộc sống, sinh hoạt
+経緯 ;; đầu đuôi sự việc, diễn biến
+計算 ;; tính toán
+刑事 ;; cảnh sát hình sự; vụ án hình sự
+限界 ;; giới hạn
+腰 ;; eo, hông, thắt lưng
+困難 ;; khó khăn
+財産 ;; tài sản
+桜 ;; hoa anh đào, cây anh đào
+酒 ;; rượu
+作曲 ;; sáng tác nhạc
+詩 ;; thơ
+直 ;; ngay, sắp, chẳng mấy chốc
+支出 ;; chi tiêu, khoản chi
+質 ;; chất lượng, chất
+視点 ;; quan điểm, góc nhìn
+自動 ;; tự động
+死亡 ;; tử vong, chết
+重視 ;; coi trọng
+瞬間 ;; khoảnh khắc
+順調 ;; thuận lợi, suôn sẻ
+乗客 ;; hành khách
+少女 ;; thiếu nữ, cô bé ;; THIẾU NỮ
+症状 ;; triệu chứng
+衝突 ;; va chạm, xung đột
+植物 ;; thực vật
+食料 ;; lương thực, thực phẩm
+食糧 ;; lương thực
+署名 ;; chữ ký, ký tên
+女優 ;; nữ diễn viên
+振興 ;; chấn hưng, thúc đẩy
+心臓 ;; tim (quả tim)
+心理 ;; tâm lý
+人類 ;; nhân loại
+末/すえ ;; cuối (kỳ, tháng...)
+既に ;; đã, rồi
+正 ;; chính, đúng; (toán) dương
+世紀 ;; thế kỷ
+生物 ;; sinh vật
+絶対 ;; tuyệt đối, nhất định
+操作 ;; thao tác, vận hành
+底 ;; đáy
+滞在 ;; lưu trú
+大戦 ;; đại chiến
+太陽 ;; mặt trời
+互い ;; lẫn nhau
+宅 ;; nhà
+単純 ;; đơn giản, đơn thuần
+知識 ;; kiến thức, tri thức
+注文 ;; đặt hàng, gọi món
+貯金 ;; tiền tiết kiệm
+次々 ;; lần lượt, liên tiếp
+土 ;; đất
+常に ;; luôn luôn
+適切 ;; thích hợp, thỏa đáng
+適用 ;; áp dụng
+鉄 ;; sắt
+電子 ;; điện tử
+同一 ;; đồng nhất, giống hệt
+東洋 ;; phương Đông
+年寄 ;; người già
+友 ;; bạn
+中身 ;; phần bên trong, nội dung
+波 ;; sóng
+涙 ;; nước mắt
+日中 ;; ban ngày; Nhật – Trung
+入場 ;; vào cửa, vào hội trường
+野 ;; cánh đồng
+農民 ;; nông dân
+残す ;; để lại, chừa lại
+博士 ;; tiến sĩ
+爆発 ;; nổ, bùng nổ
+博物館 ;; viện bảo tàng
+旗 ;; lá cờ
+畑 ;; ruộng (khô), nương rẫy
+発見 ;; phát hiện
+反省 ;; tự kiểm điểm, hối lỗi
+飛行 ;; bay, hàng không
+秘密 ;; bí mật
+表示 ;; hiển thị, biểu thị
+表面 ;; bề mặt
+風景 ;; phong cảnh
+不正 ;; gian lận, bất chính
+別に ;; (không) đặc biệt gì
+骨 ;; xương
+幕 ;; tấm màn; màn (kịch)
+松 ;; cây thông
+未来 ;; tương lai
+名人 ;; danh nhân, bậc thầy
+命令 ;; mệnh lệnh
+役 ;; vai, vai trò; chức vụ
+郵便 ;; bưu điện, thư từ
+有利 ;; có lợi
+許す ;; cho phép; tha thứ
+要素 ;; yếu tố
+曜日 ;; thứ (trong tuần)
+予測 ;; dự đoán, dự báo
+予防 ;; phòng ngừa
+喜び ;; niềm vui
+列車 ;; tàu hỏa
+論文 ;; luận văn, bài báo khoa học
+枠 ;; khung
+笑い ;; tiếng cười, nụ cười
+悪 ;; cái ác, điều xấu
+汗 ;; mồ hôi
+息 ;; hơi thở
+異常 ;; bất thường
+痛み ;; cơn đau
+一種 ;; một loại
+引退 ;; giải nghệ, nghỉ hưu
+奪う ;; cướp, tước đoạt
+演技 ;; diễn xuất
+尾 ;; đuôi
+追う ;; đuổi theo
+贈る ;; tặng
+会計 ;; kế toán; thanh toán (tiền)
+解釈 ;; giải thích, diễn giải
+画家 ;; họa sĩ
+限る ;; giới hạn, hạn chế
+火災 ;; hỏa hoạn
+型 ;; khuôn, mẫu, kiểu
+必ずしも ;; không hẳn, chưa chắc
+気温 ;; nhiệt độ không khí
+傷 ;; vết thương
+級 ;; cấp, bậc, lớp
+休暇 ;; kỳ nghỉ
+急激 ;; đột ngột, dữ dội
+形態 ;; hình thái
+化粧 ;; trang điểm
+血液 ;; máu
+合格 ;; thi đỗ, đạt
+強盗 ;; cướp, kẻ cướp
+呼吸 ;; hô hấp, hơi thở
+琴 ;; đàn koto (đàn tranh Nhật)
+騒ぎ ;; sự ồn ào, náo loạn
+酸化 ;; ô-xi hóa
+支給 ;; cấp phát, chi trả
+刺激 ;; kích thích
+実に ;; thật là, quả thật
+芝居 ;; kịch, vở diễn; sự giả vờ
+示す ;; chỉ ra, biểu thị
+借金 ;; nợ, tiền vay
+種類 ;; chủng loại, loại
+生涯 ;; cả đời, suốt đời
+常識 ;; lẽ thường, kiến thức thông thường
+徐々に ;; dần dần, từ từ
+書類 ;; giấy tờ, hồ sơ
+神経 ;; thần kinh
+人工 ;; nhân tạo
+申告 ;; khai báo
+人種 ;; chủng tộc
+慎重 ;; thận trọng
+審判 ;; trọng tài; sự phán xét
+税金 ;; tiền thuế
+整理 ;; sắp xếp, chỉnh lý
+善 ;; điều thiện, cái tốt
+先行 ;; đi trước, dẫn trước
+宣伝 ;; tuyên truyền, quảng cáo
+損 ;; thua lỗ, thiệt
+大気 ;; khí quyển, không khí
+代金 ;; tiền hàng, giá tiền
+体重 ;; cân nặng ;; THỂ TRỌNG
+大陸 ;; lục địa
+宝 ;; báu vật, kho báu
+直ちに ;; ngay lập tức
+他人 ;; người khác, người dưng
+昼食 ;; bữa trưa
+調子 ;; tình trạng, phong độ; giai điệu
+罪 ;; tội
+敵 ;; kẻ thù, đối thủ
+哲学 ;; triết học
+倒産 ;; phá sản
+同僚 ;; đồng nghiệp
+得意 ;; giỏi, sở trường; đắc ý
+読書 ;; đọc sách
+独特 ;; độc đáo, đặc thù
+なお ;; vẫn còn; hơn nữa; ngoài ra
+何とか ;; bằng cách nào đó, xoay xở
+根 ;; rễ; gốc rễ
+願い ;; ước nguyện, lời thỉnh cầu
+能 ;; năng lực; kịch Nô
+端 ;; mép, đầu (mút), rìa
+離れる ;; rời xa, tách ra
+腹 ;; bụng
+犯人 ;; thủ phạm
+比較 ;; so sánh
+必死 ;; liều mạng, dốc toàn lực
+否定 ;; phủ định
+評判 ;; tiếng tăm, đánh giá của dư luận
+縁/ふち ;; mép, viền
+文明 ;; văn minh
+棒 ;; cây gậy, que
+豊富 ;; phong phú
+保存 ;; bảo tồn, lưu giữ
+負け ;; sự thua
+孫 ;; cháu
+満足 ;; hài lòng, thỏa mãn
+見事 ;; tuyệt vời, ngoạn mục
+免許 ;; giấy phép, bằng (lái xe)
+元 ;; gốc, nguồn; nguyên (cũ)
+優秀 ;; ưu tú, xuất sắc
+容易 ;; dễ dàng ;; DUNG DỊ
+来 ;; (năm, tháng) tới
+陸 ;; đất liền, lục địa
+理想 ;; lý tưởng
+留学 ;; du học ;; LƯU HỌC
+礼 ;; lễ, cúi chào; lời cảm ơn
+例外 ;; ngoại lệ
+冷静 ;; bình tĩnh
+論争 ;; tranh luận
+輪 ;; vòng, bánh xe
+分ける ;; chia, phân chia
+当たり前 ;; đương nhiên, chuyện thường
+泉 ;; suối
+一瞬 ;; trong chốc lát, một khoảnh khắc
+一生 ;; cả đời
+依頼 ;; nhờ cậy, yêu cầu
+印刷 ;; in ấn
+牛 ;; bò
+失う ;; đánh mất
+栄養 ;; dinh dưỡng
+延期 ;; hoãn lại
+応じる ;; đáp ứng, tùy theo
+終える ;; kết thúc, làm xong
+大いに ;; rất, nhiều
+思い出 ;; kỷ niệm, hồi ức
+主に ;; chủ yếu
+温暖 ;; ấm áp
+温度 ;; nhiệt độ
+香り ;; mùi thơm, hương
+家事 ;; việc nhà
+活用 ;; tận dụng; (ngữ pháp) chia, biến đổi
+缶 ;; lon, hộp thiếc
+感動 ;; cảm động
+給料 ;; lương
+恐怖 ;; nỗi sợ hãi, khủng bố
+金銭 ;; tiền bạc
+組 ;; nhóm, lớp, bộ
+暮れ ;; cuối năm; lúc chiều tà
+苦労 ;; vất vả, khổ cực
+軍隊 ;; quân đội
+刑 ;; hình phạt
+契機 ;; cơ hội, bước ngoặt
+警告 ;; cảnh báo
+携帯 ;; mang theo; điện thoại di động
+欠陥 ;; khuyết điểm, khiếm khuyết
+言語 ;; ngôn ngữ
+恋 ;; tình yêu (lứa đôi)
+光景 ;; quang cảnh
+高速 ;; tốc độ cao
+殺す ;; giết
+際 ;; khi, nhân dịp
+砂漠 ;; sa mạc
+左右 ;; trái phải; chi phối
+自殺 ;; tự sát
+詩人 ;; nhà thơ
+住 ;; nơi ở, sự cư trú
+宿泊 ;; lưu trú, trọ
+順 ;; thứ tự, lượt

@@ -132,8 +132,9 @@ export function cleanEntry(raw: Raw): Clean[] {
   }
   let headword = firstOf(e.text).replace(/～/g, "〜");
   let reading = firstOf(r.text).replace(/[〜～\s]/g, "");
-  // `挨拶 / あいさつする`: the list adds する to the reading of some verbal nouns.
-  if (reading.endsWith("する") && !headword.endsWith("する")) {
+  // `挨拶 / あいさつする`: the list adds する to the reading of some verbal nouns
+  // (but `刷る / する` is a verb whose whole reading is する).
+  if (reading.endsWith("する") && !/[ぁ-ゖ]$/.test(headword)) {
     reading = reading.slice(0, -2);
     hints.add("suru");
   }

@@ -1552,6 +1552,7 @@ headword	reading	pos	note	en	jmdict	rank
 スピーチ	スピーチ	noun		speech	1072260	12000
 全て	すべて	noun		all, the whole, entirely	1595730	12000
 済ませる	すませる	verb-2		to be finished	1295040	12000
+刷る	する	verb-1		to print	1298670	12000
 ずれる	ずれる	verb-2		move, off the point	1006460	12000
 性	せい	noun		sex, gender	1375260	12000
 所為	せい	noun		cause, reason, fault	1610040	12000
@@ -1926,6 +1927,7 @@ headword	reading	pos	note	en	jmdict	rank
 表す	あらわす	verb-1		to express, to show	1263490	17750
 卸す	おろす	verb-1		to sell wholesale, grated (vegetables)	1183050	17750
 腐る	くさる	verb-1		to rot, to go bad	1497800	17750
+擦る	する	verb-1		to rub, to chafe	1595910	17750
 姓名	せいめい	noun		full name	1375210	17750
 助かる	たすかる	verb-1		to be saved; (something) helps (v.i.)	1344380	17750
 臨む	のぞむ	verb-1		to look out on, to face, to attend (function)	1555560	17750
@@ -2065,6 +2067,3 @@ headword	reading	pos	note	en	jmdict	rank
 優	ゆう	noun		superiority, high grade	1539030	100000
 より	より	noun		twist, ply	1955670	100000
 碗	わん	noun		bowl	1562840	100000
-為る	為る	verb-3		to do, to attempt		100000
-刷る	刷る	verb-3		to print		100000
-擦る	擦る	verb-3		to rub, to chafe		100000
