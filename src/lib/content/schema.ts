@@ -125,6 +125,8 @@ export const mockTestSchema = z.object({
     sections: z.record(z.string(), z.number().int().positive()),
     pass_total: z.number().int().positive(),
     pass_section: z.number().int().nonnegative(),
+    /** Minimum score per scoring section when it differs from pass_section (N5/N4: 38 and 19). */
+    pass_section_by: z.record(z.string(), z.number().int().nonnegative()).optional(),
   }),
   sections: z.array(mockSectionSchema).min(1),
 });

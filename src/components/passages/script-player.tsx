@@ -72,15 +72,30 @@ function useSupport() {
   return useBrowserValue<boolean | null>(() => speechSupported(), null);
 }
 
-/** Dialogue player for a listening passage: play all, speed, transcript hidden until asked. */
-export function ScriptPlayer({ lines, initialRate = 1, transcriptId }: { lines: ScriptLine[]; initialRate?: number; transcriptId?: string }) {
+/**
+ * Dialogue player for a listening passage: play all, speed, transcript hidden until asked. In a
+ * test (`test`), the transcript cannot be opened unless the browser has no Japanese voice.
+ */
+export function ScriptPlayer({
+  lines,
+  initialRate = 1,
+  transcriptId,
+  test = false,
+  defaultShowText = false,
+}: {
+  lines: ScriptLine[];
+  initialRate?: number;
+  transcriptId?: string;
+  test?: boolean;
+  defaultShowText?: boolean;
+}) {
   const rateId = useId();
   const supported = useSupport();
   const [rate, setRate] = useState(initialRate);
-  const [showText, setShowText] = useState(false);
+  const [showText, setShowText] = useState(defaultShowText);
   const { current, play, stop } = usePlayer(lines, rate);
   const playing = current !== null;
-  const transcriptVisible = showText || supported === false;
+  const transcriptVisible = (!test && showText) || supported === false;
 
   return (
     <div className="grid gap-4 rounded-2xl border bg-card p-4 sm:p-5">
@@ -108,10 +123,17 @@ export function ScriptPlayer({ lines, initialRate = 1, transcriptId }: { lines: 
               ))}
             </select>
           </label>
-          <Button variant="outline" onClick={() => setShowText((v) => !v)} aria-expanded={transcriptVisible} disabled={supported === false}>
-            {transcriptVisible ? <EyeOff aria-hidden /> : <Eye aria-hidden />}
-            {transcriptVisible ? "Ẩn lời thoại" : "Hiện lời thoại"}
-          </Button>
+          {!test && (
+            <Button
+              variant="outline"
+              onClick={() => setShowText((v) => !v)}
+              aria-expanded={transcriptVisible}
+              disabled={supported === false}
+            >
+              {transcriptVisible ? <EyeOff aria-hidden /> : <Eye aria-hidden />}
+              {transcriptVisible ? "Ẩn lời thoại" : "Hiện lời thoại"}
+            </Button>
+          )}
         </div>
       </div>
 
@@ -152,30 +174,49 @@ export function ScriptPlayer({ lines, initialRate = 1, transcriptId }: { lines: 
         </ol>
       ) : (
         <p className="text-sm text-muted-foreground">
-          Lời thoại đang ẩn. Hãy nghe và trả lời trước, rồi mở lời thoại để kiểm tra.
+          {test
+            ? "Trong kỳ thi thật, mỗi bài chỉ được nghe một lần. Lời thoại sẽ hiện ở trang kết quả."
+            : "Lời thoại đang ẩn. Hãy nghe và trả lời trước, rồi mở lời thoại để kiểm tra."}
         </p>
       )}
     </div>
   );
 }
 
-/** Small player for a question whose prompt is spoken (e.g. quick-response items). */
-export function QuestionAudio({ lines, rate = 1 }: { lines: ScriptLine[]; rate?: number }) {
+/**
+ * Small player for a question whose prompt is spoken (e.g. quick-response items). With
+ * `spokenOptions`, the numbered options are read after the prompt, as in the exam. In a test
+ * (`allowText` false) the text only appears when the browser cannot speak Japanese.
+ */
+export function QuestionAudio({
+  lines: prompt,
+  rate = 1,
+  spokenOptions,
+  allowText = true,
+}: {
+  lines: ScriptLine[];
+  rate?: number;
+  spokenOptions?: string[];
+  allowText?: boolean;
+}) {
+  const lines: ScriptLine[] = spokenOptions
+    ? [...prompt, ...spokenOptions.map((o, i) => ({ speaker: String(i + 1), voice: "narrator" as const, text: `${i + 1}。${o}` }))]
+    : prompt;
   const supported = useSupport();
   const [showText, setShowText] = useState(false);
   const { current, play, stop } = usePlayer(lines, rate);
   const playing = current !== null;
-  const visible = showText || supported === false;
+  const visible = (allowText && showText) || supported === false;
 
   return (
     <div className="flex flex-wrap items-center gap-2">
       {supported !== false && (
         <Button variant="secondary" onClick={() => (playing ? stop() : play(0))}>
           {playing ? <Square aria-hidden /> : <Volume2 aria-hidden />}
-          {playing ? "Dừng" : "Nghe câu nói"}
+          {playing ? "Dừng" : spokenOptions ? "Nghe câu hỏi" : "Nghe câu nói"}
         </Button>
       )}
-      {supported !== false && (
+      {supported !== false && allowText && (
         <Button variant="ghost" size="sm" onClick={() => setShowText((v) => !v)} aria-expanded={visible}>
           {visible ? "Ẩn chữ" : "Hiện chữ"}
         </Button>

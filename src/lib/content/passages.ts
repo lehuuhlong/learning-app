@@ -91,7 +91,7 @@ export async function listPassages(kind: PassageKind, level: JlptLevel): Promise
   return data.map(({ questions, ...p }) => ({ ...p, questionCount: questions[0]?.count ?? 0 }));
 }
 
-function asParagraphs(body: Json): ReadingParagraph[] {
+export function asParagraphs(body: Json): ReadingParagraph[] {
   if (!Array.isArray(body)) return [];
   return body.flatMap((b) => {
     if (typeof b !== "object" || b === null || Array.isArray(b)) return [];
@@ -100,7 +100,7 @@ function asParagraphs(body: Json): ReadingParagraph[] {
   });
 }
 
-function asLines(body: Json): ScriptLine[] {
+export function asLines(body: Json): ScriptLine[] {
   if (!Array.isArray(body)) return [];
   return body.filter(
     (l): l is ScriptLine =>

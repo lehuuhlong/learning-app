@@ -18,6 +18,8 @@ export function ChoiceQuestion({
   chosen,
   onChoose,
   reveal = false,
+  review = false,
+  hideOptionText = false,
   children,
 }: {
   question: QuestionView | PracticeQuestion;
@@ -25,11 +27,15 @@ export function ChoiceQuestion({
   chosen: number | undefined;
   onChoose: (option: number) => void;
   reveal?: boolean;
+  /** Result page: show the answer even when the question was left blank. */
+  review?: boolean;
+  /** Options that are only heard (listening): show their numbers, not their text. */
+  hideOptionText?: boolean;
   /** Extra content between the stem and the options, e.g. an audio player. */
   children?: React.ReactNode;
 }) {
   const practice = "answer" in question ? question : null;
-  const shown = reveal && practice !== null && chosen !== undefined;
+  const shown = reveal && practice !== null && (chosen !== undefined || review);
   const isSentenceOrder = question.mondai_type === "sentence_order";
   const solved = shown && isSentenceOrder && practice.order ? practice.order.map((i) => question.options[i] ?? "") : undefined;
   const labelId = `q-${question.id}-label`;
@@ -48,7 +54,11 @@ export function ChoiceQuestion({
         <QuestionStem stem={question.stem} fill={solved} blank={shown ? question.options[practice.answer] : undefined} />
       )}
       {children}
-      <div role="radiogroup" aria-labelledby={labelId} className="grid gap-2 sm:grid-cols-2">
+      <div
+        role="radiogroup"
+        aria-labelledby={labelId}
+        className={cn("grid gap-2", hideOptionText ? "grid-cols-4 sm:max-w-md" : "sm:grid-cols-2")}
+      >
         {question.options.map((option, i) => {
           const selected = chosen === i;
           const right = shown && i === practice.answer;
@@ -70,7 +80,11 @@ export function ChoiceQuestion({
               )}
             >
               <span className="w-4 shrink-0 text-sm font-semibold text-muted-foreground">{i + 1}</span>
-              <Furigana text={option} className="flex-1 text-base leading-loose" />
+              {hideOptionText ? (
+                <span className="sr-only">Lựa chọn {i + 1}</span>
+              ) : (
+                <Furigana text={option} className="flex-1 text-base leading-loose" />
+              )}
               {right && <Check className="size-5 text-success" aria-label="Đáp án đúng" />}
               {wrong && <X className="size-5 text-destructive" aria-label="Bạn chọn sai" />}
             </button>
@@ -85,7 +99,13 @@ export function ChoiceQuestion({
             chosen === practice.answer ? "bg-success/10" : "bg-destructive/10",
           )}
         >
-          <p className="font-semibold">{chosen === practice.answer ? "Chính xác!" : `Chưa đúng. Đáp án là ${practice.answer + 1}.`}</p>
+          <p className="font-semibold">
+            {chosen === undefined
+              ? `Bạn chưa trả lời câu này. Đáp án là ${practice.answer + 1}.`
+              : chosen === practice.answer
+                ? "Chính xác!"
+                : `Chưa đúng. Đáp án là ${practice.answer + 1}.`}
+          </p>
           <p className="mt-1 text-foreground/90">{practice.explanation_vi}</p>
         </div>
       )}

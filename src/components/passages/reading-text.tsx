@@ -3,7 +3,7 @@
 import { ArrowRight, X } from "lucide-react";
 import type { Route } from "next";
 import Link from "next/link";
-import { Fragment, useEffect, useState } from "react";
+import { Fragment, useEffect, useId, useState } from "react";
 
 import { WordRuby } from "@/components/japanese/furigana";
 import { SpeakButton } from "@/components/japanese/speak-button";
@@ -45,6 +45,7 @@ export function ReadingText({
   speechRate?: number;
 }) {
   const [selected, setSelected] = useState<{ key: string; entry: GlossEntry } | null>(null);
+  const cardId = useId();
 
   useEffect(() => {
     if (!selected) return;
@@ -76,7 +77,7 @@ export function ReadingText({
                       type="button"
                       onClick={() => setSelected(active ? null : { key, entry })}
                       aria-expanded={active}
-                      aria-controls="gloss-card"
+                      aria-controls={cardId}
                       className={cn(
                         "rounded-sm indent-0 underline decoration-muted-foreground/50 decoration-dotted decoration-1 underline-offset-[6px]",
                         "hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-ring",
@@ -91,8 +92,9 @@ export function ReadingText({
         ))}
       </div>
 
+      {hasGloss && (
       <div
-        id="gloss-card"
+        id={cardId}
         aria-live="polite"
         className="fixed inset-x-3 bottom-20 z-40 lg:inset-x-auto lg:right-6 lg:bottom-6 lg:w-96"
       >
@@ -124,6 +126,7 @@ export function ReadingText({
           </div>
         )}
       </div>
+      )}
     </div>
   );
 }

@@ -23,6 +23,11 @@ Tên tệp phải bắt đầu bằng cấp độ (N5, N4…).
   gạch dưới bằng `__漢字__` và không có furigana.
 - Âm Hán Việt viết HOA; với từ vựng, số âm tiết phải bằng số chữ kanji.
 - Câu hỏi trắc nghiệm: `answer` là chỉ số (bắt đầu từ 0) của đáp án đúng trong `options`.
+- Đề thi thử: mỗi nhóm câu có thể kèm một bài đọc/bài nghe riêng (`passage`), được nạp với
+  `format: "mock"` nên không hiện trong danh sách luyện tập. Câu hỏi đề thi không đọc được qua API
+  công khai; máy chủ bỏ đáp án trước khi gửi đề tới trình duyệt. Với `listening_expression` và
+  `listening_response`, các lựa chọn được đọc bằng giọng nói như đề thật, không in ra lúc làm bài.
+  `scoring.pass_section_by` đặt điểm liệt riêng cho từng phần (N5: 38 và 19).
 
 ## Quy trình
 
