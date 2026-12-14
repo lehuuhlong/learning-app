@@ -29,6 +29,15 @@ export const TOPIC_LABELS: Record<string, string> = {
   adverbs: "Phó từ",
   colors: "Màu sắc",
   conjunctions: "Liên từ",
+  drinks: "Đồ uống",
+  travel: "Du lịch",
+  feelings: "Cảm xúc, tính cách",
+  society: "Xã hội",
+  economy: "Kinh tế, kinh doanh",
+  science: "Khoa học, kỹ thuật",
+  culture: "Văn hóa, nghệ thuật",
+  language: "Ngôn ngữ",
+  law: "Pháp luật, chính trị",
 };
 
 export const POS_LABELS: Record<string, string> = {

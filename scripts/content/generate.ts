@@ -7,11 +7,15 @@
  *   npm run content:generate -- grammar --level N4 --from content/sources/n4-grammar.txt --yes
  *   npm run content:generate -- reading --level N4 --from content/sources/n4-reading.txt --yes
  *   npm run content:generate -- listening --level N4 --from content/sources/n4-listening.txt --yes
+ *   npm run content:generate -- examples --level N3 --yes   # example sentences for words that have none
+ *   npm run content:generate -- mnemonics --level N1 --yes  # mnemonics for kanji that have none
  *   npm run content:generate -- --resume msgbatch_…                   # collect a batch later
  *   npm run content:generate -- word-candidates --level N4            # word list from open data
  *
  * Nothing is sent without --yes. Results go to a new file content/<kind>/<level>-ai-NN.json for
- * review; run `npm run content:load` afterwards. Items that fail QA are still written: the loader
+ * review; run `npm run content:load` afterwards. Examples and mnemonics go next to the line files
+ * instead (content/sources/vocab/N3.examples-ai-01.json, content/sources/kanji/N1.mnemonics-ai-01.json):
+ * run `npm run content:lists -- build` or `kanji` to merge them, then load. Items that fail QA are still written: the loader
  * flags them, and they can be fixed in the admin CMS.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -42,6 +46,7 @@ import {
   type Job,
   type PlannedRequest,
 } from "./lib/generate";
+import { readKanjiMnemonics, readWordExtras, wordKey } from "./lib/extras";
 import { loadCommonWordIndex, loadOpenKanji, type Level } from "./lib/open-data";
 
 const CONTENT_DIR = path.resolve("content");
@@ -96,16 +101,38 @@ function existing(dir: string, keyOf: (item: Record<string, unknown>) => string)
 
 /** A short approved item that anchors tone and length. Same input → same text, so the prompt caches. */
 function styleExample(kind: GenerateKind): string | null {
-  const files = contentFiles(specOf(kind).dir);
-  const sample = files[0]?.items.slice(0, kind === "kanji" || kind === "words" ? 2 : 1);
-  if (!sample?.length) return null;
+  // The hand-written N5 files are the reference: later word files have no examples of their own.
+  const fromFile = (dir: string, file: string) => contentFiles(dir).find((f) => f.file === file)?.items ?? [];
+  let sample: Record<string, unknown>[];
+  switch (kind) {
+    case "words":
+      sample = fromFile("words", "N5-01.json").slice(0, 2);
+      break;
+    case "examples":
+      sample = fromFile("words", "N5-01.json")
+        .slice(0, 2)
+        .map(({ headword, reading, examples, topics }) => ({ headword, reading, examples, topics }));
+      break;
+    case "kanji":
+      sample = fromFile("kanji", "N5.json").slice(0, 2);
+      break;
+    case "mnemonics":
+      sample = fromFile("kanji", "N5.json")
+        .slice(0, 3)
+        .map(({ character, mnemonic_vi }) => ({ character, mnemonic_vi }));
+      break;
+    default:
+      sample = contentFiles(specOf(kind).dir)[0]?.items.slice(0, 1) ?? [];
+  }
+  if (!sample.length) return null;
   return sample.map((s) => JSON.stringify(s)).join("\n");
 }
 
 function nextOutFile(kind: GenerateKind, level: Level): string {
-  const dir = path.join(CONTENT_DIR, specOf(kind).dir);
+  const spec = specOf(kind);
+  const dir = path.join(CONTENT_DIR, spec.dir);
   for (let n = 1; ; n++) {
-    const file = path.join(dir, `${level}-ai-${String(n).padStart(2, "0")}.json`);
+    const file = path.join(dir, spec.outName?.(level, n) ?? `${level}-ai-${String(n).padStart(2, "0")}.json`);
     if (!existsSync(file)) return file;
   }
 }
@@ -156,6 +183,36 @@ async function buildJobs(kind: GenerateKind, level: Level): Promise<Job[]> {
         .map(([format = "", topic = ""]) => ({ format, topic }))
         .filter(({ format, topic }) => format && topic)
         .map(({ format, topic }) => ({ key: `${format}: ${topic}`, input: { format, topic } }));
+    case "examples": {
+      const done = readWordExtras(level);
+      return contentFiles("words")
+        .filter((f) => f.file.startsWith(level))
+        .flatMap((f) => f.items)
+        .filter((w) => !(w.examples as unknown[] | undefined)?.length)
+        .map((w) => ({ headword: String(w.headword), reading: String(w.reading), pos: w.pos, meaning_vi: w.meaning_vi }))
+        .filter((w) => !done.get(wordKey(w))?.examples.length)
+        .map((w) => ({ key: wordKey(w), input: w }));
+    }
+    case "mnemonics": {
+      const done = readKanjiMnemonics(level);
+      const open = await loadOpenKanji();
+      return (contentFiles("kanji").find((f) => f.file === `${level}.json`)?.items ?? [])
+        .filter((k) => !k.mnemonic_vi && !done.has(String(k.character)))
+        .map((k) => {
+          const o = open.get(String(k.character));
+          return {
+            key: String(k.character),
+            input: {
+              character: k.character,
+              han_viet: k.han_viet,
+              meaning_vi: k.meaning_vi,
+              on: o?.onyomi ?? [],
+              kun: o?.kunyomi.slice(0, 4) ?? [],
+              en: o?.meaningsEn.slice(0, 4) ?? [],
+            },
+          };
+        });
+    }
   }
 }
 
@@ -277,10 +334,8 @@ function uniqueSlugs(kind: GenerateKind, items: Record<string, unknown>[]) {
 
 function writeItems(kind: GenerateKind, file: string, items: Record<string, unknown>[]) {
   mkdirSync(path.dirname(file), { recursive: true });
-  const body =
-    kind === "kanji" || kind === "words"
-      ? `[\n${items.map((i) => JSON.stringify(i)).join(",\n")}\n]\n`
-      : `${JSON.stringify(items, null, 2)}\n`;
+  const oneLineEach = kind === "kanji" || kind === "words" || kind === "examples" || kind === "mnemonics";
+  const body = oneLineEach ? `[\n${items.map((i) => JSON.stringify(i)).join(",\n")}\n]\n` : `${JSON.stringify(items, null, 2)}\n`;
   writeFileSync(file, body);
 }
 
@@ -344,7 +399,11 @@ async function finish(api: Anthropic, state: State, outcomes: Map<string, Outcom
       ` (${flagged} còn lỗi QA, ${warnings} cảnh báo), ${failed.length} mục không soạn được.`,
   );
   console.log(`Chi phí thực tế khoảng $${cost.toFixed(2)}.`);
-  if (good.length) console.log("Bước tiếp: xem lại tệp, rồi chạy npm run content:load -- --dry-run --verbose và npm run content:load.");
+  if (good.length) {
+    const merge =
+      state.kind === "examples" ? "npm run content:lists -- build, " : state.kind === "mnemonics" ? "npm run content:lists -- kanji, " : "";
+    console.log(`Bước tiếp: xem lại tệp, rồi chạy ${merge}npm run content:load -- --dry-run --verbose và npm run content:load.`);
+  }
   if (failed.length) process.exitCode = 2;
 }
 

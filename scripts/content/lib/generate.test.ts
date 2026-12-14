@@ -59,6 +59,28 @@ describe("readResponse", () => {
   });
 });
 
+describe("examples and mnemonics", () => {
+  const job = (headword: string, reading: string): Job => ({ key: `${headword}|${reading}`, input: { headword, reading } });
+
+  it("checks that each example uses the word", () => {
+    const text = JSON.stringify({
+      items: [
+        { headword: "打ち込む", reading: "うちこむ", examples: [{ ja: "{仕事|しごと}に{打|う}ち{込|こ}んで います。", vi: "Tôi đang dồn hết sức vào công việc." }], topics: ["work"] },
+        { headword: "嘗める", reading: "なめる", examples: [{ ja: "{犬|いぬ}が {手|て}を {触|さわ}った。", vi: "Con chó chạm vào tay." }], topics: [] },
+      ],
+    });
+    const [good, wrong] = readResponse("examples", [job("打ち込む", "うちこむ"), job("嘗める", "なめる")], text);
+    expect(good?.ok && good.report.errors).toEqual([]);
+    expect(wrong?.ok && wrong.report.errors.join()).toContain("không chứa từ này");
+  });
+
+  it("rejects kana in a mnemonic", () => {
+    const text = JSON.stringify({ items: [{ character: "林", mnemonic_vi: "Hai cây もく đứng cạnh nhau thành rừng." }] });
+    const [r] = readResponse("mnemonics", [{ key: "林", input: {} }], text);
+    expect(r?.ok && r.report.errors.join()).toContain("kana");
+  });
+});
+
 describe("prompts and estimates", () => {
   it("builds the same system prompt for the same input, so it can be cached", () => {
     expect(systemPrompt("words", "N4", "ví dụ")).toBe(systemPrompt("words", "N4", "ví dụ"));

@@ -4,19 +4,31 @@
  */
 import { z } from "zod";
 
+import { TOPIC_LABELS } from "../../../src/lib/content/labels";
 import {
   grammarSchema,
+  kanjiMnemonicSchema,
   kanjiViSchema,
   listeningSchema,
   readingSchema,
+  wordExtraSchema,
   wordSchema,
 } from "../../../src/lib/content/schema";
-import { checkGrammar, checkKanjiVi, checkListening, checkReading, checkWord, type QaReport } from "../../../src/lib/content/qa";
+import {
+  checkGrammar,
+  checkKanjiMnemonic,
+  checkKanjiVi,
+  checkListening,
+  checkReading,
+  checkWord,
+  checkWordExtra,
+  type QaReport,
+} from "../../../src/lib/content/qa";
 import { priceFor } from "../../../src/lib/ai/pricing";
 
 import type { Level } from "./open-data";
 
-export const GENERATE_KINDS = ["kanji", "words", "grammar", "reading", "listening"] as const;
+export const GENERATE_KINDS = ["kanji", "words", "grammar", "reading", "listening", "examples", "mnemonics"] as const;
 export type GenerateKind = (typeof GENERATE_KINDS)[number];
 export type Effort = "low" | "medium" | "high" | "xhigh" | "max";
 
@@ -28,6 +40,8 @@ export type PlannedRequest = { id: string; jobs: Job[] };
 type KindSpec = {
   /** Folder under content/. */
   dir: string;
+  /** Name of the n-th output file of a run (default `N4-ai-01.json`). */
+  outName?: (level: Level, n: number) => string;
   /** Jobs per request. Small items go together so the cached system prompt is reused more. */
   perRequest: number;
   /** Output budget per request, thinking included. */
@@ -51,9 +65,8 @@ function checker<T>(schema: z.ZodType<T>, qa: (value: T) => QaReport) {
   };
 }
 
-const WORD_TOPICS =
-  "people, family, body, food, drinks, home, objects, clothes, school, work, places, transport, nature, weather, animals, " +
-  "colors, numbers, counters, time, hobbies, health, shopping, travel, feelings, society, greetings, verbs, adjectives, adverbs, positions";
+const WORD_TOPICS = Object.keys(TOPIC_LABELS).join(", ");
+const nn = (n: number) => String(n).padStart(2, "0");
 
 const SHARED_RULES = `Bạn là biên tập viên giáo trình tiếng Nhật cho người Việt của Longtime, một trang học miễn phí.
 Người học là người Việt tự học để thi JLPT. Mọi nội dung bạn viết sẽ được kiểm tra tự động rồi đăng trực tiếp, nên phải chính xác như sách in.
@@ -156,6 +169,33 @@ const SPECS: Record<GenerateKind, KindSpec> = {
 - questions: 1 câu. mondai_type theo dạng: task → "listening_task", point → "listening_point", summary → "listening_summary", expression → "listening_expression", response → "listening_response". Dạng task, point, summary có 4 lựa chọn; expression có 3 câu nói để chọn; response có 3 câu đáp. explanation_vi dẫn lại câu thoại quyết định đáp án.
 - Dạng expression: lời thoại chỉ gồm ナレーター mô tả tình huống và hỏi "何と言いますか". Dạng response: một người nói một câu, ナレーター không cần nhắc lại câu hỏi.
 - estimated_minutes: thường 1 đến 3.`,
+  },
+  examples: {
+    dir: "sources/vocab",
+    outName: (level, n) => `${level}.examples-ai-${nn(n)}.json`,
+    perRequest: 25,
+    maxTokens: 24000,
+    outputPerJob: 170,
+    output: z.object({ items: z.array(wordExtraSchema) }),
+    check: checker(wordExtraSchema, checkWordExtra),
+    keyOf: (item) => `${String(item.headword ?? "")}|${String(item.reading ?? "")}`,
+    rules: `Nhiệm vụ: viết câu ví dụ cho từng từ vựng đã có sẵn nghĩa tiếng Việt. Mỗi từ có cách viết, cách đọc, từ loại và nghĩa đã duyệt.
+- headword, reading: chép lại đúng như đầu vào.
+- examples: 1 câu ví dụ (2 câu nếu từ có hai nghĩa thường gặp khác nhau trong nghĩa đã cho). Câu ngắn (khoảng 8 đến 25 chữ), tự nhiên như người Nhật nói hoặc viết, có ngữ cảnh rõ để đoán được nghĩa. Câu phải chứa chính từ đó (được chia động từ, tính từ), dùng đúng nghĩa đã cho, không thay bằng từ đồng nghĩa hay cách viết khác. Từ có cách viết bằng kanji thì viết bằng kanji như đầu vào. Ngữ pháp và từ vựng xung quanh không khó hơn cấp độ của từ. vi là bản dịch tự nhiên.
+- topics: 1 đến 2 chủ đề phù hợp nhất, chỉ chọn trong danh sách: ${WORD_TOPICS}.`,
+  },
+  mnemonics: {
+    dir: "sources/kanji",
+    outName: (level, n) => `${level}.mnemonics-ai-${nn(n)}.json`,
+    perRequest: 30,
+    maxTokens: 20000,
+    outputPerJob: 90,
+    output: z.object({ items: z.array(kanjiMnemonicSchema) }),
+    check: checker(kanjiMnemonicSchema, checkKanjiMnemonic),
+    keyOf: (item) => String(item.character ?? ""),
+    rules: `Nhiệm vụ: viết mẹo nhớ cho từng chữ kanji đã có sẵn âm Hán Việt và nghĩa tiếng Việt. Mỗi chữ có kèm âm On, âm Kun và nghĩa tiếng Anh từ KANJIDIC2.
+- character: chép lại đúng chữ kanji.
+- mnemonic_vi: một câu tiếng Việt (tối đa khoảng 30 từ) giúp nhớ chữ, dựa trên các bộ phận thật của chữ (bộ thủ, chữ thành phần, có thể ghi kèm chữ Hán của bộ phận, ví dụ bộ Mộc 木) và nối với nghĩa hoặc âm Hán Việt. Không dùng kana. Đây là mẹo nhớ, không phải từ nguyên; đừng khẳng định nguồn gốc lịch sử. Nếu không chắc chữ gồm những bộ phận nào, hãy viết mẹo dựa trên nghĩa và một từ ghép thông dụng.`,
   },
 };
 

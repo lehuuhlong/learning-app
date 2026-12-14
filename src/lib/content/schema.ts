@@ -38,6 +38,20 @@ export const wordSchema = z.object({
   topics: z.array(z.string()).default([]),
 });
 
+/** Example sentences and topics written later for a word that is already published. */
+export const wordExtraSchema = z.object({
+  headword: z.string().min(1).describe("Chép lại đúng cách viết ở đầu vào"),
+  reading: z.string().min(1).describe("Chép lại đúng cách đọc ở đầu vào"),
+  examples: z.array(exampleSchema).min(1).max(3),
+  topics: z.array(z.string()).max(3).default([]),
+});
+
+/** A mnemonic written later for a kanji that already has its Vietnamese layer. */
+export const kanjiMnemonicSchema = z.object({
+  character: z.string().length(1).describe("Chép lại đúng chữ kanji ở đầu vào"),
+  mnemonic_vi: z.string().min(1).describe("Mẹo nhớ bằng tiếng Việt, 1 câu"),
+});
+
 export const choiceQuestionSchema = z.object({
   mondai_type: z.string().min(1),
   stem: ja.describe("Đề bài, có furigana, chỗ trống là （　）, ô sao là ★"),
@@ -140,6 +154,8 @@ export const mockTestSchema = z.object({
 
 export type KanjiVi = z.infer<typeof kanjiViSchema>;
 export type WordContent = z.infer<typeof wordSchema>;
+export type WordExtra = z.infer<typeof wordExtraSchema>;
+export type KanjiMnemonic = z.infer<typeof kanjiMnemonicSchema>;
 export type GrammarContent = z.infer<typeof grammarSchema>;
 export type ReadingContent = z.infer<typeof readingSchema>;
 export type ListeningContent = z.infer<typeof listeningSchema>;

@@ -12,6 +12,10 @@
  *       words whose Hán Việt was guessed from a kanji with more than one reading.
  *   npm run content:lists -- kanji
  *       Turns content/sources/kanji/N?.txt into content/kanji/N?.json.
+ *
+ * Both build and kanji also merge what the AI pipeline wrote later for these items: example
+ * sentences and topics (content/sources/vocab/N?.examples*.json) and kanji mnemonics
+ * (content/sources/kanji/N?.mnemonics*.json). See scripts/content/lib/extras.ts.
  *   npm run content:lists -- kanji-sheet --level N3
  *       Prints the kanji of a level that have no Vietnamese layer yet, with readings and English.
  *
@@ -29,6 +33,7 @@ import { toHiragana } from "wanakana";
 import { kanjiViSchema, wordSchema, type WordContent } from "../../src/lib/content/schema";
 import { isKanjiChar } from "../../src/lib/japanese/chars";
 
+import { readKanjiMnemonics, readWordExtras, wordKey } from "./lib/extras";
 import { loadOpenKanji, type Level } from "./lib/open-data";
 
 const ROOT = process.cwd();
@@ -492,12 +497,16 @@ function build() {
 
     const words: WordContent[] = [];
     const review: string[] = [];
+    const extras = readWordExtras(level);
+    const dropped: string[] = [];
     for (const r of rows) {
       const l = vi.get(r);
       if (!l) continue;
       const guess = guessHanViet(r.headword, hvMap);
       for (const ch of guess.missing) missingKanji.set(ch, [...(missingKanji.get(ch) ?? []), r.headword]);
       if (!l.hanViet && guess.ambiguous.length) review.push(`${r.headword}/${r.reading} → ${guess.hv} (${guess.ambiguous.join("")})`);
+      const extra = extras.get(wordKey(r));
+      if (extra?.dropped.length) dropped.push(...extra.dropped);
       words.push(
         wordSchema.parse({
           headword: r.headword,
@@ -505,14 +514,18 @@ function build() {
           pos: r.pos,
           meaning_vi: l.meaning,
           han_viet: l.hanViet ?? guess.hv,
-          examples: [],
-          topics: [],
+          examples: extra?.examples ?? [],
+          topics: extra?.topics ?? [],
         }),
       );
     }
     const out = path.join(ROOT, "content/words", level === "N5" ? "N5-02.json" : `${level}.json`);
     writeFileSync(out, "[\n" + words.map((w) => JSON.stringify(w)).join(",\n") + "\n]\n");
-    console.log(`${level}: ${words.length}/${rows.length} từ có nghĩa tiếng Việt → ${path.relative(ROOT, out)}`);
+    const withExamples = words.filter((w) => w.examples.length).length;
+    console.log(
+      `${level}: ${words.length}/${rows.length} từ có nghĩa tiếng Việt, ${withExamples} từ có câu ví dụ → ${path.relative(ROOT, out)}`,
+    );
+    if (dropped.length) console.log(`  Bỏ ${dropped.length} câu ví dụ không qua QA:\n` + dropped.map((d) => "    " + d).join("\n"));
     if (args.review && review.length) console.log(review.map((s) => "  ? " + s).join("\n"));
   }
   if (missingKanji.size) {
@@ -530,20 +543,22 @@ function kanji() {
       : [];
     const lines = files.flatMap((f) => readLines(path.join(KANJI_SRC_DIR, f)));
     if (!lines.length) continue;
+    const mnemonics = readKanjiMnemonics(level);
     const items = lines.map(({ text, line }) => {
       const [character = "", hv = "", meaning = "", mnemonic = ""] = text.split(";;").map((p) => p.trim());
       const parsed = kanjiViSchema.safeParse({
         character,
         han_viet: hv.split(",").map((s) => s.trim()).filter(Boolean),
         meaning_vi: meaning,
-        mnemonic_vi: mnemonic,
+        // A mnemonic written on the line wins over one written later by the pipeline.
+        mnemonic_vi: mnemonic || mnemonics.get(character) || "",
       });
       if (!parsed.success) throw new Error(`kanji/${level}.txt:${line}: ${parsed.error.message}`);
       return parsed.data;
     });
     const out = path.join(ROOT, "content/kanji", `${level}.json`);
     writeFileSync(out, "[\n" + items.map((k) => JSON.stringify(k)).join(",\n") + "\n]\n");
-    console.log(`${level}: ${items.length} kanji → ${path.relative(ROOT, out)}`);
+    console.log(`${level}: ${items.length} kanji, ${items.filter((k) => k.mnemonic_vi).length} có mẹo nhớ → ${path.relative(ROOT, out)}`);
   }
 }
 

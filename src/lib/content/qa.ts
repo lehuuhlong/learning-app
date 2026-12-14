@@ -5,16 +5,19 @@
 import { toHiragana as wkToHiragana } from "wanakana";
 
 import { countKanji, isKanjiChar, KANA_ONLY_RE, HAS_KANA_RE } from "@/lib/japanese/chars";
-import { isValidFurigana, parseFurigana, stripFurigana } from "@/lib/japanese/furigana";
+import { isValidFurigana, parseFurigana, readingOf, stripFurigana } from "@/lib/japanese/furigana";
 
+import { TOPIC_LABELS } from "./labels";
 import { orderSlots } from "./questions";
 import type {
   ChoiceQuestion,
   GrammarContent,
+  KanjiMnemonic,
   KanjiVi,
   ListeningContent,
   ReadingContent,
   WordContent,
+  WordExtra,
 } from "./schema";
 
 export type QaReport = { errors: string[]; warnings: string[] };
@@ -144,6 +147,46 @@ export function checkWord(item: WordContent): QaReport {
     checkJapanese(ex.ja, `${label} ví dụ ${i + 1}`, r);
     checkVietnamese(ex.vi, `${label} ví dụ ${i + 1} (dịch)`, r);
   });
+  return r;
+}
+
+/** Endings after which a word conjugates, so only the part before them is looked for in kana. */
+const CONJUGATING_END = /[うくぐすつぬぶむるい]$/u;
+
+/**
+ * Whether an example sentence uses the word: its written form up to the last kanji, or its
+ * reading (without a final conjugating kana) somewhere in what the sentence reads as.
+ */
+export function exampleUsesWord(word: { headword: string; reading: string }, markup: string): boolean {
+  const head = word.headword.replace(/[〜～]/g, "");
+  const chars = [...head];
+  const lastKanji = chars.findLastIndex((ch) => isKanjiChar(ch));
+  if (lastKanji >= 0 && stripFurigana(markup).includes(chars.slice(0, lastKanji + 1).join(""))) return true;
+  let stem = toHiragana(word.reading.replace(/[〜～]/g, ""));
+  if (CONJUGATING_END.test(head) && stem.length > 2) stem = stem.slice(0, -1);
+  return toHiragana(readingOf(markup)).includes(stem);
+}
+
+/** Example sentences and topics written for a word that is already published. */
+export function checkWordExtra(item: WordExtra): QaReport {
+  const r = report();
+  const label = `từ ${item.headword}`;
+  item.examples.forEach((ex, i) => {
+    checkJapanese(ex.ja, `${label} ví dụ ${i + 1}`, r);
+    checkVietnamese(ex.vi, `${label} ví dụ ${i + 1} (dịch)`, r);
+    if (!exampleUsesWord(item, ex.ja)) r.errors.push(`${label} ví dụ ${i + 1}: câu không chứa từ này`);
+  });
+  for (const t of item.topics) if (!(t in TOPIC_LABELS)) r.warnings.push(`${label}: chủ đề lạ "${t}"`);
+  return r;
+}
+
+export function checkKanjiMnemonic(item: KanjiMnemonic): QaReport {
+  const r = report();
+  const label = `kanji ${item.character} mẹo nhớ`;
+  if (!isKanjiChar(item.character)) r.errors.push(`${label}: không phải kanji`);
+  checkVietnamese(item.mnemonic_vi, label, r);
+  if (HAS_KANA_RE.test(item.mnemonic_vi)) r.errors.push(`${label}: lẫn chữ kana`);
+  if (item.mnemonic_vi.length > 220) r.warnings.push(`${label}: dài quá (${item.mnemonic_vi.length} ký tự)`);
   return r;
 }
 

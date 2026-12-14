@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { checkKanjiVi, checkQuestion, checkWord, readingPattern, unannotatedKanji } from "./qa";
+import { checkKanjiVi, checkQuestion, checkWord, checkWordExtra, exampleUsesWord, readingPattern, unannotatedKanji } from "./qa";
 
 describe("readingPattern", () => {
   it("matches okurigana", () => {
@@ -54,6 +54,30 @@ describe("checkWord", () => {
   it("rejects examples without furigana", () => {
     const r = checkWord({ ...base, examples: [{ ja: "毎日勉強します。", vi: "Ngày nào tôi cũng học." }] });
     expect(r.errors.join()).toContain("thiếu furigana");
+  });
+});
+
+describe("exampleUsesWord", () => {
+  it("finds the word in kanji or in kana, conjugated or not", () => {
+    expect(exampleUsesWord({ headword: "食べる", reading: "たべる" }, "パンを {食|た}べました。")).toBe(true);
+    expect(exampleUsesWord({ headword: "予め", reading: "あらかじめ" }, "あらかじめ {連絡|れんらく}します。")).toBe(true);
+    expect(exampleUsesWord({ headword: "高い", reading: "たかい" }, "この {山|やま}は {高|たか}くない。")).toBe(true);
+    expect(exampleUsesWord({ headword: "アクセル", reading: "アクセル" }, "アクセルを {踏|ふ}む。")).toBe(true);
+    expect(exampleUsesWord({ headword: "〜街", reading: "がい" }, "{商店街|しょうてんがい}で {買|か}う。")).toBe(true);
+    expect(exampleUsesWord({ headword: "食べる", reading: "たべる" }, "{水|みず}を {飲|の}む。")).toBe(false);
+  });
+});
+
+describe("checkWordExtra", () => {
+  it("flags unknown topics as warnings and missing furigana as errors", () => {
+    const r = checkWordExtra({
+      headword: "猫",
+      reading: "ねこ",
+      examples: [{ ja: "猫が {好|す}きです。", vi: "Tôi thích mèo." }],
+      topics: ["animals", "pets"],
+    });
+    expect(r.errors.join()).toContain("thiếu furigana");
+    expect(r.warnings.join()).toContain("pets");
   });
 });
 
