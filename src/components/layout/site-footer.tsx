@@ -17,7 +17,7 @@ export function SiteFooter() {
           <p>{site.tagline}. Miễn phí cho mọi người.</p>
           <p className="text-xs">
             Từ điển dựa trên JMdict và KANJIDIC2 của EDRDG (CC BY-SA 4.0), nét chữ từ KanjiVG (CC BY-SA
-            3.0), cấp độ kanji theo danh sách JLPT của Jonathan Waller (CC BY).
+            3.0), cấp độ kanji và từ vựng theo danh sách JLPT của Jonathan Waller (CC BY).
           </p>
         </div>
         <nav aria-label="Liên kết cuối trang">

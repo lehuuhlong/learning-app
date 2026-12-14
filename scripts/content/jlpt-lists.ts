@@ -6,8 +6,8 @@
  *       cleans them, looks every word up in JMdict for its part of speech and writes one
  *       worksheet per level to content/sources/vocab/N?.tsv, commonest word first.
  *   npm run content:lists -- build [--review]
- *       Joins each worksheet with its Vietnamese file content/sources/vocab/N?.vi.txt and the
- *       Hán Việt of every kanji, and writes content/words/N?.json (N5: N5-02.json, after the
+ *       Joins each worksheet with its Vietnamese files content/sources/vocab/N?.vi*.txt and the
+ *       Hán Việt of every kanji (content/kanji plus content/sources/kanji/extra.txt), and writes content/words/N?.json (N5: N5-02.json, after the
  *       hand-made N5-01.json). Words with no Vietnamese line yet are left out. --review lists
  *       words whose Hán Việt was guessed from a kanji with more than one reading.
  *   npm run content:lists -- kanji

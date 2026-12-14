@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Nguồn dữ liệu và giấy phép",
-  description: `Các bộ dữ liệu mở ${site.name} sử dụng (JMdict, KANJIDIC2, KanjiVG, danh sách JLPT của Jonathan Waller), giấy phép của chúng và cách nội dung tiếng Việt được soạn.`,
+  description: `Các bộ dữ liệu mở ${site.name} sử dụng (JMdict, KANJIDIC2, KanjiVG, danh sách kanji và từ vựng JLPT của Jonathan Waller), giấy phép của chúng và cách nội dung tiếng Việt được soạn.`,
   alternates: { canonical: "/sources" },
 };
 
@@ -101,12 +101,22 @@ export default function SourcesPage() {
         notice="Stroke order from KanjiVG (Ulrich Apel and contributors, CC BY-SA 3.0, http://kanjivg.tagaini.net)."
       />
       <Source
-        name="Danh sách kanji JLPT của Jonathan Waller"
-        use="Phân cấp N5 đến N1 cho kanji. Kỳ thi JLPT không công bố danh sách chính thức từ năm 2010, nên mọi danh sách theo cấp đều là bản dựng lại."
+        name="Danh sách kanji và từ vựng JLPT của Jonathan Waller"
+        use="Phân cấp N5 đến N1 cho kanji và từ vựng. Kỳ thi JLPT không công bố danh sách chính thức từ năm 2010, nên mọi danh sách theo cấp đều là bản dựng lại."
         owner="Jonathan Waller, JLPT Resources"
         license="Creative Commons “BY” (tác giả không nêu phiên bản)"
         links={[{ href: "http://www.tanos.co.uk/jlpt/", label: "tanos.co.uk/jlpt" }]}
         notice="JLPT levels from Jonathan Waller's JLPT Resources (http://www.tanos.co.uk/jlpt/), CC BY."
+      />
+      <Source
+        name="open-anki-jlpt-decks"
+        use="Bản sao danh sách từ vựng JLPT của Jonathan Waller dưới dạng CSV, dùng để lấy danh sách từ theo cấp. Cách đọc và nghĩa tiếng Anh được đối chiếu lại với JMdict."
+        owner="Jamie Sinclair; dữ liệu gốc từ dự án jlpt-anki-decks của chyyran"
+        license="MIT (mã nguồn); dữ liệu danh sách theo giấy phép CC BY của Jonathan Waller"
+        links={[
+          { href: "https://github.com/jamsinclair/open-anki-jlpt-decks", label: "github.com/jamsinclair/open-anki-jlpt-decks" },
+          { href: "https://github.com/chyyran/jlpt-anki-decks", label: "github.com/chyyran/jlpt-anki-decks" },
+        ]}
       />
 
       <h2>Giấy phép của dữ liệu dẫn xuất</h2>

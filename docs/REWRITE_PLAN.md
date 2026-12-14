@@ -1,6 +1,6 @@
 # Kế hoạch viết lại web học tiếng Nhật (v2)
 
-> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; nội dung mới có N5. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì.
+> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; từ vựng và kanji đủ N5 → N1, ngữ pháp/đọc/nghe/thi thử mới có N5. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì.
 
 ## 0. Tóm tắt
 
@@ -187,8 +187,8 @@ Ghi chú:
 | JMdict (EDRDG) | Từ vựng, cách đọc, nghĩa tiếng Anh, từ loại | CC BY-SA | Không có tiếng Việt. Nghĩa tiếng Việt dịch từ JMdict nên coi là bản phái sinh: giữ cùng giấy phép và ghi nguồn. Code của app không bị ảnh hưởng |
 | KANJIDIC2 (EDRDG) | Kanji: On/Kun, số nét, bộ thủ | CC BY-SA | Cấp JLPT trong file là hệ 4 cấp cũ, không dùng trực tiếp |
 | KanjiVG | SVG thứ tự nét | CC BY-SA 3.0 | Dùng cho hoạt hình nét viết |
-| Danh sách JLPT của Jonathan Waller (tanos.co.uk) | Cấp N5–N1 cho **kanji** | CC BY | JLPT không công bố danh sách chính thức từ 2010, nên cấp độ chỉ là ước lượng |
-| AI (Claude) | Âm Hán Việt, nghĩa tiếng Việt, **cấp JLPT cho từ vựng**, câu ví dụ, ngữ pháp, bài đọc/nghe, câu hỏi | Nội dung của mình | Không tải được danh sách từ vựng theo cấp, nên AI chọn và phân cấp từ dựa trên JMdict, độ phổ biến và cấp kanji |
+| Danh sách JLPT của Jonathan Waller (tanos.co.uk), bản CSV của open-anki-jlpt-decks | Cấp N5–N1 cho **kanji và từ vựng** | CC BY (danh sách), MIT (repo CSV) | JLPT không công bố danh sách chính thức từ 2010, nên cấp độ chỉ là ước lượng |
+| AI (Claude) | Âm Hán Việt, nghĩa tiếng Việt, câu ví dụ, ngữ pháp, bài đọc/nghe, câu hỏi | Nội dung của mình | Danh sách từ theo cấp lấy từ danh sách Waller; AI chỉ soạn lớp tiếng Việt |
 | Tatoeba | Câu ví dụ Nhật–Anh (một số có tiếng Việt) | CC BY 2.0 FR | Chất lượng không đều, cần lọc |
 
 Trong môi trường phát triển, các bộ dữ liệu trên được lấy qua gói npm `@johnmorrisdotca/jisho` (code MIT; dữ liệu giữ nguyên giấy phép gốc, có ghi nguồn chi tiết trong `NOTICE.md` của gói).
@@ -357,14 +357,25 @@ Cập nhật ngày 14/12/2026.
 | 5. Thi thử | Đề theo cấu trúc từng cấp, bấm giờ từng phần, tự lưu, chấm theo phần và điểm liệt, xem lại có giải thích, lịch sử điểm; đáp án không xuống trình duyệt trước khi nộp |
 | 6. Hoàn thiện | Huy hiệu (19 loại), icon và manifest PWA, báo mất mạng và tự gửi lại thao tác, sitemap, robots, ảnh xem trước khi chia sẻ, URL chuẩn, trang 404 tiếng Việt, trang nguồn dữ liệu, quyền riêng tư, điều khoản, kiểm tra WCAG 2.1 AA bằng axe trong E2E (sáng, tối, màn hình điện thoại) |
 
-**Nội dung hiện có (đã qua QA, đang xuất bản):** N5 có 381 từ, 79 kanji, 40 mẫu ngữ pháp, 10 bài
-đọc, 10 bài nghe và 1 đề thi thử; N4 có 166 kanji. Các kanji còn lại (khoảng 1.970 chữ N3 → N1) đã
-có dữ liệu mở nhưng chưa có lớp tiếng Việt nên chưa hiện. **N4 → N1 cần chạy pipeline soạn bằng Claude** (`npm run content:generate`),
-việc này tốn tiền API nên chờ chủ dự án đồng ý. Đã có sẵn danh sách nguồn cho ngữ pháp, bài đọc và
-bài nghe N4 trong `content/sources/`.
+**Nội dung hiện có (đã qua QA, đang xuất bản):**
+
+| Cấp | Từ vựng | Kanji | Ngữ pháp, đọc, nghe, thi thử |
+|---|---|---|---|
+| N5 | 740 | 79 | 40 mẫu, 10 bài đọc, 10 bài nghe, 1 đề |
+| N4 | 648 | 166 | chưa có |
+| N3 | 2.068 | 367 | chưa có |
+| N2 | 1.713 | 367 | chưa có |
+| N1 | 2.680 | 1.232 | chưa có |
+
+Danh sách từ theo cấp lấy từ danh sách JLPT của Jonathan Waller, đối chiếu với JMdict; nghĩa tiếng
+Việt và âm Hán Việt được soạn trong `content/sources/vocab` và `content/sources/kanji` (xem
+`content/README.md`). 381 từ N5 soạn tay đầu tiên có câu ví dụ và chủ đề; 7.468 từ còn lại **chưa có
+câu ví dụ và mẹo nhớ**. Ngữ pháp, đọc, nghe và đề thi thử N4 → N1 không có nguồn mở dùng được, cần
+soạn mới (bằng `npm run content:generate` khi chủ dự án đồng ý chi phí API). Đã có sẵn danh sách
+nguồn cho ngữ pháp, bài đọc và bài nghe N4 trong `content/sources/`.
 
 **Chưa làm (cố ý để sau hoặc cần chủ dự án quyết):**
-- Soạn nội dung N4 → N1 (xem trên).
+- Soạn ngữ pháp, đọc, nghe, đề thi thử N4 → N1 và câu ví dụ cho từ vựng (xem trên).
 - Captcha khi đăng ký; Sentry và analytics.
 - Audio tạo sẵn thay cho giọng đọc trình duyệt.
 - Giấy phép cho mã nguồn (chưa có tệp `LICENSE`).

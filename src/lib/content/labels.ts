@@ -46,6 +46,8 @@ export const POS_LABELS: Record<string, string> = {
   conjunction: "liên từ",
   suffix: "hậu tố",
   prefix: "tiền tố",
+  adnominal: "liên thể từ",
+  interjection: "thán từ",
 };
 
 export function topicLabel(key: string) {
