@@ -1,6 +1,6 @@
 # Kế hoạch viết lại web học tiếng Nhật (v2)
 
-> Lập ngày 14/12/2026. Trạng thái: **đã chốt** (xem [mục 10](#10-quyết-định-bổ-sung-ngày-14122026)). Đang triển khai.
+> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; nội dung mới có N5. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì.
 
 ## 0. Tóm tắt
 
@@ -90,13 +90,17 @@ Thời gian, số câu và điểm đỗ nên lưu thành **cấu hình** lấy 
 | SRS | `ts-fsrs` (thuật toán FSRS, giấy phép MIT) | Tốt hơn SM-2. Lưu đủ lịch sử ôn để sau này tối ưu tham số theo từng người |
 | Xử lý tiếng Nhật | `wanakana` (kana ↔ romaji, gõ kana), `kuromoji` (tách từ) | Chỉ tách từ **lúc soạn nội dung**, lưu kết quả vào DB. Lúc người học dùng không phải chạy lại |
 | AI | `@anthropic-ai/sdk`, chỉ gọi từ server | Xem [mục 6.3](#63-ai-model-kỹ-thuật-và-chi-phí) |
-| TTS | Chọn ở giai đoạn 2: so sánh Azure, Google Cloud và VOICEVOX | Audio tạo sẵn rồi lưu Storage, không tạo lúc người học bấm nghe |
-| Đa ngôn ngữ | `next-intl` (kiểm tra tương thích Next 16 khi cài) | Tiếng Việt mặc định, tiếng Anh thêm sau |
+| TTS | Bản đầu: giọng đọc tiếng Nhật của trình duyệt (Web Speech API), chỉnh được tốc độ | Bài nghe và đề thi đọc lời thoại bằng giọng máy. Cột `audio_path` có sẵn để thay bằng audio tạo trước (Azure, Google Cloud hoặc VOICEVOX) |
+| Đa ngôn ngữ | Từ điển chuỗi có kiểu trong `src/i18n` (không dùng `next-intl`) | Chỉ tiếng Việt ở bản đầu, URL không có tiền tố ngôn ngữ. Thêm tiếng Anh: thêm tệp thoả `Messages`, rồi mới cân nhắc thư viện và tiền tố `/en` |
 | Kiểm thử | Vitest (logic: SRS, chấm điểm, kana), Playwright (luồng chính), test RLS bằng 2 tài khoản | GitHub Actions chạy lint, typecheck, test, build cho mỗi PR |
-| Theo dõi | Sentry (lỗi), PostHog hoặc Vercel Analytics (hành vi) | Thêm bảng điều khiển chi phí AI trong trang admin |
+| Theo dõi | Bảng chi phí AI trong `/admin` (đã có). Sentry, analytics: chưa cài | |
 | Hosting | Vercel (vùng `sin1`) + Supabase vùng Singapore | Gần người dùng Việt Nam |
 
 ### 4.2 Cấu trúc thư mục
+
+> Bản dựng thực tế gộp các trang vào nhóm `(site)` (có header, footer) và `(auth)`, đặt Server
+> Actions trong `src/lib/<module>/actions.ts` thay cho `features/`. Cấu trúc hiện tại xem `README.md`.
+> Sơ đồ dưới là bản dự kiến ban đầu.
 
 ```
 src/
@@ -262,20 +266,20 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 ## 7. Bảo mật, pháp lý, vận hành
 
 **Bảo mật:**
-- [ ] RLS trên mọi bảng, có test tự động bằng 2 tài khoản khác nhau.
-- [ ] Vai trò và gói cước ở bảng chỉ server ghi được. Mọi trang và action trong `admin/` đều kiểm tra quyền ở DAL.
-- [ ] Endpoint AI bắt buộc đăng nhập, có hạn mức, giới hạn độ dài và trần ngân sách.
-- [ ] Captcha khi đăng ký (Supabase Auth hỗ trợ Turnstile/hCaptcha). Giới hạn tần suất cho các action ghi dữ liệu.
-- [ ] Secret chỉ để trong biến môi trường. Có `.env.example`. Service role key không bao giờ xuống trình duyệt.
+- [x] RLS trên mọi bảng, có test tự động bằng 2 tài khoản khác nhau (pgTAP, `supabase/tests`).
+- [x] Vai trò ở bảng chỉ server ghi được. Mọi trang và action trong `admin/` đều kiểm tra quyền ở DAL. (Chưa có gói cước.)
+- [x] Endpoint AI bắt buộc đăng nhập, có hạn mức, giới hạn độ dài và trần ngân sách.
+- [ ] Captcha khi đăng ký (Supabase Auth hỗ trợ Turnstile/hCaptcha). Giới hạn tần suất cho các action ghi dữ liệu. *(Chưa làm; Supabase Auth đã có giới hạn tần suất mặc định.)*
+- [x] Secret chỉ để trong biến môi trường. Có `.env.example`. Service role key không bao giờ xuống trình duyệt.
 
 **Pháp lý:**
-- [ ] Chính sách quyền riêng tư và điều khoản sử dụng, tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam. Cho phép người dùng xoá tài khoản và toàn bộ dữ liệu.
-- [ ] Trang "Nguồn dữ liệu" ghi nguồn theo CC BY / BY-SA. Ghi rõ **không liên kết với Japan Foundation / JEES** (đơn vị tổ chức JLPT).
+- [x] Chính sách quyền riêng tư (`/privacy`) và điều khoản (`/terms`). Người dùng tự xoá tài khoản và toàn bộ dữ liệu trong Cài đặt. *(Nên nhờ người có chuyên môn pháp lý đọc lại trước khi ra mắt.)*
+- [x] Trang "Nguồn dữ liệu" (`/sources`) ghi nguồn theo CC BY / BY-SA. Ghi rõ **không liên kết với Japan Foundation / JEES** (đơn vị tổ chức JLPT).
 
 **Vận hành:**
 - [ ] Supabase gói trả phí cho môi trường production (khoảng 25 USD/tháng, kiểm tra giá hiện hành). Gói miễn phí tự tạm dừng project khi lâu không có truy cập và không có backup đầy đủ.
 - [ ] Tách hai môi trường dev và prod (hai project Supabase). Preview deploy cho mỗi PR.
-- [ ] Sentry, theo dõi uptime, bảng chi phí AI.
+- [ ] Sentry, theo dõi uptime. *(Bảng chi phí AI đã có ở `/admin`.)*
 
 ## 8. Lộ trình
 
@@ -329,10 +333,39 @@ Các câu hỏi dưới đây đã được trả lời; kết quả ghi ở [m�
 
 ## 11. Việc làm ngay (tuần 1)
 
-- [ ] Chốt các câu hỏi ở mục 10.
-- [ ] Gắn tag `v1-legacy` cho code hiện tại.
-- [ ] Tạo project Supabase (dev) và project Vercel.
-- [ ] Khởi tạo Next.js 16 mới: TS strict, ESLint, Vitest, Playwright, GitHub Actions.
-- [ ] Viết migration đầu tiên: enum `jlpt_level`, `profiles`, `user_roles`, RLS.
-- [ ] Tải các nguồn dữ liệu mở, kiểm tra giấy phép, viết thử script import cho N5.
-- [ ] Chạy AI soạn thử 100 từ N5, đo chi phí và chất lượng.
+- [x] Chốt các câu hỏi ở mục 10.
+- [x] Gắn tag `v1-legacy` cho code hiện tại.
+- [ ] Tạo project Supabase (production) và project Vercel. Hướng dẫn: `docs/DEPLOY.md`.
+- [x] Khởi tạo Next.js 16 mới: TS strict, ESLint, Vitest, Playwright, GitHub Actions.
+- [x] Viết migration đầu tiên: enum `jlpt_level`, `profiles`, `user_roles`, RLS.
+- [x] Tải các nguồn dữ liệu mở, kiểm tra giấy phép, viết script import cho N5.
+- [ ] Chạy AI soạn thử một lô nhỏ (ví dụ 25 kanji N3), đo chi phí và chất lượng. *(Cần khoá API và sự đồng ý chi tiền.)*
+
+## 12. Trạng thái triển khai
+
+Cập nhật ngày 14/12/2026.
+
+**Đã xong (code):**
+
+| Giai đoạn | Đã làm |
+|---|---|
+| 0. Nền móng | Next.js 16 (Cache Components, `proxy.ts`), Supabase local, đăng nhập email và Google, onboarding, DAL, CI (typecheck, lint, unit, build, pgTAP, E2E) |
+| 1. Dữ liệu nền | Schema nội dung + RLS, nạp dữ liệu mở và nội dung tiếng Việt kèm QA tự động, pipeline soạn bằng Claude (Batch API, structured outputs, prompt caching, fallback phía máy chủ khi bị từ chối), CMS `/admin` (sửa nội dung, chặn xuất bản khi QA lỗi, xử lý báo lỗi, chi phí AI) |
+| 2. Từ vựng + Kanji + SRS | Tra từ và kanji (âm Hán Việt, thứ tự nét KanjiVG), FSRS, phiên học và ôn, phát âm Web Speech, trang Hôm nay, hồ sơ với biểu đồ |
+| 3. Ngữ pháp | Bài học, bài tập chọn đáp án và sắp xếp ★, đưa mẫu vào SRS, "Hỏi AI" có hạn mức theo người và trần ngân sách ngày |
+| 4. Đọc hiểu & Nghe | Trình đọc (bật/tắt furigana, chạm để tra), trình nghe (giọng máy, chỉnh tốc độ, ẩn/hiện lời thoại), câu hỏi có giải thích |
+| 5. Thi thử | Đề theo cấu trúc từng cấp, bấm giờ từng phần, tự lưu, chấm theo phần và điểm liệt, xem lại có giải thích, lịch sử điểm; đáp án không xuống trình duyệt trước khi nộp |
+| 6. Hoàn thiện | Huy hiệu (19 loại), icon và manifest PWA, báo mất mạng và tự gửi lại thao tác, sitemap, robots, ảnh xem trước khi chia sẻ, URL chuẩn, trang 404 tiếng Việt, trang nguồn dữ liệu, quyền riêng tư, điều khoản, kiểm tra WCAG 2.1 AA bằng axe trong E2E (sáng, tối, màn hình điện thoại) |
+
+**Nội dung hiện có (đã qua QA, đang xuất bản):** N5 có 381 từ, 79 kanji, 40 mẫu ngữ pháp, 10 bài
+đọc, 10 bài nghe và 1 đề thi thử; N4 có 166 kanji. Các kanji còn lại (khoảng 1.970 chữ N3 → N1) đã
+có dữ liệu mở nhưng chưa có lớp tiếng Việt nên chưa hiện. **N4 → N1 cần chạy pipeline soạn bằng Claude** (`npm run content:generate`),
+việc này tốn tiền API nên chờ chủ dự án đồng ý. Đã có sẵn danh sách nguồn cho ngữ pháp, bài đọc và
+bài nghe N4 trong `content/sources/`.
+
+**Chưa làm (cố ý để sau hoặc cần chủ dự án quyết):**
+- Soạn nội dung N4 → N1 (xem trên).
+- Captcha khi đăng ký; Sentry và analytics.
+- Audio tạo sẵn thay cho giọng đọc trình duyệt.
+- Giấy phép cho mã nguồn (chưa có tệp `LICENSE`).
+- Gói Premium, bảng xếp hạng, chạy offline hoàn toàn, giao diện tiếng Anh.
