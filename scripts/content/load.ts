@@ -54,11 +54,31 @@ const { values: args } = parseArgs({
     only: { type: "string" },
     "dry-run": { type: "boolean", default: false },
     verbose: { type: "boolean", default: false },
+    // Overwrite rows an editor changed in the admin CMS (kept by default).
+    force: { type: "boolean", default: false },
   },
 });
 const only = new Set((args.only?.split(",") ?? KINDS) as Kind[]);
 const dryRun = args["dry-run"] ?? false;
 const verbose = args.verbose ?? false;
+const force = args.force ?? false;
+
+/** Content tables whose rows can be edited in the CMS (marked with ai_meta.edited). */
+const EDITABLE = new Set<keyof Tables>(["kanji", "words", "grammar_points", "passages", "questions", "mock_tests"]);
+const editedCache = new Map<string, Set<string>>();
+
+/** Keys of rows an editor changed in the CMS; the loader leaves them alone unless --force. */
+async function editedKeys(db: Admin, table: keyof Tables, keyColumn: string): Promise<Set<string>> {
+  const cacheKey = `${table}.${keyColumn}`;
+  const cached = editedCache.get(cacheKey);
+  if (cached) return cached;
+  const { data, error } = await db.from(table).select(keyColumn).not("ai_meta->edited", "is", null);
+  if (error) throw new Error(`${table}: ${error.message}`);
+  const keys = new Set((data as unknown as Record<string, unknown>[]).map((r) => String(r[keyColumn])));
+  editedCache.set(cacheKey, keys);
+  if (keys.size) console.log(`  (${table}: giữ nguyên ${keys.size} mục đã sửa trong CMS; dùng --force để ghi đè)`);
+  return keys;
+}
 
 const stats = { published: 0, flagged: 0, warnings: 0 };
 
@@ -118,6 +138,10 @@ async function upsertMany<T extends Record<string, unknown>>(
   rows: T[],
   onConflict: string,
 ) {
+  if (!force && EDITABLE.has(table) && !onConflict.includes(",")) {
+    const edited = await editedKeys(db, table, onConflict);
+    if (edited.size) rows = rows.filter((r) => !edited.has(String(r[onConflict])));
+  }
   for (const part of chunk(rows, 400)) {
     const { error } = await db.from(table).upsert(part as never, { onConflict });
     if (error) throw new Error(`${table}: ${error.message}`);
@@ -393,7 +417,16 @@ type PassageInput = {
   report: QaReport;
 };
 
+async function keepEdited(db: Admin, table: "passages" | "mock_tests", slug: string): Promise<number | null> {
+  if (force || !(await editedKeys(db, table, "slug")).has(slug)) return null;
+  const { data, error } = await db.from(table).select("id").eq("slug", slug).single();
+  if (error) throw new Error(`${table} ${slug}: ${error.message}`);
+  return data.id;
+}
+
 async function upsertPassage(db: Admin, p: PassageInput): Promise<number> {
+  const kept = await keepEdited(db, "passages", p.slug);
+  if (kept !== null) return kept;
   const { data, error } = await db
     .from("passages")
     .upsert(
@@ -492,7 +525,10 @@ async function loadMockTests(db: Admin | null) {
       const status = statusOf(report, `đề ${test.slug}`);
       if (!db) continue;
 
-      const { data: mt, error } = await db
+      const keptId = await keepEdited(db, "mock_tests", test.slug);
+      const { data: mt, error } = keptId !== null
+        ? { data: { id: keptId }, error: null }
+        : await db
         .from("mock_tests")
         .upsert(
           {

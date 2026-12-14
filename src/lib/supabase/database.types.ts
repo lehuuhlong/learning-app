@@ -358,7 +358,23 @@ isOneToOne: false
                 }
           }
           Views: {
-            [_ in never]: never
+            "admin_ai_usage_daily": {
+                  Row: {
+                    "cost_usd": number | null,"day": string,"input_tokens": number | null,"output_tokens": number | null,"requests": number | null,"users": number | null
+                  }
+                  ComputedFields: never
+                  Relationships: [
+                    
+                  ]
+                },"admin_content_counts": {
+                  Row: {
+                    "content_type": string | null,"status": Database["public"]['Enums']["content_status"] | null,"total": number | null
+                  }
+                  ComputedFields: never
+                  Relationships: [
+                    
+                  ]
+                }
           }
           Functions: {
             "ai_record_answer":
