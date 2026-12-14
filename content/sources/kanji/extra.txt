@@ -144,3 +144,67 @@
 箋 ;; TIÊN ;; giấy viết
 捩 ;; LIỆT ;; vặn, xoắn
 艘 ;; TAO ;; chiếc (thuyền)
+俺 ;; YÊM ;; tôi, tao (nam giới)
+里 ;; LÝ ;; làng, quê; dặm
+闇 ;; ÁM ;; bóng tối
+壷 ;; HỒ ;; bình, lọ
+斑 ;; BAN ;; vằn, đốm
+粥 ;; CHÚC ;; cháo
+垢 ;; CẤU ;; ghét bẩn
+云 ;; VÂN ;; nói rằng
+婉 ;; UYỂN ;; uyển chuyển, mềm mỏng
+臆 ;; ỨC ;; ngực; nhút nhát
+檻 ;; HẠM ;; cũi, chuồng
+槌 ;; CHÙY ;; cái búa, cái vồ
+庇 ;; TÍ ;; che chở
+璧 ;; BÍCH ;; ngọc bích
+几 ;; KỶ ;; cái ghế, cái bàn nhỏ
+嘴 ;; CHỦY ;; mỏ chim
+聳 ;; TỦNG ;; cao vút
+弛 ;; THỈ ;; chùng, lỏng
+嘗 ;; THƯỜNG ;; nếm; từng
+馴 ;; THUẦN ;; thuần, quen
+賑 ;; CHẨN ;; náo nhiệt; cứu giúp
+滲 ;; SẤM ;; thấm, rỉ ra
+妬 ;; ĐỐ ;; ghen ghét
+罵 ;; MẠ ;; chửi mắng
+蜂 ;; PHONG ;; con ong
+蜜 ;; MẬT ;; mật
+腫 ;; THŨNG ;; sưng
+耽 ;; ĐAM ;; say mê
+惚 ;; HỐT ;; mê mẩn; lẩm cẩm
+綻 ;; TRÁN ;; bung chỉ, nứt
+纏 ;; TRIỀN ;; quấn, buộc
+脆 ;; THÚY ;; giòn, dễ vỡ
+鬱 ;; UẤT ;; u uất
+歪 ;; OAI ;; méo, lệch
+藁 ;; CẢO ;; rơm
+嫉 ;; TẬT ;; ghen ghét
+杖 ;; TRƯỢNG ;; cây gậy
+竿 ;; CAN ;; cây sào
+崖 ;; NHAI ;; vách đá
+裾 ;; CƯ ;; vạt áo, gấu áo
+蕾 ;; LÔI ;; nụ hoa
+彙 ;; VỰNG ;; loại, tập hợp
+繍 ;; TÚ ;; thêu
+顎 ;; NGẠC ;; cằm, hàm
+嗜 ;; THỊ ;; ham thích
+氾 ;; PHIẾM ;; tràn, lan rộng
+斡 ;; OÁT ;; xoay chuyển
+灌 ;; QUÁN ;; tưới
+漑 ;; KHÁI ;; tưới
+唾 ;; THÓA ;; nước bọt
+捧 ;; PHỦNG ;; nâng, dâng
+蔑 ;; MIỆT ;; khinh
+蛋 ;; ĐẢN ;; trứng
+痺 ;; TÝ ;; tê
+嘲 ;; TRÀO ;; chế giễu
+霰 ;; TẢN ;; mưa đá nhỏ
+玩 ;; NGOẠN ;; đùa nghịch, thưởng ngoạn
+奢 ;; XA ;; xa xỉ
+煌 ;; HOÀNG ;; sáng rực
+董 ;; ĐỔNG ;; trông coi; đồ cổ
+萎 ;; NUY ;; héo
+屎 ;; THỈ ;; phân
+筈 ;; QUÁT ;; đầu mũi tên; lẽ ra
+辟 ;; TÍCH ;; tránh; vua

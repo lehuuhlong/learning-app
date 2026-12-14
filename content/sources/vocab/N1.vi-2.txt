@@ -1,0 +1,451 @@
+# N1 – phần 2
+待遇 ;; đãi ngộ
+大胆 ;; táo bạo
+打開 ;; khai thông, phá thế bế tắc
+知的 ;; trí tuệ, mang tính tri thức
+中立 ;; trung lập
+調停 ;; hòa giải
+貯蓄 ;; tiết kiệm, tích lũy
+追放 ;; trục xuất
+作り ;; cấu tạo, kiểu làm
+提携 ;; hợp tác, liên kết
+同意 ;; đồng ý; đồng nghĩa
+討議 ;; thảo luận
+動機 ;; động cơ
+登校 ;; đến trường
+独裁 ;; độc tài
+特集 ;; chuyên đề
+独占 ;; độc chiếm, độc quyền
+突破 ;; đột phá, vượt qua
+土俵 ;; võ đài sumo
+富 ;; của cải, sự giàu có
+取扱 ;; cách xử lý, sử dụng
+なにより ;; hơn hết, tốt nhất
+念 ;; ý niệm, cảm giác
+敗戦 ;; bại trận
+繁栄 ;; phồn vinh
+控える ;; kiềm chế; ghi lại; chờ sẵn
+非難 ;; phê phán, chỉ trích
+複合 ;; phức hợp
+不在 ;; vắng mặt
+不良 ;; kém chất lượng; hư hỏng
+法学 ;; luật học
+募金 ;; quyên góp
+捕鯨 ;; săn cá voi
+捕虜 ;; tù binh
+本質 ;; bản chất
+末期 ;; thời kỳ cuối, giai đoạn cuối
+未定 ;; chưa quyết định
+無線 ;; vô tuyến
+名称 ;; tên gọi
+矢 ;; mũi tên
+野生 ;; hoang dã
+余地 ;; dư địa, chỗ trống
+鮮やか ;; tươi sáng, rực rỡ; điêu luyện
+値 ;; giá trị
+暗殺 ;; ám sát
+衣装 ;; trang phục
+委託 ;; ủy thác
+いたって ;; vô cùng
+一律 ;; đồng loạt, như nhau ;; NHẤT LUẬT
+受け止める ;; đón nhận, đỡ lấy
+内訳 ;; chi tiết, bảng kê
+運命 ;; vận mệnh
+英雄 ;; anh hùng
+沿岸 ;; ven biển
+襲う ;; tấn công
+階級 ;; giai cấp, cấp bậc
+概念 ;; khái niệm
+掲げる ;; giương lên; nêu cao
+学芸 ;; văn học nghệ thuật
+河川 ;; sông ngòi
+肝心 ;; quan trọng, cốt yếu
+記述 ;; mô tả, ghi chép
+教訓 ;; bài học
+強烈 ;; mãnh liệt
+近郊 ;; ngoại ô
+区間 ;; đoạn, khu vực
+軍備 ;; quân bị
+結束 ;; đoàn kết
+皇居 ;; Hoàng cung
+控除 ;; khấu trừ
+公団 ;; công ty nhà nước
+固定 ;; cố định
+孤立 ;; cô lập
+採択 ;; thông qua, chọn lựa
+再発 ;; tái phát
+山岳 ;; núi non
+潮 ;; thủy triều
+実家 ;; nhà bố mẹ đẻ
+実践 ;; thực hành
+使命 ;; sứ mệnh
+集計 ;; tổng hợp số liệu
+上演 ;; công diễn
+昇進 ;; thăng chức
+植民地 ;; thuộc địa
+職務 ;; chức vụ, nhiệm vụ
+真実 ;; sự thật
+水田 ;; ruộng nước
+青春 ;; thanh xuân
+制約 ;; hạn chế, ràng buộc
+創刊 ;; ra số đầu tiên
+騒動 ;; náo loạn
+阻止 ;; ngăn chặn
+脱出 ;; thoát ra
+脱退 ;; rút khỏi
+短歌 ;; thơ tanka
+短縮 ;; rút ngắn
+炭素 ;; các-bon
+抽選 ;; bốc thăm
+〜著 ;; tác giả ...
+手当 ;; trợ cấp; chữa trị
+点検 ;; kiểm tra
+届 ;; đơn trình báo
+土木 ;; xây dựng công trình
+妊娠 ;; mang thai
+農地 ;; đất nông nghiệp
+背後 ;; phía sau
+排除 ;; loại trừ
+敗北 ;; thất bại
+反響 ;; tiếng vang; phản hồi
+反撃 ;; phản công
+人質 ;; con tin
+貧困 ;; nghèo khó
+品質 ;; chất lượng
+不可欠 ;; không thể thiếu
+負債 ;; nợ
+分担 ;; phân chia, đảm nhận ;; PHÂN ĐẢM
+妨害 ;; cản trở
+放射能 ;; phóng xạ
+暴動 ;; bạo động
+本国 ;; nước mình
+幹 ;; thân cây
+無効 ;; vô hiệu
+用紙 ;; mẫu giấy, giấy
+様相 ;; diện mạo, tình hình ;; DẠNG TƯỚNG
+用品 ;; đồ dùng
+了解 ;; hiểu, đồng ý
+連休 ;; kỳ nghỉ dài
+連帯 ;; đoàn kết, liên đới
+技 ;; kỹ thuật, ngón nghề
+上がり ;; tăng; thu nhập; kết thúc
+麻 ;; cây gai
+一括 ;; gộp chung
+異論 ;; ý kiến khác
+受け入れる ;; tiếp nhận
+運送 ;; vận chuyển
+改良 ;; cải tiến
+化石 ;; hóa thạch
+規格 ;; quy cách, tiêu chuẩn
+記載 ;; ghi chép
+宮殿 ;; cung điện
+教材 ;; giáo trình
+言論 ;; ngôn luận
+公募 ;; tuyển công khai
+採算 ;; lỗ lãi
+参照 ;; tham chiếu
+飼育 ;; chăn nuôi
+仕掛 ;; cơ chế, thiết bị; mánh khóe
+思考 ;; tư duy
+地獄 ;; địa ngục
+持続 ;; duy trì
+若干 ;; một chút, một ít
+襲撃 ;; tập kích
+収容 ;; tiếp nhận, chứa
+情熱 ;; nhiệt tình
+上陸 ;; đổ bộ
+奨励 ;; khuyến khích
+すみやか ;; nhanh chóng
+制服 ;; đồng phục
+船舶 ;; tàu thuyền
+存続 ;; tồn tại tiếp
+巧み ;; khéo léo
+丈 ;; chiều dài, chiều cao
+魂 ;; linh hồn
+着陸 ;; hạ cánh ;; TRƯỚC LỤC
+着工 ;; khởi công ;; TRƯỚC CÔNG
+調理 ;; nấu nướng
+痛感 ;; cảm nhận sâu sắc
+伝説 ;; truyền thuyết
+統制 ;; thống chế, kiểm soát
+特許 ;; bằng sáng chế
+取締り ;; kiểm soát, trấn áp
+配置 ;; bố trí
+発掘 ;; khai quật
+悲観 ;; bi quan
+日頃 ;; thường ngày
+日の丸 ;; quốc kỳ Nhật
+疲労 ;; mệt mỏi
+敏感 ;; nhạy cảm
+品種 ;; giống, loại
+風土 ;; phong thổ
+文化財 ;; di sản văn hóa
+穂 ;; bông lúa
+方策 ;; phương sách
+墓地 ;; nghĩa trang
+本文 ;; văn bản chính
+密接 ;; mật thiết
+誘導 ;; dẫn dắt
+緩やか ;; thoai thoải; nhẹ nhàng
+立体 ;; lập thể
+領域 ;; lĩnh vực, vùng ;; LĨNH VỰC
+旅客 ;; hành khách
+一変 ;; thay đổi hoàn toàn
+威力 ;; uy lực
+黄金 ;; vàng
+大筋 ;; đại cương
+及ぶ ;; đạt tới, lan tới
+折 ;; dịp, lúc
+海峡 ;; eo biển
+家計 ;; kinh tế gia đình
+過疎 ;; thưa dân
+固める ;; làm cứng; củng cố
+還元 ;; hoàn lại; khử
+干渉 ;; can thiệp
+簡素 ;; giản dị
+元年 ;; năm đầu tiên (của niên hiệu)
+議決 ;; nghị quyết
+棄権 ;; bỏ phiếu trắng, bỏ quyền
+期日 ;; ngày hạn
+技能 ;; kỹ năng
+規約 ;; quy ước
+共存 ;; cùng tồn tại
+郷土 ;; quê hương
+脅迫 ;; uy hiếp
+均衡 ;; cân bằng
+軽減 ;; giảm nhẹ
+経歴 ;; lý lịch
+講習 ;; khóa học ngắn hạn
+洪水 ;; lũ lụt
+孤独 ;; cô độc
+固有 ;; cố hữu, đặc hữu
+作用 ;; tác dụng
+自覚 ;; tự giác, nhận thức
+斜面 ;; sườn dốc
+終始 ;; từ đầu đến cuối
+出血 ;; chảy máu
+樹木 ;; cây cối
+詳細 ;; chi tiết
+書評 ;; bình luận sách
+紳士 ;; quý ông
+親善 ;; thân thiện, hữu nghị
+信任 ;; tín nhiệm
+前例 ;; tiền lệ
+増強 ;; tăng cường
+乳 ;; sữa; vú
+中枢 ;; trung khu
+調和 ;; hài hòa
+沈黙 ;; im lặng
+墜落 ;; rơi, rớt (máy bay)
+津波 ;; sóng thần
+定義 ;; định nghĩa
+手軽 ;; dễ dàng, đơn giản
+手順 ;; trình tự
+特有 ;; đặc trưng
+扉 ;; cánh cửa
+徒歩 ;; đi bộ
+苗 ;; cây giống, mạ
+肉親 ;; ruột thịt
+熱意 ;; nhiệt huyết
+粘り ;; độ dẻo; sự bền bỉ
+配給 ;; phân phối
+排水 ;; thoát nước
+爆破 ;; phá nổ
+華やか ;; lộng lẫy
+反乱 ;; phản loạn
+美 ;; cái đẹp
+人柄 ;; nhân cách, tính cách
+頻繁 ;; thường xuyên
+部下 ;; cấp dưới
+不調 ;; trục trặc, phong độ kém
+復旧 ;; khôi phục
+赴任 ;; nhậm chức (ở nơi mới)
+分子 ;; phân tử; tử số
+補給 ;; tiếp tế
+本気 ;; nghiêm túc
+誠に ;; thực sự
+溝/みぞ ;; rãnh, mương; khoảng cách
+優位 ;; ưu thế
+様式 ;; kiểu dáng, hình thức
+汚れ ;; vết bẩn
+利子 ;; tiền lãi
+恋愛 ;; tình yêu
+合間 ;; khoảng trống (thời gian)
+網 ;; lưới
+異議 ;; dị nghị, phản đối
+円滑 ;; trôi chảy
+合唱 ;; hợp xướng
+過労 ;; làm việc quá sức
+簡易 ;; đơn giản ;; GIẢN DỊ
+気軽 ;; thoải mái
+喜劇 ;; hài kịch
+共感 ;; đồng cảm
+勤労 ;; lao động
+蔵 ;; nhà kho
+結核 ;; bệnh lao
+甲 ;; vỏ, mai; hạng nhất
+好意 ;; thiện ý, cảm tình
+考古学 ;; khảo cổ học
+小切手 ;; séc
+戸籍 ;; hộ tịch
+昆虫 ;; côn trùng
+根底 ;; nền tảng
+衆議院 ;; Hạ viện (Nhật)
+就業 ;; làm việc
+主題 ;; chủ đề
+出動 ;; xuất quân, huy động
+所在 ;; nơi ở, chỗ
+所持 ;; sở hữu, mang theo
+処置 ;; xử trí
+記す ;; ghi lại
+指令 ;; chỉ lệnh
+人格 ;; nhân cách
+人体 ;; cơ thể người
+新築 ;; nhà mới xây
+誠実 ;; thành thật
+責務 ;; trách nhiệm
+前途 ;; tiền đồ
+送金 ;; chuyển tiền
+対処 ;; đối phó
+対等 ;; ngang hàng
+建前 ;; ngoài mặt, nguyên tắc chính thức
+他方 ;; mặt khác
+単一 ;; đơn nhất
+団結 ;; đoàn kết
+断言 ;; khẳng định
+弾力 ;; đàn hồi ;; ĐÀN LỰC
+著名 ;; nổi tiếng
+提示 ;; trình ra
+停滞 ;; đình trệ
+手元 ;; trong tay
+天国 ;; thiên đường
+動員 ;; động viên, huy động
+同情 ;; đồng cảm, thương cảm
+時折 ;; thỉnh thoảng
+任命 ;; bổ nhiệm
+沼 ;; đầm lầy
+念願 ;; nguyện vọng
+農場 ;; nông trại
+配偶者 ;; người phối ngẫu, vợ/chồng
+倍率 ;; tỷ lệ (chọi); độ phóng đại ;; BỘI SUẤT
+早める ;; làm sớm hơn
+繁殖 ;; sinh sản
+悲惨 ;; bi thảm
+匹敵 ;; ngang tầm
+日取り ;; ngày ấn định
+風俗 ;; phong tục
+不審 ;; khả nghi
+不服 ;; bất phục
+分配 ;; phân phối
+偏見 ;; định kiến
+奉仕 ;; phục vụ
+保管 ;; bảo quản
+補強 ;; gia cố
+母国 ;; tổ quốc
+発作 ;; cơn (bệnh)
+明白 ;; rõ ràng
+面会 ;; gặp mặt
+野外 ;; ngoài trời
+屋敷 ;; dinh thự
+要する ;; cần
+余暇 ;; thời gian rảnh
+楽観 ;; lạc quan
+理屈 ;; lý lẽ
+利息 ;; tiền lãi
+良好 ;; tốt đẹp
+老衰 ;; già yếu
+歩み ;; bước đi; quá trình
+移住 ;; di cư
+祈り ;; lời cầu nguyện
+器 ;; đồ đựng; năng lực
+運搬 ;; vận chuyển
+改修 ;; sửa chữa, cải tạo
+開拓 ;; khai phá
+外来 ;; ngoại lai; khám ngoại trú
+回路 ;; mạch điện
+換算 ;; quy đổi
+観衆 ;; khán giả
+慣例 ;; thông lệ
+客観 ;; khách quan
+教科 ;; môn học
+切替 ;; chuyển đổi
+高原 ;; cao nguyên
+鉱山 ;; mỏ
+行進 ;; diễu hành
+好評 ;; được khen
+国有 ;; quốc hữu
+好ましい ;; đáng ưa
+細菌 ;; vi khuẩn
+最善 ;; tốt nhất
+雑貨 ;; tạp hóa
+酸 ;; axit
+実業家 ;; nhà kinh doanh
+祝賀 ;; chúc mừng
+出現 ;; xuất hiện
+出品 ;; trưng bày (tác phẩm)
+消息 ;; tin tức
+信者 ;; tín đồ
+心情 ;; tâm trạng
+振動 ;; rung động
+装飾 ;; trang trí
+素朴 ;; mộc mạc
+台本 ;; kịch bản
+耐える ;; chịu đựng
+妥結 ;; thỏa thuận
+中断 ;; gián đoạn
+中毒 ;; ngộ độc; nghiện
+募る ;; chiêu mộ; tăng thêm
+田園 ;; điền viên, đồng quê
+転勤 ;; chuyển công tác
+電源 ;; nguồn điện
+天才 ;; thiên tài
+堂々 ;; đường hoàng
+投入 ;; đầu tư, đưa vào
+土台 ;; nền móng
+特権 ;; đặc quyền
+肉体 ;; thể xác
+根回し ;; vận động trước
+版画 ;; tranh khắc
+比重 ;; tỷ trọng
+悲鳴 ;; tiếng thét
+封鎖 ;; phong tỏa
+分散 ;; phân tán
+便宜 ;; tiện lợi
+満たす ;; làm đầy, thỏa mãn
+無言 ;; không nói
+結び ;; kết thúc; nút buộc
+無断 ;; tự ý
+申出 ;; đề nghị
+模型 ;; mô hình
+優勢 ;; ưu thế
+欲 ;; lòng tham, ham muốn
+濫用 ;; lạm dụng
+味わい ;; hương vị
+生かす ;; phát huy; giữ cho sống
+衣類 ;; quần áo
+大方 ;; phần lớn
+落ち込む ;; chán nản
+俺 ;; tao, tôi (nam giới, suồng sã)
+確信 ;; tin chắc
+合致 ;; phù hợp
+感触 ;; cảm giác (khi chạm)
+戯曲 ;; kịch bản
+貴族 ;; quý tộc
+究極 ;; tối thượng, rốt cuộc
+休戦 ;; đình chiến
+区画 ;; khu vực ;; KHU HOẠCH
+区切り ;; điểm ngắt
+組み込む ;; lắp vào
+傾斜 ;; độ nghiêng
+経路 ;; lộ trình
+激励 ;; khích lệ
+合成 ;; tổng hợp
+口頭 ;; bằng miệng
+小柄 ;; nhỏ người
+再現 ;; tái hiện
+差額 ;; chênh lệch
+仕上 ;; hoàn thiện
+歯科 ;; nha khoa
+自在 ;; tự do
+親しむ ;; thân thiết
+承諾 ;; đồng ý

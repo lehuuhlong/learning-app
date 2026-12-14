@@ -9,6 +9,10 @@ describe("readingPattern", () => {
     expect(readingPattern("お茶")?.test("おちゃ")).toBe(true);
     expect(readingPattern("ねこ")).toBeNull();
   });
+
+  it("keeps the long-vowel mark in katakana words", () => {
+    expect(readingPattern("ローマ字")?.test("ろーまじ")).toBe(true);
+  });
 });
 
 describe("unannotatedKanji", () => {
@@ -41,6 +45,10 @@ describe("checkWord", () => {
   it("rejects mismatched okurigana and kana in glosses", () => {
     const r = checkWord({ ...base, headword: "食べる", reading: "のむ", han_viet: "THỰC", meaning_vi: "ăn たべる" });
     expect(r.errors.length).toBe(2);
+  });
+
+  it("accepts a katakana reading with a long-vowel mark", () => {
+    expect(checkWord({ ...base, headword: "ローマ字", reading: "ローマじ", han_viet: "TỰ" }).errors).toEqual([]);
   });
 
   it("rejects examples without furigana", () => {

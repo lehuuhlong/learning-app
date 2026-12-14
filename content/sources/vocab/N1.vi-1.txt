@@ -1,0 +1,451 @@
+# N1 – phần 1. Dòng: từ[/cách đọc] ;; nghĩa tiếng Việt [;; HÁN VIỆT]
+意向 ;; ý định, ý hướng
+動き ;; chuyển động; động thái, xu hướng
+大幅 ;; quy mô lớn, mạnh (tăng, giảm)
+雄 ;; con đực
+改革 ;; cải cách
+会見 ;; họp báo, hội kiến
+外相 ;; bộ trưởng ngoại giao ;; NGOẠI TƯỚNG
+会談 ;; hội đàm
+開発 ;; khai phát, phát triển
+株式 ;; cổ phần
+幹部 ;; cán bộ, ban lãnh đạo
+危機 ;; khủng hoảng, nguy cơ
+規模 ;; quy mô
+協会 ;; hiệp hội
+業者 ;; doanh nghiệp, nhà buôn
+行政 ;; hành chính
+協定 ;; hiệp định
+軍事 ;; quân sự
+決議 ;; nghị quyết
+原則 ;; nguyên tắc
+現地 ;; tại chỗ, địa phương
+合意 ;; đồng thuận, thỏa thuận
+交渉 ;; đàm phán
+国連 ;; Liên Hợp Quốc
+財政 ;; tài chính
+削減 ;; cắt giảm
+事業 ;; sự nghiệp, dự án kinh doanh
+資金 ;; vốn, quỹ
+支持 ;; ủng hộ
+市場/しじょう ;; thị trường
+施設 ;; cơ sở, thiết bị
+地元 ;; địa phương, quê nhà
+従来 ;; từ trước đến nay
+首脳 ;; nguyên thủ, lãnh đạo cấp cao
+情勢 ;; tình hình
+条約 ;; điều ước, hiệp ước
+職員 ;; nhân viên
+調べ ;; điều tra; giai điệu
+審議 ;; thẩm nghị, xem xét
+推進 ;; thúc đẩy
+政権 ;; chính quyền
+政策 ;; chính sách
+勢力 ;; thế lực
+宣言 ;; tuyên ngôn, tuyên bố
+総会 ;; đại hội đồng
+総合 ;; tổng hợp
+措置 ;; biện pháp
+対応 ;; đối ứng, xử lý
+長官 ;; trưởng quan, bộ trưởng ;; TRƯỞNG QUAN
+投資 ;; đầu tư
+取引 ;; giao dịch
+内閣 ;; nội các
+背景 ;; bối cảnh
+派遣 ;; phái cử
+発言 ;; phát ngôn
+判決 ;; phán quyết
+不況 ;; suy thoái
+部門 ;; bộ phận, ngành
+法案 ;; dự luật
+防衛 ;; phòng vệ
+報道 ;; đưa tin
+見通し ;; triển vọng; tầm nhìn
+民族 ;; dân tộc
+融資 ;; cho vay vốn
+与党 ;; đảng cầm quyền
+領土 ;; lãnh thổ
+連邦 ;; liên bang
+論議 ;; bàn luận
+赤字 ;; thâm hụt, lỗ
+意欲 ;; ý chí, động lực
+運営 ;; vận hành, điều hành
+映像 ;; hình ảnh
+恐れ ;; nỗi sợ; nguy cơ
+開催 ;; tổ chức (sự kiện)
+確保 ;; đảm bảo, giữ chắc
+革命 ;; cách mạng
+監視 ;; giám sát
+関税 ;; thuế quan
+緩和 ;; nới lỏng, làm dịu
+企画 ;; kế hoạch, dự án ;; XÍ HOẠCH
+基金 ;; quỹ
+業務 ;; nghiệp vụ
+疑惑 ;; nghi vấn
+緊急 ;; khẩn cấp
+黒字 ;; thặng dư, có lãi
+決算 ;; quyết toán
+決勝 ;; chung kết
+現行 ;; hiện hành
+権力 ;; quyền lực
+行為 ;; hành vi
+構想 ;; ý tưởng, kế hoạch
+購入 ;; mua
+国防 ;; quốc phòng
+採用 ;; tuyển dụng; áp dụng
+作戦 ;; tác chiến, chiến thuật
+資産 ;; tài sản
+実態 ;; thực trạng
+主催 ;; chủ trì, tổ chức
+取材 ;; lấy tin, thu thập tư liệu
+上昇 ;; tăng lên
+勝利 ;; thắng lợi
+所得 ;; thu nhập
+処分 ;; xử lý; xử phạt ;; XỬ PHẠT
+審査 ;; thẩm tra
+進出 ;; tiến ra, mở rộng (thị trường)
+新人 ;; người mới
+人民 ;; nhân dân
+成果 ;; thành quả
+制裁 ;; chế tài, trừng phạt
+正常 ;; bình thường
+世代 ;; thế hệ
+設置 ;; lắp đặt, thiết lập
+世論/せろん ;; dư luận
+前提 ;; tiền đề
+戦闘 ;; chiến đấu
+蔵相 ;; bộ trưởng tài chính ;; TÀNG TƯỚNG
+訴訟 ;; tố tụng, kiện tụng
+体験 ;; trải nghiệm
+対話 ;; đối thoại
+通常 ;; thông thường
+転換 ;; chuyển đổi
+統合 ;; hợp nhất
+当選 ;; trúng cử, trúng giải
+導入 ;; đưa vào, áp dụng
+同盟 ;; đồng minh
+独自 ;; riêng, độc đáo
+とって ;; tay cầm
+内部 ;; bên trong
+認識 ;; nhận thức
+反発 ;; phản đối, bật lại
+美術 ;; mỹ thuật
+秘書 ;; thư ký
+比例 ;; tỷ lệ
+福祉 ;; phúc lợi
+武装 ;; vũ trang
+負担 ;; gánh nặng
+不動産 ;; bất động sản
+不明 ;; không rõ
+武力 ;; vũ lực
+文書 ;; văn bản, tài liệu
+紛争 ;; tranh chấp, xung đột
+崩壊 ;; sụp đổ
+方式 ;; phương thức
+保険 ;; bảo hiểm
+保守 ;; bảo thủ; bảo trì
+名誉 ;; danh dự
+有力 ;; có thế lực, triển vọng
+要請 ;; yêu cầu, đề nghị
+世論/よろん ;; dư luận
+連盟 ;; liên đoàn
+圧力 ;; áp lực
+争い ;; tranh chấp
+一連 ;; một loạt
+一気 ;; một hơi, một mạch
+受け入れ ;; tiếp nhận
+運輸 ;; vận tải
+運用 ;; vận dụng
+演出 ;; dàn dựng, đạo diễn
+応募 ;; ứng tuyển
+解除 ;; hủy bỏ, giải trừ
+介入 ;; can thiệp
+格差 ;; chênh lệch
+活発 ;; sôi nổi, năng động
+合併 ;; sáp nhập
+感染 ;; lây nhiễm
+規定 ;; quy định
+逆転 ;; lội ngược dòng, đảo ngược
+救援 ;; cứu viện
+強制 ;; cưỡng chế
+業績 ;; thành tích kinh doanh
+共和 ;; cộng hòa
+拒否 ;; từ chối, cự tuyệt
+勤務 ;; làm việc
+警戒 ;; cảnh giác
+経費 ;; kinh phí
+決意 ;; quyết tâm
+結成 ;; thành lập
+決断 ;; quyết đoán, quyết định
+権限 ;; quyền hạn
+原油 ;; dầu thô
+向上 ;; nâng cao
+好調 ;; thuận lợi, phong độ tốt
+志 ;; chí hướng
+国交 ;; quan hệ ngoại giao
+個別 ;; riêng lẻ, cá biệt
+災害 ;; thảm họa
+再建 ;; tái thiết
+財源 ;; nguồn tài chính
+殺人 ;; giết người
+軸 ;; trục
+仕組 ;; cơ chế, cấu trúc
+自主 ;; tự chủ
+事前 ;; trước, sự tiền
+従業員 ;; nhân viên
+収支 ;; thu chi
+塾 ;; lớp học thêm
+出演 ;; trình diễn, xuất hiện
+主導 ;; chủ đạo
+上位 ;; thứ hạng cao
+証言 ;; lời khai, chứng cứ
+進展 ;; tiến triển
+正義 ;; chính nghĩa
+是正 ;; sửa sai, điều chỉnh
+設立 ;; thành lập
+相場 ;; giá thị trường
+促進 ;; xúc tiến
+損失 ;; tổn thất
+態勢 ;; tư thế sẵn sàng
+妥協 ;; thỏa hiệp
+打撃 ;; đòn đánh; thiệt hại
+多様 ;; đa dạng
+単独 ;; đơn độc, riêng lẻ
+秩序 ;; trật tự
+提供 ;; cung cấp; tài trợ
+天 ;; trời
+動向 ;; động thái
+登録 ;; đăng ký
+得点 ;; điểm số
+日夜 ;; ngày đêm
+燃料 ;; nhiên liệu
+廃棄 ;; vứt bỏ, hủy bỏ
+廃止 ;; bãi bỏ
+賠償 ;; bồi thường
+破壊 ;; phá hoại
+発生 ;; phát sinh, xảy ra
+反応 ;; phản ứng
+比率 ;; tỷ lệ
+腐敗 ;; hủ bại, thối rữa
+兵器 ;; vũ khí
+兵士 ;; binh sĩ
+返還 ;; trao trả
+補助 ;; hỗ trợ
+発足 ;; khởi đầu, ra đời
+本格 ;; chính thức, thực thụ
+勝る ;; vượt trội
+見込み ;; triển vọng, dự kiến
+優先 ;; ưu tiên
+要因 ;; yếu tố
+預金 ;; tiền gửi ngân hàng
+流通 ;; lưu thông
+悪化 ;; xấu đi
+扱い ;; đối xử, xử lý
+移行 ;; chuyển sang
+遺跡 ;; di tích
+一切 ;; toàn bộ; hoàn toàn (không)
+回収 ;; thu hồi
+拡散 ;; khuếch tán
+獲得 ;; giành được
+確立 ;; xác lập
+加入 ;; gia nhập
+勧告 ;; khuyến cáo
+救済 ;; cứu tế
+強硬 ;; cứng rắn
+空間 ;; không gian
+検事 ;; công tố viên
+抗議 ;; kháng nghị
+工作 ;; thủ công; vận động ngầm
+公認 ;; công nhận
+効率 ;; hiệu suất ;; HIỆU SUẤT
+試み ;; sự thử
+個性 ;; cá tính
+根拠 ;; căn cứ
+採決 ;; biểu quyết
+再生 ;; tái sinh; phát lại
+細胞 ;; tế bào
+さきに ;; trước đây
+早急/さっきゅう ;; gấp rút
+志向 ;; khuynh hướng, chí hướng
+辞職 ;; từ chức
+実 ;; thực, thực chất
+指摘 ;; chỉ ra
+司法 ;; tư pháp
+収益 ;; lợi nhuận
+充実 ;; đầy đủ, phong phú
+柔軟 ;; mềm dẻo, linh hoạt
+主権 ;; chủ quyền
+趣旨 ;; ý chính, mục đích
+主体 ;; chủ thể
+守備 ;; phòng thủ
+手法 ;; thủ pháp
+樹立 ;; thiết lập
+〜症 ;; chứng (bệnh)
+証拠 ;; bằng chứng
+所属 ;; trực thuộc
+人材 ;; nhân tài
+制定 ;; ban hành
+設定 ;; thiết lập, cài đặt
+説得 ;; thuyết phục
+戦術 ;; chiến thuật
+専用 ;; chuyên dụng
+占領 ;; chiếm đóng ;; CHIẾM LĨNH
+早急/そうきゅう ;; gấp rút (cách đọc khác)
+素材 ;; tố chất; nguyên liệu, chất liệu
+対決 ;; đối đầu
+対抗 ;; đối kháng
+退職 ;; nghỉ việc, nghỉ hưu
+治安 ;; trị an
+調印 ;; ký kết
+著書 ;; tác phẩm (sách)
+賃金 ;; tiền công
+鉄鋼 ;; gang thép
+統治 ;; thống trị
+悩み ;; nỗi phiền muộn
+配分 ;; phân phối ;; PHỐI PHÂN
+配慮 ;; quan tâm, chu đáo
+不振 ;; trì trệ, sa sút
+復活 ;; phục hoạt, hồi sinh
+復興 ;; phục hưng
+物資 ;; vật tư
+分離 ;; phân ly, tách ra
+分裂 ;; phân liệt, chia rẽ
+返済 ;; hoàn trả
+変動 ;; biến động
+法廷 ;; tòa án
+冒頭 ;; đoạn mở đầu
+暴力 ;; bạo lực
+本名 ;; tên thật
+源 ;; nguồn gốc
+名簿 ;; danh sách
+申込 ;; đơn đăng ký
+要望 ;; nguyện vọng, yêu cầu
+抑制 ;; kiềm chế
+横綱 ;; yokozuna (đại vô địch sumo)
+立法 ;; lập pháp
+了承 ;; chấp thuận
+育成 ;; nuôi dưỡng, đào tạo
+意図 ;; ý đồ
+訴え ;; đơn kiện; lời kêu gọi
+追い込む ;; dồn vào
+介護 ;; chăm sóc (người già, người bệnh)
+革新 ;; cách tân
+確定 ;; xác định
+加工 ;; gia công
+かりに ;; giả sử; tạm thời
+看護 ;; điều dưỡng
+観点 ;; quan điểm
+関与 ;; tham gia, dính líu
+犠牲 ;; hy sinh
+偽造 ;; giả mạo
+軌道 ;; quỹ đạo
+脚本 ;; kịch bản
+芸 ;; nghệ (tài nghệ)
+経過 ;; trải qua; diễn biến
+形成 ;; hình thành
+劇団 ;; đoàn kịch
+元首 ;; nguyên thủ
+原点 ;; điểm xuất phát
+原爆 ;; bom nguyên tử
+抗争 ;; kháng tranh, đấu tranh
+後退 ;; lùi lại
+公立 ;; công lập
+国産 ;; hàng nội
+在庫 ;; tồn kho
+詐欺 ;; lừa đảo
+死刑 ;; tử hình
+事項 ;; điều khoản, hạng mục
+質疑 ;; chất vấn
+芝 ;; cỏ
+視野 ;; tầm nhìn
+〜宗 ;; tông phái
+終日 ;; suốt ngày
+収集 ;; thu thập
+主人公 ;; nhân vật chính
+出産 ;; sinh con
+主任 ;; chủ nhiệm
+衝撃 ;; cú sốc, va chạm
+譲歩 ;; nhượng bộ
+庶民 ;; thứ dân, dân thường
+所有 ;; sở hữu
+真相 ;; chân tướng ;; CHÂN TƯỚNG
+侵略 ;; xâm lược
+診療 ;; khám chữa bệnh
+世帯 ;; hộ gia đình
+接触 ;; tiếp xúc
+攻め ;; tấn công
+繊維 ;; sợi, xơ
+捜索 ;; lục soát, tìm kiếm
+側面 ;; mặt bên, khía cạnh
+大衆 ;; đại chúng
+体力 ;; thể lực
+達成 ;; đạt được
+短大 ;; cao đẳng
+中継 ;; truyền hình trực tiếp, chuyển tiếp
+直面 ;; đối mặt
+追及 ;; truy cứu
+定年 ;; tuổi nghỉ hưu
+展示 ;; triển lãm
+展望 ;; triển vọng
+討論 ;; thảo luận, tranh luận
+入賞 ;; đoạt giải
+任務 ;; nhiệm vụ
+爆弾 ;; bom
+浜 ;; bãi biển
+判定 ;; phán định
+避難 ;; lánh nạn
+札 ;; thẻ, nhãn; bùa
+不当 ;; không chính đáng
+踏まえる ;; dựa trên
+閉鎖 ;; đóng cửa, phong tỏa
+変革 ;; biến cách, đổi mới
+弁護 ;; bào chữa
+保育 ;; nuôi dạy trẻ
+報酬 ;; thù lao
+本体 ;; thân chính
+本音 ;; ý định thật
+理論 ;; lý luận
+連日 ;; ngày nào cũng
+論理 ;; logic
+〜割 ;; mười phần trăm (đơn vị)
+依存 ;; phụ thuộc
+一面 ;; một mặt; toàn bộ bề mặt
+移民 ;; di dân
+運賃 ;; cước vận chuyển
+外貨 ;; ngoại tệ
+改定 ;; sửa đổi
+街頭 ;; đường phố
+兆し ;; điềm báo
+気象 ;; khí tượng
+議題 ;; chủ đề nghị sự
+給食 ;; bữa ăn ở trường
+極端 ;; cực đoan
+居住 ;; cư trú
+漁船 ;; thuyền đánh cá
+掲載 ;; đăng tải
+権威 ;; uy quyền
+原作 ;; nguyên tác
+健全 ;; lành mạnh
+限定 ;; giới hạn
+工学 ;; kỹ thuật học
+交付 ;; cấp phát
+孤児 ;; trẻ mồ côi
+古代 ;; cổ đại
+根本 ;; căn bản
+栽培 ;; trồng trọt
+参議院 ;; Thượng viện (Nhật)
+残高 ;; số dư
+色彩 ;; màu sắc
+施行 ;; thi hành
+視察 ;; thị sát
+主演 ;; đóng vai chính
+出生/しゅっしょう ;; sự ra đời
+出生/しゅっせい ;; sự ra đời (cách đọc khác)
+上空 ;; trên không
+象徴 ;; biểu tượng
+自立 ;; tự lập
+正当 ;; chính đáng
+戦力 ;; sức chiến đấu
+走行 ;; chạy (xe)
+装備 ;; trang bị
+創立 ;; sáng lập

@@ -342,7 +342,7 @@
 引っ越す ;; chuyển nhà
 昼休み ;; nghỉ trưa
 遠慮 ;; ngại, khách sáo; kiêng, xin phép không
-おる ;; có, ở (khiêm nhường của いる)
+おる ;; có, ở (khiêm nhường)
 汽車 ;; tàu hỏa (chạy bằng hơi nước)
 怖い ;; đáng sợ, sợ
 壊す ;; làm hỏng, phá hỏng
@@ -377,7 +377,7 @@
 沸かす ;; đun sôi
 別れる ;; chia tay
 挨拶 ;; chào hỏi
-致す ;; làm (khiêm nhường của する)
+致す ;; làm (khiêm nhường)
 写す ;; chép lại; chụp (ảnh)
 下がる ;; giảm, hạ xuống; lùi lại
 進む ;; tiến lên, tiến triển

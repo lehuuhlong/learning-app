@@ -289,7 +289,7 @@
 幅 ;; chiều rộng, bề ngang
 母親 ;; mẹ
 被害 ;; thiệt hại
-非常 ;; khẩn cấp; bất thường; (非常に: rất)
+非常 ;; khẩn cấp; bất thường; vô cùng
 費用 ;; chi phí
 評価 ;; đánh giá
 表現 ;; biểu hiện, diễn đạt

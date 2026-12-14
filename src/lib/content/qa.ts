@@ -2,7 +2,7 @@
  * Automated quality checks for authored content. Errors keep an item from being published
  * (status "flagged"); warnings are reported but do not block.
  */
-import { toHiragana } from "wanakana";
+import { toHiragana as wkToHiragana } from "wanakana";
 
 import { countKanji, isKanjiChar, KANA_ONLY_RE, HAS_KANA_RE } from "@/lib/japanese/chars";
 import { isValidFurigana, parseFurigana, stripFurigana } from "@/lib/japanese/furigana";
@@ -73,6 +73,11 @@ export function checkVietnamese(text: string, label: string, r: QaReport, opts: 
   if (trimmed.length > 12 && !VI_DIACRITIC_RE.test(trimmed)) {
     r.warnings.push(`${label}: không có dấu tiếng Việt, có thể còn tiếng Anh`);
   }
+}
+
+/** Katakana → hiragana, keeping "ー" (so ローマじ stays comparable with the ー in ローマ字). */
+function toHiragana(text: string): string {
+  return wkToHiragana(text, { convertLongVowelMark: false });
 }
 
 /** A regex that a word's reading must match, built from the kana in its written form (okurigana). */
