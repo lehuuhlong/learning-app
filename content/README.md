@@ -31,10 +31,27 @@ Tên tệp phải bắt đầu bằng cấp độ (N5, N4…).
 
 ## Quy trình
 
-1. Soạn hoặc sinh nội dung (`npm run content:generate`, cần `ANTHROPIC_API_KEY`).
+1. Soạn tay, hoặc sinh bằng Claude với `npm run content:generate` (cần `ANTHROPIC_API_KEY` trong
+   `.env.local`). Lệnh in kế hoạch và ước tính chi phí; chỉ gửi thật khi thêm `--yes`.
+
+   | Lệnh | Đầu vào |
+   |---|---|
+   | `kanji --level N3` | Danh sách kanji JLPT trong dữ liệu mở; bỏ qua chữ đã có lớp tiếng Việt |
+   | `words --level N4 --from <tệp>` | Mỗi dòng `cách viết ;; cách đọc ;; ghi chú`; nghĩa tiếng Anh JMdict được gửi kèm để đối chiếu |
+   | `grammar --level N4 --from sources/n4-grammar.txt` | Mỗi dòng `mẫu ;; ghi chú` |
+   | `reading` / `listening --level N4 --from …` | Mỗi dòng `dạng ;; chủ đề` |
+   | `word-candidates --level N4` | Tạo danh sách từ thông dụng có kanji của cấp đó để lọc bớt rồi dùng cho `words` |
+
+   Mặc định gửi qua Batch API (rẻ hơn 50%, thường xong trong vòng 1 giờ; dừng giữa chừng được,
+   lấy kết quả sau bằng `--resume <batch_id>`). `--direct` gửi từng yêu cầu ngay. Đầu ra theo đúng
+   schema nhờ structured outputs; yêu cầu bị mô hình từ chối hoặc bị cắt được gửi lại riêng với
+   fallback phía máy chủ. Kết quả ghi vào tệp mới `<thư mục>/<cấp>-ai-NN.json` để xem lại trước khi nạp.
+   `--limit` giới hạn số mục, `--effort` (mặc định `high`) và `--model` đổi cấu hình.
 2. Kiểm tra: `npm run content:load -- --dry-run --verbose`.
 3. Nạp: `npm run content:load`. Mục nào không qua QA được lưu với trạng thái `flagged` và không
-   hiển thị cho người học cho tới khi được sửa.
+   hiển thị cho người học cho tới khi được sửa (trong trang quản trị `/admin`).
+4. Mục đã sửa tay trong trang quản trị được đánh dấu và không bị lần nạp sau ghi đè; thêm
+   `--force` khi muốn nạp lại từ tệp.
 
 `sources/*.txt` là bản nháp từ vựng N5 dạng dòng (`từ ;; cách đọc ;; …`), chuyển sang JSON bằng
 `python3 scripts/content/words-from-text.py content/words/N5.json content/sources/n5-*.txt`.

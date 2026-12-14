@@ -47,7 +47,14 @@ export const choiceQuestionSchema = z.object({
   audio_script: z
     .array(z.object({ speaker: z.string(), voice: z.enum(["male", "female", "narrator"]), text: ja }))
     .optional(),
-  meta: z.record(z.string(), z.unknown()).optional(),
+  meta: z
+    .object({
+      order: z
+        .array(z.number().int().min(0))
+        .optional()
+        .describe("Chỉ với sentence_order: chỉ số các mảnh theo thứ tự đúng trong câu"),
+    })
+    .optional(),
 });
 
 export const grammarSchema = z.object({

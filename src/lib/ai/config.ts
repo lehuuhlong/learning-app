@@ -2,7 +2,9 @@ import "server-only";
 
 import { localDay } from "@/lib/dates";
 
-export const DEFAULT_AI_MODEL = "claude-opus-5-5";
+import { DEFAULT_AI_MODEL } from "./models";
+
+export { DEFAULT_AI_MODEL };
 
 /**
  * Quotas use one calendar for everyone (Vietnam time), so the site-wide daily budget is a single

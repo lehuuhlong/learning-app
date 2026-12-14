@@ -1,0 +1,12 @@
+# Bài nghe N4 cần soạn. Mỗi dòng: dạng (task | point | expression | response) ;; tình huống
+# npm run content:generate -- listening --level N4 --from content/sources/n4-listening.txt
+task ;; Nhân viên dặn đồng nghiệp chuẩn bị gì cho cuộc họp ngày mai
+task ;; Hai người bạn bàn nên mua quà gì tặng thầy giáo, đổi ý giữa chừng
+task ;; Giáo viên hướng dẫn thủ tục đăng ký tham quan, học sinh phải làm gì trước tiên
+point ;; Người đàn ông giải thích vì sao đến muộn buổi hẹn
+point ;; Cô gái kể chuyến du lịch, điều cô thấy vui nhất là gì
+point ;; Hai đồng nghiệp nói về nhà hàng mới, vì sao người phụ nữ không thích
+response ;; Đáp lại lời mời đi ăn tối của đồng nghiệp
+response ;; Đáp lại khi người khác cảm ơn vì đã giúp đỡ
+expression ;; Muốn hỏi đường đến nhà ga, nên nói gì
+expression ;; Bị ốm, muốn xin phép về sớm, nên nói gì

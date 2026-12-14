@@ -1,0 +1,267 @@
+/**
+ * Pure parts of the AI content pipeline: what each kind of request asks for, the system prompts,
+ * the output schemas, and cost estimates. The CLI in ../generate.ts does the I/O.
+ */
+import { z } from "zod";
+
+import {
+  grammarSchema,
+  kanjiViSchema,
+  listeningSchema,
+  readingSchema,
+  wordSchema,
+} from "../../../src/lib/content/schema";
+import { checkGrammar, checkKanjiVi, checkListening, checkReading, checkWord, type QaReport } from "../../../src/lib/content/qa";
+import { priceFor } from "../../../src/lib/ai/pricing";
+
+import type { Level } from "./open-data";
+
+export const GENERATE_KINDS = ["kanji", "words", "grammar", "reading", "listening"] as const;
+export type GenerateKind = (typeof GENERATE_KINDS)[number];
+export type Effort = "low" | "medium" | "high" | "xhigh" | "max";
+
+/** One unit of work: what to write, as shown to the model. */
+export type Job = { key: string; input: Record<string, unknown> };
+/** One API request: a few jobs that share it. */
+export type PlannedRequest = { id: string; jobs: Job[] };
+
+type KindSpec = {
+  /** Folder under content/. */
+  dir: string;
+  /** Jobs per request. Small items go together so the cached system prompt is reused more. */
+  perRequest: number;
+  /** Output budget per request, thinking included. */
+  maxTokens: number;
+  /** Rough output tokens per job, for the estimate. */
+  outputPerJob: number;
+  /** The shape the model must return for one request. */
+  output: z.ZodType<{ items: unknown[] }>;
+  /** Validates and checks one returned item. */
+  check: (item: unknown) => { item: unknown; report: QaReport } | { error: string };
+  rules: string;
+  /** Which input field becomes the item's key, so results can be matched to jobs. */
+  keyOf: (item: Record<string, unknown>) => string;
+};
+
+function checker<T>(schema: z.ZodType<T>, qa: (value: T) => QaReport) {
+  return (raw: unknown) => {
+    const parsed = schema.safeParse(raw);
+    if (!parsed.success) return { error: z.prettifyError(parsed.error) };
+    return { item: parsed.data, report: qa(parsed.data) };
+  };
+}
+
+const WORD_TOPICS =
+  "people, family, body, food, drinks, home, objects, clothes, school, work, places, transport, nature, weather, animals, " +
+  "colors, numbers, counters, time, hobbies, health, shopping, travel, feelings, society, greetings, verbs, adjectives, adverbs, positions";
+
+const SHARED_RULES = `Bạn là biên tập viên giáo trình tiếng Nhật cho người Việt của Longtime, một trang học miễn phí.
+Người học là người Việt tự học để thi JLPT. Mọi nội dung bạn viết sẽ được kiểm tra tự động rồi đăng trực tiếp, nên phải chính xác như sách in.
+
+Quy ước bắt buộc:
+- Tiếng Nhật viết bằng kana và kanji, không dùng romaji. Mọi chữ kanji trong câu tiếng Nhật phải có furigana theo cú pháp {漢字|かんじ}, ví dụ {食|た}べます, {日本語|にほんご}. Phần okurigana nằm ngoài ngoặc. Furigana chỉ gồm hiragana hoặc katakana.
+- Câu ví dụ, bài đọc, bài nghe chỉ dùng từ vựng và ngữ pháp ở cấp độ được yêu cầu hoặc thấp hơn. Ở N5, N4 viết cách nhau giữa các cụm từ như sách cho người mới học khi cần cho dễ đọc.
+- Nội dung là đời sống thường ngày ở Nhật và Việt Nam: học tập, công việc, gia đình, mua sắm, du lịch. Tránh chính trị, tôn giáo, bạo lực, chuyện nhạy cảm, tên người thật và thương hiệu có thật.
+- Âm Hán Việt viết HOA, mỗi chữ kanji một âm tiết (ví dụ THỰC, NHẬT BẢN).
+
+Về tiếng Việt (quan trọng nhất):
+- Dịch tự nhiên như người Việt nói và viết, không dịch từng chữ. Chọn đại từ hợp ngữ cảnh (tôi, mình, bạn, anh, chị, em, cô, thầy…), giữ đúng sắc thái lịch sự hay thân mật của câu Nhật.
+- Nghĩa ngắn gọn, đúng nghĩa thông dụng nhất trước. Không để sót tiếng Anh. Dùng dấu câu và chính tả tiếng Việt chuẩn.
+- Giải thích rõ ràng, thân thiện, đi thẳng vào điều người học cần biết; nêu chỗ người Việt hay nhầm khi có.
+- Không bịa đặt: nếu không chắc một chi tiết (nguồn gốc chữ, sắc thái hiếm), hãy viết điều chắc chắn hoặc bỏ qua.
+
+Trả về đúng cấu trúc JSON được yêu cầu, giữ nguyên thứ tự các mục đầu vào.`;
+
+const SPECS: Record<GenerateKind, KindSpec> = {
+  kanji: {
+    dir: "kanji",
+    perRequest: 25,
+    maxTokens: 24000,
+    outputPerJob: 120,
+    output: z.object({ items: z.array(kanjiViSchema) }),
+    check: checker(kanjiViSchema, checkKanjiVi),
+    keyOf: (item) => String(item.character ?? ""),
+    rules: `Nhiệm vụ: soạn lớp tiếng Việt cho từng chữ kanji trong danh sách. Mỗi chữ có sẵn âm On, âm Kun và nghĩa tiếng Anh từ KANJIDIC2 để bạn đối chiếu.
+- character: chép lại đúng chữ kanji.
+- han_viet: các âm Hán Việt, âm thông dụng nhất trước, thường chỉ 1 âm; thêm âm thứ hai chỉ khi người học thực sự gặp.
+- meaning_vi: nghĩa ngắn gọn (2 đến 6 từ, các nghĩa cách nhau bằng dấu phẩy), không có chữ Nhật.
+- mnemonic_vi: một câu mẹo nhớ dựa trên hình dạng hoặc bộ thủ thật của chữ. Đây là mẹo nhớ, không phải từ nguyên; đừng khẳng định nguồn gốc lịch sử.`,
+  },
+  words: {
+    dir: "words",
+    perRequest: 20,
+    maxTokens: 32000,
+    outputPerJob: 260,
+    output: z.object({ items: z.array(wordSchema) }),
+    check: checker(wordSchema, checkWord),
+    keyOf: (item) => `${String(item.headword ?? "")}|${String(item.reading ?? "")}`,
+    rules: `Nhiệm vụ: soạn mục từ vựng cho từng từ trong danh sách. Mỗi từ có cách viết, cách đọc và (nếu có) nghĩa tiếng Anh từ JMdict để bạn đối chiếu.
+- headword, reading: chép lại đúng như đầu vào.
+- pos: từ loại, chọn trong noun, pronoun, verb-1, verb-2, verb-3, i-adj, na-adj, adverb, particle, conjunction, expression, counter, prefix, suffix, interjection.
+- meaning_vi: nghĩa ngắn dùng trên thẻ học (tối đa khoảng 40 ký tự), nghĩa thông dụng nhất trước, các nghĩa cách nhau bằng dấu chấm phẩy.
+- han_viet: âm Hán Việt của phần kanji, viết HOA, số âm tiết bằng số chữ kanji; để chuỗi rỗng nếu từ không có kanji.
+- senses: chỉ điền khi từ có từ hai nghĩa khác nhau rõ rệt (mỗi nghĩa một mục, note là ghi chú cách dùng nếu cần); ngược lại để mảng rỗng.
+- examples: 1 đến 2 câu ví dụ tự nhiên, ngắn, dùng đúng nghĩa chính, kèm bản dịch.
+- topics: 1 đến 2 chủ đề trong danh sách: ${WORD_TOPICS}.`,
+  },
+  grammar: {
+    dir: "grammar",
+    perRequest: 1,
+    maxTokens: 32000,
+    outputPerJob: 2500,
+    output: z.object({ items: z.array(grammarSchema) }),
+    check: checker(grammarSchema, checkGrammar),
+    keyOf: (item) => String(item.pattern ?? ""),
+    rules: `Nhiệm vụ: soạn một bài ngữ pháp hoàn chỉnh cho mẫu được yêu cầu.
+- slug: chữ thường không dấu nối bằng gạch ngang, bắt đầu bằng cấp độ, ví dụ n4-te-mo-ii.
+- pattern: viết mẫu như sách (〜てもいい, Vて + も いい…); có thể dùng furigana.
+- meaning_vi: nghĩa ngắn gọn của mẫu. formation: cách kết hợp với từng loại từ.
+- explanation_md: giải thích bằng Markdown, ngắn, có in đậm chỗ quan trọng; nêu khi nào dùng, khi nào không.
+- nuance_md: sắc thái, mức độ lịch sự, lỗi người Việt hay mắc.
+- examples: 3 đến 5 câu ví dụ đa dạng tình huống, kèm bản dịch.
+- confusables: các mẫu dễ nhầm cùng cấp hoặc thấp hơn (slug theo quy ước trên, pattern, note_vi so sánh ngắn); mảng rỗng nếu không có.
+- exercises: 4 câu trắc nghiệm kiểu JLPT. Dùng mondai_type "grammar_form" (đề có chỗ trống （　）, 4 lựa chọn) cho hầu hết các câu; có thể thêm 1 câu "sentence_order" (đề có 4 ô ＿＿＿ trong đó đúng một ô ★, options là 4 mảnh, meta.order là thứ tự đúng của các mảnh, answer là mảnh nằm ở ô ★).
+  answer là chỉ số (từ 0) của đáp án đúng; đặt đáp án đúng ở vị trí khác nhau giữa các câu; các lựa chọn sai phải hợp lý nhưng sai rõ ràng; explanation_vi giải thích vì sao đúng và dịch câu.`,
+  },
+  reading: {
+    dir: "reading",
+    perRequest: 1,
+    maxTokens: 32000,
+    outputPerJob: 2800,
+    output: z.object({ items: z.array(readingSchema) }),
+    check: checker(readingSchema, checkReading),
+    keyOf: (item) => String(item.slug ?? ""),
+    rules: `Nhiệm vụ: soạn một bài đọc hiểu theo dạng và chủ đề được yêu cầu, giống đề JLPT.
+- slug: chữ thường không dấu nối bằng gạch ngang, bắt đầu bằng cấp độ và "doc", ví dụ n4-doc-thu-gui-ban.
+- title: tiêu đề tiếng Nhật ngắn có furigana. topic: một chủ đề tiếng Anh viết thường (family, school, work, travel…). format: giữ đúng dạng được yêu cầu, một trong short, medium, long, integrated, opinion, info.
+- Độ dài theo dạng: short khoảng 80 đến 200 chữ, medium 250 đến 450 chữ, long 500 đến 700 chữ, info là thông báo, lịch, bảng giá có số liệu cụ thể.
+- paragraphs: các đoạn văn, mọi kanji có furigana.
+- translation_vi: bản dịch trọn bài, tự nhiên, giữ chia đoạn (cách đoạn bằng dòng trống).
+- questions: 1 câu với short, 2 đến 3 câu với medium và long, 1 đến 2 câu với info; mondai_type "comprehension"; 4 lựa chọn; explanation_vi chỉ ra câu nào trong bài cho đáp án.
+- estimated_minutes: số phút đọc hợp lý.`,
+  },
+  listening: {
+    dir: "listening",
+    perRequest: 1,
+    maxTokens: 32000,
+    outputPerJob: 2600,
+    output: z.object({ items: z.array(listeningSchema) }),
+    check: checker(listeningSchema, checkListening),
+    keyOf: (item) => String(item.slug ?? ""),
+    rules: `Nhiệm vụ: soạn một bài nghe (lời thoại để máy đọc) theo dạng và chủ đề được yêu cầu, giống đề JLPT.
+- slug: chữ thường không dấu nối bằng gạch ngang, bắt đầu bằng cấp độ và "nghe", ví dụ n4-nghe-hen-gap.
+- title: tiêu đề tiếng Nhật ngắn có furigana. topic: chủ đề tiếng Anh viết thường. format: giữ đúng dạng được yêu cầu, một trong task, point, summary, expression, response, integrated.
+- lines: lời thoại theo thứ tự. Dòng đầu là ナレーター (voice "narrator") giới thiệu tình huống và nêu câu hỏi; dòng cuối ナレーター nhắc lại câu hỏi. Người nói đặt tên vai (男の人, 女の人, 先生, 学生, 店員…) với voice "male" hoặc "female" đúng giới tính. Hội thoại có thông tin gây nhiễu như đề thật (đổi ý, loại trừ).
+- translation_vi: bản dịch trọn lời thoại, mỗi lượt lời một dòng "Vai: lời".
+- questions: 1 câu. mondai_type theo dạng: task → "listening_task", point → "listening_point", summary → "listening_summary", expression → "listening_expression", response → "listening_response". Dạng task, point, summary có 4 lựa chọn; expression có 3 câu nói để chọn; response có 3 câu đáp. explanation_vi dẫn lại câu thoại quyết định đáp án.
+- Dạng expression: lời thoại chỉ gồm ナレーター mô tả tình huống và hỏi "何と言いますか". Dạng response: một người nói một câu, ナレーター không cần nhắc lại câu hỏi.
+- estimated_minutes: thường 1 đến 3.`,
+  },
+};
+
+export function specOf(kind: GenerateKind) {
+  return SPECS[kind];
+}
+
+/** The cached part of every request of one kind and level. Deterministic: no dates or ids. */
+export function systemPrompt(kind: GenerateKind, level: Level, styleExample: string | null): string {
+  const parts = [SHARED_RULES, `Cấp độ: JLPT ${level}.`, SPECS[kind].rules];
+  if (styleExample) {
+    parts.push(`Một mục đã được duyệt để bạn tham khảo giọng văn và độ dài (đừng chép lại):\n${styleExample}`);
+  }
+  return parts.join("\n\n");
+}
+
+export function userPrompt(kind: GenerateKind, jobs: Job[]): string {
+  const list = jobs.map((j) => JSON.stringify(j.input)).join("\n");
+  const count = jobs.length === 1 ? "mục sau" : `${jobs.length} mục sau, theo đúng thứ tự`;
+  return `Hãy soạn ${count}:\n${list}`;
+}
+
+export function planRequests(kind: GenerateKind, jobs: Job[], prefix: string): PlannedRequest[] {
+  const size = SPECS[kind].perRequest;
+  const out: PlannedRequest[] = [];
+  for (let i = 0; i < jobs.length; i += size) {
+    out.push({ id: `${prefix}-${String(out.length + 1).padStart(4, "0")}`, jobs: jobs.slice(i, i + size) });
+  }
+  return out;
+}
+
+export type ItemResult =
+  | { ok: true; key: string; item: unknown; report: QaReport }
+  | { ok: false; key: string; error: string };
+
+/**
+ * Checks one response against the jobs it was asked for. Items are matched by key, so a missing
+ * or extra item is reported instead of shifting every later item.
+ */
+export function readResponse(kind: GenerateKind, jobs: Job[], text: string): ItemResult[] {
+  const spec = SPECS[kind];
+  let raw: unknown;
+  try {
+    raw = JSON.parse(text);
+  } catch {
+    return jobs.map((j) => ({ ok: false, key: j.key, error: "Kết quả không phải JSON hợp lệ" }));
+  }
+  const items = raw && typeof raw === "object" && Array.isArray((raw as { items?: unknown }).items) ? (raw as { items: unknown[] }).items : null;
+  if (!items) return jobs.map((j) => ({ ok: false, key: j.key, error: "Kết quả thiếu danh sách items" }));
+
+  const byKey = new Map<string, unknown>();
+  for (const item of items) {
+    if (item && typeof item === "object") byKey.set(spec.keyOf(item as Record<string, unknown>), item);
+  }
+  // One-job requests (grammar, passages) produce keys the model chooses, such as the slug.
+  const single = jobs.length === 1 && items.length === 1;
+  return jobs.map((job) => {
+    const found = single ? items[0] : byKey.get(job.key);
+    if (found === undefined) return { ok: false, key: job.key, error: "Thiếu mục này trong kết quả" };
+    const checked = spec.check(found);
+    if ("error" in checked) return { ok: false, key: job.key, error: checked.error };
+    return { ok: true, key: job.key, item: checked.item, report: checked.report };
+  });
+}
+
+/** Roughly 1 token per 3 characters for mixed Vietnamese/Japanese text. */
+export function roughTokens(text: string): number {
+  return Math.ceil(text.length / 3);
+}
+
+/**
+ * A range for what a run may cost. Thinking tokens are unknown in advance, so the high end assumes
+ * every request spends a quarter of its output budget on them. The Batch API halves both ends.
+ */
+export function estimateCost(opts: {
+  kind: GenerateKind;
+  model: string;
+  requests: PlannedRequest[];
+  systemTokens: number;
+  batch: boolean;
+}): { low: number; high: number; inputTokens: number; outputTokens: number } {
+  const spec = SPECS[opts.kind];
+  const price = priceFor(opts.model);
+  const factor = opts.batch ? 0.5 : 1;
+  let inputTokens = 0;
+  let outputTokens = 0;
+  let thinkingHigh = 0;
+  for (const r of opts.requests) {
+    inputTokens += opts.systemTokens + roughTokens(userPrompt(opts.kind, r.jobs));
+    outputTokens += spec.outputPerJob * r.jobs.length;
+    thinkingHigh += spec.maxTokens / 4;
+  }
+  const usd = (input: number, output: number) => ((input * price.input + output * price.output) / 1_000_000) * factor;
+  return {
+    low: usd(inputTokens, outputTokens),
+    high: usd(inputTokens, outputTokens * 1.5 + thinkingHigh),
+    inputTokens,
+    outputTokens,
+  };
+}
+
+/** Parses "a ;; b ;; c" lines, skipping blanks and # comments. */
+export function readPlanLines(text: string): string[][] {
+  return text
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith("#"))
+    .map((l) => l.split(";;").map((p) => p.trim()));
+}

@@ -86,6 +86,8 @@ export const MONDAI_LABELS: Record<string, string> = {
   info_retrieval: "Tìm thông tin",
   listening_task: "Nghe hiểu nhiệm vụ",
   listening_point: "Nghe ý chính",
-  listening_expression: "Nghe phản xạ",
+  listening_summary: "Nghe khái quát",
+  listening_expression: "Diễn đạt bằng lời",
   listening_response: "Trả lời nhanh",
+  listening_integrated: "Nghe tổng hợp",
 };
