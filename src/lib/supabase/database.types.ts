@@ -579,6 +579,7 @@ export type Database = {
           grammar_id: number | null;
           id: number;
           jlpt_level: Database["public"]["Enums"]["jlpt_level"];
+          key: string | null;
           license: string;
           meta: NonNullable<Json>;
           mondai_type: string;
@@ -603,6 +604,7 @@ export type Database = {
           grammar_id?: number | null;
           id?: never;
           jlpt_level: Database["public"]["Enums"]["jlpt_level"];
+          key?: string | null;
           license?: string;
           meta?: NonNullable<Json>;
           mondai_type: string;
@@ -626,6 +628,7 @@ export type Database = {
           grammar_id?: number | null;
           id?: never;
           jlpt_level?: Database["public"]["Enums"]["jlpt_level"];
+          key?: string | null;
           license?: string;
           meta?: NonNullable<Json>;
           mondai_type?: string;

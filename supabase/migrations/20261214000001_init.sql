@@ -153,6 +153,7 @@ create table public.words (
 create index words_level_idx on public.words (jlpt_level, frequency_rank) where status = 'published';
 create index words_search_idx on public.words using gin (search_text extensions.gin_trgm_ops);
 create index words_headword_idx on public.words (headword);
+create index words_reading_idx on public.words (reading);
 create trigger words_touch before update on public.words
   for each row execute function public.touch_updated_at();
 
@@ -255,6 +256,8 @@ create trigger passages_touch before update on public.passages
 -- ─── Content: questions & mock tests ────────────────────────────────────────
 create table public.questions (
   id bigint generated always as identity primary key,
+  -- Stable key from the content files, e.g. "grammar:n5-masu:1" or "mock:n5-01:vocabulary:3".
+  key text unique,
   jlpt_level public.jlpt_level not null,
   section public.question_section not null,
   -- JLPT mondai type, e.g. "kanji_reading", "orthography", "context", "paraphrase", "usage",
@@ -281,8 +284,8 @@ create table public.questions (
   updated_at timestamptz not null default now(),
   published_at timestamptz
 );
-create index questions_grammar_idx on public.questions (grammar_id) where grammar_id is not null;
-create index questions_passage_idx on public.questions (passage_id) where passage_id is not null;
+create index questions_grammar_idx on public.questions (grammar_id, position) where grammar_id is not null;
+create index questions_passage_idx on public.questions (passage_id, position) where passage_id is not null;
 create index questions_level_idx on public.questions (jlpt_level, section, mondai_type);
 create trigger questions_touch before update on public.questions
   for each row execute function public.touch_updated_at();

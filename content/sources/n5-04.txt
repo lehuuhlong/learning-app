@@ -1,0 +1,55 @@
+# Ăn uống, mua sắm, thiên nhiên, thời tiết, cơ thể, sức khỏe
+ご飯 ;; ごはん ;; noun ;; cơm; bữa ăn ;; PHẠN ;; {一緒|いっしょ}にご{飯|はん}を{食|た}べませんか。 ;; Cùng đi ăn cơm không? ;; food
+朝ご飯 ;; あさごはん ;; noun ;; bữa sáng ;; TRIÊU PHẠN ;; {今朝|けさ}は{朝|あさ}ご{飯|はん}を{食|た}べませんでした。 ;; Sáng nay tôi không ăn sáng. ;; food
+昼ご飯 ;; ひるごはん ;; noun ;; bữa trưa ;; TRÚ PHẠN ;; {昼|ひる}ご{飯|はん}はお{弁当|べんとう}です。 ;; Bữa trưa là cơm hộp. ;; food
+晩ご飯 ;; ばんごはん ;; noun ;; bữa tối ;; VÃN PHẠN ;; {晩|ばん}ご{飯|はん}は{七時|しちじ}ごろ{食|た}べます。 ;; Khoảng bảy giờ tôi ăn tối. ;; food
+料理 ;; りょうり ;; noun,verb-3 ;; món ăn; nấu ăn ;; LIỆU LÝ ;; ベトナム{料理|りょうり}が{好|す}きです。 ;; Tôi thích món ăn Việt Nam. ;; food
+水 ;; みず ;; noun ;; nước ;; THỦY ;; {冷|つめ}たい{水|みず}をください。 ;; Cho tôi nước lạnh. ;; food
+お茶 ;; おちゃ ;; noun ;; trà ;; TRÀ ;; お{茶|ちゃ}をどうぞ。 ;; Mời anh dùng trà. ;; food
+牛乳 ;; ぎゅうにゅう ;; noun ;; sữa bò ;; NGƯU NHŨ ;; {毎朝|まいあさ}{牛乳|ぎゅうにゅう}を{飲|の}みます。 ;; Sáng nào tôi cũng uống sữa. ;; food
+お酒 ;; おさけ ;; noun ;; rượu, rượu sake ;; TỬU ;; {私|わたし}はお{酒|さけ}を{飲|の}みません。 ;; Tôi không uống rượu. ;; food
+肉 ;; にく ;; noun ;; thịt ;; NHỤC ;; {肉|にく}と{野菜|やさい}を{買|か}いました。 ;; Tôi đã mua thịt và rau. ;; food
+魚 ;; さかな ;; noun ;; cá ;; NGƯ ;; {日本人|にほんじん}はよく{魚|さかな}を{食|た}べます。 ;; Người Nhật hay ăn cá. ;; food,animals
+野菜 ;; やさい ;; noun ;; rau ;; DÃ THÁI ;; {野菜|やさい}をたくさん{食|た}べてください。 ;; Hãy ăn nhiều rau vào. ;; food
+果物 ;; くだもの ;; noun ;; hoa quả, trái cây ;; QUẢ VẬT ;; どんな{果物|くだもの}が{好|す}きですか。 ;; Bạn thích loại trái cây nào? ;; food
+卵 ;; たまご ;; noun ;; trứng ;; NOÃN ;; {卵|たまご}を{二|ふた}つ{使|つか}います。 ;; Dùng hai quả trứng. ;; food
+パン ;; パン ;; noun ;; bánh mì ;;  ;; {朝|あさ}はいつもパンを{食|た}べます。 ;; Buổi sáng tôi luôn ăn bánh mì. ;; food
+コーヒー ;; コーヒー ;; noun ;; cà phê ;;  ;; コーヒーに{砂糖|さとう}を{入|い}れますか。 ;; Bạn có cho đường vào cà phê không? ;; food
+お弁当 ;; おべんとう ;; noun ;; cơm hộp ;; BIỆN ĐƯƠNG ;; {母|はは}がお{弁当|べんとう}を{作|つく}ってくれました。 ;; Mẹ đã làm cơm hộp cho tôi. ;; food
+買い物 ;; かいもの ;; noun,verb-3 ;; việc mua sắm ;; MÃI VẬT ;; {駅前|えきまえ}で{買|か}い{物|もの}をしました。 ;; Tôi đã mua sắm ở trước ga. ;; shopping
+天気 ;; てんき ;; noun ;; thời tiết ;; THIÊN KHÍ ;; {明日|あした}の{天気|てんき}はどうですか。 ;; Thời tiết ngày mai thế nào? ;; weather
+雨 ;; あめ ;; noun ;; mưa ;; VŨ ;; {雨|あめ}が{降|ふ}っています。 ;; Trời đang mưa. ;; weather
+雪 ;; ゆき ;; noun ;; tuyết ;; TUYẾT ;; {北海道|ほっかいどう}は{雪|ゆき}が{多|おお}いです。 ;; Hokkaido có nhiều tuyết. ;; weather
+風 ;; かぜ ;; noun ;; gió ;; PHONG ;; {今日|きょう}は{風|かぜ}が{強|つよ}いです。 ;; Hôm nay gió mạnh. ;; weather
+空 ;; そら ;; noun ;; bầu trời ;; KHÔNG ;; {空|そら}がとても{青|あお}いです。 ;; Bầu trời rất xanh. ;; nature
+山 ;; やま ;; noun ;; núi ;; SƠN ;; {週末|しゅうまつ}に{山|やま}に{登|のぼ}りました。 ;; Cuối tuần tôi đã leo núi. ;; nature
+川 ;; かわ ;; noun ;; sông ;; XUYÊN ;; {川|かわ}で{泳|およ}いではいけません。 ;; Không được bơi ở sông. ;; nature
+海 ;; うみ ;; noun ;; biển ;; HẢI ;; {夏|なつ}は{海|うみ}で{泳|およ}ぎます。 ;; Mùa hè tôi bơi ở biển. ;; nature
+花 ;; はな ;; noun ;; hoa ;; HOA ;; {庭|にわ}にきれいな{花|はな}が{咲|さ}いています。 ;; Trong vườn có hoa đẹp đang nở. ;; nature
+木 ;; き ;; noun ;; cây; gỗ ;; MỘC ;; {大|おお}きな{木|き}の{下|した}で{休|やす}みましょう。 ;; Nghỉ dưới gốc cây lớn đi. ;; nature
+犬 ;; いぬ ;; noun ;; con chó ;; KHUYỂN ;; {毎朝|まいあさ}{犬|いぬ}と{散歩|さんぽ}します。 ;; Sáng nào tôi cũng dắt chó đi dạo. ;; animals
+猫 ;; ねこ ;; noun ;; con mèo ;; MIÊU ;; {猫|ねこ}がソファで{寝|ね}ています。 ;; Con mèo đang ngủ trên ghế sofa. ;; animals
+鳥 ;; とり ;; noun ;; con chim ;; ĐIỂU ;; {木|き}の{上|うえ}に{鳥|とり}がいます。 ;; Trên cây có con chim. ;; animals
+動物 ;; どうぶつ ;; noun ;; động vật ;; ĐỘNG VẬT ;; どんな{動物|どうぶつ}が{好|す}きですか。 ;; Bạn thích con vật nào? ;; animals
+体 ;; からだ ;; noun ;; cơ thể ;; THỂ ;; {体|からだ}に{気|き}をつけてください。 ;; Hãy giữ gìn sức khỏe nhé. ;; body,health
+頭 ;; あたま ;; noun ;; đầu ;; ĐẦU ;; {頭|あたま}が{痛|いた}いです。 ;; Tôi bị đau đầu. ;; body
+目 ;; め ;; noun ;; mắt ;; MỤC ;; {彼女|かのじょ}は{目|め}が{大|おお}きいです。 ;; Cô ấy có đôi mắt to. ;; body
+耳 ;; みみ ;; noun ;; tai ;; NHĨ ;; うさぎは{耳|みみ}が{長|なが}いです。 ;; Thỏ có đôi tai dài. ;; body
+口 ;; くち ;; noun ;; miệng ;; KHẨU ;; {口|くち}を{大|おお}きく{開|あ}けてください。 ;; Hãy há miệng thật to. ;; body
+手 ;; て ;; noun ;; tay ;; THỦ ;; {食事|しょくじ}の{前|まえ}に{手|て}を{洗|あら}います。 ;; Rửa tay trước khi ăn. ;; body
+足 ;; あし ;; noun ;; chân ;; TÚC ;; たくさん{歩|ある}いて、{足|あし}が{痛|いた}いです。 ;; Đi bộ nhiều nên đau chân. ;; body
+顔 ;; かお ;; noun ;; khuôn mặt ;; NHAN ;; {朝|あさ}、{顔|かお}を{洗|あら}います。 ;; Buổi sáng tôi rửa mặt. ;; body
+病気 ;; びょうき ;; noun ;; bệnh, ốm ;; BỆNH KHÍ ;; {病気|びょうき}で{学校|がっこう}を{休|やす}みました。 ;; Tôi nghỉ học vì bị ốm. ;; health
+薬 ;; くすり ;; noun ;; thuốc ;; DƯỢC ;; {食後|しょくご}にこの{薬|くすり}を{飲|の}んでください。 ;; Hãy uống thuốc này sau khi ăn. ;; health
+風邪 ;; かぜ ;; noun ;; cảm cúm, cảm lạnh ;; PHONG TÀ ;; {風邪|かぜ}をひいて、{熱|ねつ}があります。 ;; Tôi bị cảm và sốt. ;; health
+元気 ;; げんき ;; na-adj,noun ;; khỏe mạnh, hăng hái ;; NGUYÊN KHÍ ;; お{元気|げんき}ですか。 ;; Bạn có khỏe không? ;; health,greetings
+映画 ;; えいが ;; noun ;; phim điện ảnh ;; ÁNH HỌA ;; {昨日|きのう}、{友達|ともだち}と{映画|えいが}を{見|み}ました。 ;; Hôm qua tôi đã xem phim với bạn. ;; hobbies
+音楽 ;; おんがく ;; noun ;; âm nhạc ;; ÂM NHẠC ;; {音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。 ;; Tôi vừa nghe nhạc vừa học. ;; hobbies
+歌 ;; うた ;; noun ;; bài hát ;; CA ;; この{歌|うた}を{知|し}っていますか。 ;; Bạn có biết bài hát này không? ;; hobbies
+旅行 ;; りょこう ;; noun,verb-3 ;; du lịch ;; LỮ HÀNH ;; {家族|かぞく}で{沖縄|おきなわ}を{旅行|りょこう}しました。 ;; Tôi đã đi du lịch Okinawa cùng gia đình. ;; hobbies
+散歩 ;; さんぽ ;; noun,verb-3 ;; đi dạo ;; TẢN BỘ ;; {夕方|ゆうがた}、{川|かわ}のそばを{散歩|さんぽ}します。 ;; Chiều tối tôi đi dạo ven sông. ;; hobbies
+仕事 ;; しごと ;; noun ;; công việc ;; SĨ SỰ ;; {仕事|しごと}は{何時|なんじ}に{終|お}わりますか。 ;; Công việc kết thúc lúc mấy giờ? ;; work
+勉強 ;; べんきょう ;; noun,verb-3 ;; việc học, học tập ;; MIỄN CƯỜNG ;; {図書館|としょかん}で{勉強|べんきょう}します。 ;; Tôi học ở thư viện. ;; school
+質問 ;; しつもん ;; noun,verb-3 ;; câu hỏi; hỏi ;; CHẤT VẤN ;; {質問|しつもん}がありますか。 ;; Có ai có câu hỏi không? ;; school
+意味 ;; いみ ;; noun ;; ý nghĩa ;; Ý VỊ ;; この{漢字|かんじ}の{意味|いみ}は{何|なん}ですか。 ;; Chữ kanji này có nghĩa là gì? ;; school
+漢字 ;; かんじ ;; noun ;; chữ Hán, kanji ;; HÁN TỰ ;; {毎日|まいにち}{漢字|かんじ}を{五|いつ}つ{覚|おぼ}えます。 ;; Mỗi ngày tôi nhớ năm chữ kanji. ;; school
