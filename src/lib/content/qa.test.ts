@@ -1,6 +1,15 @@
 import { describe, expect, it } from "vitest";
 
-import { checkKanjiVi, checkQuestion, checkWord, checkWordExtra, exampleUsesWord, readingPattern, unannotatedKanji } from "./qa";
+import {
+  checkKanjiVi,
+  checkMockQuestionShape,
+  checkQuestion,
+  checkWord,
+  checkWordExtra,
+  exampleUsesWord,
+  readingPattern,
+  unannotatedKanji,
+} from "./qa";
 
 describe("readingPattern", () => {
   it("matches okurigana", () => {
@@ -127,5 +136,40 @@ describe("sentence order questions", () => {
   it("rejects a missing or broken order", () => {
     expect(checkQuestion({ ...base, answer: 0 }, "q").errors.join()).toMatch(/meta.order/);
     expect(checkQuestion({ ...base, answer: 0, meta: { order: [0, 0, 1, 2] } }, "q").errors.join()).toMatch(/meta.order/);
+  });
+});
+
+describe("checkMockQuestionShape", () => {
+  const q = (mondai_type: string, stem: string, options = ["あ", "い", "う", "え"]) => ({
+    mondai_type,
+    stem,
+    options,
+    answer: 0,
+    explanation_vi: "Giải thích.",
+  });
+  const errors = (x: ReturnType<typeof q>) => checkMockQuestionShape(x, "câu").errors;
+
+  it("wants one underlined kanji word without furigana for kanji readings, and kana options", () => {
+    expect(errors(q("kanji_reading", "__毎朝__ コーヒーを のみます。", ["まいあさ", "まいばん", "まいにち", "まいしゅう"]))).toEqual([]);
+    expect(errors(q("kanji_reading", "__{毎朝|まいあさ}__ のみます。")).join()).toContain("không được có furigana");
+    expect(errors(q("kanji_reading", "{毎朝|まいあさ} のみます。")).join()).toContain("gạch chân");
+    expect(errors(q("kanji_reading", "__毎朝__ のみます。", ["毎朝", "まいばん", "まいにち", "まいしゅう"])).join()).toContain("bằng kana");
+  });
+
+  it("wants a kana target for orthography, a blank for context, and the bare word for usage", () => {
+    expect(errors(q("orthography", "__てれび__ を みます。"))).toEqual([]);
+    expect(errors(q("orthography", "__{安|やす}い__ です。")).join()).toContain("kana");
+    expect(errors(q("context", "{窓|まど}を （　） ください。"))).toEqual([]);
+    expect(errors(q("grammar_form", "{窓|まど}を ください。")).join()).toContain("（　）");
+    expect(errors(q("usage", "「{中止|ちゅうし}」", ["{雨|あめ}で {試合|しあい}が {中止|ちゅうし}に なった。", "{中止|ちゅうし}する。", "{中止|ちゅうし}だ。", "{中止|ちゅうし}の ため。"]))).toEqual([]);
+  });
+
+  it("counts options and wants audio for the spoken mondai", () => {
+    expect(errors(q("comprehension", "なぜですか。", ["あ", "い", "う"])).join()).toContain("cần 4 lựa chọn");
+    const spoken = { ...q("listening_response", "いちばん いい へんじを えらんで ください。", ["はい。", "いいえ。", "どうも。"]) };
+    expect(errors(spoken).join()).toContain("audio_script");
+    expect(
+      errors({ ...spoken, audio_script: [{ speaker: "男", voice: "male" as const, text: "お{元気|げんき}ですか。" }] } as ReturnType<typeof q>),
+    ).toEqual([]);
   });
 });

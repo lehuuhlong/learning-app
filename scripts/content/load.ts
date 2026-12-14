@@ -18,6 +18,7 @@ import {
   checkGrammar,
   checkKanjiVi,
   checkListening,
+  checkMockQuestionShape,
   checkQuestion,
   checkReading,
   checkWord,
@@ -519,7 +520,11 @@ async function loadMockTests(db: Admin | null) {
           report.errors.push(`phần ${s.key}: scoring_section "${s.scoring_section}" không có trong thang điểm`);
         }
         s.groups.forEach((g, gi) =>
-          g.questions.forEach((q, qi) => checkQuestion(q, `${s.key} nhóm ${gi + 1} câu ${qi + 1}`, report)),
+          g.questions.forEach((q, qi) => {
+            const label = `${s.key} nhóm ${gi + 1} câu ${qi + 1}`;
+            checkQuestion(q, label, report);
+            checkMockQuestionShape(q, label, report);
+          }),
         );
       }
       const status = statusOf(report, `đề ${test.slug}`);

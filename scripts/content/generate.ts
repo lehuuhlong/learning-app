@@ -9,6 +9,7 @@
  *   npm run content:generate -- listening --level N4 --from content/sources/n4-listening.txt --yes
  *   npm run content:generate -- examples --level N3 --yes   # example sentences for words that have none
  *   npm run content:generate -- mnemonics --level N1 --yes  # mnemonics for kanji that have none
+ *   npm run content:generate -- mock --level N3 --yes       # a full mock test, one request per mondai
  *   npm run content:generate -- --resume msgbatch_…                   # collect a batch later
  *   npm run content:generate -- word-candidates --level N4            # word list from open data
  *
@@ -17,6 +18,11 @@
  * instead (content/sources/vocab/N3.examples-ai-01.json, content/sources/kanji/N1.mnemonics-ai-01.json):
  * run `npm run content:lists -- build` or `kanji` to merge them, then load. Items that fail QA are still written: the loader
  * flags them, and they can be fixed in the admin CMS.
+ *
+ * Mock tests follow the level's blueprint (scripts/content/lib/mock-blueprints.ts). Each mondai
+ * that passes QA is kept in content/.work/mock/N3-01.parts.json; running the same command again
+ * writes only the missing ones. Once every mondai is there, the test is assembled into
+ * content/mock-tests/N3-01.json (slug n3-de-01). `--test 2` starts or continues test number 2.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -26,6 +32,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 
 import { DEFAULT_AI_MODEL } from "../../src/lib/ai/models";
+import type { MockPart } from "../../src/lib/content/schema";
 import { messageCostUsd } from "../../src/lib/ai/pricing";
 import { kanjiIn } from "../../src/lib/japanese/chars";
 
@@ -47,6 +54,8 @@ import {
   type PlannedRequest,
 } from "./lib/generate";
 import { readKanjiMnemonics, readWordExtras, wordKey } from "./lib/extras";
+import { assembleMockTest, mockJobs, type LevelWord } from "./lib/mock";
+import { blueprintFor, MOCK_LEVELS } from "./lib/mock-blueprints";
 import { loadCommonWordIndex, loadOpenKanji, type Level } from "./lib/open-data";
 
 const CONTENT_DIR = path.resolve("content");
@@ -67,6 +76,7 @@ const { values: opts, positionals } = parseArgs({
     poll: { type: "string", default: "60" },
     effort: { type: "string", default: "high" },
     model: { type: "string" },
+    test: { type: "string" },
   },
 });
 
@@ -121,6 +131,21 @@ function styleExample(kind: GenerateKind): string | null {
         .slice(0, 3)
         .map(({ character, mnemonic_vi }) => ({ character, mnemonic_vi }));
       break;
+    case "mock": {
+      // Three small groups of the hand-written N5 test, in the shape asked for: format only.
+      type Group = { passage?: Record<string, unknown>; questions: unknown[] };
+      const sections = (fromFile("mock-tests", "N5-01.json")[0]?.sections ?? []) as { groups: Group[] }[];
+      const part = (g: Group | undefined, n: number) => {
+        if (!g) return null;
+        const { kind: _kind, ...passage } = g.passage ?? {};
+        return { groups: [{ ...(g.passage ? { passage } : {}), questions: g.questions.slice(0, n) }] };
+      };
+      sample = [part(sections[0]?.groups[0], 2), part(sections[1]?.groups[1], 1), part(sections[2]?.groups[7], 1)].filter(
+        (p): p is NonNullable<typeof p> => p !== null,
+      );
+      if (!sample.length) return null;
+      return `(Ví dụ lấy từ đề N5, chỉ để xem định dạng)\n${sample.map((x) => JSON.stringify(x)).join("\n")}`;
+    }
     default:
       sample = contentFiles(specOf(kind).dir)[0]?.items.slice(0, 1) ?? [];
   }
@@ -131,10 +156,72 @@ function styleExample(kind: GenerateKind): string | null {
 function nextOutFile(kind: GenerateKind, level: Level): string {
   const spec = specOf(kind);
   const dir = path.join(CONTENT_DIR, spec.dir);
+  if (kind === "mock" && opts.test) {
+    const n = Number(opts.test);
+    if (!Number.isInteger(n) || n < 1) fail("--test phải là số đề (1, 2, …).");
+    return path.join(dir, spec.outName!(level, n));
+  }
   for (let n = 1; ; n++) {
     const file = path.join(dir, spec.outName?.(level, n) ?? `${level}-ai-${String(n).padStart(2, "0")}.json`);
     if (!existsSync(file)) return file;
   }
+}
+
+// ── Mock tests ───────────────────────────────────────────────────────────────────────────────
+
+/** The test number in a mock test file name such as N3-02.json. */
+function testNumberOf(out: string): number {
+  const n = Number(/-(\d+)\.json$/.exec(out)?.[1]);
+  if (!Number.isInteger(n) || n < 1) fail(`Tên tệp đề phải kết thúc bằng số đề, ví dụ N3-01.json: ${out}`);
+  return n;
+}
+
+function mockPartsFile(out: string): string {
+  return path.join(WORK_DIR, "mock", `${path.basename(out, ".json")}.parts.json`);
+}
+
+function readMockParts(out: string): Record<string, MockPart> {
+  const file = mockPartsFile(out);
+  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Record<string, MockPart>) : {};
+}
+
+function levelHints(level: Level): { words: LevelWord[]; grammar: string[] } {
+  const words = contentFiles("words")
+    .filter((f) => f.file.startsWith(level))
+    .flatMap((f) => f.items)
+    .map((w) => ({
+      headword: String(w.headword),
+      reading: String(w.reading),
+      meaning_vi: String(w.meaning_vi),
+      pos: Array.isArray(w.pos) ? w.pos.map(String) : [],
+    }));
+  const planFile = path.join(CONTENT_DIR, "sources", `${level.toLowerCase()}-grammar.txt`);
+  const grammar = existsSync(planFile) ? readPlanLines(readFileSync(planFile, "utf8")).map(([p = ""]) => p).filter(Boolean) : [];
+  return { words, grammar };
+}
+
+/** Keeps the mondai that passed QA, and writes the test once every mondai is there. */
+function saveMockRun(state: State, accepted: { key: string; item: unknown }[], rejected: { key: string; item: unknown }[]) {
+  const bp = blueprintFor(state.level);
+  if (!bp) fail(`Chưa có khung đề cho ${state.level}.`);
+  const file = mockPartsFile(state.out);
+  const parts = readMockParts(state.out);
+  for (const a of accepted) parts[a.key] = a.item as MockPart;
+  mkdirSync(path.dirname(file), { recursive: true });
+  writeFileSync(file, `${JSON.stringify(parts, null, 1)}\n`);
+  if (rejected.length) {
+    const bad = file.replace(/\.parts\.json$/, `.rejected-${state.batchId ?? "direct"}.json`);
+    writeFileSync(bad, `${JSON.stringify(Object.fromEntries(rejected.map((r) => [r.key, r.item])), null, 1)}\n`);
+    console.log(`  Các phần bị loại vì lỗi QA đã lưu ở ${path.relative(".", bad)} để xem lại.`);
+  }
+  const done = assembleMockTest(bp, testNumberOf(state.out), parts);
+  if ("missing" in done) {
+    console.log(`\nĐã có ${Object.keys(parts).length} phần, còn thiếu ${done.missing.length}: ${done.missing.join(", ")}.`);
+    console.log("Chạy lại đúng lệnh này để soạn các phần còn thiếu.");
+    return;
+  }
+  writeFileSync(state.out, `${JSON.stringify(done.test, null, 2)}\n`);
+  console.log(`\nĐề ${done.test.slug} đã ghép đủ vào ${path.relative(".", state.out)}.`);
 }
 
 // ── Building jobs ────────────────────────────────────────────────────────────────────────────
@@ -212,6 +299,14 @@ async function buildJobs(kind: GenerateKind, level: Level): Promise<Job[]> {
             },
           };
         });
+    }
+    case "mock": {
+      const bp = blueprintFor(level);
+      if (!bp) fail(`Chưa có khung đề cho ${level} (có: ${MOCK_LEVELS.join(", ")}).`);
+      const out = path.resolve(opts.out ?? nextOutFile(kind, level));
+      if (existsSync(out)) return [];
+      const done = new Set(Object.keys(readMockParts(out)));
+      return mockJobs(bp, testNumberOf(out), levelHints(level), done);
     }
   }
 }
@@ -357,7 +452,7 @@ async function finish(api: Anthropic, state: State, outcomes: Map<string, Outcom
     });
   }
 
-  const good: Record<string, unknown>[] = [];
+  const good: { key: string; item: Record<string, unknown>; flagged: boolean }[] = [];
   const failed: { key: string; error: string }[] = [];
   let flagged = 0;
   let warnings = 0;
@@ -376,23 +471,36 @@ async function finish(api: Anthropic, state: State, outcomes: Map<string, Outcom
         if (o.raw) raws[req.id] = o.raw;
         continue;
       }
-      good.push(r.item as Record<string, unknown>);
+      good.push({ key: r.key, item: r.item as Record<string, unknown>, flagged: r.report.errors.length > 0 });
       if (r.report.errors.length) {
         flagged++;
         console.log(`  ⚑ ${r.key}: ${r.report.errors.join("; ")}`);
       }
+      if (state.kind === "mock") for (const w of r.report.warnings) console.log(`  · ${r.key}: ${w}`);
       warnings += r.report.warnings.length;
     }
   }
 
-  uniqueSlugs(state.kind, good);
-  if (good.length) writeItems(state.kind, state.out, good);
   if (Object.keys(raws).length) {
     const file = path.join(WORK_DIR, `failed-${state.batchId ?? "direct"}.json`);
     writeFileSync(file, JSON.stringify(raws, null, 1));
     console.log(`  Kết quả không đọc được đã lưu ở ${path.relative(".", file)}`);
   }
   for (const f of failed) console.log(`  ✗ ${f.key}: ${f.error.split("\n")[0]}`);
+
+  if (state.kind === "mock") {
+    // A mondai with QA errors would flag the whole test, so it is left out and written again next run.
+    const accepted = good.filter((g) => !g.flagged);
+    console.log(`\n${accepted.length} phần đạt QA (${warnings} cảnh báo), ${flagged} phần bị loại, ${failed.length} phần không soạn được.`);
+    console.log(`Chi phí thực tế khoảng $${cost.toFixed(2)}.`);
+    saveMockRun(state, accepted, good.filter((g) => g.flagged));
+    if (failed.length || flagged) process.exitCode = 2;
+    return;
+  }
+
+  const items = good.map((g) => g.item);
+  uniqueSlugs(state.kind, items);
+  if (items.length) writeItems(state.kind, state.out, items);
 
   console.log(
     `\n${good.length} mục đã ghi${good.length ? ` vào ${path.relative(".", state.out)}` : ""}` +
@@ -468,7 +576,11 @@ async function generate(kind: GenerateKind) {
     `Ước tính: ~${est.inputTokens.toLocaleString()} token vào, ~${est.outputTokens.toLocaleString()} token ra (chưa kể suy nghĩ), ` +
       `khoảng $${est.low.toFixed(2)} đến $${est.high.toFixed(2)}.`,
   );
-  console.log(`Kết quả sẽ ghi vào ${path.relative(".", out)}.`);
+  if (kind === "mock") {
+    console.log(`Các phần đạt QA lưu ở ${path.relative(".", mockPartsFile(out))}; khi đủ phần, đề được ghép vào ${path.relative(".", out)}.`);
+  } else {
+    console.log(`Kết quả sẽ ghi vào ${path.relative(".", out)}.`);
+  }
   if (!opts.yes) {
     console.log("\nChưa gửi gì. Thêm --yes để gửi thật.");
     return;

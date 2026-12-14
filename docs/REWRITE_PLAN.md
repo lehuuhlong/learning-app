@@ -372,7 +372,9 @@ Việt và âm Hán Việt được soạn trong `content/sources/vocab` và `co
 `content/README.md`). 381 từ N5 soạn tay đầu tiên có câu ví dụ và chủ đề; 7.468 từ còn lại **chưa có
 câu ví dụ và mẹo nhớ**. Ngữ pháp, đọc, nghe và đề thi thử N4 → N1 không có nguồn mở dùng được, cần
 soạn mới (bằng `npm run content:generate` khi chủ dự án đồng ý chi phí API). Đã có sẵn danh sách
-nguồn cho ngữ pháp, bài đọc và bài nghe N4 trong `content/sources/`.
+nguồn cho ngữ pháp (N4 56 mẫu, N3 113, N2 114, N1 111), 15 bài đọc và 15 bài nghe mỗi cấp N4 → N1
+trong `content/sources/`, và khung đề thi thử N4 → N1 (`scripts/content/lib/mock-blueprints.ts`:
+N4 85 câu, N3 102, N2 99, N1 98) để soạn mỗi đề bằng một lệnh.
 
 **Chưa làm (cố ý để sau hoặc cần chủ dự án quyết):**
 - Soạn ngữ pháp, đọc, nghe, đề thi thử N4 → N1 và câu ví dụ cho từ vựng (xem trên).

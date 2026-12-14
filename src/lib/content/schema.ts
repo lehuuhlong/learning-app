@@ -137,6 +137,29 @@ export const mockSectionSchema = z.object({
     .min(1),
 });
 
+/**
+ * One mondai of a mock test as the AI pipeline asks for it: question groups, each with its passage
+ * when the mondai has one. Titles, instructions and sections come from the level's blueprint.
+ */
+export const mockPartSchema = z.object({
+  groups: z
+    .array(
+      z.object({
+        passage: z
+          .object({
+            title: z.string().min(1).describe("Tiêu đề tiếng Nhật ngắn, có furigana"),
+            paragraphs: z.array(ja).optional().describe("Bài đọc: các đoạn văn"),
+            lines: listeningSchema.shape.lines.optional().describe("Bài nghe: lời thoại theo thứ tự"),
+            translation_vi: vi.describe("Bản dịch trọn bài"),
+          })
+          .optional()
+          .describe("Chỉ khi phần thi có bài đọc hoặc bài nghe"),
+        questions: z.array(choiceQuestionSchema).min(1),
+      }),
+    )
+    .min(1),
+});
+
 export const mockTestSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
   level: levelSchema,
@@ -161,3 +184,4 @@ export type ReadingContent = z.infer<typeof readingSchema>;
 export type ListeningContent = z.infer<typeof listeningSchema>;
 export type ChoiceQuestion = z.infer<typeof choiceQuestionSchema>;
 export type MockTestContent = z.infer<typeof mockTestSchema>;
+export type MockPart = z.infer<typeof mockPartSchema>;

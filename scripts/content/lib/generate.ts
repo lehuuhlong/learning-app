@@ -10,6 +10,7 @@ import {
   kanjiMnemonicSchema,
   kanjiViSchema,
   listeningSchema,
+  mockPartSchema,
   readingSchema,
   wordExtraSchema,
   wordSchema,
@@ -19,16 +20,19 @@ import {
   checkKanjiMnemonic,
   checkKanjiVi,
   checkListening,
+  checkMockPart,
   checkReading,
   checkWord,
   checkWordExtra,
+  type MockPartPlan,
   type QaReport,
 } from "../../../src/lib/content/qa";
 import { priceFor } from "../../../src/lib/ai/pricing";
 
+import { mockOutputTokens } from "./mock";
 import type { Level } from "./open-data";
 
-export const GENERATE_KINDS = ["kanji", "words", "grammar", "reading", "listening", "examples", "mnemonics"] as const;
+export const GENERATE_KINDS = ["kanji", "words", "grammar", "reading", "listening", "examples", "mnemonics", "mock"] as const;
 export type GenerateKind = (typeof GENERATE_KINDS)[number];
 export type Effort = "low" | "medium" | "high" | "xhigh" | "max";
 
@@ -48,10 +52,12 @@ type KindSpec = {
   maxTokens: number;
   /** Rough output tokens per job, for the estimate. */
   outputPerJob: number;
+  /** A better guess for one job, when jobs of a kind differ a lot in size. */
+  outputFor?: (job: Job) => number;
   /** The shape the model must return for one request. */
   output: z.ZodType<{ items: unknown[] }>;
-  /** Validates and checks one returned item. */
-  check: (item: unknown) => { item: unknown; report: QaReport } | { error: string };
+  /** Validates and checks one returned item against the job it answers. */
+  check: (item: unknown, job: Job) => { item: unknown; report: QaReport } | { error: string };
   rules: string;
   /** Which input field becomes the item's key, so results can be matched to jobs. */
   keyOf: (item: Record<string, unknown>) => string;
@@ -208,6 +214,56 @@ const SPECS: Record<GenerateKind, KindSpec> = {
 - character: chép lại đúng chữ kanji.
 - mnemonic_vi: một câu tiếng Việt (tối đa khoảng 30 từ) giúp nhớ chữ, dựa trên các bộ phận thật của chữ (bộ thủ, chữ thành phần, có thể ghi kèm chữ Hán của bộ phận, ví dụ bộ Mộc 木) và nối với nghĩa hoặc âm Hán Việt. Không dùng kana. Đây là mẹo nhớ, không phải từ nguyên; đừng khẳng định nguồn gốc lịch sử. Nếu không chắc chữ gồm những bộ phận nào, hãy viết mẹo dựa trên nghĩa và một từ ghép thông dụng.`,
   },
+  mock: {
+    dir: "mock-tests",
+    outName: (level, n) => `${level}-${nn(n)}.json`,
+    perRequest: 1,
+    maxTokens: 32000,
+    outputPerJob: 3000,
+    outputFor: (job) => mockOutputTokens(job.input),
+    output: z.object({ items: z.array(mockPartSchema) }),
+    check: (raw, job) => {
+      const parsed = mockPartSchema.safeParse(raw);
+      if (!parsed.success) return { error: z.prettifyError(parsed.error) };
+      return { item: parsed.data, report: checkMockPart(parsed.data, job.input as MockPartPlan) };
+    },
+    keyOf: () => "",
+    rules: `Nhiệm vụ: soạn một phần (問題) của đề thi thử JLPT, giống đề thật về dạng câu, độ khó và cách gây nhiễu. Đầu vào cho biết: part (tên phần), mondai_type, groups (số câu của từng nhóm; mỗi bài đọc hoặc bài nghe là một nhóm), passage (dạng bài đọc hoặc bài nghe đi kèm, null nếu không có), và có thể có themes (chủ đề cho từng nhóm theo thứ tự), words (từ vựng gợi ý), grammar (mẫu ngữ pháp gợi ý), blanks (số thứ tự các chỗ trống).
+- Trả về items gồm đúng 1 phần tử { groups: [...] }: đúng số nhóm, mỗi nhóm đúng số câu đã cho, mọi câu giữ nguyên mondai_type của đầu vào. Nhóm có passage thì kèm passage, nhóm không có thì bỏ trống passage.
+- Mỗi câu: stem (đề), options, answer (chỉ số từ 0 của đáp án đúng), explanation_vi (vì sao đáp án đúng, vì sao lựa chọn dễ nhầm nhất lại sai, kèm nghĩa tiếng Việt của câu hoặc chỗ quan trọng). Chỉ có đúng một đáp án đúng; lựa chọn sai phải hợp lý với người học ở cấp này nhưng sai rõ ràng khi đã hiểu. Rải đáp án đúng đều qua các vị trí.
+- Không lặp lại từ được hỏi, mẫu ngữ pháp hay tình huống giữa các câu trong phần. Ưu tiên từ và mẫu gợi ý (không cần dùng hết), chọn những điểm đề thật hay hỏi ở cấp này. Bài đọc, bài nghe bám theo chủ đề trong themes.
+- Ngoài từ được gạch chân ở kanji_reading và orthography, mọi kanji trong đề, lựa chọn, bài đọc, lời thoại đều có furigana.
+
+Theo mondai_type:
+- kanji_reading: stem là một câu có đúng một từ được gạch chân viết __từ__, từ đó viết bằng kanji và KHÔNG có furigana. 4 lựa chọn là cách đọc bằng hiragana; lựa chọn sai là cách đọc dễ nhầm (trường âm, âm đục, âm ngắt っ, âm On và Kun khác nhau).
+- orthography: stem là một câu có đúng một từ được gạch chân viết bằng hiragana, __ひらがな__. 4 lựa chọn là cách viết bằng kanji, không furigana; lựa chọn sai dùng chữ giống hình hoặc cùng âm.
+- context: stem là một câu có một chỗ trống （　）. 4 lựa chọn là từ cùng từ loại và cùng dạng; chỉ một từ hợp nghĩa và kết hợp từ.
+- paraphrase: stem có phần được gạch chân __…__ (N5, N4: cả câu; N3 trở lên: một từ hoặc cụm từ). 4 lựa chọn là cách nói có thể thay vào; chỉ một lựa chọn gần nghĩa nhất.
+- usage: stem chỉ gồm từ được hỏi (có furigana nếu có kanji), không thêm gì khác. 4 lựa chọn là 4 câu đều chứa từ đó; chỉ một câu dùng đúng nghĩa và kết hợp từ, ba câu kia dùng sai chỗ (lẽ ra phải dùng từ khác).
+- grammar_form: stem có một chỗ trống （　）; hội thoại ngắn ghi người nói dạng A「…」 B「…」. 4 lựa chọn là mẫu ngữ pháp, trợ từ, dạng chia hoặc kính ngữ.
+- sentence_order: stem có đúng 4 ô, ba ô ＿＿＿ và một ô ★ (ví dụ: {机|つくえ}の ＿＿＿ ＿＿＿ ★ ＿＿＿ あります。), options là 4 mảnh, meta.order là chỉ số các mảnh theo thứ tự đúng trong câu, answer là chỉ số của mảnh nằm ở ô ★.
+- text_grammar: passage là một bài văn (bài viết của du học sinh, thư, bài báo ngắn) có các chỗ trống ［n］ với đúng các số trong blanks, theo thứ tự xuất hiện. Câu thứ i hỏi chỗ trống blanks[i], stem dạng "［n］に{入|はい}るものはどれですか。". Lựa chọn là từ nối, trợ từ, mẫu ngữ pháp, dạng chia, từ chỉ thị hợp mạch văn.
+- comprehension, info_retrieval: câu hỏi về bài đọc của nhóm; hỏi ý chính, lý do, ý định của người viết, nội dung một cụm từ được trích trong 「」 (cụm đó có trong bài), hoặc (info) tìm thông tin theo điều kiện cho trước. Lựa chọn sai dùng chi tiết có trong bài nhưng không trả lời đúng câu hỏi.
+- listening_task, listening_point, listening_summary, listening_integrated: passage.lines là lời thoại; stem là câu hỏi như ナレーター hỏi; 4 lựa chọn ngắn.
+- listening_expression: không có passage. Mỗi câu có audio_script là lời ナレーター mô tả tình huống (đề thật có tranh, ở đây mô tả bằng lời) rồi hỏi "{何|なん}と{言|い}いますか"; stem là "{何|なん}と{言|い}いますか。"; 3 lựa chọn là 3 câu nói.
+- listening_response: không có passage. Mỗi câu có audio_script là một câu nói của một người (voice đúng giới tính); stem là "いちばんいいへんじをえらんでください。"; 3 lựa chọn là 3 câu đáp; câu sai thường hiểu nhầm ý, sai kính ngữ hoặc lặp lại từ trong câu nói.
+
+Bài đọc (passage kind reading): title là tiêu đề tiếng Nhật ngắn có furigana; paragraphs là các đoạn văn; translation_vi là bản dịch trọn bài, tự nhiên, giữ chia đoạn (cách đoạn bằng dòng trống).
+- Độ dài theo cấp và dạng (số chữ tiếng Nhật, không tính furigana):
+  text: N4 200 đến 300, N3 250 đến 400, N2 và N1 350 đến 500.
+  N4: short 100 đến 200, medium 300 đến 450, info là thông báo, bảng giá, lịch.
+  N3: short 150 đến 250, medium 350 đến 450, long 700 đến 900.
+  N2: short 200 đến 250, medium 450 đến 550, opinion 900 đến 1100.
+  N1: short 200 đến 300, medium 450 đến 600, long 1000 đến 1300, opinion 900 đến 1200.
+  integrated (N2, N1): hai bài Ａ và Ｂ cùng chủ đề, mỗi bài 300 đến 450 chữ, quan điểm khác nhau; đoạn đầu tiên của mỗi bài bắt đầu bằng "Ａ" hoặc "Ｂ" trên một dòng riêng; câu hỏi so sánh hai ý kiến (điểm chung, khác biệt, ý của Ａ hay Ｂ).
+  info: thông báo, lịch, bảng giá có số liệu cụ thể (ngày, giờ, giá, điều kiện); dùng dòng gạch đầu "・" và "　" để canh hàng; câu hỏi đặt một người với điều kiện cụ thể cần tìm phương án phù hợp.
+- Văn phong theo cấp: N3 trở lên dùng thể thông thường (だ・である) cho bài luận và báo, thể lịch sự cho thư và thông báo. N2, N1 có lập luận, ví dụ, câu phức như đề thật; người viết có quan điểm rõ (opinion: câu hỏi cuối hỏi ý chính của người viết).
+
+Bài nghe (passage kind listening): title là tiêu đề tiếng Nhật ngắn; lines là lời thoại theo thứ tự; translation_vi là bản dịch trọn lời thoại, mỗi lượt lời một dòng "Vai: lời".
+- Dòng đầu là ナレーター (voice "narrator") giới thiệu tình huống và nêu câu hỏi; dòng cuối ナレーター nhắc lại câu hỏi. Người nói đặt tên vai (男の人, 女の人, 先生, 学生, 店員…) với voice "male" hoặc "female" đúng giới tính. Có thông tin gây nhiễu như đề thật (đổi ý, loại trừ, điều kiện).
+- task: người nghe phải biết người trong bài sẽ làm gì tiếp theo, trước tiên. point: hỏi lý do, điều quan trọng nhất, cảm nghĩ. summary: một người nói liên tục (bài nói, phát thanh, bài giảng), ナレーター không nêu câu hỏi trước mà chỉ hỏi ở cuối; lựa chọn tóm tắt ý chính. integrated (N2, N1): nhóm 1 câu là ba người bàn bạc để chọn một phương án; nhóm 2 câu là một người giới thiệu 3 đến 4 phương án rồi hai người nghe trao đổi, câu hỏi 1 và 2 hỏi mỗi người chọn gì, stem ghi rõ 質問1, 質問2.
+- Độ dài: N4 khoảng 6 đến 10 lượt lời ngắn; N3 khoảng 8 đến 12 lượt; N2, N1 khoảng 10 đến 16 lượt, câu dài hơn, kính ngữ ở nơi làm việc, khẩu ngữ tự nhiên (けど, じゃない, っていう…) giữa bạn bè.`,
+  },
 };
 
 export function specOf(kind: GenerateKind) {
@@ -266,7 +322,7 @@ export function readResponse(kind: GenerateKind, jobs: Job[], text: string): Ite
   return jobs.map((job) => {
     const found = single ? items[0] : byKey.get(job.key);
     if (found === undefined) return { ok: false, key: job.key, error: "Thiếu mục này trong kết quả" };
-    const checked = spec.check(found);
+    const checked = spec.check(found, job);
     if ("error" in checked) return { ok: false, key: job.key, error: checked.error };
     return { ok: true, key: job.key, item: checked.item, report: checked.report };
   });
@@ -296,7 +352,7 @@ export function estimateCost(opts: {
   let thinkingHigh = 0;
   for (const r of opts.requests) {
     inputTokens += opts.systemTokens + roughTokens(userPrompt(opts.kind, r.jobs));
-    outputTokens += spec.outputPerJob * r.jobs.length;
+    outputTokens += r.jobs.reduce((sum, j) => sum + (spec.outputFor?.(j) ?? spec.outputPerJob), 0);
     thinkingHigh += spec.maxTokens / 4;
   }
   const usd = (input: number, output: number) => ((input * price.input + output * price.output) / 1_000_000) * factor;

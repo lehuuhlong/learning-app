@@ -40,6 +40,9 @@ Tên tệp phải bắt đầu bằng cấp độ (N5, N4…).
    | `words --level N4 --from <tệp>` | Mỗi dòng `cách viết ;; cách đọc ;; ghi chú`; nghĩa tiếng Anh JMdict được gửi kèm để đối chiếu |
    | `grammar --level N4 --from sources/n4-grammar.txt` | Mỗi dòng `mẫu ;; ghi chú` |
    | `reading` / `listening --level N4 --from …` | Mỗi dòng `dạng ;; chủ đề` |
+   | `examples --level N3` | Từ đã có nghĩa nhưng chưa có câu ví dụ; ghi ra `sources/vocab/N3.examples-ai-NN.json`, gộp vào bằng `npm run content:lists -- build` |
+   | `mnemonics --level N1` | Kanji chưa có mẹo nhớ; ghi ra `sources/kanji/N1.mnemonics-ai-NN.json`, gộp vào bằng `npm run content:lists -- kanji` |
+   | `mock --level N3` | Một đề thi thử theo khung đề của cấp (N4 → N1), xem dưới |
    | `word-candidates --level N4` | Tạo danh sách từ thông dụng có kanji của cấp đó để lọc bớt rồi dùng cho `words` |
 
    Mặc định gửi qua Batch API (rẻ hơn 50%, thường xong trong vòng 1 giờ; dừng giữa chừng được,
@@ -47,6 +50,15 @@ Tên tệp phải bắt đầu bằng cấp độ (N5, N4…).
    schema nhờ structured outputs; yêu cầu bị mô hình từ chối hoặc bị cắt được gửi lại riêng với
    fallback phía máy chủ. Kết quả ghi vào tệp mới `<thư mục>/<cấp>-ai-NN.json` để xem lại trước khi nạp.
    `--limit` giới hạn số mục, `--effort` (mặc định `high`) và `--model` đổi cấu hình.
+   **Đề thi thử** (`mock`): khung đề từng cấp nằm ở `scripts/content/lib/mock-blueprints.ts` (phần
+   thi, số phút, số câu mỗi 問題, thang điểm và điểm liệt). Mỗi 問題 là một yêu cầu, kèm gợi ý từ vựng
+   của cấp, mẫu ngữ pháp trong `sources/nX-grammar.txt` và chủ đề cho từng bài đọc, bài nghe. Phần
+   nào qua QA (đúng số nhóm, số câu, dạng câu, chỗ gạch chân, chỗ trống ［n］, furigana, lời giải
+   tiếng Việt) được giữ trong `.work/mock/N3-01.parts.json`; phần bị lỗi được soạn lại ở lần chạy
+   sau với đúng lệnh đó. Khi đủ mọi phần, đề được ghép vào `mock-tests/N3-01.json` (slug
+   `n3-de-01`). Chạy lại sau khi đã có đề sẽ soạn đề số tiếp theo; `--test 2` chọn số đề. Từ N3 trở
+   lên, phần kiến thức ngôn ngữ và phần đọc hiểu được tính giờ riêng (tổng số phút như đề thật) để
+   chấm hai phần độc lập.
 2. Kiểm tra: `npm run content:load -- --dry-run --verbose`.
 3. Nạp: `npm run content:load`. Mục nào không qua QA được lưu với trạng thái `flagged` và không
    hiển thị cho người học cho tới khi được sửa (trong trang quản trị `/admin`).

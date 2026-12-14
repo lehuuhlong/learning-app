@@ -15,6 +15,7 @@ import type {
   KanjiMnemonic,
   KanjiVi,
   ListeningContent,
+  MockPart,
   ReadingContent,
   WordContent,
   WordExtra,
@@ -256,5 +257,118 @@ export function checkListening(item: ListeningContent): QaReport {
   item.lines.forEach((l, i) => checkJapanese(l.text, `${label} lời ${i + 1}`, r));
   checkVietnamese(item.translation_vi, `${label} bản dịch`, r);
   item.questions.forEach((q, i) => checkQuestion(q, `${label} câu ${i + 1}`, r));
+  return r;
+}
+
+// ── Mock tests ──────────────────────────────────────────────────────────────────────────────
+
+const UNDERLINED_RE = /__([^_]+)__/g;
+const BLANK_RE = /（[\s　]*）/;
+const THREE_OPTION_TYPES = new Set(["listening_expression", "listening_response"]);
+
+/** The layout a JLPT question type needs: underlined target, blank, option count, audio. */
+export function checkMockQuestionShape(q: ChoiceQuestion, label: string, r: QaReport = report()): QaReport {
+  const want = THREE_OPTION_TYPES.has(q.mondai_type) ? 3 : 4;
+  if (q.options.length !== want) r.errors.push(`${label}: cần ${want} lựa chọn, có ${q.options.length}`);
+  const underlined = [...q.stem.matchAll(UNDERLINED_RE)].map((m) => m[1] ?? "");
+  switch (q.mondai_type) {
+    case "kanji_reading": {
+      const target = underlined[0] ?? "";
+      if (underlined.length !== 1 || countKanji(target) === 0) {
+        r.errors.push(`${label}: cần đúng một từ có kanji được gạch chân __…__`);
+      } else if (target.includes("{")) {
+        r.errors.push(`${label}: từ gạch chân không được có furigana`);
+      }
+      if (q.options.some((o) => countKanji(stripFurigana(o)) > 0)) r.errors.push(`${label}: lựa chọn phải là cách đọc bằng kana`);
+      break;
+    }
+    case "orthography":
+      if (underlined.length !== 1 || !KANA_ONLY_RE.test(underlined[0] ?? "")) {
+        r.errors.push(`${label}: cần đúng một từ viết bằng kana được gạch chân __…__`);
+      }
+      break;
+    case "paraphrase":
+      if (underlined.length !== 1) r.errors.push(`${label}: cần đúng một phần được gạch chân __…__`);
+      break;
+    case "context":
+    case "grammar_form":
+      if (!BLANK_RE.test(q.stem)) r.errors.push(`${label}: đề thiếu chỗ trống （　）`);
+      break;
+    case "usage": {
+      const bare = (t: string) => t.replace(/[「」『』\s　]/g, "");
+      const word = { headword: bare(stripFurigana(q.stem)), reading: bare(readingOf(q.stem)) };
+      if (word.headword.length > 12) r.errors.push(`${label}: đề chỉ gồm từ được hỏi`);
+      else if (!q.options.every((o) => exampleUsesWord(word, o))) r.warnings.push(`${label}: có câu lựa chọn không chứa từ được hỏi`);
+      break;
+    }
+    case "listening_expression":
+    case "listening_response":
+      if (!q.audio_script?.length) r.errors.push(`${label}: thiếu lời đọc (audio_script)`);
+      break;
+  }
+  return r;
+}
+
+/** What one mondai must contain, from the level's blueprint. */
+export type MockPartPlan = {
+  mondai_type: string;
+  /** Question count of each group. */
+  groups: number[];
+  passage?: { kind: "reading" | "listening"; format?: string } | null;
+  /** text_grammar: the blank numbers ［n］ in order. */
+  blanks?: number[];
+};
+
+export function checkMockPart(part: MockPart, plan: MockPartPlan): QaReport {
+  const r = report();
+  if (part.groups.length !== plan.groups.length) {
+    r.errors.push(`cần ${plan.groups.length} nhóm câu, có ${part.groups.length}`);
+    return r;
+  }
+  const answers: number[] = [];
+  part.groups.forEach((g, gi) => {
+    const label = `nhóm ${gi + 1}`;
+    if (g.questions.length !== plan.groups[gi]) r.errors.push(`${label}: cần ${plan.groups[gi]} câu, có ${g.questions.length}`);
+    const p = g.passage;
+    if (plan.passage && !p) r.errors.push(`${label}: thiếu bài ${plan.passage.kind === "reading" ? "đọc" : "nghe"}`);
+    if (!plan.passage && p) r.warnings.push(`${label}: có bài đọc hoặc bài nghe không cần thiết (sẽ bị bỏ)`);
+    if (p && plan.passage) {
+      if (plan.passage.kind === "reading") {
+        if (!p.paragraphs?.length) r.errors.push(`${label}: bài đọc thiếu đoạn văn`);
+        p.paragraphs?.forEach((text, i) => checkJapanese(text, `${label} đoạn ${i + 1}`, r));
+        if (plan.passage.format === "integrated" && !["Ａ", "Ｂ"].every((m) => p.paragraphs?.some((t) => t.trim().startsWith(m)))) {
+          r.warnings.push(`${label}: bài tổng hợp nên có hai bài Ａ và Ｂ`);
+        }
+      } else {
+        if (!p.lines?.length) r.errors.push(`${label}: bài nghe thiếu lời thoại`);
+        p.lines?.forEach((l, i) => checkJapanese(l.text, `${label} lời ${i + 1}`, r));
+      }
+      checkJapanese(p.title, `${label} tiêu đề`, r);
+      checkVietnamese(p.translation_vi, `${label} bản dịch`, r);
+    }
+    g.questions.forEach((q, qi) => {
+      const ql = `${label} câu ${qi + 1}`;
+      if (q.mondai_type !== plan.mondai_type) r.errors.push(`${ql}: dạng câu phải là ${plan.mondai_type}, không phải ${q.mondai_type}`);
+      checkQuestion(q, ql, r);
+      checkMockQuestionShape(q, ql, r);
+      answers.push(q.answer);
+    });
+  });
+  if (plan.blanks?.length) {
+    const text = part.groups.flatMap((g) => g.passage?.paragraphs ?? []).join("\n");
+    const stems = part.groups.flatMap((g) => g.questions.map((q) => q.stem));
+    let from = 0;
+    plan.blanks.forEach((n, i) => {
+      const mark = `［${n}］`;
+      const at = text.indexOf(mark, from);
+      if (at < 0) r.errors.push(`bài văn thiếu chỗ trống ${mark} (hoặc sai thứ tự)`);
+      else from = at + mark.length;
+      if (stems[i] !== undefined && !stems[i].includes(mark)) r.errors.push(`câu ${i + 1}: đề phải nhắc đến ${mark}`);
+    });
+  }
+  if (answers.length >= 4) {
+    const most = Math.max(...[0, 1, 2, 3].map((a) => answers.filter((x) => x === a).length));
+    if (most / answers.length > 0.6) r.warnings.push(`đáp án đúng dồn vào một vị trí (${most}/${answers.length} câu)`);
+  }
   return r;
 }
