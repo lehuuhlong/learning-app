@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { cacheLife, cacheTag } from "next/cache";
+import { connection } from "next/server";
 
 import { site } from "@/lib/site";
 import { createPublicClient } from "@/lib/supabase/public";
@@ -17,12 +18,14 @@ async function all(
   const db = createPublicClient();
   const out: Row[] = [];
   for (let from = 0; ; from += PAGE) {
-    const { data } = await db
+    const { data, error } = await db
       .from(table)
       .select(`${columns}, updated_at`)
       .order("updated_at")
       .range(from, from + PAGE - 1);
-    const rows = (data ?? []) as unknown as Record<string, string>[];
+    // Throw rather than cache a sitemap with the content missing.
+    if (error) throw new Error(`sitemap: ${table}: ${error.message}`);
+    const rows = data as unknown as Record<string, string>[];
     for (const r of rows) {
       const path = toPath(r);
       if (path) out.push({ path, updated_at: r.updated_at! });
@@ -31,8 +34,14 @@ async function all(
   }
 }
 
-/** Public pages and every published item. Rebuilt when content changes (tag "content") or daily. */
+/** Built on first request, not at build time (the build does not reach the database), then cached. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  await connection();
+  return entries();
+}
+
+/** Public pages and every published item. Rebuilt when content changes (tag "content") or daily. */
+async function entries(): Promise<MetadataRoute.Sitemap> {
   "use cache";
   cacheLife("days");
   cacheTag("content");

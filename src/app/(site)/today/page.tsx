@@ -118,6 +118,7 @@ async function Dashboard() {
               <span
                 className={`w-full rounded-md ${d.xp ? "bg-primary" : "bg-muted"}`}
                 style={{ height: `${Math.max(6, (d.xp / maxXp) * 96)}px` }}
+                role="img"
                 aria-label={`${d.day}: ${d.xp} XP`}
               />
               <span className={`text-xs ${d.day === activity.today ? "font-semibold text-foreground" : "text-muted-foreground"}`}>

@@ -18,7 +18,7 @@ export function BadgeGrid({ badges }: { badges: BadgeView[] }) {
             <div
               className={cn(
                 "grid size-11 place-items-center rounded-xl",
-                b.earned ? "bg-shu text-white" : "border border-dashed bg-background text-muted-foreground",
+                b.earned ? "bg-shu text-on-fill" : "border border-dashed bg-background text-muted-foreground",
               )}
             >
               <BadgeIcon icon={b.icon} className="size-5 text-lg" />

@@ -10,7 +10,7 @@ export const BRAND = {
   indigo: "#294793",
 } as const;
 
-const CHO = [
+export const CHO_STROKES = [
   "M34,14.75C35.25,16,36,18,36,19.5s0,33.5,0,35.75",
   "M37.75,16c9.6-0.15,21.73-3.26,26.63-4.2c1.97-0.38,3.9-0.41,5.87,0.06",
   "M37.25,29.5C48.12,28.25,57,27,64,25.72c1.96-0.36,3.76-0.25,5.25,0.06",
@@ -40,7 +40,7 @@ export function BrandMark({ size, radius = size * 0.22, inset = 0.16, stroke = 8
       }}
     >
       <svg width={inner} height={inner} viewBox="0 0 109 109" fill="none">
-        {CHO.map((d) => (
+        {CHO_STROKES.map((d) => (
           <path key={d} d={d} stroke="#ffffff" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" />
         ))}
       </svg>

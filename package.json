@@ -46,6 +46,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@electric-sql/pglite": "^0.6.3",
     "@johnmorrisdotca/jisho": "^2.12.0",
     "@playwright/test": "^1.63.0",

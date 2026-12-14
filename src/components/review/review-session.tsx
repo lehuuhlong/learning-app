@@ -18,7 +18,7 @@ import { CardBack, CardFront, promptFor } from "./review-card-face";
 
 const GRADE_UI: Record<Grade, { label: string; key: string; className: string }> = {
   [Rating.Again]: { label: "Quên", key: "1", className: "border-destructive/40 text-destructive hover:bg-destructive/10" },
-  [Rating.Hard]: { label: "Khó", key: "2", className: "border-warning/50 text-warning hover:bg-warning/10" },
+  [Rating.Hard]: { label: "Khó", key: "2", className: "border-warning/50 text-warning-ink hover:bg-warning/10" },
   [Rating.Good]: { label: "Nhớ", key: "3", className: "border-success/50 text-success hover:bg-success/10" },
   [Rating.Easy]: { label: "Dễ", key: "4", className: "border-primary/40 text-primary hover:bg-primary/10" },
 };
@@ -137,7 +137,7 @@ export function ReviewSession({ initialCards, speechRate = 1 }: { initialCards: 
         <span
           className={cn(
             "absolute top-4 left-4 rounded-full px-2 py-0.5 text-xs font-medium",
-            isNew ? "bg-shu/10 text-shu" : isRelearning ? "bg-warning/15 text-warning" : "bg-muted text-muted-foreground",
+            isNew ? "bg-shu/10 text-shu" : isRelearning ? "bg-warning/15 text-warning-ink" : "bg-muted text-muted-foreground",
           )}
         >
           {isNew ? "Thẻ mới" : isRelearning ? "Đang học" : "Ôn tập"}

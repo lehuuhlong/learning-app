@@ -6,7 +6,7 @@ import { Container } from "@/components/content/page-header";
 export function LegalPage({ title, updated, intro, children }: { title: string; updated: string; intro?: ReactNode; children: ReactNode }) {
   return (
     <Container className="max-w-3xl">
-      <article className="grid gap-6">
+      <article className="grid gap-6 [overflow-wrap:anywhere]">
         <header className="grid gap-2">
           <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{title}</h1>
           <p className="text-sm text-muted-foreground">Cập nhật lần cuối: {updated}</p>

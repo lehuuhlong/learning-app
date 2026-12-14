@@ -107,7 +107,7 @@ async function Result({ params }: { params: PageProps<"/mock-test/result/[attemp
           <ul className="flex flex-wrap gap-2" aria-label="Huy hiệu mới">
             {badges.map((b) => (
               <li key={b.key} className="flex items-center gap-2 rounded-full border bg-card py-1 pr-3 pl-1 text-sm">
-                <span className="grid size-7 place-items-center rounded-full bg-shu text-white">
+                <span className="grid size-7 place-items-center rounded-full bg-shu text-on-fill">
                   <BadgeIcon icon={b.icon} className="size-4 text-sm" />
                 </span>
                 Huy hiệu mới: <span className="font-semibold">{b.name}</span>

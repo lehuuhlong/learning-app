@@ -58,7 +58,7 @@ const FEATURES = [
 function HeroCard() {
   return (
     <div className="relative mx-auto w-full max-w-sm" aria-hidden>
-      <div className="absolute -inset-4 -z-10 rotate-3 rounded-3xl bg-shu/10" />
+      <div className="absolute -inset-2 -z-10 rotate-3 rounded-3xl bg-shu/10 sm:-inset-4" />
       <div className="rounded-3xl border bg-card p-6 shadow-lg">
         <div className="flex items-center justify-between text-xs text-muted-foreground">
           <span className="rounded-full bg-level-n2/15 px-2 py-0.5 font-medium text-level-n2">N2</span>
@@ -89,7 +89,7 @@ function HeroCard() {
         <div className="mt-4 grid grid-cols-4 gap-2 text-center text-xs">
           {[
             ["Quên", "bg-destructive/10 text-destructive"],
-            ["Khó", "bg-warning/15 text-warning"],
+            ["Khó", "bg-warning/15 text-warning-ink"],
             ["Nhớ", "bg-success/15 text-success"],
             ["Dễ", "bg-primary/10 text-primary"],
           ].map(([label, cls]) => (
@@ -109,7 +109,7 @@ export default function HomePage() {
       <Suspense fallback={null}>
         <AccountDeletedNotice />
       </Suspense>
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-12 pb-16 sm:px-6 md:grid-cols-2 md:pt-20">
+      <section className="mx-auto grid max-w-6xl items-center gap-12 overflow-x-clip px-4 pt-12 pb-16 sm:px-6 md:grid-cols-2 md:pt-20">
         <div className="grid gap-6">
           <p className="inline-flex w-fit items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
             <Sparkles className="size-3.5 text-shu" aria-hidden />
@@ -148,7 +148,7 @@ export default function HomePage() {
             {LEVELS.map((level) => (
               <li key={level} className="rounded-2xl border bg-background p-4">
                 <span
-                  className={`inline-grid size-10 place-items-center rounded-xl text-sm font-bold text-white ${LEVEL_INFO[level].color}`}
+                  className={`inline-grid size-10 place-items-center rounded-xl text-sm font-bold text-on-fill ${LEVEL_INFO[level].color}`}
                 >
                   {level}
                 </span>

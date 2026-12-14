@@ -33,11 +33,13 @@ export function UserMenu({ name, email, avatarUrl, canAdmin }: UserMenuProps) {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon-lg" className="rounded-full" aria-label={`Tài khoản: ${name}`}>
+        <Button variant="ghost" size="icon-lg" className="rounded-full">
           <Avatar>
             {avatarUrl && <AvatarImage src={avatarUrl} alt="" />}
             <AvatarFallback>{initials(name)}</AvatarFallback>
           </Avatar>
+          {/* Not aria-label: the visible initials must stay part of the name (voice control). */}
+          <span className="sr-only">Tài khoản của {name}</span>
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-56">

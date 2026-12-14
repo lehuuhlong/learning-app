@@ -73,7 +73,7 @@ export function ActivityHeatmap({
         <span>
           {activeDays.length} ngày học · {totalXp.toLocaleString("vi-VN")} XP trong {weeks} tuần qua
         </span>
-        <span className="flex items-center gap-1" aria-label="Màu càng đậm, XP trong ngày càng nhiều">
+        <span className="flex items-center gap-1" role="img" aria-label="Màu càng đậm, XP trong ngày càng nhiều">
           <span aria-hidden>Ít</span>
           {LEVEL_CLASS.map((c) => (
             <span key={c} aria-hidden className={cn("size-3 rounded-[3px]", c)} />

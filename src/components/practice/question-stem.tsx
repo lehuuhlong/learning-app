@@ -35,7 +35,7 @@ export function QuestionStem({
             );
           }
           return (
-            <span key={i} aria-label="chỗ trống" className="mx-1 inline-block h-7 w-16 translate-y-1 rounded-md border-2 border-dashed border-primary/40 align-baseline" />
+            <span key={i} role="img" aria-label="chỗ trống" className="mx-1 inline-block h-7 w-16 translate-y-1 rounded-md border-2 border-dashed border-primary/40 align-baseline" />
           );
         }
         if (part === "＿＿＿" || part === "★") {
@@ -44,7 +44,7 @@ export function QuestionStem({
           return (
             <span
               key={i}
-              aria-label={star ? "ô ngôi sao" : "ô trống"}
+              {...(text ? {} : { role: "img", "aria-label": star ? "ô ngôi sao" : "ô trống" })}
               className={cn(
                 "mx-1 inline-flex min-w-14 translate-y-0.5 items-end justify-center border-b-2 px-1 align-baseline leading-normal",
                 star ? "border-shu text-shu" : "border-foreground/40",
