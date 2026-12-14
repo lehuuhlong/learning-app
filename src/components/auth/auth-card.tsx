@@ -12,13 +12,13 @@ export function AuthCard({
   footer?: ReactNode;
 }) {
   return (
-    <div className="grid gap-6">
-      <div className="grid gap-1.5 text-center">
-        <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
-        {description && <p className="text-sm text-muted-foreground">{description}</p>}
+    <div className="grid gap-8">
+      <div className="grid gap-2">
+        <h1 className="text-3xl font-bold tracking-tight text-balance">{title}</h1>
+        {description && <p className="text-pretty text-muted-foreground">{description}</p>}
       </div>
-      <div className="grid gap-4 rounded-2xl border bg-card p-6 shadow-sm">{children}</div>
-      {footer && <div className="text-center text-sm text-muted-foreground">{footer}</div>}
+      <div className="grid gap-5">{children}</div>
+      {footer && <div className="border-t pt-6 text-sm text-muted-foreground">{footer}</div>}
     </div>
   );
 }

@@ -104,7 +104,7 @@ export function RegisterForm() {
       <SubmitButton size="xl" className="w-full" pendingText="Đang tạo tài khoản…">
         {t.common.signUp}
       </SubmitButton>
-      <p className="text-center text-xs text-muted-foreground">
+      <p className="text-xs text-pretty text-muted-foreground">
         Khi đăng ký, bạn đồng ý với{" "}
         <Link href="/terms" className="underline">
           Điều khoản

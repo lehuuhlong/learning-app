@@ -138,6 +138,13 @@ export default function SourcesPage() {
         Foundation hay Japan Educational Exchanges and Services, đơn vị tổ chức kỳ thi.
       </p>
 
+      <h2>Hình ảnh</h2>
+      <p>
+        Ảnh tháp Yasaka ở Kyoto trên trang đăng nhập và đăng ký là của Roméo A., đăng trên{" "}
+        <a href="https://unsplash.com/photos/pagoda-on-narrow-street-in-kyoto-SlIl9eZjWUc">Unsplash</a> theo giấy phép
+        Unsplash.
+      </p>
+
       <h2>Phần mềm</h2>
       <p>
         {site.name} được xây dựng bằng phần mềm mã nguồn mở, trong đó có Next.js, React, Supabase, ts-fsrs (thuật toán ôn tập FSRS),
