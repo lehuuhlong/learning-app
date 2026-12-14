@@ -4,7 +4,14 @@ import { Eye, EyeOff, Play, Square, Volume2 } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { Furigana } from "@/components/japanese/furigana";
-import { speakJapanese, speechSupported, stopSpeaking } from "@/components/japanese/speech";
+import {
+  castVoices,
+  hasJapaneseVoices,
+  speakJapanese,
+  speechSupported,
+  stopSpeaking,
+  type CastVoice,
+} from "@/components/japanese/speech";
 import { Button } from "@/components/ui/button";
 import type { ScriptLine } from "@/lib/content/questions";
 import { useBrowserValue } from "@/lib/hooks/browser";
@@ -18,6 +25,9 @@ function usePlayer(lines: ScriptLine[], rate: number) {
   const [current, setCurrent] = useState<number | null>(null);
   const run = useRef(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Drawn on the first play and kept, so replaying a line keeps each speaker's voice. Chrome lists
+  // its voices a moment after load, so nothing is kept until there are voices to draw from.
+  const cast = useRef<Map<string, CastVoice> | null>(null);
 
   function stop() {
     run.current += 1;
@@ -29,6 +39,8 @@ function usePlayer(lines: ScriptLine[], rate: number) {
   /** Plays line `from`, then the following ones unless `single`. */
   function play(from: number, single = false) {
     stop();
+    if (!cast.current && hasJapaneseVoices()) cast.current = castVoices(lines);
+    const voices = cast.current;
     const id = run.current;
     const step = (i: number) => {
       const line = lines[i];
@@ -40,6 +52,7 @@ function usePlayer(lines: ScriptLine[], rate: number) {
       speakJapanese(line.text, {
         rate,
         role: line.voice,
+        cast: voices?.get(line.speaker),
         onEnd: (finished) => {
           if (run.current !== id) return;
           // Cut off (another voice started, e.g. a word's speak button): stop the dialogue too.
