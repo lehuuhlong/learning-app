@@ -16,8 +16,8 @@ export function SiteFooter() {
           <p className="font-medium text-foreground">{site.name}</p>
           <p>{site.tagline}. Miễn phí cho mọi người.</p>
           <p className="text-xs">
-            Từ điển dựa trên JMdict và KANJIDIC2 (EDRDG, CC BY-SA 4.0), nét chữ từ KanjiVG (CC BY-SA
-            3.0), câu ví dụ từ Tatoeba (CC BY 2.0 FR).
+            Từ điển dựa trên JMdict và KANJIDIC2 của EDRDG (CC BY-SA 4.0), nét chữ từ KanjiVG (CC BY-SA
+            3.0), cấp độ kanji theo danh sách JLPT của Jonathan Waller (CC BY).
           </p>
         </div>
         <nav aria-label="Liên kết cuối trang">
