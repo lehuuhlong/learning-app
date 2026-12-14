@@ -32,7 +32,7 @@ import {
   wordSchema,
   type ChoiceQuestion,
 } from "../../src/lib/content/schema";
-import type { Database, Json } from "../../src/lib/supabase/database.types";
+import type { Database, Json as JsonOrNull } from "../../src/lib/supabase/database.types";
 import { kanjiIn } from "../../src/lib/japanese/chars";
 
 import { loadEnv } from "./lib/env";
@@ -41,6 +41,7 @@ import { adminClient, chunk, type Admin } from "./lib/supabase";
 import { getTokenizer, tokenizeMarkup } from "./lib/tokenize";
 
 type Tables = Database["public"]["Tables"];
+type Json = NonNullable<JsonOrNull>;
 type QuestionInsert = Tables["questions"]["Insert"];
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
@@ -135,6 +136,7 @@ async function loadKanji(db: Admin | null) {
     rows.push({
       character: k.character,
       jlpt_level: k.level,
+      position: k.position,
       grade: k.grade,
       stroke_count: k.strokeCount,
       frequency_rank: k.frequency,
@@ -187,7 +189,7 @@ async function loadWords(db: Admin | null) {
   const rows: Tables["words"]["Insert"][] = [];
   const seen = new Set<string>();
   for (const { level, file, items } of files) {
-    for (const w of items) {
+    for (const [position, w] of items.entries()) {
       const key = `${w.headword}|${w.reading}`;
       if (seen.has(key)) {
         console.warn(`  ⚠ trùng từ ${w.headword} (${w.reading}) trong ${file}`);
@@ -210,6 +212,7 @@ async function loadWords(db: Admin | null) {
         reading: w.reading,
         romaji: toRomaji(w.reading),
         jlpt_level: level,
+        position,
         frequency_rank: open?.rank ?? null,
         is_common: open?.common ?? false,
         pos: w.pos,
@@ -267,7 +270,7 @@ function questionRow(
     options: q.options as Json,
     answer: q.answer,
     explanation_vi: q.explanation_vi,
-    audio_script: (q.audio_script ?? null) as Json,
+    audio_script: (q.audio_script ?? null) as JsonOrNull,
     meta: (q.meta ?? {}) as Json,
     position,
     status,

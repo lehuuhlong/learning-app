@@ -224,6 +224,7 @@ export type Database = {
           meaning_vi: string | null;
           mnemonic_vi: string | null;
           onyomi: string[];
+          position: number;
           published_at: string | null;
           source: string;
           status: Database["public"]["Enums"]["content_status"];
@@ -246,6 +247,7 @@ export type Database = {
           meaning_vi?: string | null;
           mnemonic_vi?: string | null;
           onyomi?: string[];
+          position?: number;
           published_at?: string | null;
           source?: string;
           status?: Database["public"]["Enums"]["content_status"];
@@ -267,6 +269,7 @@ export type Database = {
           meaning_vi?: string | null;
           mnemonic_vi?: string | null;
           onyomi?: string[];
+          position?: number;
           published_at?: string | null;
           source?: string;
           status?: Database["public"]["Enums"]["content_status"];
@@ -898,6 +901,7 @@ export type Database = {
           meaning_en: string | null;
           meaning_vi: string | null;
           pos: string[];
+          position: number;
           published_at: string | null;
           reading: string;
           romaji: string | null;
@@ -925,6 +929,7 @@ export type Database = {
           meaning_en?: string | null;
           meaning_vi?: string | null;
           pos?: string[];
+          position?: number;
           published_at?: string | null;
           reading: string;
           romaji?: string | null;
@@ -951,6 +956,7 @@ export type Database = {
           meaning_en?: string | null;
           meaning_vi?: string | null;
           pos?: string[];
+          position?: number;
           published_at?: string | null;
           reading?: string;
           romaji?: string | null;

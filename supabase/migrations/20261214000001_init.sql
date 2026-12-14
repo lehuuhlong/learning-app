@@ -127,6 +127,8 @@ create table public.words (
   reading text not null,
   romaji text,
   jlpt_level public.jlpt_level,
+  -- Order of introduction within a level (curriculum order), then frequency.
+  position integer not null default 0,
   frequency_rank integer,
   is_common boolean not null default false,
   pos text[] not null default '{}',
@@ -150,7 +152,7 @@ create table public.words (
   updated_at timestamptz not null default now(),
   published_at timestamptz
 );
-create index words_level_idx on public.words (jlpt_level, frequency_rank) where status = 'published';
+create index words_level_idx on public.words (jlpt_level, position) where status = 'published';
 create index words_search_idx on public.words using gin (search_text extensions.gin_trgm_ops);
 create index words_headword_idx on public.words (headword);
 create index words_reading_idx on public.words (reading);
@@ -161,6 +163,7 @@ create trigger words_touch before update on public.words
 create table public.kanji (
   character text primary key check (char_length(character) = 1),
   jlpt_level public.jlpt_level,
+  position integer not null default 0,
   grade smallint,
   stroke_count smallint,
   frequency_rank integer,
@@ -180,7 +183,7 @@ create table public.kanji (
   updated_at timestamptz not null default now(),
   published_at timestamptz
 );
-create index kanji_level_idx on public.kanji (jlpt_level, frequency_rank) where status = 'published';
+create index kanji_level_idx on public.kanji (jlpt_level, position) where status = 'published';
 create trigger kanji_touch before update on public.kanji
   for each row execute function public.touch_updated_at();
 
