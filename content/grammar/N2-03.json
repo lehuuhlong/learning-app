@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n2-kara-ni-wa",
+    "pattern": "〜からには",
+    "meaning_vi": "Một khi đã … thì (phải, nhất định)",
+    "formation": "V thể thường / N である + からには",
+    "explanation_md": "Nêu **một tiền đề đã xác định** (đã quyết định, đã làm, đang ở vị trí đó) và vế sau là **nghĩa vụ, quyết tâm, mong muốn hoặc suy đoán chắc chắn** tương ứng: {約束|やくそく}した**からには**、{守|まも}らなければ ならない (Một khi đã hứa thì phải giữ lời).\n\nVế sau hay có: 〜なければならない, 〜べきだ, 〜つもりだ, 〜たい, 〜てください, 〜だろう.",
+    "nuance_md": "Gần nghĩa với 以上(は) và 上は. からには tự nhiên trong hội thoại; 上は trang trọng nhất. Vế sau không phải câu kể sự việc đơn thuần.",
+    "examples": [
+      {
+        "ja": "{試合|しあい}に {出|で}る からには、{絶対|ぜったい}に {勝|か}ちたい。",
+        "vi": "Một khi đã ra thi đấu thì nhất định muốn thắng."
+      },
+      {
+        "ja": "{日本|にほん}に {来|き}た からには、{日本語|にほんご}を しっかり {勉強|べんきょう}する つもりだ。",
+        "vi": "Một khi đã sang Nhật thì tôi định học tiếng Nhật thật nghiêm túc."
+      },
+      {
+        "ja": "リーダーで ある からには、{責任|せきにん}を {持|も}って {行動|こうどう}して ください。",
+        "vi": "Một khi đã là trưởng nhóm thì hãy hành động có trách nhiệm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ijou-wa",
+        "pattern": "〜以上(は)",
+        "note_vi": "以上は gần như cùng nghĩa, hay dùng trong văn viết; からには tự nhiên trong hội thoại."
+      },
+      {
+        "slug": "n2-ue-wa",
+        "pattern": "〜上は",
+        "note_vi": "上は trang trọng, cứng hơn; hay dùng cho quyết tâm lớn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{引|ひ}き{受|う}けた（　）、{最後|さいご}まで やる べきだ。",
+        "options": [
+          "からには",
+          "からといって",
+          "くせに",
+          "とたん"
+        ],
+        "answer": 0,
+        "explanation_vi": "Một khi đã nhận việc thì nên làm đến cùng: 引き受けたからには."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{親|おや}に {反対|はんたい}されても {留学|りゅうがく}すると {決|き}めた からには、（　）。",
+        "options": [
+          "{途中|とちゅう}で {諦|あきら}めて しまった",
+          "{途中|とちゅう}で {諦|あきら}める {人|ひと}が {多|おお}い",
+          "{途中|とちゅう}で {諦|あきら}める わけには いかない",
+          "{途中|とちゅう}で {諦|あきら}める かもしれない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau của からには là quyết tâm, nghĩa vụ: 諦めるわけにはいかない (không thể bỏ cuộc giữa chừng)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{選手|せんしゅ}に {選|えら}ばれた（　）、チームの ために {全力|ぜんりょく}を {尽|つ}くします。",
+        "options": [
+          "からすると",
+          "からには",
+          "からといって",
+          "からして"
+        ],
+        "answer": 1,
+        "explanation_vi": "Một khi đã được chọn làm tuyển thủ thì sẽ dốc hết sức: からには. からして, からすると đi sau danh từ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{試験|しけん}を {受|う}ける ＿＿＿ ＿＿＿ ★ ＿＿＿ つもりだ。",
+        "options": [
+          "{合格|ごうかく}を",
+          "{頑張|がんば}る",
+          "からには、",
+          "{目指|めざ}して"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 試験を受ける からには、合格を 目指して 頑張る つもりだ (Một khi đã đi thi thì tôi định cố gắng để đỗ). Ô ★ là 目指して.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-kara-to-itte",
+    "pattern": "〜からといって",
+    "meaning_vi": "Chỉ vì … thì không hẳn (là) …",
+    "formation": "V / A thể thường / N だ + からといって",
+    "explanation_md": "Nghĩa: **chỉ vì lý do đó thì chưa chắc / không nên** đi đến kết luận như vậy. Vế sau là **phủ định**: 〜わけではない, 〜とは限らない, 〜ない, 〜てはいけない: {高|たか}い**からといって**、いい {物|もの}だ とは {限|かぎ}らない (Đắt không hẳn là đồ tốt).",
+    "nuance_md": "Văn nói: からって. Vế sau luôn mang ý phủ định hoặc phản bác suy nghĩ thông thường.",
+    "examples": [
+      {
+        "ja": "{日本人|にほんじん}だ からといって、{敬語|けいご}が {上手|じょうず}な わけでは ない。",
+        "vi": "Là người Nhật không có nghĩa là giỏi kính ngữ."
+      },
+      {
+        "ja": "{忙|いそが}しい からといって、{食事|しょくじ}を {抜|ぬ}いては いけない。",
+        "vi": "Dù bận cũng không được bỏ bữa."
+      },
+      {
+        "ja": "{一度|いちど} {失敗|しっぱい}した からといって、{諦|あきら}める ことは ない。",
+        "vi": "Chỉ vì thất bại một lần thì không cần phải bỏ cuộc."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-to-wa-kagiranai",
+        "pattern": "〜とは限らない",
+        "note_vi": "とは限らない (không hẳn) hay đứng ở vế sau của からといって."
+      },
+      {
+        "slug": "n3-wake-dewa-nai",
+        "pattern": "〜わけではない",
+        "note_vi": "わけではない là phủ định một phần, thường kết hợp với からといって ở vế sau."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "お{金|かね}が ある（　）、{幸|しあわ}せだ とは {限|かぎ}らない。",
+        "options": [
+          "からして",
+          "からといって",
+          "からこそ",
+          "からには"
+        ],
+        "answer": 1,
+        "explanation_vi": "Có tiền không hẳn là hạnh phúc: vế sau là とは限らない nên dùng からといって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもだ からといって、（　）。",
+        "options": [
+          "{何|なん}でも {許|ゆる}される",
+          "{何|なん}でも {許|ゆる}して あげよう",
+          "{何|なん}でも {許|ゆる}される はずだ",
+          "{何|なん}でも {許|ゆる}される わけでは ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của からといって là phủ định: 許されるわけではない (là trẻ con không có nghĩa là cái gì cũng được tha thứ)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本|にほん}に {住|す}んで いる（　）、{日本語|にほんご}が {話|はな}せる わけでは ない。",
+        "options": [
+          "からといって",
+          "からには",
+          "からこそ",
+          "からすると"
+        ],
+        "answer": 0,
+        "explanation_vi": "Sống ở Nhật không có nghĩa là nói được tiếng Nhật: からといって."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{少|すこ}し ＿＿＿ ＿＿＿ ＿＿＿ ★ {休|やす}んでは いけない。",
+        "options": [
+          "{熱|ねつ}が",
+          "からといって、",
+          "{学校|がっこう}を",
+          "ある"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 少し 熱が ある からといって、学校を 休んではいけない (Chỉ hơi sốt thì không được nghỉ học). Ô ★ là 学校を.",
+        "meta": {
+          "order": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-kiri",
+    "pattern": "〜きり / 〜っきり",
+    "meaning_vi": "Chỉ …; từ khi … rồi thì không (… nữa)",
+    "formation": "N + きり; V た + きり (〜ない)",
+    "explanation_md": "1. **Chỉ, vỏn vẹn** (giới hạn): {二人|ふたり}**きり**で {話|はな}す (nói chuyện chỉ hai người), {一度|いちど}**きり** (chỉ một lần).\n2. **V た きり 〜ない**: **sau khi làm việc đó thì không có gì tiếp diễn**: {彼|かれ}は {朝|あさ} {出|で}かけた**きり**、まだ {帰|かえ}って こない (Anh ấy đi từ sáng rồi đến giờ chưa về).",
+    "nuance_md": "Văn nói: っきり ({二人|ふたり}っきり, それっきり). それきり / あれきり: từ đó trở đi không …. Khác たばかり (vừa mới) vì たきり nhấn mạnh việc dừng ở đó, không tiếp tục.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}とは {去年|きょねん} {一度|いちど} {会|あ}った きり、{連絡|れんらく}が ない。",
+        "vi": "Tôi gặp anh ấy đúng một lần năm ngoái, từ đó không có liên lạc."
+      },
+      {
+        "ja": "{去年|きょねん} {買|か}った ギターは、{一度|いちど} {弾|ひ}いた きりだ。",
+        "vi": "Cây đàn guitar mua năm ngoái, tôi mới chơi đúng một lần."
+      },
+      {
+        "ja": "やっと {二人|ふたり}きりに なれたね。",
+        "vi": "Cuối cùng cũng được ở riêng hai người nhỉ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-ta-bakari",
+        "pattern": "V たばかり",
+        "note_vi": "たばかり là “vừa mới”; たきり là “từ khi … rồi không tiếp tục nữa”."
+      },
+      {
+        "slug": "n4-mama",
+        "pattern": "〜まま",
+        "note_vi": "まま là giữ nguyên trạng thái; たきり nhấn mạnh việc sau đó không xảy ra nữa (thường có phủ định)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{息子|むすこ}は {部屋|へや}に {入|はい}った（　）、{出|で}て こない。",
+        "options": [
+          "とたん",
+          "ついでに",
+          "きり",
+          "ばかりか"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vào phòng rồi từ đó không ra: 入ったきり、出てこない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会議室|かいぎしつ}には {社長|しゃちょう}と {私|わたし}の {二人|ふたり}（　）だった。",
+        "options": [
+          "きり",
+          "ばかりか",
+          "だらけ",
+          "ずつ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chỉ có hai người, giám đốc và tôi: 二人きり."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{三年前|さんねんまえ}に {手紙|てがみ}が {来|き}た（　）、{彼女|かのじょ}から {何|なん}の {連絡|れんらく}も ない。",
+        "options": [
+          "ながら",
+          "うちに",
+          "{最中|さいちゅう}に",
+          "きり"
+        ],
+        "answer": 3,
+        "explanation_vi": "Thư đến ba năm trước rồi từ đó không có tin gì: 来たきり."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{父|ちち}は {朝|あさ} ★ ＿＿＿ ＿＿＿ ＿＿＿ {帰|かえ}って こない。",
+        "options": [
+          "まだ",
+          "{散歩|さんぽ}に",
+          "きり、",
+          "{出|で}かけた"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 父は朝 散歩に 出かけた きり、まだ 帰ってこない (Bố đi dạo từ sáng rồi đến giờ vẫn chưa về). Ô ★ là 散歩に.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ge",
+    "pattern": "〜げ",
+    "meaning_vi": "Có vẻ …, trông …",
+    "formation": "A い bỏ い / A な + げ (だ / な / に); V ます bỏ ます + げ (một số từ)",
+    "explanation_md": "Diễn tả **vẻ bề ngoài, cảm xúc toát ra từ người khác** mà người nói quan sát được: {悲|かな}し**げ**な {顔|かお} (gương mặt có vẻ buồn), {楽|たの}し**げ**に {話|はな}す (nói chuyện vui vẻ).\n\nMột số dạng cố định: {意味|いみ}あり**げ** (đầy ẩn ý), {自信|じしん}あり**げ** (đầy tự tin), {言|い}いた**げ** (như muốn nói gì), {得意|とくい}**げ** (đắc ý).",
+    "nuance_md": "Mang sắc thái văn viết hơn そうだ. Không dùng để tả cảm xúc của chính người nói. いい → よさげ (văn nói).",
+    "examples": [
+      {
+        "ja": "{彼女|かのじょ}は {寂|さび}しげな {目|め}で {窓|まど}の {外|そと}を {見|み}て いた。",
+        "vi": "Cô ấy nhìn ra ngoài cửa sổ với ánh mắt buồn bã."
+      },
+      {
+        "ja": "{子|こ}どもたちが {楽|たの}しげに {遊|あそ}んで いる。",
+        "vi": "Lũ trẻ đang chơi đùa vui vẻ."
+      },
+      {
+        "ja": "{彼|かれ}は {意味|いみ}ありげに {笑|わら}った。",
+        "vi": "Anh ấy cười đầy ẩn ý."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-sou-da-appearance",
+        "pattern": "〜そうだ (dáng vẻ)",
+        "note_vi": "そうだ dùng rộng rãi trong hội thoại; げ mang tính văn viết, nhấn mạnh cảm xúc toát ra."
+      },
+      {
+        "slug": "n3-ppoi",
+        "pattern": "〜っぽい",
+        "note_vi": "っぽい là “có tính chất, giống như” (văn nói); げ là vẻ cảm xúc quan sát được."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{合格|ごうかく}の {知|し}らせを {聞|き}いて、{彼|かれ}は {得意|とくい}（　）な {顔|かお}を した。",
+        "options": [
+          "げ",
+          "がち",
+          "ぎみ",
+          "っぽく"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vẻ mặt đắc ý: 得意げな顔."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{一人|ひとり}で ベンチに {座|すわ}って いる {老人|ろうじん}は、どこか（　）だった。",
+        "options": [
+          "{寂|さび}しっぽさ",
+          "{寂|さび}しげる",
+          "{寂|さび}しげ",
+          "{寂|さび}しがち"
+        ],
+        "answer": 2,
+        "explanation_vi": "Ông cụ ngồi một mình trên ghế trông có vẻ cô đơn: 寂しげだった."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {何|なに}か {言|い}いた（　）な {様子|ようす}で こちらを {見|み}た。",
+        "options": [
+          "ぎみ",
+          "げ",
+          "がる",
+          "がち"
+        ],
+        "answer": 1,
+        "explanation_vi": "Dáng vẻ như muốn nói điều gì: 言いたげな様子."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{少女|しょうじょ}は {亡|な}くなった ＿＿＿ ★ ＿＿＿ ＿＿＿ いた。",
+        "options": [
+          "{見|み}つめて",
+          "{母親|ははおや}の",
+          "{悲|かな}しげに",
+          "{写真|しゃしん}を"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 少女は亡くなった 母親の 写真を 悲しげに 見つめて いた (Cô bé buồn bã nhìn ảnh người mẹ đã mất). Ô ★ là 写真を.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-koto-ka",
+    "pattern": "〜ことか",
+    "meaning_vi": "Biết bao, … đến nhường nào",
+    "formation": "どんなに / どれほど / 何度 + V / A thể thường + ことか (A な: な / である)",
+    "explanation_md": "Diễn tả **cảm xúc mạnh, cảm thán** của người nói về mức độ: {合格|ごうかく}の {知|し}らせを どんなに {待|ま}った**ことか** (Tôi đã chờ tin đỗ biết bao).\n\nThường đi kèm từ chỉ mức độ: どんなに, どれほど, {何度|なんど}, {何回|なんかい}, なんと.",
+    "nuance_md": "Không phải câu hỏi. Là cách nói giàu cảm xúc, hơi văn viết. Khác ことだ (lời khuyên) và ことに (nêu cảm xúc ở đầu câu).",
+    "examples": [
+      {
+        "ja": "{国|くに}の {家族|かぞく}に どれほど {会|あ}いたかった ことか。",
+        "vi": "Tôi đã mong gặp gia đình ở quê nhà biết bao."
+      },
+      {
+        "ja": "{彼|かれ}の {一言|ひとこと}に {何度|なんど} {助|たす}けられた ことか。",
+        "vi": "Tôi đã bao lần được cứu bởi một lời nói của anh ấy."
+      },
+      {
+        "ja": "{無事|ぶじ}だと {聞|き}いて、どんなに {安心|あんしん}した ことか。",
+        "vi": "Nghe tin bình an, tôi đã yên tâm biết bao."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-da",
+        "pattern": "〜ことだ",
+        "note_vi": "ことだ là lời khuyên; ことか là cảm thán về mức độ."
+      },
+      {
+        "slug": "n2-koto-ni",
+        "pattern": "〜ことに",
+        "note_vi": "ことに đứng đầu câu nêu cảm xúc (残念なことに); ことか đứng cuối câu, đi với どんなに."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{初|はじ}めて {子|こ}どもが {生|う}まれた {時|とき}、どんなに {嬉|うれ}しかった（　）。",
+        "options": [
+          "ことに",
+          "ことか",
+          "ことだ",
+          "ものか"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cảm thán “vui biết bao”: どんなに嬉しかったことか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}に {落|お}ちた {時|とき}、{何度|なんど}（　）ことか。",
+        "options": [
+          "{諦|あきら}めようと {思|おも}わない",
+          "{諦|あきら}めようと {思|おも}って ください",
+          "{諦|あきら}めようと {思|おも}いましょう",
+          "{諦|あきら}めようと {思|おも}った"
+        ],
+        "answer": 3,
+        "explanation_vi": "Khi thi trượt, đã bao lần định bỏ cuộc: 何度諦めようと思ったことか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あなたが {来|き}て くれて、（　）{心強|こころづよ}かった ことか。",
+        "options": [
+          "どんなに",
+          "どうしても",
+          "どうか",
+          "なかなか"
+        ],
+        "answer": 0,
+        "explanation_vi": "ことか đi với từ chỉ mức độ どんなに: bạn đến khiến tôi vững dạ biết bao."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{手術|しゅじゅつ}の {成功|せいこう}を {聞|き}いて、{家族|かぞく}は ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+        "options": [
+          "ほっと",
+          "どれほど",
+          "した",
+          "ことか"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 手術の成功を聞いて、家族は どれほど ほっと した ことか (Nghe ca mổ thành công, gia đình đã nhẹ nhõm biết bao). Ô ★ là した.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-koto-kara",
+    "pattern": "〜ことから",
+    "meaning_vi": "Từ chỗ …, vì … (căn cứ, nguồn gốc)",
+    "formation": "V / A thể thường / A な な / である / N である + ことから",
+    "explanation_md": "Nêu **căn cứ để phán đoán** hoặc **lý do, nguồn gốc của tên gọi**: {道|みち}が {濡|ぬ}れて いる**ことから**、{夜中|よなか}に {雨|あめ}が {降|ふ}った と わかる (Từ chỗ đường ướt có thể biết đêm qua trời mưa).\n\nRất hay dùng để giải thích tên gọi: 〜ことから、〜と {呼|よ}ばれて いる / 〜と {名付|なづ}けられた.",
+    "nuance_md": "Văn viết, dùng trong giải thích, báo chí. Với lý do chủ quan thường ngày, dùng から, ので.",
+    "examples": [
+      {
+        "ja": "この {橋|はし}は {形|かたち}が {眼鏡|めがね}に {似|に}て いる ことから、{眼鏡橋|めがねばし}と {呼|よ}ばれて いる。",
+        "vi": "Cây cầu này có hình giống cặp kính nên được gọi là “cầu Kính”."
+      },
+      {
+        "ja": "{指紋|しもん}が {残|のこ}って いた ことから、{犯人|はんにん}が わかった。",
+        "vi": "Nhờ dấu vân tay còn lại mà đã tìm ra thủ phạm."
+      },
+      {
+        "ja": "{富士山|ふじさん}が よく {見|み}える ことから、この {町|まち}は {観光客|かんこうきゃく}に {人気|にんき}が ある。",
+        "vi": "Vì nhìn rõ núi Phú Sĩ nên thị trấn này được khách du lịch ưa chuộng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-koto-dakara",
+        "pattern": "〜ことだから",
+        "note_vi": "ことだから đi sau danh từ chỉ người (彼のことだから) để phán đoán dựa trên tính cách; ことから là căn cứ từ sự việc."
+      },
+      {
+        "slug": "n3-tame-cause",
+        "pattern": "〜ため(に) (nguyên nhân)",
+        "note_vi": "ため nêu nguyên nhân trực tiếp; ことから nhấn mạnh căn cứ phán đoán hay nguồn gốc tên gọi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {花|はな}は {夜|よる}に {咲|さ}く（　）、「{月見草|つきみそう}」と {呼|よ}ばれて いる。",
+        "options": [
+          "ことなく",
+          "ことに",
+          "ことから",
+          "ことだから"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nguồn gốc tên gọi: hoa nở về đêm nên được gọi là “hoa ngắm trăng”: 咲くことから."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{部屋|へや}の {電気|でんき}が ついて いる ことから、（　）。",
+        "options": [
+          "{誰|だれ}か {中|なか}に いる と {考|かんが}えられる",
+          "{誰|だれ}か {中|なか}に いて ほしい",
+          "{誰|だれ}か {中|なか}に {入|はい}りましょう",
+          "{誰|だれ}か {中|なか}に {入|はい}って ください"
+        ],
+        "answer": 0,
+        "explanation_vi": "ことから nêu căn cứ, vế sau là phán đoán: 誰か中にいると考えられる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{顔|かお}が {父親|ちちおや}に よく {似|に}て いる（　）、すぐに {親子|おやこ}だと わかった。",
+        "options": [
+          "ことか",
+          "ことには",
+          "ことなく",
+          "ことから"
+        ],
+        "answer": 3,
+        "explanation_vi": "Từ chỗ mặt rất giống bố nên biết ngay là cha con: 似ていることから."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {島|しま}は {形|かたち}が ＿＿＿ ＿＿＿ ＿＿＿ ★ {呼|よ}ばれて いる。",
+        "options": [
+          "{似|に}て いる",
+          "「{鳥島|とりしま}」と",
+          "{鳥|とり}に",
+          "ことから、"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: この島は形が 鳥に 似ている ことから、「鳥島」と 呼ばれている (Hòn đảo này có hình giống con chim nên được gọi là “đảo Chim”). Ô ★ là 「鳥島」と.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-koto-dakara",
+    "pattern": "〜ことだから",
+    "meaning_vi": "Vì là … (nên chắc chắn)",
+    "formation": "N (người) の + ことだから",
+    "explanation_md": "Dựa vào **tính cách, thói quen của ai đó mà cả người nói và người nghe đều biết** để **phán đoán**: {真面目|まじめ}な {彼|かれ}の**ことだから**、{約束|やくそく}は {守|まも}る だろう (Anh ấy vốn nghiêm túc nên chắc sẽ giữ lời hứa).\n\nVế sau thường là suy đoán: 〜だろう, 〜に違いない, 〜はずだ.",
+    "nuance_md": "Danh từ trước ことだから thường là người hoặc tổ chức quen thuộc. Dùng được cho cả đánh giá tốt lẫn xấu: いつも {遅|おく}れる {彼|かれ}の ことだから、{今日|きょう}も {遅刻|ちこく}する だろう.",
+    "examples": [
+      {
+        "ja": "{優|やさ}しい {彼女|かのじょ}の ことだから、きっと {手伝|てつだ}って くれる。",
+        "vi": "Cô ấy vốn tốt bụng nên chắc chắn sẽ giúp."
+      },
+      {
+        "ja": "{時間|じかん}に {厳|きび}しい {部長|ぶちょう}の ことだから、もう {会議室|かいぎしつ}に いる だろう。",
+        "vi": "Trưởng phòng vốn rất đúng giờ nên chắc đã có mặt ở phòng họp rồi."
+      },
+      {
+        "ja": "あの {子|こ}の ことだから、また {宿題|しゅくだい}を {忘|わす}れた に {違|ちが}いない。",
+        "vi": "Đứa bé đó thì chắc chắn lại quên bài tập rồi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-koto-kara",
+        "pattern": "〜ことから",
+        "note_vi": "ことから là căn cứ từ sự việc; ことだから dựa vào tính cách của người."
+      },
+      {
+        "slug": "n3-ni-chigainai",
+        "pattern": "〜に違いない",
+        "note_vi": "Vế sau của ことだから hay là に違いない, だろう."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{料理|りょうり}が {上手|じょうず}な {母|はは}の（　）、きっと おいしい ケーキを {作|つく}って くれる だろう。",
+        "options": [
+          "ことだから",
+          "ことから",
+          "ことなく",
+          "ことか"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mẹ vốn nấu ăn giỏi nên chắc sẽ làm bánh ngon: 母のことだから."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{心配性|しんぱいしょう}の {父|ちち}の ことだから、（　）。",
+        "options": [
+          "{電話|でんわ}を {待|ま}って いて ください",
+          "{電話|でんわ}を かけましょう",
+          "{今頃|いまごろ} {何度|なんど}も {電話|でんわ}して くる だろう",
+          "{全然|ぜんぜん} {心配|しんぱい}して いない だろう"
+        ],
+        "answer": 2,
+        "explanation_vi": "Bố vốn hay lo nên chắc giờ này sẽ gọi điện nhiều lần: vế sau là suy đoán hợp với tính cách."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）ことだから、{会議|かいぎ}の {資料|しりょう}は もう {準備|じゅんび}して ある はずだ。",
+        "options": [
+          "{几帳面|きちょうめん}な {田中|たなか}さんは",
+          "{几帳面|きちょうめん}な {田中|たなか}さんの",
+          "{几帳面|きちょうめん}な {田中|たなか}さんが",
+          "{几帳面|きちょうめん}な {田中|たなか}さんを"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cấu trúc N の + ことだから: 几帳面な田中さんのことだから (anh Tanaka vốn cẩn thận)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{話|はな}し{好|ず}きな ＿＿＿ ★ ＿＿＿ ＿＿＿ {違|ちが}いない。",
+        "options": [
+          "に",
+          "{彼女|かのじょ}の",
+          "{長電話|ながでんわ}を して いる",
+          "ことだから、"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 話し好きな 彼女の ことだから、長電話をしている に 違いない (Cô ấy vốn thích nói chuyện nên chắc chắn đang buôn điện thoại). Ô ★ là ことだから、.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-koto-naku",
+    "pattern": "〜ことなく",
+    "meaning_vi": "Mà không …",
+    "formation": "V thể từ điển + ことなく",
+    "explanation_md": "Diễn tả **làm việc gì mà không làm (một việc lẽ ra thường xảy ra)**: {彼|かれ}は {休|やす}む**ことなく** {働|はたら}き{続|つづ}けた (Anh ấy làm việc liên tục không nghỉ).\n\nLà cách nói **văn viết, trang trọng** của 〜ないで / 〜ずに. Hay đi với: {休|やす}む, {迷|まよ}う, {諦|あきら}める, {一度|いちど}も〜.",
+    "nuance_md": "Trong hội thoại thường ngày, 〜ないで / 〜ずに tự nhiên hơn. Trước ことなく luôn là thể từ điển (không dùng thể ない).",
+    "examples": [
+      {
+        "ja": "{彼女|かのじょ}は {一度|いちど}も {諦|あきら}める ことなく、{夢|ゆめ}を {追|お}い{続|つづ}けた。",
+        "vi": "Cô ấy theo đuổi ước mơ mà chưa một lần bỏ cuộc."
+      },
+      {
+        "ja": "{迷|まよ}う ことなく、この {道|みち}を {選|えら}んだ。",
+        "vi": "Tôi đã chọn con đường này mà không do dự."
+      },
+      {
+        "ja": "この {工場|こうじょう}は {二十四時間|にじゅうよじかん}、{止|と}まる ことなく {動|うご}いて いる。",
+        "vi": "Nhà máy này hoạt động 24 giờ không ngừng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-zuni",
+        "pattern": "V ずに",
+        "note_vi": "ずに là “không … mà”, dùng rộng; ことなく trang trọng, nhấn mạnh việc lẽ ra thường xảy ra lại không xảy ra."
+      },
+      {
+        "slug": "n2-nai-koto-ni-wa",
+        "pattern": "〜ないことには",
+        "note_vi": "ないことには là “nếu không … thì không”; ことなく là “mà không …”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {誰|だれ}にも {相談|そうだん}する（　）、{会社|かいしゃ}を {辞|や}めて しまった。",
+        "options": [
+          "ことには",
+          "ことなく",
+          "ことから",
+          "ことだから"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nghỉ việc mà không bàn với ai: 相談することなく."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{選手|せんしゅ}たちは {最後|さいご}まで {諦|あきら}める ことなく、（　）。",
+        "options": [
+          "{諦|あきら}めて しまった",
+          "{試合|しあい}を やめた",
+          "{途中|とちゅう}で {帰|かえ}った",
+          "{戦|たたか}い{抜|ぬ}いた"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không bỏ cuộc đến phút cuối và đã chiến đấu đến cùng: 戦い抜いた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}の {日|ひ}も {風|かぜ}の {日|ひ}も、{一日|いちにち}も（　）{練習|れんしゅう}を {続|つづ}けた。",
+        "options": [
+          "{休|やす}む ことなく",
+          "{休|やす}まない ことなく",
+          "{休|やす}んだ ことなく",
+          "{休|やす}み ことなく"
+        ],
+        "answer": 0,
+        "explanation_vi": "ことなく đi sau thể từ điển: 休むことなく (không nghỉ ngày nào)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{祖父|そふ}は ＿＿＿ ＿＿＿ ＿＿＿ ★ {続|つづ}けて いる。",
+        "options": [
+          "{五十年|ごじゅうねん}、",
+          "{休|やす}む ことなく",
+          "{日記|にっき}を {書|か}き",
+          "{一日|いちにち}も"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 祖父は 五十年、一日も 休むことなく 日記を書き 続けている (Ông tôi viết nhật ký suốt năm mươi năm không nghỉ ngày nào). Ô ★ là 日記を書き.",
+        "meta": {
+          "order": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-koto-ni",
+    "pattern": "〜ことに",
+    "meaning_vi": "Thật là … (là)",
+    "formation": "V た / A い / A な な + ことに",
+    "explanation_md": "Đặt **ở đầu câu** để nêu trước **cảm xúc của người nói** về sự việc kể ở vế sau: {残念|ざんねん}な**ことに**、{試合|しあい}は {中止|ちゅうし}に なった (Thật đáng tiếc là trận đấu đã bị hủy).\n\nĐi với từ chỉ cảm xúc: {驚|おどろ}いた, {困|こま}った, {残念|ざんねん}な, {嬉|うれ}しい, {不思議|ふしぎ}な, {悲|かな}しい, ありがたい.",
+    "nuance_md": "Văn viết. Chỉ đi với từ chỉ cảm xúc, không dùng với động từ hành động (×{食|た}べた ことに). Vế sau là sự việc, không phải ý chí hay yêu cầu.",
+    "examples": [
+      {
+        "ja": "{驚|おどろ}いた ことに、{彼|かれ}は {一人|ひとり}で {世界一周|せかいいっしゅう}を した そうだ。",
+        "vi": "Thật ngạc nhiên là nghe nói anh ấy đã đi vòng quanh thế giới một mình."
+      },
+      {
+        "ja": "{嬉|うれ}しい ことに、{来月|らいげつ} {孫|まご}が {生|う}まれる。",
+        "vi": "Thật vui là tháng sau tôi sẽ có cháu."
+      },
+      {
+        "ja": "{困|こま}った ことに、{財布|さいふ}を {家|いえ}に {忘|わす}れて きて しまった。",
+        "vi": "Khổ nỗi tôi lại để quên ví ở nhà."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-koto-ka",
+        "pattern": "〜ことか",
+        "note_vi": "ことか đứng cuối câu (どんなに〜ことか); ことに đứng đầu câu nêu cảm xúc."
+      },
+      {
+        "slug": "n3-koto-da",
+        "pattern": "〜ことだ",
+        "note_vi": "ことだ là lời khuyên ở cuối câu."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）ことに、{財布|さいふ}を {拾|ひろ}った {人|ひと}が {交番|こうばん}に {届|とど}けて くれた。",
+        "options": [
+          "ありがたさ",
+          "ありがた",
+          "ありがたい",
+          "ありがたく"
+        ],
+        "answer": 2,
+        "explanation_vi": "A い + ことに: ありがたいことに (thật may mắn là)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{不思議|ふしぎ}な（　）、{誰|だれ}も その {音|おと}に {気|き}づかなかった。",
+        "options": [
+          "ことに",
+          "ことか",
+          "ことから",
+          "ことなく"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nêu cảm xúc ở đầu câu: 不思議なことに (lạ thay)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{悲|かな}しい ことに、（　）。",
+        "options": [
+          "{公園|こうえん}で {遊|あそ}びましょう",
+          "{公園|こうえん}へ {行|い}って ください",
+          "{公園|こうえん}で {遊|あそ}ぼうと {思|おも}う",
+          "{子|こ}どもの ころ {遊|あそ}んだ {公園|こうえん}が なくなって しまった"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của ことに là sự việc, không phải rủ rê, yêu cầu hay ý định."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{驚|おどろ}いた ＿＿＿ ★ ＿＿＿ ＿＿＿ {合格|ごうかく}した。",
+        "options": [
+          "{勉強|べんきょう}しなかった",
+          "{一度|いちど}も",
+          "{弟|おとうと}が",
+          "ことに、"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 驚いた ことに、一度も 勉強しなかった 弟が 合格した (Thật ngạc nhiên là em trai chẳng học lần nào lại đỗ). Ô ★ là 一度も.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-nai-koto-ni-wa",
+    "pattern": "〜ないことには",
+    "meaning_vi": "Nếu không … thì không (thể) …",
+    "formation": "V ない / A い くない / A な でない / N でない + ことには",
+    "explanation_md": "Nêu **điều kiện cần**: nếu điều kiện đó không xảy ra thì **sự việc ở vế sau không thể thực hiện**: {実際|じっさい}に {使|つか}って みない**ことには**、{良|よ}いか {悪|わる}いか わからない (Nếu không dùng thử thì không biết tốt hay xấu).\n\nVế sau luôn là **phủ định**: 〜ない, 〜できない, 〜わからない, {始|はじ}まらない.",
+    "nuance_md": "Gần nghĩa với 〜なければ〜ない, 〜てからでないと nhưng nhấn mạnh hơn. Văn nói: 〜ないと.",
+    "examples": [
+      {
+        "ja": "{本人|ほんにん}に {聞|き}いて みない ことには、{本当|ほんとう}の {理由|りゆう}は わからない。",
+        "vi": "Nếu không hỏi chính người đó thì không biết được lý do thật."
+      },
+      {
+        "ja": "{全員|ぜんいん}が そろわない ことには、{会議|かいぎ}を {始|はじ}められない。",
+        "vi": "Nếu chưa đủ mặt mọi người thì không thể bắt đầu cuộc họp."
+      },
+      {
+        "ja": "{健康|けんこう}で ない ことには、{仕事|しごと}も {続|つづ}けられない。",
+        "vi": "Nếu không khỏe mạnh thì cũng không thể tiếp tục làm việc."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-te-kara-de-nai-to",
+        "pattern": "〜てからでないと",
+        "note_vi": "てからでないと nhấn mạnh thứ tự “phải làm A trước”; ないことには nhấn mạnh điều kiện cần."
+      },
+      {
+        "slug": "n2-koto-naku",
+        "pattern": "〜ことなく",
+        "note_vi": "ことなく là “mà không …”, không phải điều kiện."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{実物|じつぶつ}を {見|み}ない（　）、{買|か}うか どうか {決|き}められない。",
+        "options": [
+          "ことには",
+          "ことなく",
+          "ことから",
+          "ことに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nếu không xem tận mắt thì không quyết được: 見ないことには."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}が {止|や}まない ことには、（　）。",
+        "options": [
+          "{試合|しあい}が {始|はじ}まった",
+          "{試合|しあい}を {始|はじ}めて ください",
+          "{試合|しあい}は {始|はじ}められない",
+          "{試合|しあい}を {始|はじ}めよう"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau của ないことには là phủ định: 試合は始められない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "お{金|かね}が（　）ことには、{留学|りゅうがく}は {無理|むり}だ。",
+        "options": [
+          "{貯|た}まって",
+          "{貯|た}まらない",
+          "{貯|た}まる",
+          "{貯|た}まった"
+        ],
+        "answer": 1,
+        "explanation_vi": "Mẫu là V ない + ことには: 貯まらないことには (nếu không tích đủ tiền)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "やって ★ ＿＿＿ ＿＿＿ ＿＿＿ わからない。",
+        "options": [
+          "できるか",
+          "ことには、",
+          "どうか",
+          "みない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: やって みない ことには、できるか どうか わからない (Không làm thử thì không biết có làm được không). Ô ★ là みない.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  }
+]
