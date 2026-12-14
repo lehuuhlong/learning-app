@@ -59,7 +59,9 @@ export function checkJapanese(markup: string, label: string, r: QaReport, opts: 
     const missing = unannotatedKanji(markup.replace(/__[^_]+__/g, ""));
     if (missing.length) r.errors.push(`${label}: thiếu furigana cho ${[...new Set(missing)].join("")}`);
   }
-  if (!HAS_KANA_RE.test(stripFurigana(markup)) && countKanji(stripFurigana(markup)) === 0) {
+  // A lone Ａ/Ｂ line labels the texts of an integrated reading passage; it has no Japanese words.
+  const labelOnly = /^[Ａ-Ｚ]$/.test(markup.trim());
+  if (!labelOnly && !HAS_KANA_RE.test(stripFurigana(markup)) && countKanji(stripFurigana(markup)) === 0) {
     r.warnings.push(`${label}: không có chữ tiếng Nhật`);
   }
 }

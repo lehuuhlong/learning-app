@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  checkJapanese,
   checkKanjiVi,
   checkMockQuestionShape,
   checkQuestion,
@@ -94,6 +95,16 @@ describe("checkKanjiVi", () => {
   it("requires upper-case single syllables", () => {
     const r = checkKanjiVi({ character: "日", han_viet: ["nhật", "NHẬT BẢN"], meaning_vi: "mặt trời, ngày", mnemonic_vi: "" });
     expect(r.errors.length).toBe(2);
+  });
+});
+
+describe("checkJapanese", () => {
+  it("accepts a lone Ａ/Ｂ label line but flags other text with no Japanese", () => {
+    const r = { errors: [] as string[], warnings: [] as string[] };
+    checkJapanese("Ａ", "label", r);
+    expect(r.warnings).toEqual([]);
+    checkJapanese("hello", "latin", r);
+    expect(r.warnings.length).toBe(1);
   });
 });
 
