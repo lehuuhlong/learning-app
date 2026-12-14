@@ -140,7 +140,7 @@ headword	reading	pos	note	en	jmdict	rank
 季節	きせつ	noun		season (in reference to weather)	1222840	1750
 興味	きょうみ	noun		interest (in something)	1238410	1750
 郊外	こうがい	noun		suburb, outskirts	1282490	1750
-答	こたえ	noun		answer, response	1449530	1750
+答え	こたえ	noun		answer, response	1449530	1750
 仕方	しかた	noun		way (of doing something)	1594110	1750
 失敗	しっぱい	noun,verb-3		failure, mistake	1320140	1750
 心配	しんぱい	noun,verb-3,na-adj		worry, concern	1360930	1750
@@ -265,7 +265,7 @@ headword	reading	pos	note	en	jmdict	rank
 倍	ばい	noun		double	1473230	4250
 旅館	りょかん	noun		a Japanese inn	1553130	4250
 屋上	おくじょう	noun		rooftop	1182710	4750
-落る	おちる	verb-2		to fall, to drop	1548550	4750
+落ちる	おちる	verb-2		to fall, to drop	1548550	4750
 火事	かじ	noun		fire	1193950	4750
 考える	かんがえる	verb-2		to think (about); to consider	1281020	4750
 講堂	こうどう	noun		auditorium	1282340	4750
@@ -327,7 +327,7 @@ headword	reading	pos	note	en	jmdict	rank
 楽しむ	たのしむ	verb-1		to enjoy	1207270	7750
 連れる	つれる	verb-2		to lead, to take (a person)	1559290	7750
 見える	みえる	verb-2		to be visible; -- polite verb meaning 来る (くる) --	1259140	7750
-落す	おとす	verb-1		to drop, to lose	1589260	8250
+落とす	おとす	verb-1		to drop, to lose	1589260	8250
 下宿	げしゅく	noun,verb-3		lodging, boarding house	1185290	8250
 手袋	てぶくろ	noun		glove(s)	1328090	8250
 始める	はじめる	verb-2		to start, to begin	1307550	8250
@@ -379,7 +379,7 @@ headword	reading	pos	note	en	jmdict	rank
 挨拶	あいさつ	noun,verb-3		greet(ing)	1151120	11750
 致す	いたす	verb-1		-- extra-modest expression for する --	1421900	11750
 写す	うつす	verb-1		to copy (v.t.); to photograph	1588320	11750
-下る	さがる	verb-1		to descend, to drop, to fall	1184160	11750
+下がる	さがる	verb-1		to descend, to drop, to fall	1184160	11750
 進む	すすむ	verb-1		to advance, to proceed	1365980	11750
 大抵	たいてい	noun,na-adj,adverb		generally, usually	1414580	11750
 正しい	ただしい	i-adj		correct	1376600	11750

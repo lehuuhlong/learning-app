@@ -1,0 +1,360 @@
+# Nghĩa tiếng Việt cho từ N5 bổ sung (danh sách JLPT mở). Dòng: từ[/cách đọc] ;; nghĩa [;; HÁN VIỆT]
+後 ;; sau, phía sau; lát nữa
+一番 ;; nhất, số một; thứ nhất
+家庭 ;; gia đình
+九/きゅう ;; số chín
+九/く ;; số chín
+五 ;; số năm
+声 ;; giọng nói, tiếng (người, chim)
+三 ;; số ba
+四 ;; số bốn
+七 ;; số bảy
+自動車 ;; ô tô, xe hơi
+自分 ;; bản thân, tự mình
+十 ;; mười
+八 ;; số tám
+話 ;; câu chuyện, cuộc nói chuyện
+問題 ;; vấn đề; câu hỏi (bài tập)
+六 ;; số sáu
+一緒 ;; cùng nhau
+色 ;; màu sắc
+絵 ;; bức tranh
+英語 ;; tiếng Anh
+おととし ;; năm kia
+結婚 ;; kết hôn
+生徒 ;; học sinh
+先月 ;; tháng trước
+大変 ;; rất, vô cùng; vất vả, khó khăn
+電気 ;; điện; đèn điện
+年 ;; năm; tuổi
+半分 ;; một nửa
+本当 ;; thật, sự thật
+練習 ;; luyện tập
+青 ;; màu xanh (dương)
+紙 ;; giấy
+黒 ;; màu đen
+授業 ;; giờ học, tiết học
+白 ;; màu trắng
+そば ;; bên cạnh, gần; mì soba
+大使館 ;; đại sứ quán
+建物 ;; tòa nhà, công trình
+番号 ;; số (điện thoại, thứ tự)
+毎年 ;; hằng năm
+緑 ;; màu xanh lá
+村 ;; làng
+門 ;; cổng
+横 ;; bên cạnh; chiều ngang
+大きな ;; to, lớn
+大勢 ;; đông người
+〜時/とき ;; khi, lúc
+池 ;; ao
+入口 ;; lối vào
+警官 ;; cảnh sát
+玄関 ;; cửa ra vào, sảnh vào nhà
+地図 ;; bản đồ
+どの ;; nào (trong số nhiều cái)
+歯 ;; răng
+橋 ;; cây cầu
+文章 ;; câu văn, bài văn
+毎週 ;; hằng tuần
+毎月 ;; hằng tháng
+みんな ;; mọi người, tất cả
+留学生 ;; du học sinh
+女の子 ;; bé gái, cô gái
+角 ;; góc (bàn, phố)
+塩 ;; muối
+〜すぎ ;; quá (mức); hơn, quá (giờ)
+庭 ;; vườn, sân
+皆さん ;; mọi người, các bạn
+四つ ;; bốn cái
+りっぱ ;; tuyệt vời, đáng nể, hoành tráng
+嫌 ;; ghét, không thích
+男の子 ;; bé trai, cậu bé
+階段 ;; cầu thang
+台所 ;; nhà bếp
+戸 ;; cửa (kiểu Nhật)
+夕方 ;; chiều tối
+押す ;; ấn, đẩy
+〜階 ;; tầng (đếm tầng nhà)
+牛肉 ;; thịt bò
+結構 ;; khá; đủ rồi, được rồi; tuyệt
+砂糖 ;; đường (ăn)
+食堂 ;; nhà ăn, căng tin
+大好き ;; rất thích
+たて ;; chiều dọc, chiều dài
+頼む ;; nhờ, yêu cầu; gọi (món)
+食べ物 ;; đồ ăn, thức ăn
+出口 ;; lối ra
+鼻 ;; mũi
+冷蔵庫 ;; tủ lạnh
+浴びる ;; tắm (vòi sen); hứng chịu
+五つ ;; năm cái
+映画館 ;; rạp chiếu phim
+作文 ;; bài văn, tập làm văn
+背 ;; chiều cao (người); lưng
+洗濯 ;; giặt giũ
+掃除 ;; dọn dẹp, quét dọn
+荷物 ;; hành lý, đồ đạc
+箱 ;; hộp, thùng
+喫茶店 ;; quán cà phê
+切符 ;; vé (tàu, xe)
+辺 ;; vùng, khu vực xung quanh
+廊下 ;; hành lang
+黄色 ;; màu vàng
+切る ;; cắt; cúp (máy điện thoại)
+交差点 ;; ngã tư
+封筒 ;; phong bì
+毎朝 ;; mỗi sáng ;; MỖI TRIÊU
+洋服 ;; quần áo kiểu Âu
+渡す ;; đưa, trao cho
+〜週間 ;; (số) tuần
+背広 ;; bộ com-lê
+下さい ;; xin hãy (cho tôi); làm ơn
+紅茶 ;; trà đen (hồng trà)
+多分 ;; có lẽ
+誰 ;; ai
+止まる ;; dừng lại
+七つ ;; bảy cái
+貼る ;; dán
+余り ;; (không) lắm; phần thừa
+丈夫 ;; chắc chắn, bền; khỏe mạnh
+茶色 ;; màu nâu
+できる ;; có thể; làm xong; được tạo ra
+晴れ ;; trời nắng, trời quang
+向こう ;; phía bên kia; đằng ấy
+登る ;; leo, trèo
+細い ;; mảnh, gầy, thon
+上着 ;; áo khoác
+初め ;; lúc đầu, ban đầu
+豚肉 ;; thịt lợn
+交番 ;; đồn cảnh sát (nhỏ), bốt cảnh sát
+強い ;; mạnh
+欲しい ;; muốn có
+毎晩 ;; mỗi tối
+昨夜 ;; tối qua
+靴下 ;; tất, vớ
+今朝 ;; sáng nay ;; KIM TRIÊU
+〜語 ;; tiếng (ngôn ngữ); từ
+箸 ;; đũa
+丸い ;; tròn
+薄い ;; mỏng; nhạt
+掛ける ;; treo; đeo (kính); gọi (điện thoại)
+曇り ;; trời nhiều mây
+飲み物 ;; đồ uống
+太い ;; to, dày; béo
+万年筆 ;; bút máy
+九つ ;; chín cái
+茶碗 ;; bát ăn cơm, chén
+飛ぶ ;; bay; nhảy
+灰皿 ;; gạt tàn
+締める ;; thắt, buộc chặt
+鶏肉 ;; thịt gà
+弱い ;; yếu
+ああ ;; à, ồ; vâng
+赤 ;; màu đỏ
+開く ;; (cửa) mở
+明後日 ;; ngày kia
+あの ;; ... kia; à, ờ (khi ngập ngừng)
+アパート ;; căn hộ, chung cư
+いかが ;; thế nào (lịch sự)
+一日 ;; một ngày
+五日 ;; ngày mùng năm; năm ngày
+入れる ;; cho vào, bỏ vào
+うち ;; nhà
+生まれる ;; được sinh ra
+うるさい ;; ồn ào; phiền phức
+ええ ;; vâng, ừ
+エレベーター ;; thang máy
+お〜 ;; (tiền tố lịch sự)
+お菓子 ;; bánh kẹo
+置く ;; đặt, để
+奥さん ;; vợ (người khác)
+おじいさん ;; ông; ông cụ
+お手洗い ;; nhà vệ sinh
+お腹 ;; bụng
+おばあさん ;; bà; bà cụ
+お風呂 ;; bồn tắm; việc tắm
+〜か月 ;; (số) tháng
+方 ;; vị, người (lịch sự); cách (làm)
+〜月 ;; tháng (trong năm)
+カップ ;; cốc, tách
+カメラ ;; máy ảnh
+〜がる ;; (người khác) tỏ ra, cảm thấy
+カレー ;; cà ri
+カレンダー ;; lịch
+〜側 ;; bên, phía
+ギター ;; đàn ghi-ta
+キログラム ;; ki-lô-gam
+キロメートル ;; ki-lô-mét
+〜くらい ;; khoảng, chừng
+クラス ;; lớp học
+グラム ;; gam
+〜個 ;; cái, quả (đếm vật nhỏ)
+コート ;; áo khoác dài; sân (quần vợt)
+九日 ;; ngày mùng chín; chín ngày
+こちら ;; phía này; vị này (lịch sự)
+こっち ;; phía này, chỗ này
+コップ ;; cốc, ly
+この ;; ... này
+コピー ;; sao chép, phô-tô
+〜ごろ ;; khoảng (thời điểm)
+こんな ;; như thế này
+さあ ;; nào; ừm (không biết)
+先 ;; phía trước; trước; tương lai
+咲く ;; (hoa) nở
+〜さん ;; anh, chị, ông, bà (gọi tên)
+〜時/じ ;; ... giờ
+しかし ;; tuy nhiên, nhưng
+字引 ;; từ điển
+じゃあ ;; vậy thì
+シャツ ;; áo sơ mi
+シャワー ;; vòi sen
+〜中/じゅう ;; suốt, khắp (cả ngày, cả nước)
+〜人/じん ;; người (nước ...)
+スカート ;; váy
+すぐに ;; ngay lập tức
+〜ずつ ;; từng, mỗi (một ít)
+ストーブ ;; lò sưởi
+スプーン ;; cái thìa
+スポーツ ;; thể thao
+ズボン ;; quần dài
+セーター ;; áo len
+ゼロ ;; số không
+そう ;; như vậy, thế
+そちら ;; phía đó; vị đó (lịch sự)
+そっち ;; phía đó, chỗ đó
+その ;; ... đó
+それでは ;; vậy thì, thế thì
+〜だけ ;; chỉ
+〜たち ;; các, những (số nhiều)
+小さな ;; nhỏ, bé
+〜中/ちゅう ;; đang (trong lúc)
+丁度 ;; vừa đúng, vừa vặn
+次 ;; tiếp theo
+着く ;; đến nơi
+つける ;; bật (đèn); gắn vào
+勤める ;; làm việc (cho công ty)
+テープ ;; băng dính; băng cát-xét
+テーブル ;; cái bàn
+テスト ;; bài kiểm tra
+では ;; vậy thì
+デパート ;; cửa hàng bách hóa
+〜度 ;; lần; độ
+どう ;; thế nào
+どうぞ ;; xin mời
+どうも ;; cảm ơn; rất
+十日 ;; ngày mùng mười; mười ngày
+所 ;; nơi, chỗ
+どちら ;; phía nào, cái nào; ở đâu (lịch sự)
+どっち ;; cái nào, phía nào
+どなた ;; vị nào, ai (lịch sự)
+どんな ;; như thế nào, loại gì
+ナイフ ;; con dao
+鳴く ;; (chim, thú) kêu, hót
+無くす ;; làm mất, đánh mất
+なぜ ;; tại sao
+〜など ;; vân vân, như là
+七日 ;; ngày mùng bảy; bảy ngày
+並べる ;; xếp thành hàng, bày ra
+何〜 ;; mấy, bao nhiêu (tiền tố)
+〜日 ;; ngày
+ニュース ;; tin tức
+〜人/にん ;; người (đếm người)
+温い ;; âm ấm, nguội
+ネクタイ ;; cà vạt
+〜年 ;; năm
+ノート ;; vở
+パーティー ;; bữa tiệc
+葉書 ;; bưu thiếp
+はく ;; mặc (quần, váy); đi (giày)
+初めて ;; lần đầu tiên
+バター ;; bơ
+二十日 ;; ngày hai mươi; hai mươi ngày
+〜番 ;; số ...; thứ ...
+ハンカチ ;; khăn tay
+引く ;; kéo; tra (từ điển); bị (cảm)
+一月/ひとつき ;; một tháng
+フィルム ;; phim (máy ảnh)
+プール ;; bể bơi
+フォーク ;; cái nĩa
+吹く ;; thổi
+二日 ;; ngày mùng hai; hai ngày
+〜分 ;; phút
+ページ ;; trang
+ベッド ;; giường
+ペン ;; bút
+ボールペン ;; bút bi
+外 ;; khác, ngoài ra
+ポケット ;; túi (quần áo)
+ポスト ;; hòm thư
+ボタン ;; cái nút, cúc áo
+ホテル ;; khách sạn
+まっすぐ ;; thẳng
+マッチ ;; diêm
+磨く ;; đánh (răng); đánh bóng
+三日 ;; ngày mùng ba; ba ngày
+六日 ;; ngày mùng sáu; sáu ngày
+六つ ;; sáu cái
+メートル ;; mét
+もしもし ;; a lô
+物 ;; đồ vật
+八つ ;; tám cái
+やる ;; làm; cho (người dưới, con vật)
+八日 ;; ngày mùng tám; tám ngày
+四日 ;; ngày mùng bốn; bốn ngày
+ラジオ ;; đài, radio
+ラジカセ ;; máy cát-xét có radio
+レコード ;; đĩa hát
+ワイシャツ ;; áo sơ mi (công sở)
+重い ;; nặng
+八百屋 ;; cửa hàng rau quả
+再来年 ;; năm sau nữa
+晴れる ;; (trời) nắng, quang đãng
+要る ;; cần
+花瓶 ;; bình hoa
+消す ;; tắt; xóa
+違う ;; khác; sai
+本棚 ;; giá sách
+あちら ;; phía kia; vị kia (lịch sự)
+あっち ;; phía kia, đằng kia
+誰か ;; ai đó
+出かける ;; ra ngoài, đi ra
+厚い ;; dày
+今晩 ;; tối nay
+疲れる ;; mệt
+困る ;; khó xử, gặp rắc rối
+若い ;; trẻ
+醤油 ;; xì dầu, nước tương
+片仮名 ;; chữ katakana
+可愛い ;; dễ thương, đáng yêu
+石鹸 ;; xà phòng
+同じ ;; giống nhau, cùng
+軽い ;; nhẹ
+なる ;; trở thành, trở nên
+汚い ;; bẩn
+見せる ;; cho xem
+平仮名 ;; chữ hiragana
+零 ;; số không
+たばこ ;; thuốc lá
+危ない ;; nguy hiểm
+消える ;; tắt; biến mất
+一昨日 ;; hôm kia
+おまわりさん ;; chú cảnh sát
+夕飯 ;; bữa tối
+黄色い ;; màu vàng
+差す ;; giương (ô)
+閉まる ;; (cửa) đóng
+曇る ;; (trời) có mây, âm u
+飴 ;; kẹo
+ない ;; không có
+かぶる ;; đội (mũ)
+かかる ;; mất, tốn (thời gian, tiền)
+テープレコーダー ;; máy ghi âm
+私/わたくし ;; tôi (trang trọng)
+お皿 ;; cái đĩa
+伯父さん ;; chú, bác (trai); chú (người đàn ông trung niên)
+伯母さん ;; cô, dì, bác (gái); cô (người phụ nữ trung niên)
+〜杯 ;; cốc, chén, bát (đếm)
+ペット ;; thú cưng
+〜屋 ;; cửa hàng ...; người bán ...
+ゆっくりと ;; chậm rãi, thong thả

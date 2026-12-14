@@ -52,7 +52,7 @@ const { values: args, positionals } = parseArgs({
 type Raw = { expression: string; reading: string; meaning: string };
 type Clean = { headword: string; reading: string; note: string; hints: Set<string> };
 
-/** Entries the general rules would get wrong, by the list's expression. `null` drops one. */
+/** Entries the general rules would get wrong, by the list's expression (or `expression|reading`). `null` drops one. */
 const SPECIAL: Record<string, Omit<Clean, "hints">[] | null> = {
   "伯父; 叔父さん": [{ headword: "伯父さん", reading: "おじさん", note: "" }],
   "伯母さん; 叔母さん": [{ headword: "伯母さん", reading: "おばさん", note: "" }],
@@ -82,6 +82,10 @@ const SPECIAL: Record<string, Omit<Clean, "hints">[] | null> = {
   "×": [{ headword: "ばつ", reading: "ばつ", note: "" }],
   蒸す: [{ headword: "蒸す", reading: "むす", note: "" }],
   お金持ち: [{ headword: "お金持ち", reading: "おかねもち", note: "" }],
+  答: [{ headword: "答え", reading: "こたえ", note: "" }],
+  "下る|さがる": [{ headword: "下がる", reading: "さがる", note: "" }],
+  落る: [{ headword: "落ちる", reading: "おちる", note: "" }],
+  落す: [{ headword: "落とす", reading: "おとす", note: "" }],
   ラジオカセ: [{ headword: "ラジカセ", reading: "ラジカセ", note: "" }],
   "〜 (まる) ごと": [{ headword: "丸ごと", reading: "まるごと", note: "" }],
   "〜(日本) 式": [{ headword: "〜式", reading: "しき", note: "" }],
@@ -114,7 +118,7 @@ function stripNotes(text: string): { text: string; notes: string[] } {
 }
 
 export function cleanEntry(raw: Raw): Clean[] {
-  const special = SPECIAL[raw.expression];
+  const special = SPECIAL[`${raw.expression}|${raw.reading}`] ?? SPECIAL[raw.expression];
   if (special === null) return [];
   if (special) return special.map((s) => ({ ...s, hints: new Set() }));
 

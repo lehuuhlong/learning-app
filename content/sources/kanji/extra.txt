@@ -1,0 +1,25 @@
+# Âm Hán Việt của kanji có trong từ vựng nhưng không nằm trong danh sách kanji JLPT: 字 ;; ÂM1,ÂM2 ;; nghĩa
+分 ;; PHÂN,PHẬN ;; phân chia; phút; phần
+誰 ;; THÙY ;; ai
+貼 ;; THIẾP ;; dán
+丈 ;; TRƯỢNG ;; chiều dài; vững chắc
+箸 ;; TRỨ ;; đôi đũa
+碗 ;; OẢN ;; cái bát
+無 ;; VÔ ;; không, không có
+醤 ;; TƯƠNG ;; nước tương
+可 ;; KHẢ ;; có thể, được
+鹸 ;; KIỀM ;; xà phòng; kiềm
+飴 ;; DI ;; kẹo
+坊 ;; PHƯỜNG ;; phường; nhà sư; bé trai
+嘘 ;; HƯ ;; lời nói dối
+挨 ;; AI ;; đẩy; (trong 挨拶: chào hỏi)
+拶 ;; TẠT ;; ép sát; (trong 挨拶: chào hỏi)
+噛 ;; GIẢO ;; cắn, nhai
+頃 ;; KHOẢNH ;; khoảng (thời gian), lúc
+叱 ;; SẤT ;; mắng
+凄 ;; THÊ ;; ghê gớm, dữ dội
+痩 ;; SẤU ;; gầy
+匂 ;; MÙI ;; mùi thơm (chữ Nhật tự tạo)
+喉 ;; HẦU ;; cổ họng
+噌 ;; TĂNG ;; (trong 味噌: tương miso)
+濡 ;; NHU ;; ướt
