@@ -38,19 +38,19 @@
         "mondai_type": "sentence_order",
         "stem": "あした ＿＿＿ ＿＿＿ ★ ＿＿＿。",
         "options": [
-          "を",
-          "{買|か}います",
           "デパートで",
-          "くつ"
+          "くつ",
+          "を",
+          "{買|か}います"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Câu đúng: あしたデパートでくつを買います (Ngày mai tôi mua giày ở trung tâm thương mại). Vị trí ★ là を.",
         "meta": {
           "order": [
-            2,
-            3,
             0,
-            1
+            1,
+            2,
+            3
           ]
         }
       }
@@ -83,12 +83,12 @@
         "mondai_type": "grammar_form",
         "stem": "{日曜日|にちようび}、{友達|ともだち}（　）テニスを しました。",
         "options": [
-          "と",
-          "を",
           "が",
-          "へ"
+          "へ",
+          "と",
+          "を"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Chơi tennis cùng bạn: と."
       },
       {
@@ -138,24 +138,24 @@
         "mondai_type": "grammar_form",
         "stem": "あした いっしょに {図書館|としょかん}で {勉強|べんきょう}し（　）。",
         "options": [
-          "ませんか",
           "ませんでした",
           "ました",
-          "でしたか"
+          "でしたか",
+          "ませんか"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Rủ cùng học vào ngày mai: Vませんか."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "A「こんばん カラオケに {行|い}きませんか。」B「すみません、こんばんは（　）。」",
         "options": [
+          "どうぞ",
           "ちょっと…",
           "{行|い}きましょう",
-          "はい、{行|い}きません",
-          "どうぞ"
+          "はい、{行|い}きません"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Từ chối khéo bằng ちょっと… (hơi bận/không tiện)."
       }
     ]
@@ -193,24 +193,24 @@
         "mondai_type": "grammar_form",
         "stem": "A「いっしょに {帰|かえ}りませんか。」B「ええ、{帰|かえ}り（　）。」",
         "options": [
+          "ました",
           "ましょう",
           "ません",
-          "ませんか",
-          "ました"
+          "ませんか"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Đáp lại lời mời một cách đồng ý: ええ、〜ましょう."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{重|おも}そうですね。{荷物|にもつ}を {持|も}ち（　）。",
         "options": [
-          "ましょうか",
           "ませんでした",
           "ましたか",
-          "ません"
+          "ません",
+          "ましょうか"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Đề nghị giúp người khác: Vましょうか (Để tôi xách giúp nhé?)."
       }
     ]
@@ -260,24 +260,24 @@
         "mondai_type": "grammar_form",
         "stem": "この へやは あまり {広|ひろ}（　）。",
         "options": [
-          "くないです",
-          "いじゃありません",
           "じゃないです",
-          "いません"
+          "いません",
+          "くないです",
+          "いじゃありません"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "あまり đi với phủ định; phủ định của ひろい là ひろくないです."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "きのうの {天気|てんき}は（　）です。",
         "options": [
-          "よかった",
-          "いかった",
           "いいでした",
-          "よいかった"
+          "よいかった",
+          "よかった",
+          "いかった"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "いい là ngoại lệ: quá khứ là よかったです."
       }
     ]
@@ -327,24 +327,24 @@
         "mondai_type": "grammar_form",
         "stem": "{先週|せんしゅう}は ひま（　）。",
         "options": [
-          "でした",
           "かったです",
           "くなかったです",
-          "いでした"
+          "いでした",
+          "でした"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Quá khứ của tính từ な: ひまでした (Tuần trước tôi rảnh)."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "この {部屋|へや}は とても（　）です。",
         "options": [
+          "きれいく",
           "きれい",
           "きれいな",
-          "きれく",
-          "きれいく"
+          "きれく"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Cuối câu, tính từ な đứng trước です không có な: きれいです."
       }
     ]
@@ -382,24 +382,24 @@
         "mondai_type": "grammar_form",
         "stem": "{庭|にわ}に {犬|いぬ}が（　）。",
         "options": [
+          "します",
           "います",
           "あります",
-          "です",
-          "します"
+          "です"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Con chó là động vật nên dùng います."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{机|つくえ}の {上|うえ}（　）{辞書|じしょ}が あります。",
         "options": [
-          "に",
           "で",
           "を",
-          "へ"
+          "へ",
+          "に"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Nơi tồn tại dùng に."
       },
       {
@@ -444,24 +444,24 @@
         "mondai_type": "grammar_form",
         "stem": "わたしは スポーツ（　）{好|す}きです。",
         "options": [
-          "が",
-          "を",
           "に",
-          "で"
+          "で",
+          "が",
+          "を"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "好きです đi với が: スポーツが好きです."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "わたしは {英語|えいご}が（　）{分|わ}かりません。",
         "options": [
-          "あまり",
-          "だいたい",
           "たくさん",
-          "すこし"
+          "すこし",
+          "あまり",
+          "だいたい"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "あまり đi với phủ định: Tôi không hiểu tiếng Anh lắm."
       }
     ]
@@ -511,12 +511,12 @@
         "mondai_type": "grammar_form",
         "stem": "A「（　）{日本語|にほんご}を {勉強|べんきょう}しますか。」B「{日本|にほん}で はたらきたいですから。」",
         "options": [
-          "どうして",
           "どこで",
           "いつ",
-          "だれと"
+          "だれと",
+          "どうして"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "B trả lời lý do (〜から), nên A hỏi どうして (tại sao)."
       }
     ]
@@ -554,24 +554,24 @@
         "mondai_type": "grammar_form",
         "stem": "つかれましたから、はやく {寝|ね}（　）です。",
         "options": [
+          "ほしい",
           "たい",
           "たく",
-          "て",
-          "ほしい"
+          "て"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Muốn đi ngủ sớm: 寝ます → 寝たいです."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{寒|さむ}いですから、どこへも {行|い}き（　）です。",
         "options": [
+          "ないたい",
           "たくない",
           "たいない",
-          "たいじゃない",
-          "ないたい"
+          "たいじゃない"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Phủ định của たい chia như tính từ い: 行きたくないです."
       }
     ]
@@ -604,12 +604,12 @@
         "mondai_type": "grammar_form",
         "stem": "こうえんへ さくらを {見|み}（　）{行|い}きました。",
         "options": [
-          "に",
           "を",
           "で",
-          "と"
+          "と",
+          "に"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Mục đích di chuyển: 見に行きました (đi ngắm hoa anh đào)."
       },
       {
@@ -659,24 +659,24 @@
         "mondai_type": "grammar_form",
         "stem": "{新|あたら}しい スマホ（　）ほしいです。",
         "options": [
-          "が",
-          "に",
           "で",
-          "へ"
+          "へ",
+          "が",
+          "に"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "ほしい đi với が."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{誕生日|たんじょうび}に {何|なに}が（　）ですか。",
         "options": [
-          "ほしい",
-          "ほしく",
           "ほしいな",
-          "ほしさ"
+          "ほしさ",
+          "ほしい",
+          "ほしく"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Hỏi: Sinh nhật bạn muốn có gì? → 何がほしいですか."
       }
     ]

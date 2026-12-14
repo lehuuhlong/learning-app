@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "n4-o-ni-narimasu",
+    "pattern": "お〜になります (tôn kính ngữ)",
+    "meaning_vi": "Tôn kính ngữ: nâng cao hành động của người trên",
+    "formation": "お + Vます (bỏ ます) + に なります; ご + N (từ Hán) + に なります; yêu cầu: お + Vます (bỏ ます) + ください",
+    "explanation_md": "**Tôn kính ngữ** (尊敬語) dùng để nói về **hành động của người trên**: khách hàng, cấp trên, thầy cô, người lớn tuổi.\n\n- {社長|しゃちょう}は もう お{帰|かえ}り**に なりました** (Giám đốc đã về rồi ạ).\n- {先生|せんせい}は この {本|ほん}を お{読|よ}み**に なりましたか**.\n- Yêu cầu lịch sự: こちらで お{待|ま}ち **ください**.\n\n**Động từ đặc biệt** (không dùng お〜に なる):\n\n| Thường | Tôn kính |\n|---|---|\n| いる · {行|い}く · {来|く}る | いらっしゃる |\n| {食|た}べる · {飲|の}む | {召|め}し{上|あ}がる |\n| {言|い}う | おっしゃる |\n| {見|み}る | ご{覧|らん}に なる |\n| する | なさる |\n| {知|し}って いる | ご{存|ぞん}じだ |",
+    "nuance_md": "Không bao giờ dùng tôn kính ngữ cho hành động của chính mình hay người trong nhóm mình (khi nói với người ngoài). Dạng Vられる ({行|い}かれる) cũng là tôn kính nhưng mức độ nhẹ hơn.",
+    "examples": [
+      { "ja": "{社長|しゃちょう}は もう お{帰|かえ}りに なりました。", "vi": "Giám đốc đã về rồi ạ." },
+      { "ja": "{先生|せんせい}は この {本|ほん}を お{読|よ}みに なりましたか。", "vi": "Thầy đã đọc cuốn sách này chưa ạ?" },
+      { "ja": "{部長|ぶちょう}は {何時|なんじ}に いらっしゃいますか。", "vi": "Trưởng phòng mấy giờ sẽ đến ạ?" },
+      { "ja": "どうぞ、こちらで {少々|しょうしょう} お{待|ま}ち ください。", "vi": "Xin mời quý khách đợi ở đây một chút." }
+    ],
+    "confusables": [
+      { "slug": "n4-o-shimasu", "pattern": "お〜します (khiêm nhường ngữ)", "note_vi": "お〜します hạ thấp hành động của mình; お〜に なります nâng cao hành động của người trên." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{先生|せんせい}は もう お{帰|かえ}り（　）。", "options": ["しました", "に なりました", "いたしました", "させました"], "answer": 1, "explanation_vi": "Hành động của thầy giáo dùng tôn kính ngữ: お{帰|かえ}りに なりました (Thầy đã về rồi)." },
+      { "mondai_type": "grammar_form", "stem": "{社長|しゃちょう}、この {資料|しりょう}を もう （　）か。", "options": ["お{読|よ}みしました", "お{読|よ}みいたしました", "お{読|よ}みに なりました", "{読|よ}ませられました"], "answer": 2, "explanation_vi": "Hỏi về hành động của giám đốc: お{読|よ}みに なりましたか. お〜します là khiêm nhường ngữ, chỉ dùng cho mình." },
+      { "mondai_type": "grammar_form", "stem": "お{客様|きゃくさま}、こちらで {少々|しょうしょう} お{待|ま}ち （　）。", "options": ["します", "いたします", "まいります", "ください"], "answer": 3, "explanation_vi": "Yêu cầu lịch sự với khách: お{待|ま}ち ください (Xin quý khách đợi một chút)." },
+      { "mondai_type": "grammar_form", "stem": "{部長|ぶちょう}は {明日|あした}、{大阪|おおさか}へ （　）。", "options": ["いらっしゃいます", "まいります", "{伺|うかが}います", "おります"], "answer": 0, "explanation_vi": "Tôn kính ngữ đặc biệt của {行|い}く là いらっしゃる. まいる, {伺|うかが}う, おる là khiêm nhường ngữ." }
+    ]
+  },
+  {
+    "slug": "n4-o-shimasu",
+    "pattern": "お〜します (khiêm nhường ngữ)",
+    "meaning_vi": "Khiêm nhường ngữ: hạ thấp hành động của mình",
+    "formation": "お + Vます (bỏ ます) + します / いたします; ご + N (từ Hán) + します",
+    "explanation_md": "**Khiêm nhường ngữ** (謙譲語) dùng cho **hành động của chính mình** (hoặc người trong nhóm mình) **hướng tới người trên**, để tỏ sự kính trọng với họ.\n\n- {重|おも}そうですね。お{持|も}ち**しましょうか** (Trông nặng quá, để tôi xách giúp nhé).\n- {資料|しりょう}は {明日|あした} お{送|おく}り**します**.\n- ご{案内|あんない}**します** (Tôi xin hướng dẫn).\n\n**Động từ đặc biệt**:\n\n| Thường | Khiêm nhường |\n|---|---|\n| いる | おる |\n| {行|い}く · {来|く}る | まいる |\n| {言|い}う | {申|もう}す |\n| {食|た}べる · {飲|の}む · もらう | いただく |\n| {見|み}る | {拝見|はいけん}する |\n| {訪|たず}ねる · {聞|き}く | {伺|うかが}う |\n| する | いたす |",
+    "nuance_md": "お〜します chỉ dùng khi hành động có liên quan, tác động tới người trên; không nói お{歩|ある}きします cho việc đi bộ của riêng mình. Đừng nhầm: お〜に なります là cho người trên.",
+    "examples": [
+      { "ja": "{重|おも}そうですね。お{持|も}ちしましょうか。", "vi": "Trông nặng quá. Để tôi xách giúp nhé." },
+      { "ja": "{会議|かいぎ}の {資料|しりょう}は {明日|あした} メールで お{送|おく}りします。", "vi": "Tài liệu cuộc họp, ngày mai tôi xin gửi qua email." },
+      { "ja": "はじめまして。{田中|たなか}と {申|もう}します。", "vi": "Xin chào, tôi tên là Tanaka." },
+      { "ja": "{明日|あした}の {三時|さんじ}に そちらに {伺|うかが}います。", "vi": "Ba giờ chiều mai tôi xin đến chỗ anh." }
+    ],
+    "confusables": [
+      { "slug": "n4-o-ni-narimasu", "pattern": "お〜になります (tôn kính ngữ)", "note_vi": "Tôn kính ngữ dùng cho hành động của người trên." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{先生|せんせい}、その {荷物|にもつ}、（　） しましょうか。", "options": ["お{持|も}って", "お{持|も}ち", "お{持|も}ちに", "ご{持|も}ち"], "answer": 1, "explanation_vi": "Khiêm nhường ngữ: お + thân động từ + する: お{持|も}ち しましょうか (Thưa thầy, để em xách đồ giúp thầy nhé)." },
+      { "mondai_type": "grammar_form", "stem": "{部長|ぶちょう}、{明日|あした}、{私|わたし}が {資料|しりょう}を メールで （　）。", "options": ["お{送|おく}りします", "お{送|おく}りに なります", "{送|おく}られます", "お{送|おく}りください"], "answer": 0, "explanation_vi": "Hành động của tôi hướng tới cấp trên: お{送|おく}りします." },
+      { "mondai_type": "grammar_form", "stem": "はじめまして。{私|わたし}は リンと （　）。", "options": ["おっしゃいます", "{言|い}われます", "{申|もう}します", "お{言|い}いに なります"], "answer": 2, "explanation_vi": "Khiêm nhường ngữ đặc biệt của {言|い}う là {申|もう}す: リンと {申|もう}します. おっしゃる là tôn kính ngữ." },
+      { "mondai_type": "grammar_form", "stem": "{来週|らいしゅう}の {月曜日|げつようび}に、{先生|せんせい}の お{宅|たく}に （　）。", "options": ["いらっしゃいます", "お{行|い}きに なります", "お{行|い}きします", "{伺|うかが}います"], "answer": 3, "explanation_vi": "Mình đến thăm nhà thầy: khiêm nhường ngữ đặc biệt {伺|うかが}います. Không có dạng お{行|い}きします." }
+    ]
+  },
+  {
+    "slug": "n4-shika-nai",
+    "pattern": "〜しか〜ない",
+    "meaning_vi": "Chỉ … (nhấn mạnh ít ỏi, không đủ)",
+    "formation": "N (+ trợ từ) + しか + V ない; số lượng + しか + V ない",
+    "explanation_md": "**〜しか 〜ない** nghĩa là **chỉ**, nhấn mạnh rằng số lượng, phạm vi **ít ỏi, không đủ**. Động từ **luôn ở thể phủ định**.\n\n- {財布|さいふ}に {千円|せんえん}**しか** あり**ません** (Trong ví chỉ còn có 1.000 yên).\n- {昨日|きのう}は {三時間|さんじかん}**しか** {寝|ね}**なかった**.\n\n**Trợ từ**: が, を bị しか thay thế; に, で, から, と… giữ lại và đứng trước しか: あなた**に しか** {話|はな}して いません.",
+    "nuance_md": "だけ là chỉ một cách trung tính, động từ khẳng định; しか…ない mang cảm giác tiếc, chê ít. So sánh: {千円|せんえん}だけ あります (có 1.000 yên) với {千円|せんえん}しか ありません (chỉ có vỏn vẹn 1.000 yên).",
+    "examples": [
+      { "ja": "{財布|さいふ}に {千円|せんえん}しか ありません。", "vi": "Trong ví chỉ còn có 1.000 yên." },
+      { "ja": "この {店|みせ}は {週末|しゅうまつ}しか {開|あ}いて いません。", "vi": "Quán này chỉ mở cửa vào cuối tuần." },
+      { "ja": "{昨日|きのう}は {忙|いそが}しくて、{三時間|さんじかん}しか {寝|ね}られなかった。", "vi": "Hôm qua bận quá, tôi chỉ ngủ được có ba tiếng." },
+      { "ja": "この {話|はなし}は あなたに しか {話|はな}して いません。", "vi": "Chuyện này tôi chỉ kể với mỗi bạn thôi." }
+    ],
+    "confusables": [],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{財布|さいふ}に {千円|せんえん}しか （　）。", "options": ["あります", "ありません", "あった", "ある"], "answer": 1, "explanation_vi": "しか luôn đi với thể phủ định: しか ありません." },
+      { "mondai_type": "grammar_form", "stem": "この {話|はなし}は {田中|たなか}さん（　） {話|はな}して いません。", "options": ["にしか", "しかに", "がしか", "しかが"], "answer": 0, "explanation_vi": "Trợ từ に đứng trước しか: {田中|たなか}さんに しか (Chuyện này tôi chỉ kể với anh Tanaka)." },
+      { "mondai_type": "grammar_form", "stem": "{昨日|きのう}は {忙|いそが}しくて、{三時間|さんじかん}しか （　）。", "options": ["{寝|ね}ました", "{寝|ね}られました", "{寝|ね}られませんでした", "{寝|ね}て いました"], "answer": 2, "explanation_vi": "しか + phủ định: {寝|ね}られませんでした (Hôm qua bận nên chỉ ngủ được ba tiếng)." },
+      { "mondai_type": "grammar_form", "stem": "A：{日本語|にほんご}、{上手|じょうず}ですね。　B：いいえ、まだ {簡単|かんたん}な {会話|かいわ}（　）。", "options": ["しか できます", "だけ できません", "も できます", "しか できません"], "answer": 3, "explanation_vi": "Khiêm tốn, nhấn mạnh còn ít: {会話|かいわ}しか できません (Không đâu, tôi mới chỉ nói được hội thoại đơn giản)." }
+    ]
+  },
+  {
+    "slug": "n4-hodo-nai",
+    "pattern": "〜ほど〜ない",
+    "meaning_vi": "Không … bằng …",
+    "formation": "A は B ほど + Aくない / Aな では ない / V ない",
+    "explanation_md": "**A は B ほど 〜ない** nghĩa là **A không … bằng B**. Vế sau luôn **phủ định**.\n\n- {今年|ことし}の {夏|なつ}は {去年|きょねん}**ほど** {暑|あつ}く **ない** (Hè năm nay không nóng bằng năm ngoái).\n- {私|わたし}は {兄|あに}**ほど** {上手|じょうず}に {歌|うた}え**ません**.\n\n**{思|おも}った ほど 〜ない**: không … như mình nghĩ: {試験|しけん}は {思|おも}った ほど {難|むずか}しく **なかった**.",
+    "nuance_md": "Câu khẳng định so sánh dùng より: {去年|きょねん}より {暑|あつ}い. ほど chỉ dùng với phủ định khi so sánh.",
+    "examples": [
+      { "ja": "{今年|ことし}の {夏|なつ}は {去年|きょねん}ほど {暑|あつ}く ないです。", "vi": "Hè năm nay không nóng bằng năm ngoái." },
+      { "ja": "{日本語|にほんご}は {思|おも}った ほど {難|むずか}しく なかった。", "vi": "Tiếng Nhật không khó như tôi nghĩ." },
+      { "ja": "{私|わたし}は {兄|あに}ほど {上手|じょうず}に {歌|うた}えません。", "vi": "Tôi không hát hay bằng anh trai." }
+    ],
+    "confusables": [
+      { "slug": "n5-yori-hou-ga", "pattern": "〜より〜のほうが", "note_vi": "So sánh khẳng định dùng より / ほうが; ほど dùng với phủ định." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{今日|きょう}は {昨日|きのう}ほど （　）。", "options": ["{寒|さむ}いです", "{寒|さむ}かったです", "{寒|さむ}く ありません", "{寒|さむ}く なりました"], "answer": 2, "explanation_vi": "ほど đi với phủ định: {昨日|きのう}ほど {寒|さむ}く ありません (Hôm nay không lạnh bằng hôm qua)." },
+      { "mondai_type": "grammar_form", "stem": "{日本語|にほんご}の {試験|しけん}は {思|おも}った （　） {難|むずか}しく なかったです。", "options": ["ので", "だけ", "しか", "ほど"], "answer": 3, "explanation_vi": "{思|おも}った ほど 〜ない: Kỳ thi tiếng Nhật không khó như tôi nghĩ." },
+      { "mondai_type": "grammar_form", "stem": "{私|わたし}は {田中|たなか}さん（　） {速|はや}く {走|はし}れません。", "options": ["しか", "ほど", "まで", "では"], "answer": 1, "explanation_vi": "Tôi không chạy nhanh bằng anh Tanaka: {田中|たなか}さんほど." },
+      { "mondai_type": "sentence_order", "stem": "{今年|ことし}の {冬|ふゆ}は ＿＿＿ ＿＿＿ ★ ＿＿＿。", "options": ["{寒|さむ}く", "ありません", "{去年|きょねん}", "ほど"], "answer": 0, "explanation_vi": "Câu đúng: {今年|ことし}の {冬|ふゆ}は {去年|きょねん} ほど {寒|さむ}く ありません (Mùa đông năm nay không lạnh bằng năm ngoái). Ô ★ là {寒|さむ}く.", "meta": { "order": [2, 3, 0, 1] } }
+    ]
+  },
+  {
+    "slug": "n4-made-ni",
+    "pattern": "〜までに",
+    "meaning_vi": "Trước … (hạn chót)",
+    "formation": "N (thời điểm) + までに; Vる + までに",
+    "explanation_md": "**〜までに** chỉ **hạn chót**: hành động (thường xảy ra một lần) phải hoàn thành **trước hoặc đúng** thời điểm đó.\n\n- レポートは {金曜日|きんようび}**までに** {出|だ}して ください (Hãy nộp báo cáo trước thứ sáu).\n- {結婚|けっこん}する**までに**、お{金|かね}を {貯|た}めたい.\n\nSo sánh với **まで**: hành động hoặc trạng thái **kéo dài liên tục** đến thời điểm đó.\n\n| | Ví dụ | Nghĩa |\n|---|---|---|\n| まで | {五時|ごじ}**まで** {働|はたら}く | làm việc liên tục đến 5 giờ |\n| までに | {五時|ごじ}**までに** {帰|かえ}る | về nhà trước 5 giờ |",
+    "nuance_md": "Mẹo nhận biết: động từ chỉ việc kéo dài ({待|ま}つ, {働|はたら}く, いる, {寝|ね}る) đi với まで; động từ xảy ra một lần ({出|だ}す, {返|かえ}す, {帰|かえ}る, {終|お}わる) đi với までに.",
+    "examples": [
+      { "ja": "レポートは {金曜日|きんようび}までに {出|だ}して ください。", "vi": "Hãy nộp báo cáo trước thứ sáu." },
+      { "ja": "{五時|ごじ}までに {帰|かえ}って きてね。", "vi": "Về nhà trước 5 giờ nhé." },
+      { "ja": "{三十歳|さんじゅっさい}に なる までに、{家|いえ}を {買|か}いたいです。", "vi": "Tôi muốn mua nhà trước khi 30 tuổi." }
+    ],
+    "confusables": [
+      { "slug": "n5-kara-made", "pattern": "〜から〜まで", "note_vi": "まで là kéo dài liên tục đến thời điểm; までに là hạn chót." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "この {本|ほん}は {来週|らいしゅう}の {月曜日|げつようび}（　） {返|かえ}して ください。", "options": ["まで", "までに", "から", "までで"], "answer": 1, "explanation_vi": "{返|かえ}す là việc xảy ra một lần, cần hạn chót: {月曜日|げつようび}までに (Hãy trả sách trước thứ hai tuần sau)." },
+      { "mondai_type": "grammar_form", "stem": "{私|わたし}は {毎日|まいにち} {九時|くじ}から {五時|ごじ}（　） {働|はたら}いて います。", "options": ["までに", "に", "まで", "ごろ"], "answer": 2, "explanation_vi": "Làm việc liên tục đến 5 giờ: から〜まで." },
+      { "mondai_type": "grammar_form", "stem": "{子|こ}どもが {生|う}まれる （　）、{広|ひろ}い {家|いえ}に {引|ひ}っ{越|こ}したい。", "options": ["まで", "あいだ", "うちで", "までに"], "answer": 3, "explanation_vi": "Chuyển nhà là việc một lần, hạn chót là lúc con chào đời: {生|う}まれる までに." },
+      { "mondai_type": "grammar_form", "stem": "{雨|あめ}が やむ（　）、ここで {待|ま}ちましょう。", "options": ["まで", "までに", "あいだに", "うちに"], "answer": 0, "explanation_vi": "{待|ま}つ là hành động kéo dài nên dùng まで: Hãy đợi ở đây cho đến khi tạnh mưa." }
+    ]
+  },
+  {
+    "slug": "n4-aida-ni",
+    "pattern": "〜あいだに",
+    "meaning_vi": "Trong lúc … (thì xảy ra việc khác); suốt lúc …",
+    "formation": "Vる / Vて いる + {間|あいだ}(に); Aい + {間|あいだ}(に); Aな + な {間|あいだ}(に); N の + {間|あいだ}(に)",
+    "explanation_md": "**{間|あいだ}** và **{間|あいだ}に** đều nói về một **khoảng thời gian**, nhưng khác nhau:\n\n| Mẫu | Nghĩa | Ví dụ |\n|---|---|---|\n| 〜{間|あいだ} | hành động kéo dài **suốt** khoảng thời gian đó | {夏休|なつやす}みの {間|あいだ}、ずっと {国|くに}に いました |\n| 〜{間|あいだ}に | hành động xảy ra **tại một lúc nào đó** trong khoảng thời gian | {夏休|なつやす}みの {間|あいだ}に、{運転免許|うんてんめんきょ}を {取|と}りました |\n\nHai vế có thể có **chủ ngữ khác nhau**: {母|はは}が {寝|ね}て いる {間|あいだ}に、{私|わたし}が {料理|りょうり}を {作|つく}った.",
+    "nuance_md": "ながら đòi hỏi cùng một người làm hai việc; {間|あいだ}に dùng được cho hai người khác nhau. Gần nghĩa với うちに (N3), nhưng うちに nhấn vào việc tranh thủ trước khi tình huống thay đổi.",
+    "examples": [
+      { "ja": "{子|こ}どもが {寝|ね}て いる {間|あいだ}に、{部屋|へや}を {掃除|そうじ}しました。", "vi": "Trong lúc con ngủ, tôi đã dọn phòng." },
+      { "ja": "{電車|でんしゃ}に {乗|の}って いる {間|あいだ}、ずっと {本|ほん}を {読|よ}んで いました。", "vi": "Suốt lúc ngồi trên tàu, tôi đọc sách." },
+      { "ja": "{留守|るす}の {間|あいだ}に、{友|とも}だちが {来|き}たそうです。", "vi": "Nghe nói trong lúc tôi vắng nhà, bạn tôi đã đến." },
+      { "ja": "{日本|にほん}に いる {間|あいだ}に、{一度|いちど} {富士山|ふじさん}に {登|のぼ}りたいです。", "vi": "Trong thời gian ở Nhật, tôi muốn leo núi Phú Sĩ một lần." }
+    ],
+    "confusables": [
+      { "slug": "n4-nagara", "pattern": "V ながら", "note_vi": "ながら là một người làm hai việc cùng lúc." },
+      { "slug": "n4-made-ni", "pattern": "〜までに", "note_vi": "までに chỉ hạn chót, không phải khoảng thời gian." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{母|はは}が {買|か}い{物|もの}に {行|い}って いる （　）、{弟|おとうと}と ケーキを {作|つく}りました。", "options": ["ながら", "{間|あいだ}に", "までに", "ために"], "answer": 1, "explanation_vi": "Hai chủ ngữ khác nhau, việc làm bánh xảy ra trong lúc mẹ đi chợ: {行|い}って いる {間|あいだ}に." },
+      { "mondai_type": "grammar_form", "stem": "{夏休|なつやす}みの （　）、ずっと {国|くに}に {帰|かえ}って いました。", "options": ["{間|あいだ}", "{間|あいだ}に", "までに", "うちで"], "answer": 0, "explanation_vi": "ずっと cho thấy trạng thái kéo dài suốt kỳ nghỉ nên dùng {間|あいだ}, không có に." },
+      { "mondai_type": "grammar_form", "stem": "{留守|るす}（　） {間|あいだ}に、{誰|だれ}か {来|き}たようです。", "options": ["な", "で", "の", "に"], "answer": 2, "explanation_vi": "Danh từ + の + {間|あいだ}に: {留守|るす}の {間|あいだ}に (Hình như trong lúc tôi vắng nhà có ai đó đến)." },
+      { "mondai_type": "grammar_form", "stem": "{電車|でんしゃ}を {待|ま}って いる {間|あいだ}（　）、{友|とも}だちに メールを {送|おく}りました。", "options": ["から", "まで", "で", "に"], "answer": 3, "explanation_vi": "Gửi email là việc xảy ra một lần trong khoảng thời gian chờ tàu: {間|あいだ}に." }
+    ]
+  }
+]

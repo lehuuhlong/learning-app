@@ -32,24 +32,24 @@
         "mondai_type": "grammar_form",
         "stem": "わたし（　）ベトナム{人|じん}です。",
         "options": [
+          "で",
           "は",
           "を",
-          "に",
-          "で"
+          "に"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Chủ đề của câu \"Tôi là người Việt Nam\" được đánh dấu bằng は."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "あの{人|ひと}は {医者|いしゃ}（　）。",
         "options": [
-          "です",
           "ます",
           "います",
-          "あります"
+          "あります",
+          "です"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Câu khẳng định \"người kia là bác sĩ\" kết thúc bằng です. ます chỉ đi sau động từ."
       },
       {
@@ -101,24 +101,24 @@
         "mondai_type": "grammar_form",
         "stem": "A「リンさんは {中国人|ちゅうごくじん}ですか。」B「いいえ、{中国人|ちゅうごくじん}（　）。ベトナム{人|じん}です。」",
         "options": [
-          "じゃありません",
-          "です",
           "がありません",
-          "でした"
+          "でした",
+          "じゃありません",
+          "です"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Trả lời \"không\" nên dùng phủ định じゃありません: Không phải người Trung Quốc."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "これは {水|みず}では（　）。おさけです。",
         "options": [
-          "ありません",
-          "いません",
           "です",
-          "あります"
+          "あります",
+          "ありません",
+          "いません"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "ではありません là phủ định trang trọng của です: Đây không phải nước, là rượu."
       }
     ]
@@ -162,12 +162,12 @@
         "mondai_type": "grammar_form",
         "stem": "A「それは {何|なん}ですか。」B「（　）。」",
         "options": [
-          "ノートです",
           "はい、そうです",
           "いいえ、ちがいます",
-          "どうぞ"
+          "どうぞ",
+          "ノートです"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Câu hỏi có từ để hỏi 何 nên không trả lời bằng はい/いいえ mà nói thẳng đó là gì."
       }
     ]
@@ -199,24 +199,24 @@
         "mondai_type": "grammar_form",
         "stem": "アンさんは {学生|がくせい}です。ホアさん（　）{学生|がくせい}です。",
         "options": [
+          "へ",
           "も",
           "はも",
-          "を",
-          "へ"
+          "を"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "\"Hoa cũng là sinh viên\" dùng も thay cho は."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "きのうは {雨|あめ}でした。きょう（　）{雨|あめ}です。",
         "options": [
+          "で",
           "も",
           "を",
-          "へ",
-          "で"
+          "へ"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Hôm qua mưa, hôm nay cũng mưa: dùng も."
       }
     ]
@@ -248,12 +248,12 @@
         "mondai_type": "grammar_form",
         "stem": "これは {父|ちち}（　）{車|くるま}です。",
         "options": [
-          "の",
           "は",
           "を",
-          "も"
+          "も",
+          "の"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "\"Xe của bố\" là 父の車: の nối người sở hữu với vật."
       },
       {
@@ -311,24 +311,24 @@
         "mondai_type": "grammar_form",
         "stem": "（　）{時計|とけい}は いくらですか。",
         "options": [
-          "この",
-          "これ",
           "ここ",
-          "こちら"
+          "こちら",
+          "この",
+          "これ"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Đứng trước danh từ 時計 phải dùng この: Cái đồng hồ này bao nhiêu tiền?"
       },
       {
         "mondai_type": "grammar_form",
         "stem": "A「（　）は {何|なん}ですか。」B「これは カメラです。」",
         "options": [
-          "それ",
-          "これ",
           "あそこ",
-          "その"
+          "その",
+          "それ",
+          "これ"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "B trả lời bằng これ (gần B), nên A hỏi bằng それ (gần người nghe)."
       }
     ]
@@ -378,12 +378,12 @@
         "mondai_type": "grammar_form",
         "stem": "（　）は わたしの {部屋|へや}です。どうぞ {入|はい}って ください。",
         "options": [
-          "ここ",
           "これ",
           "この",
-          "どこ"
+          "どこ",
+          "ここ"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Chỉ nơi người nói đang đứng (căn phòng) dùng ここ."
       }
     ]
@@ -415,36 +415,36 @@
         "mondai_type": "grammar_form",
         "stem": "きのうは どこへも {行|い}き（　）。",
         "options": [
+          "ます",
           "ませんでした",
           "ません",
-          "ました",
-          "ます"
+          "ました"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "きのう là quá khứ, どこへも đi với phủ định: Hôm qua tôi không đi đâu cả."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "あした {図書館|としょかん}で {勉強|べんきょう}し（　）。",
         "options": [
+          "でした",
           "ます",
           "ました",
-          "ませんでした",
-          "でした"
+          "ませんでした"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "あした là tương lai, dùng Vます: Ngày mai tôi sẽ học ở thư viện."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "わたしは おさけを {飲|の}み（　）。",
         "options": [
-          "ません",
           "じゃありません",
           "ないでした",
-          "くないです"
+          "くないです",
+          "ません"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Phủ định của động từ lịch sự là Vません: Tôi không uống rượu. じゃありません dùng cho danh từ."
       }
     ]
@@ -488,12 +488,12 @@
         "mondai_type": "grammar_form",
         "stem": "（　）テレビを {見|み}ます。",
         "options": [
-          "まいにち",
-          "まいにちに",
           "まいにちで",
-          "まいにちを"
+          "まいにちを",
+          "まいにち",
+          "まいにちに"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "まいにち (hằng ngày) là từ thời gian tương đối nên không thêm に."
       }
     ]
@@ -531,12 +531,12 @@
         "mondai_type": "grammar_form",
         "stem": "{昼休|ひるやす}みは {十二時|じゅうにじ}から {一時|いちじ}（　）です。",
         "options": [
-          "まで",
-          "から",
           "に",
-          "で"
+          "で",
+          "まで",
+          "から"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Từ 12 giờ đến 1 giờ: から〜まで."
       },
       {
@@ -589,24 +589,24 @@
         "mondai_type": "grammar_form",
         "stem": "らいねん {国|くに}（　）{帰|かえ}ります。",
         "options": [
-          "へ",
           "を",
           "で",
-          "が"
+          "が",
+          "へ"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Hướng di chuyển (về nước) dùng へ."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{日曜日|にちようび}は どこ（　）{行|い}きませんでした。",
         "options": [
+          "を",
           "へも",
           "へ",
-          "もへ",
-          "を"
+          "もへ"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "どこへも + phủ định: Chủ nhật tôi đã không đi đâu cả."
       }
     ]
@@ -644,24 +644,24 @@
         "mondai_type": "grammar_form",
         "stem": "{毎日|まいにち} じてんしゃ（　）{学校|がっこう}へ {行|い}きます。",
         "options": [
+          "と",
           "で",
           "に",
-          "を",
-          "と"
+          "を"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Phương tiện (xe đạp) dùng で."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "こうえん（　）サッカーを しました。",
         "options": [
-          "で",
           "に",
           "へ",
-          "が"
+          "が",
+          "で"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Nơi diễn ra hành động (chơi bóng) dùng で, không dùng に."
       }
     ]
