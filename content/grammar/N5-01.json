@@ -1,0 +1,669 @@
+[
+  {
+    "slug": "n5-wa-desu",
+    "pattern": "N1 は N2 です",
+    "meaning_vi": "N1 là N2",
+    "formation": "Danh từ 1 + は + Danh từ 2 + です",
+    "explanation_md": "Mẫu câu cơ bản nhất để giới thiệu hay khẳng định: **N1 là N2**.\n\n- **は** (đọc là *wa*, không đọc *ha*) đánh dấu chủ đề của câu: điều mà câu đang nói tới.\n- **です** đứng cuối câu, làm câu lịch sự. Nó giống động từ \"là\" nhưng không chia theo ngôi.\n\nTrong hội thoại, nếu chủ đề đã rõ thì có thể lược bỏ phần N1 は.",
+    "nuance_md": "Người mới học hay đọc は thành *ha*. Khi là trợ từ, は luôn đọc là *wa*.\n\nです là thể lịch sự. Với bạn bè thân, người Nhật dùng だ hoặc bỏ hẳn, nhưng ở trình độ N5 nên dùng です cho an toàn.",
+    "examples": [
+      {
+        "ja": "わたしは {学生|がくせい}です。",
+        "vi": "Tôi là sinh viên."
+      },
+      {
+        "ja": "{田中|たなか}さんは {先生|せんせい}です。",
+        "vi": "Anh Tanaka là giáo viên."
+      },
+      {
+        "ja": "これは {日本|にほん}の {本|ほん}です。",
+        "vi": "Đây là sách của Nhật."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-ga-arimasu-imasu",
+        "pattern": "が",
+        "note_vi": "は nêu chủ đề đã biết; が giới thiệu chủ ngữ mới hoặc nhấn mạnh \"chính cái đó\"."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "わたし（　）ベトナム{人|じん}です。",
+        "options": [
+          "は",
+          "を",
+          "に",
+          "で"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chủ đề của câu \"Tôi là người Việt Nam\" được đánh dấu bằng は."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの{人|ひと}は {医者|いしゃ}（　）。",
+        "options": [
+          "です",
+          "ます",
+          "います",
+          "あります"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu khẳng định \"người kia là bác sĩ\" kết thúc bằng です. ます chỉ đi sau động từ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "わたしの ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+        "options": [
+          "{会社員|かいしゃいん}",
+          "は",
+          "です",
+          "{兄|あに}"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu đúng: わたしの兄は会社員です (Anh trai tôi là nhân viên công ty). Vị trí ★ là 会社員.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n5-ja-arimasen",
+    "pattern": "N1 は N2 じゃありません",
+    "meaning_vi": "N1 không phải là N2",
+    "formation": "Danh từ 1 + は + Danh từ 2 + じゃありません / ではありません",
+    "explanation_md": "Thể phủ định của **です**.\n\n- **じゃありません** dùng nhiều trong hội thoại.\n- **ではありません** trang trọng hơn, hay gặp trong văn viết.\n\nHai cách có cùng nghĩa: *không phải là*.",
+    "nuance_md": "Cách nói thân mật là じゃない. Một dạng lịch sự khác hay nghe là じゃないです.",
+    "examples": [
+      {
+        "ja": "わたしは {先生|せんせい}じゃありません。",
+        "vi": "Tôi không phải là giáo viên."
+      },
+      {
+        "ja": "これは {私|わたし}の かさではありません。",
+        "vi": "Đây không phải ô của tôi."
+      },
+      {
+        "ja": "{山田|やまだ}さんは {学生|がくせい}じゃありません。{会社員|かいしゃいん}です。",
+        "vi": "Anh Yamada không phải sinh viên. Anh ấy là nhân viên công ty."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「リンさんは {中国人|ちゅうごくじん}ですか。」B「いいえ、{中国人|ちゅうごくじん}（　）。ベトナム{人|じん}です。」",
+        "options": [
+          "じゃありません",
+          "です",
+          "がありません",
+          "でした"
+        ],
+        "answer": 0,
+        "explanation_vi": "Trả lời \"không\" nên dùng phủ định じゃありません: Không phải người Trung Quốc."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "これは {水|みず}では（　）。おさけです。",
+        "options": [
+          "ありません",
+          "いません",
+          "です",
+          "あります"
+        ],
+        "answer": 0,
+        "explanation_vi": "ではありません là phủ định trang trọng của です: Đây không phải nước, là rượu."
+      }
+    ]
+  },
+  {
+    "slug": "n5-ka-question",
+    "pattern": "〜か",
+    "meaning_vi": "Câu hỏi (có phải… không?)",
+    "formation": "Câu (thể lịch sự) + か",
+    "explanation_md": "Thêm **か** vào cuối câu để biến câu thành câu hỏi. Không cần đổi trật tự từ.\n\n- Câu hỏi có/không: trả lời bằng **はい** (vâng) hoặc **いいえ** (không).\n- Câu hỏi có từ để hỏi (なん, だれ, どこ…): đặt từ để hỏi vào chỗ của thông tin cần hỏi, cuối câu vẫn có か.\n\nKhi viết, câu hỏi tiếng Nhật thường dùng dấu 。 chứ không phải dấu ?.",
+    "nuance_md": "Khi nói, lên giọng ở か. Với giọng xuống, か có thể chỉ là \"à, ra vậy\" (そうですか).",
+    "examples": [
+      {
+        "ja": "あなたは {学生|がくせい}ですか。",
+        "vi": "Bạn là sinh viên phải không?"
+      },
+      {
+        "ja": "これは {何|なん}ですか。",
+        "vi": "Đây là cái gì?"
+      },
+      {
+        "ja": "トイレは どこですか。",
+        "vi": "Nhà vệ sinh ở đâu?"
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {人|ひと}は だれです（　）。",
+        "options": [
+          "か",
+          "は",
+          "も",
+          "の"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu hỏi \"Người kia là ai?\" kết thúc bằng か."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「それは {何|なん}ですか。」B「（　）。」",
+        "options": [
+          "ノートです",
+          "はい、そうです",
+          "いいえ、ちがいます",
+          "どうぞ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu hỏi có từ để hỏi 何 nên không trả lời bằng はい/いいえ mà nói thẳng đó là gì."
+      }
+    ]
+  },
+  {
+    "slug": "n5-mo",
+    "pattern": "N も",
+    "meaning_vi": "N cũng…",
+    "formation": "Danh từ + も (thay cho は, が, を)",
+    "explanation_md": "**も** nghĩa là *cũng*. Nó thay vào chỗ của **は**, **が** hoặc **を**.\n\n- わたしは学生です → わたし**も**学生です (Tôi cũng là sinh viên).\n- Với các trợ từ khác như に, で, へ, thì も đứng sau trợ từ đó: 日本**にも** (ở Nhật cũng).\n\nVới câu phủ định, も mang nghĩa *cũng không*.",
+    "nuance_md": "Không nói はも hay がも. Đặt も đúng chỗ của は/が/を.",
+    "examples": [
+      {
+        "ja": "ミンさんは ベトナム{人|じん}です。わたしも ベトナム{人|じん}です。",
+        "vi": "Minh là người Việt Nam. Tôi cũng là người Việt Nam."
+      },
+      {
+        "ja": "{田中|たなか}さんも {先生|せんせい}ですか。",
+        "vi": "Anh Tanaka cũng là giáo viên à?"
+      },
+      {
+        "ja": "わたしは さかなも {肉|にく}も {食|た}べます。",
+        "vi": "Tôi ăn cả cá lẫn thịt."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "アンさんは {学生|がくせい}です。ホアさん（　）{学生|がくせい}です。",
+        "options": [
+          "も",
+          "はも",
+          "を",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation_vi": "\"Hoa cũng là sinh viên\" dùng も thay cho は."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "きのうは {雨|あめ}でした。きょう（　）{雨|あめ}です。",
+        "options": [
+          "も",
+          "を",
+          "へ",
+          "で"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hôm qua mưa, hôm nay cũng mưa: dùng も."
+      }
+    ]
+  },
+  {
+    "slug": "n5-no-possessive",
+    "pattern": "N1 の N2",
+    "meaning_vi": "N2 của N1; N2 thuộc về N1",
+    "formation": "Danh từ 1 + の + Danh từ 2",
+    "explanation_md": "**の** nối hai danh từ, trong đó N1 bổ nghĩa cho N2. Thứ tự **ngược với tiếng Việt**: N1 の N2 = *N2 của N1*.\n\n- わたし**の**本: sách của tôi (sở hữu).\n- 日本語**の**本: sách tiếng Nhật (nội dung).\n- 会社**の**人: người của công ty (nơi thuộc về).\n\nKhi N2 đã rõ, có thể bỏ N2: これは わたし**の**です (Cái này là của tôi).",
+    "nuance_md": "Người Việt hay đặt sai thứ tự theo tiếng mẹ đẻ (本のわたし). Hãy nhớ: cái đứng sau の mới là vật chính.",
+    "examples": [
+      {
+        "ja": "これは わたしの かばんです。",
+        "vi": "Đây là cặp của tôi."
+      },
+      {
+        "ja": "{日本語|にほんご}の {先生|せんせい}は {山本|やまもと}さんです。",
+        "vi": "Giáo viên tiếng Nhật là cô Yamamoto."
+      },
+      {
+        "ja": "その かさは だれのですか。",
+        "vi": "Cái ô đó là của ai?"
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "これは {父|ちち}（　）{車|くるま}です。",
+        "options": [
+          "の",
+          "は",
+          "を",
+          "も"
+        ],
+        "answer": 0,
+        "explanation_vi": "\"Xe của bố\" là 父の車: の nối người sở hữu với vật."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "これは ＿＿＿ ＿＿＿ ★ ＿＿＿ です。",
+        "options": [
+          "の",
+          "{本|ほん}",
+          "{日本語|にほんご}",
+          "{私|わたし}の"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu đúng: これは私の日本語の本です (Đây là sách tiếng Nhật của tôi).",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n5-kore-sore-are",
+    "pattern": "これ／それ／あれ",
+    "meaning_vi": "cái này / cái đó / cái kia",
+    "formation": "これ・それ・あれ dùng một mình; この・その・あの + danh từ",
+    "explanation_md": "Bộ chỉ thị **ko-so-a** chọn theo khoảng cách:\n\n- **これ**: vật gần người nói.\n- **それ**: vật gần người nghe.\n- **あれ**: vật xa cả hai.\n- **どれ**: cái nào (câu hỏi).\n\nKhi đứng trước danh từ thì đổi thành **この・その・あの・どの**: この本 (quyển sách này).",
+    "nuance_md": "Không nói これ本. Trước danh từ phải dùng この/その/あの.",
+    "examples": [
+      {
+        "ja": "これは わたしの {辞書|じしょ}です。",
+        "vi": "Đây là từ điển của tôi."
+      },
+      {
+        "ja": "それは {何|なん}ですか。",
+        "vi": "Đó là cái gì vậy?"
+      },
+      {
+        "ja": "あの {建物|たてもの}は {病院|びょういん}です。",
+        "vi": "Tòa nhà kia là bệnh viện."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-koko-soko-asoko",
+        "pattern": "ここ／そこ／あそこ",
+        "note_vi": "これ/それ/あれ chỉ đồ vật; ここ/そこ/あそこ chỉ nơi chốn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）{時計|とけい}は いくらですか。",
+        "options": [
+          "この",
+          "これ",
+          "ここ",
+          "こちら"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đứng trước danh từ 時計 phải dùng この: Cái đồng hồ này bao nhiêu tiền?"
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「（　）は {何|なん}ですか。」B「これは カメラです。」",
+        "options": [
+          "それ",
+          "これ",
+          "あそこ",
+          "その"
+        ],
+        "answer": 0,
+        "explanation_vi": "B trả lời bằng これ (gần B), nên A hỏi bằng それ (gần người nghe)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-koko-soko-asoko",
+    "pattern": "ここ／そこ／あそこ",
+    "meaning_vi": "chỗ này / chỗ đó / chỗ kia",
+    "formation": "N は ここ／そこ／あそこ です; ここ は N です",
+    "explanation_md": "Chỉ nơi chốn theo quy tắc ko-so-a như これ/それ/あれ:\n\n- **ここ**: chỗ người nói đang ở.\n- **そこ**: chỗ gần người nghe.\n- **あそこ**: chỗ xa cả hai.\n- **どこ**: ở đâu.\n\nCách nói lịch sự hơn là **こちら・そちら・あちら・どちら**, hay dùng ở cửa hàng, khách sạn.",
+    "nuance_md": "Hỏi đường hay hỏi nơi bán trong cửa hàng: 〜は どこですか hoặc lịch sự hơn 〜は どちらですか.",
+    "examples": [
+      {
+        "ja": "ここは {教室|きょうしつ}です。",
+        "vi": "Đây là phòng học."
+      },
+      {
+        "ja": "トイレは あそこです。",
+        "vi": "Nhà vệ sinh ở đằng kia."
+      },
+      {
+        "ja": "すみません、{駅|えき}は どこですか。",
+        "vi": "Xin lỗi, nhà ga ở đâu ạ?"
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-kore-sore-are",
+        "pattern": "これ／それ／あれ",
+        "note_vi": "ここ là nơi chốn, これ là đồ vật."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「{受付|うけつけ}は（　）ですか。」B「あそこです。」",
+        "options": [
+          "どこ",
+          "だれ",
+          "なん",
+          "どれ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hỏi nơi chốn dùng どこ: Quầy lễ tân ở đâu?"
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）は わたしの {部屋|へや}です。どうぞ {入|はい}って ください。",
+        "options": [
+          "ここ",
+          "これ",
+          "この",
+          "どこ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chỉ nơi người nói đang đứng (căn phòng) dùng ここ."
+      }
+    ]
+  },
+  {
+    "slug": "n5-masu",
+    "pattern": "V ます／ません／ました／ませんでした",
+    "meaning_vi": "Động từ thể lịch sự: làm / không làm / đã làm / đã không làm",
+    "formation": "Vます (hiện tại, tương lai) · Vません (phủ định) · Vました (quá khứ) · Vませんでした (quá khứ phủ định)",
+    "explanation_md": "Động từ tiếng Nhật không chia theo ngôi, chỉ chia theo **thời** và **khẳng định/phủ định**.\n\n| | Khẳng định | Phủ định |\n|---|---|---|\n| Hiện tại, tương lai | {食|た}べ**ます** | {食|た}べ**ません** |\n| Quá khứ | {食|た}べ**ました** | {食|た}べ**ませんでした** |\n\nThể ます dùng cho thói quen, sự thật và việc sẽ làm: 毎日 勉強します (Ngày nào cũng học), あした 行きます (Ngày mai sẽ đi).",
+    "nuance_md": "Tiếng Nhật không có thì tương lai riêng: Vます vừa là hiện tại vừa là tương lai. Từ chỉ thời gian (あした, らいしゅう) cho biết đó là việc sắp làm.",
+    "examples": [
+      {
+        "ja": "{毎朝|まいあさ} {六時|ろくじ}に {起|お}きます。",
+        "vi": "Sáng nào tôi cũng dậy lúc sáu giờ."
+      },
+      {
+        "ja": "きのう {勉強|べんきょう}しませんでした。",
+        "vi": "Hôm qua tôi đã không học."
+      },
+      {
+        "ja": "{先週|せんしゅう} {京都|きょうと}へ {行|い}きました。",
+        "vi": "Tuần trước tôi đã đi Kyoto."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "きのうは どこへも {行|い}き（　）。",
+        "options": [
+          "ませんでした",
+          "ません",
+          "ました",
+          "ます"
+        ],
+        "answer": 0,
+        "explanation_vi": "きのう là quá khứ, どこへも đi với phủ định: Hôm qua tôi không đi đâu cả."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あした {図書館|としょかん}で {勉強|べんきょう}し（　）。",
+        "options": [
+          "ます",
+          "ました",
+          "ませんでした",
+          "でした"
+        ],
+        "answer": 0,
+        "explanation_vi": "あした là tương lai, dùng Vます: Ngày mai tôi sẽ học ở thư viện."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "わたしは おさけを {飲|の}み（　）。",
+        "options": [
+          "ません",
+          "じゃありません",
+          "ないでした",
+          "くないです"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phủ định của động từ lịch sự là Vません: Tôi không uống rượu. じゃありません dùng cho danh từ."
+      }
+    ]
+  },
+  {
+    "slug": "n5-ni-time",
+    "pattern": "[thời điểm] に V",
+    "meaning_vi": "làm gì vào lúc…",
+    "formation": "Thời điểm cụ thể (giờ, ngày, tháng, năm, thứ) + に + V",
+    "explanation_md": "**に** đánh dấu thời điểm cụ thể mà hành động xảy ra.\n\n- Dùng に với giờ, ngày tháng năm, thứ trong tuần: 七時**に**, 月曜日**に**, 五月**に**.\n- **Không** dùng に với từ thời gian tương đối: きょう, あした, きのう, まいにち, いま, らいしゅう.\n\nVới thứ trong tuần thì thêm に hay không đều được.",
+    "nuance_md": "Lỗi hay gặp là thêm に sau あした hay まいにち. Hãy coi các từ này như trạng từ, đứng một mình.",
+    "examples": [
+      {
+        "ja": "{七時|しちじ}に {起|お}きます。",
+        "vi": "Tôi dậy lúc bảy giờ."
+      },
+      {
+        "ja": "{日曜日|にちようび}に {友達|ともだち}と {会|あ}います。",
+        "vi": "Chủ nhật tôi gặp bạn."
+      },
+      {
+        "ja": "あした {東京|とうきょう}へ {行|い}きます。",
+        "vi": "Ngày mai tôi đi Tokyo."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "まいばん {十一時|じゅういちじ}（　）{寝|ね}ます。",
+        "options": [
+          "に",
+          "で",
+          "を",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Giờ cụ thể (11 giờ) dùng に: Tối nào tôi cũng ngủ lúc 11 giờ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）テレビを {見|み}ます。",
+        "options": [
+          "まいにち",
+          "まいにちに",
+          "まいにちで",
+          "まいにちを"
+        ],
+        "answer": 0,
+        "explanation_vi": "まいにち (hằng ngày) là từ thời gian tương đối nên không thêm に."
+      }
+    ]
+  },
+  {
+    "slug": "n5-kara-made",
+    "pattern": "〜から〜まで",
+    "meaning_vi": "từ… đến…",
+    "formation": "N1 から N2 まで (thời gian hoặc nơi chốn)",
+    "explanation_md": "**から** chỉ điểm bắt đầu, **まで** chỉ điểm kết thúc, dùng cho cả **thời gian** và **khoảng cách**.\n\n- 九時**から**五時**まで** はたらきます: làm từ 9 giờ đến 5 giờ.\n- 東京**から**大阪**まで** 三時間です: từ Tokyo đến Osaka mất ba tiếng.\n\nCó thể dùng riêng từng trợ từ: 銀行は 九時からです (Ngân hàng mở từ 9 giờ).",
+    "nuance_md": "から trong mẫu này khác với から mang nghĩa \"vì\" (đứng sau mệnh đề).",
+    "examples": [
+      {
+        "ja": "{銀行|ぎんこう}は {九時|くじ}から {三時|さんじ}までです。",
+        "vi": "Ngân hàng làm việc từ 9 giờ đến 3 giờ."
+      },
+      {
+        "ja": "{家|いえ}から {学校|がっこう}まで {歩|ある}いて {十分|じゅっぷん}です。",
+        "vi": "Từ nhà đến trường đi bộ mất mười phút."
+      },
+      {
+        "ja": "{月曜日|げつようび}から {金曜日|きんようび}まで はたらきます。",
+        "vi": "Tôi làm việc từ thứ hai đến thứ sáu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-kara-reason",
+        "pattern": "〜から (vì)",
+        "note_vi": "から sau danh từ chỉ điểm xuất phát; から sau một mệnh đề nghĩa là \"vì\"."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昼休|ひるやす}みは {十二時|じゅうにじ}から {一時|いちじ}（　）です。",
+        "options": [
+          "まで",
+          "から",
+          "に",
+          "で"
+        ],
+        "answer": 0,
+        "explanation_vi": "Từ 12 giờ đến 1 giờ: から〜まで."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "＿＿＿ ＿＿＿ ★ ＿＿＿ {飛行機|ひこうき}で {五時間|ごじかん}ぐらいです。",
+        "options": [
+          "{東京|とうきょう}",
+          "まで",
+          "ハノイ",
+          "から"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu đúng: ハノイから東京まで飛行機で五時間ぐらいです (Từ Hà Nội đến Tokyo đi máy bay mất khoảng năm tiếng). Vị trí ★ là 東京.",
+        "meta": {
+          "order": [
+            2,
+            3,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n5-e-ikimasu",
+    "pattern": "[nơi chốn] へ 行きます／来ます／帰ります",
+    "reading": "へ いきます／きます／かえります",
+    "meaning_vi": "đi / đến / về [nơi nào đó]",
+    "formation": "Nơi chốn + へ (đọc là e) + 行きます／来ます／帰ります",
+    "explanation_md": "**へ** chỉ hướng di chuyển, đi với các động từ di chuyển:\n\n- **{行|い}きます**: đi (rời khỏi chỗ người nói).\n- **{来|き}ます**: đến (về phía người nói).\n- **{帰|かえ}ります**: về (nhà, nước mình).\n\nKhi là trợ từ, へ đọc là *e*. Có thể dùng **に** thay cho へ với nghĩa tương tự.\n\nĐi bằng phương tiện gì thì thêm **で**: バスで 行きます.",
+    "nuance_md": "\"Không đi đâu cả\" là どこ**へも** 行きません, với động từ ở thể phủ định.",
+    "examples": [
+      {
+        "ja": "あした {大阪|おおさか}へ {行|い}きます。",
+        "vi": "Ngày mai tôi đi Osaka."
+      },
+      {
+        "ja": "{去年|きょねん} {日本|にほん}へ {来|き}ました。",
+        "vi": "Năm ngoái tôi đã đến Nhật."
+      },
+      {
+        "ja": "{七時|しちじ}に {家|うち}へ {帰|かえ}ります。",
+        "vi": "Tôi về nhà lúc bảy giờ."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "らいねん {国|くに}（　）{帰|かえ}ります。",
+        "options": [
+          "へ",
+          "を",
+          "で",
+          "が"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hướng di chuyển (về nước) dùng へ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日曜日|にちようび}は どこ（　）{行|い}きませんでした。",
+        "options": [
+          "へも",
+          "へ",
+          "もへ",
+          "を"
+        ],
+        "answer": 0,
+        "explanation_vi": "どこへも + phủ định: Chủ nhật tôi đã không đi đâu cả."
+      }
+    ]
+  },
+  {
+    "slug": "n5-de-means-place",
+    "pattern": "N で",
+    "meaning_vi": "bằng (phương tiện, công cụ); tại (nơi diễn ra hành động)",
+    "formation": "Phương tiện/công cụ/ngôn ngữ + で + V; Nơi chốn + で + V (hành động)",
+    "explanation_md": "**で** có hai nghĩa chính ở N5:\n\n1. **Phương tiện, công cụ, cách thức**: バス**で** 行きます (đi bằng xe buýt), はし**で** 食べます (ăn bằng đũa), 日本語**で** 話します (nói bằng tiếng Nhật).\n2. **Nơi diễn ra hành động**: 図書館**で** 勉強します (học ở thư viện).\n\nĐi bộ thì nói **{歩|ある}いて** 行きます, không dùng で.",
+    "nuance_md": "Nơi **tồn tại** (có, ở) dùng に: 教室**に** います. Nơi **làm việc gì đó** dùng で: 教室**で** 勉強します.",
+    "examples": [
+      {
+        "ja": "{電車|でんしゃ}で {会社|かいしゃ}へ {行|い}きます。",
+        "vi": "Tôi đi làm bằng tàu điện."
+      },
+      {
+        "ja": "レストランで {晩|ばん}ごはんを {食|た}べました。",
+        "vi": "Tôi đã ăn tối ở nhà hàng."
+      },
+      {
+        "ja": "{日本語|にほんご}で レポートを {書|か}きます。",
+        "vi": "Tôi viết báo cáo bằng tiếng Nhật."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-ga-arimasu-imasu",
+        "pattern": "に あります／います",
+        "note_vi": "Nơi tồn tại dùng に; nơi diễn ra hành động dùng で."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} じてんしゃ（　）{学校|がっこう}へ {行|い}きます。",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "と"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phương tiện (xe đạp) dùng で."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "こうえん（　）サッカーを しました。",
+        "options": [
+          "で",
+          "に",
+          "へ",
+          "が"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nơi diễn ra hành động (chơi bóng) dùng で, không dùng に."
+      }
+    ]
+  }
+]

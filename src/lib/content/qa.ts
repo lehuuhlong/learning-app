@@ -7,6 +7,7 @@ import { toHiragana } from "wanakana";
 import { countKanji, isKanjiChar, KANA_ONLY_RE, HAS_KANA_RE } from "@/lib/japanese/chars";
 import { isValidFurigana, parseFurigana, stripFurigana } from "@/lib/japanese/furigana";
 
+import { orderSlots } from "./questions";
 import type {
   ChoiceQuestion,
   GrammarContent,
@@ -150,11 +151,32 @@ export function checkQuestion(q: ChoiceQuestion, label: string, r: QaReport = re
     if (!isValidFurigana(o)) r.errors.push(`${label}: lựa chọn ${i + 1} sai cú pháp furigana`);
   });
   checkVietnamese(q.explanation_vi, `${label} giải thích`, r);
-  if (q.mondai_type === "sentence_order") {
-    if (!q.stem.includes("★")) r.errors.push(`${label}: câu sắp xếp thiếu ô ★`);
-  }
+  if (q.mondai_type === "sentence_order") checkSentenceOrder(q, label, r);
   q.audio_script?.forEach((line, i) => checkJapanese(line.text, `${label} lời thoại ${i + 1}`, r));
   return r;
+}
+
+function checkSentenceOrder(q: ChoiceQuestion, label: string, r: QaReport) {
+  const slots = orderSlots(q.stem);
+  const star = slots.indexOf("star");
+  if (star < 0 || slots.filter((s) => s === "star").length !== 1) {
+    r.errors.push(`${label}: câu sắp xếp phải có đúng một ô ★`);
+    return;
+  }
+  if (slots.length !== q.options.length) {
+    r.errors.push(`${label}: số ô trống (${slots.length}) khác số mảnh (${q.options.length})`);
+    return;
+  }
+  const order = q.meta?.order;
+  const isPermutation =
+    Array.isArray(order) &&
+    order.length === q.options.length &&
+    [...order].sort().every((v, i) => v === i);
+  if (!isPermutation) {
+    r.errors.push(`${label}: meta.order phải là thứ tự đúng của các mảnh (hoán vị 0…${q.options.length - 1})`);
+    return;
+  }
+  if (order[star] !== q.answer) r.errors.push(`${label}: đáp án phải là mảnh nằm ở ô ★ (${String(order[star])})`);
 }
 
 export function checkGrammar(item: GrammarContent): QaReport {

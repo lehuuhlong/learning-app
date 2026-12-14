@@ -83,6 +83,16 @@ function readJsonFiles<T>(dir: string, schema: z.ZodType<T>): { level: Level | n
     });
 }
 
+/** Curriculum order within a level, continuing across files (N5-01.json, N5-02.json…). */
+function positionCounter() {
+  const next = new Map<string, number>();
+  return (level: string) => {
+    const position = next.get(level) ?? 0;
+    next.set(level, position + 1);
+    return position;
+  };
+}
+
 function statusOf(report: QaReport, label: string): "published" | "flagged" {
   if (report.warnings.length) {
     stats.warnings += report.warnings.length;
@@ -188,8 +198,10 @@ async function loadWords(db: Admin | null) {
 
   const rows: Tables["words"]["Insert"][] = [];
   const seen = new Set<string>();
+  const nextPosition = positionCounter();
   for (const { level, file, items } of files) {
-    for (const [position, w] of items.entries()) {
+    for (const w of items) {
+      const position = nextPosition(level ?? "");
       const key = `${w.headword}|${w.reading}`;
       if (seen.has(key)) {
         console.warn(`  ⚠ trùng từ ${w.headword} (${w.reading}) trong ${file}`);
@@ -295,10 +307,12 @@ async function pruneQuestions(db: Admin, prefix: string, keep: Set<string>) {
 async function loadGrammar(db: Admin | null) {
   console.log("Ngữ pháp");
   const files = readJsonFiles("grammar", grammarSchema);
+  const nextPosition = positionCounter();
   let count = 0;
   for (const { level, file, items } of files) {
     if (!level) throw new Error(`grammar/${file}: tên tệp phải bắt đầu bằng cấp độ (N5…)`);
-    for (const [position, g] of items.entries()) {
+    for (const g of items) {
+      const position = nextPosition(level);
       count += 1;
       const report = checkGrammar(g);
       const status = statusOf(report, `ngữ pháp ${g.pattern}`);
@@ -418,9 +432,11 @@ async function loadPassages(db: Admin | null) {
     const files =
       kind === "reading" ? readJsonFiles("reading", readingSchema) : readJsonFiles("listening", listeningSchema);
     let count = 0;
+    const nextPosition = positionCounter();
     for (const { level, file, items } of files) {
       if (!level) throw new Error(`${kind}/${file}: tên tệp phải bắt đầu bằng cấp độ`);
-      for (const [position, item] of items.entries()) {
+      for (const item of items) {
+        const position = nextPosition(level);
         count += 1;
         const isReading = "paragraphs" in item;
         const report = isReading ? checkReading(item) : checkListening(item);

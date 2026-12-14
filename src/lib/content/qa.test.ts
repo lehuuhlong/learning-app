@@ -73,3 +73,27 @@ describe("checkQuestion", () => {
     expect(r.errors).toEqual([]);
   });
 });
+
+describe("sentence order questions", () => {
+  const base = {
+    mondai_type: "sentence_order",
+    stem: "わたしの ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+    options: ["{会社員|かいしゃいん}", "は", "です", "{兄|あに}"],
+    explanation_vi: "Câu đúng: anh trai tôi là nhân viên công ty.",
+  };
+
+  it("accepts a consistent order", () => {
+    const r = checkQuestion({ ...base, answer: 0, meta: { order: [3, 1, 0, 2] } }, "q");
+    expect(r.errors).toEqual([]);
+  });
+
+  it("rejects an answer that is not the starred piece", () => {
+    const r = checkQuestion({ ...base, answer: 1, meta: { order: [3, 1, 0, 2] } }, "q");
+    expect(r.errors.join()).toMatch(/ô ★/);
+  });
+
+  it("rejects a missing or broken order", () => {
+    expect(checkQuestion({ ...base, answer: 0 }, "q").errors.join()).toMatch(/meta.order/);
+    expect(checkQuestion({ ...base, answer: 0, meta: { order: [0, 0, 1, 2] } }, "q").errors.join()).toMatch(/meta.order/);
+  });
+});

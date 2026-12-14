@@ -1,0 +1,684 @@
+[
+  {
+    "slug": "n5-wo-object",
+    "pattern": "N を V",
+    "meaning_vi": "làm gì (với đối tượng N)",
+    "formation": "Danh từ (tân ngữ) + を + Động từ",
+    "explanation_md": "**を** (đọc là *o*) đánh dấu **tân ngữ**: đối tượng chịu tác động của động từ.\n\n- ごはん**を** 食べます: ăn cơm.\n- 本**を** 読みます: đọc sách.\n- 手紙**を** 書きます: viết thư.\n\nTrật tự câu tiếng Nhật là **Chủ ngữ – Tân ngữ – Động từ**: động từ luôn đứng cuối.",
+    "nuance_md": "Khi hỏi \"làm gì\", dùng なにを します か. Câu trả lời chỉ cần đổi なに thành việc cụ thể.",
+    "examples": [
+      {
+        "ja": "{毎朝|まいあさ} コーヒーを {飲|の}みます。",
+        "vi": "Sáng nào tôi cũng uống cà phê."
+      },
+      {
+        "ja": "きのう {映画|えいが}を {見|み}ました。",
+        "vi": "Hôm qua tôi đã xem phim."
+      },
+      {
+        "ja": "{週末|しゅうまつ}、{何|なに}を しますか。",
+        "vi": "Cuối tuần bạn làm gì?"
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎晩|まいばん} {日本語|にほんご}の {本|ほん}（　）{読|よ}みます。",
+        "options": [
+          "を",
+          "が",
+          "に",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Sách là đối tượng của động từ đọc, nên dùng を."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "あした ＿＿＿ ＿＿＿ ★ ＿＿＿。",
+        "options": [
+          "を",
+          "{買|か}います",
+          "デパートで",
+          "くつ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu đúng: あしたデパートでくつを買います (Ngày mai tôi mua giày ở trung tâm thương mại). Vị trí ★ là を.",
+        "meta": {
+          "order": [
+            2,
+            3,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n5-to-together",
+    "pattern": "N と",
+    "meaning_vi": "cùng với N; N và N",
+    "formation": "Người + と + V (cùng làm); N1 と N2 (liệt kê đầy đủ)",
+    "explanation_md": "**と** có hai cách dùng ở N5:\n\n1. **Cùng với ai**: 友達**と** 映画を 見ます (xem phim với bạn).\n2. **Liệt kê đầy đủ**: パン**と** たまご (bánh mì và trứng): chỉ có hai thứ đó.\n\nLàm một mình thì nói **ひとりで**, không dùng と.",
+    "nuance_md": "と chỉ nối **danh từ**. Không dùng と để nối hai câu hay hai động từ như chữ \"và\" trong tiếng Việt.",
+    "examples": [
+      {
+        "ja": "{家族|かぞく}と {旅行|りょこう}します。",
+        "vi": "Tôi đi du lịch cùng gia đình."
+      },
+      {
+        "ja": "{朝|あさ}は パンと たまごを {食|た}べました。",
+        "vi": "Buổi sáng tôi đã ăn bánh mì và trứng."
+      },
+      {
+        "ja": "だれと {日本|にほん}へ {来|き}ましたか。",
+        "vi": "Bạn đã đến Nhật cùng ai?"
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日曜日|にちようび}、{友達|ともだち}（　）テニスを しました。",
+        "options": [
+          "と",
+          "を",
+          "が",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chơi tennis cùng bạn: と."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「だれと {行|い}きますか。」B「（　）{行|い}きます。」",
+        "options": [
+          "ひとりで",
+          "ひとりと",
+          "ひとりに",
+          "ひとりを"
+        ],
+        "answer": 0,
+        "explanation_vi": "\"Đi một mình\" là ひとりで."
+      }
+    ]
+  },
+  {
+    "slug": "n5-masenka",
+    "pattern": "V ませんか",
+    "meaning_vi": "…không? (lời mời, rủ rê)",
+    "formation": "Vます → Vませんか",
+    "explanation_md": "Dùng **Vませんか** để mời hay rủ người khác cùng làm gì một cách lịch sự, tôn trọng ý người nghe.\n\n- いっしょに 映画を 見**ませんか**: Cùng đi xem phim không?\n\nTrả lời:\n- Đồng ý: ええ、いいですね / ええ、**ましょう**.\n- Từ chối khéo: すみません、ちょっと… (người Nhật ít khi nói thẳng \"không\").",
+    "nuance_md": "Vませんか mềm và lịch sự hơn Vましょうか hay Vましょう vì nó hỏi ý người nghe trước.",
+    "examples": [
+      {
+        "ja": "いっしょに {昼|ひる}ごはんを {食|た}べませんか。",
+        "vi": "Cùng ăn trưa không?"
+      },
+      {
+        "ja": "{土曜日|どようび}に {海|うみ}へ {行|い}きませんか。",
+        "vi": "Thứ bảy đi biển không?"
+      },
+      {
+        "ja": "A「お{茶|ちゃ}を {飲|の}みませんか。」B「ええ、いいですね。」",
+        "vi": "A: Uống trà không? B: Ừ, hay đấy."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-mashou",
+        "pattern": "V ましょう",
+        "note_vi": "ませんか là lời mời hỏi ý; ましょう là chủ động đề nghị hoặc đáp lại lời mời."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あした いっしょに {図書館|としょかん}で {勉強|べんきょう}し（　）。",
+        "options": [
+          "ませんか",
+          "ませんでした",
+          "ました",
+          "でしたか"
+        ],
+        "answer": 0,
+        "explanation_vi": "Rủ cùng học vào ngày mai: Vませんか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「こんばん カラオケに {行|い}きませんか。」B「すみません、こんばんは（　）。」",
+        "options": [
+          "ちょっと…",
+          "{行|い}きましょう",
+          "はい、{行|い}きません",
+          "どうぞ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Từ chối khéo bằng ちょっと… (hơi bận/không tiện)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-mashou",
+    "pattern": "V ましょう",
+    "meaning_vi": "Hãy cùng… ; …nhé!",
+    "formation": "Vます → Vましょう",
+    "explanation_md": "**Vましょう** là lời đề nghị chủ động: *chúng ta hãy cùng làm*.\n\n- そろそろ 帰り**ましょう**: Thôi mình về nhé.\n- Dùng để đáp lại lời mời: ええ、行き**ましょう** (Ừ, đi thôi).\n\n**Vましょうか** có hai nghĩa:\n1. Rủ rê nhẹ: 休み**ましょうか** (Mình nghỉ nhé?).\n2. Đề nghị giúp: 荷物を 持ち**ましょうか** (Để tôi xách đồ giúp nhé?).",
+    "nuance_md": "Nói Vましょう với cấp trên có thể nghe hơi áp đặt; khi đó Vませんか tế nhị hơn.",
+    "examples": [
+      {
+        "ja": "ちょっと {休|やす}みましょう。",
+        "vi": "Nghỉ một chút nhé."
+      },
+      {
+        "ja": "{駅|えき}で {会|あ}いましょう。",
+        "vi": "Gặp nhau ở ga nhé."
+      },
+      {
+        "ja": "{窓|まど}を {開|あ}けましょうか。",
+        "vi": "Để tôi mở cửa sổ nhé?"
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-masenka",
+        "pattern": "V ませんか",
+        "note_vi": "ませんか hỏi ý người nghe; ましょう đã quyết, rủ cùng làm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「いっしょに {帰|かえ}りませんか。」B「ええ、{帰|かえ}り（　）。」",
+        "options": [
+          "ましょう",
+          "ません",
+          "ませんか",
+          "ました"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đáp lại lời mời một cách đồng ý: ええ、〜ましょう."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{重|おも}そうですね。{荷物|にもつ}を {持|も}ち（　）。",
+        "options": [
+          "ましょうか",
+          "ませんでした",
+          "ましたか",
+          "ません"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đề nghị giúp người khác: Vましょうか (Để tôi xách giúp nhé?)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-i-adjective",
+    "pattern": "Tính từ い",
+    "meaning_vi": "Tính từ đuôi い: khẳng định, phủ định, quá khứ",
+    "formation": "Aい です · Aくないです · Aかったです · Aくなかったです · Aい + N",
+    "explanation_md": "Tính từ đuôi **い** (たかい, おおきい, おいしい…) tự chia, không cần じゃ.\n\n| | Khẳng định | Phủ định |\n|---|---|---|\n| Hiện tại | たか**い**です | たか**くない**です |\n| Quá khứ | たか**かった**です | たか**くなかった**です |\n\nĐứng trước danh từ giữ nguyên: **たかい** 山 (núi cao).\n\nNgoại lệ quan trọng: **いい** (tốt) chia thành **よくない**, **よかった**.",
+    "nuance_md": "Lỗi hay gặp: たかいでした hay たかいじゃありません. Quá khứ là たかかったです, phủ định là たかくないです.\n\nきれい và きらい kết thúc bằng い nhưng là **tính từ な**.",
+    "examples": [
+      {
+        "ja": "この ラーメンは おいしいです。",
+        "vi": "Món ramen này ngon."
+      },
+      {
+        "ja": "きのうは あまり {寒|さむ}くなかったです。",
+        "vi": "Hôm qua không lạnh lắm."
+      },
+      {
+        "ja": "{旅行|りょこう}は とても {楽|たの}しかったです。",
+        "vi": "Chuyến du lịch rất vui."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-na-adjective",
+        "pattern": "Tính từ な",
+        "note_vi": "Tính từ な chia bằng です/じゃありません/でした như danh từ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "きのうの テストは {難|むずか}し（　）です。",
+        "options": [
+          "かった",
+          "いでした",
+          "くないでした",
+          "いだった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Quá khứ của tính từ い: むずかしい → むずかしかったです."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この へやは あまり {広|ひろ}（　）。",
+        "options": [
+          "くないです",
+          "いじゃありません",
+          "じゃないです",
+          "いません"
+        ],
+        "answer": 0,
+        "explanation_vi": "あまり đi với phủ định; phủ định của ひろい là ひろくないです."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "きのうの {天気|てんき}は（　）です。",
+        "options": [
+          "よかった",
+          "いかった",
+          "いいでした",
+          "よいかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "いい là ngoại lệ: quá khứ là よかったです."
+      }
+    ]
+  },
+  {
+    "slug": "n5-na-adjective",
+    "pattern": "Tính từ な",
+    "meaning_vi": "Tính từ đuôi な: khẳng định, phủ định, quá khứ",
+    "formation": "Aな → A です · A じゃありません · A でした · A じゃありませんでした · Aな + N",
+    "explanation_md": "Tính từ đuôi **な** (しずか, きれい, ゆうめい, げんき…) chia **giống danh từ**:\n\n| | Khẳng định | Phủ định |\n|---|---|---|\n| Hiện tại | しずか**です** | しずか**じゃありません** |\n| Quá khứ | しずか**でした** | しずか**じゃありませんでした** |\n\nKhi đứng trước danh từ phải thêm **な**: しずか**な** 町 (thị trấn yên tĩnh).",
+    "nuance_md": "きれい (đẹp, sạch) và きらい (ghét) là tính từ な dù kết thúc bằng い: きれい**な** 花, không nói きれくない.",
+    "examples": [
+      {
+        "ja": "この {公園|こうえん}は しずかです。",
+        "vi": "Công viên này yên tĩnh."
+      },
+      {
+        "ja": "{富士山|ふじさん}は ゆうめいな {山|やま}です。",
+        "vi": "Núi Phú Sĩ là ngọn núi nổi tiếng."
+      },
+      {
+        "ja": "{昔|むかし}、この {町|まち}は にぎやかじゃありませんでした。",
+        "vi": "Ngày xưa thị trấn này không nhộn nhịp."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-i-adjective",
+        "pattern": "Tính từ い",
+        "note_vi": "Tính từ い tự chia đuôi: たかくない, たかかった."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "ハノイは にぎやか（　）{町|まち}です。",
+        "options": [
+          "な",
+          "の",
+          "い",
+          "で"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tính từ な đứng trước danh từ thì thêm な: にぎやかな町."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先週|せんしゅう}は ひま（　）。",
+        "options": [
+          "でした",
+          "かったです",
+          "くなかったです",
+          "いでした"
+        ],
+        "answer": 0,
+        "explanation_vi": "Quá khứ của tính từ な: ひまでした (Tuần trước tôi rảnh)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {部屋|へや}は とても（　）です。",
+        "options": [
+          "きれい",
+          "きれいな",
+          "きれく",
+          "きれいく"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cuối câu, tính từ な đứng trước です không có な: きれいです."
+      }
+    ]
+  },
+  {
+    "slug": "n5-ga-arimasu-imasu",
+    "pattern": "N が あります／います",
+    "meaning_vi": "có N; N ở…",
+    "formation": "[Nơi] に N が あります／います · N は [nơi] に あります／います",
+    "explanation_md": "Hai động từ chỉ sự **tồn tại**:\n\n- **あります**: cho đồ vật, cây cối, sự kiện (không tự chuyển động).\n- **います**: cho người và động vật.\n\nHai cách đặt câu:\n1. Giới thiệu cái mới: 机の上**に** 本**が** あります (Trên bàn có quyển sách).\n2. Nói vị trí của cái đã biết: 本**は** 机の上**に** あります (Quyển sách ở trên bàn).\n\nNơi tồn tại luôn dùng **に**.",
+    "nuance_md": "Câu hỏi \"có ai không\" dùng だれか いますか; \"không có ai\" là だれも いません.",
+    "examples": [
+      {
+        "ja": "{教室|きょうしつ}に {学生|がくせい}が {十人|じゅうにん} います。",
+        "vi": "Trong lớp có mười học sinh."
+      },
+      {
+        "ja": "{駅|えき}の {近|ちか}くに コンビニが あります。",
+        "vi": "Gần ga có cửa hàng tiện lợi."
+      },
+      {
+        "ja": "ねこは いすの {下|した}に います。",
+        "vi": "Con mèo ở dưới ghế."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-de-means-place",
+        "pattern": "で",
+        "note_vi": "Nơi tồn tại dùng に; nơi diễn ra hành động dùng で."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{庭|にわ}に {犬|いぬ}が（　）。",
+        "options": [
+          "います",
+          "あります",
+          "です",
+          "します"
+        ],
+        "answer": 0,
+        "explanation_vi": "Con chó là động vật nên dùng います."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{机|つくえ}の {上|うえ}（　）{辞書|じしょ}が あります。",
+        "options": [
+          "に",
+          "で",
+          "を",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nơi tồn tại dùng に."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あした {日本語|にほんご}の テストが（　）。",
+        "options": [
+          "あります",
+          "います",
+          "します",
+          "いきます"
+        ],
+        "answer": 0,
+        "explanation_vi": "Sự kiện (bài kiểm tra) dùng あります: Ngày mai có bài kiểm tra tiếng Nhật."
+      }
+    ]
+  },
+  {
+    "slug": "n5-ga-suki",
+    "pattern": "N が 好きです／上手です／分かります",
+    "reading": "が すきです／じょうずです／わかります",
+    "meaning_vi": "thích / giỏi / hiểu N",
+    "formation": "N が + 好き・嫌い・上手・下手・分かります・あります",
+    "explanation_md": "Một số tính từ và động từ chỉ **sở thích, năng lực, hiểu biết** đánh dấu đối tượng bằng **が**, không phải を:\n\n- 音楽**が** {好|す}きです: thích âm nhạc.\n- 料理**が** {上手|じょうず}です: nấu ăn giỏi.\n- 日本語**が** {分|わ}かります: hiểu tiếng Nhật.\n\nMức độ: よく (rõ, nhiều) · だいたい (đại khái) · すこし (một chút) · あまり〜ない (không lắm) · ぜんぜん〜ない (hoàn toàn không).",
+    "nuance_md": "上手 dùng để khen người khác. Nói về mình thì khiêm tốn: まだ 上手じゃありません hoặc とくいです.",
+    "examples": [
+      {
+        "ja": "わたしは {日本|にほん}の アニメが {好|す}きです。",
+        "vi": "Tôi thích anime Nhật."
+      },
+      {
+        "ja": "マイさんは {歌|うた}が {上手|じょうず}です。",
+        "vi": "Mai hát hay."
+      },
+      {
+        "ja": "{漢字|かんじ}が すこし {分|わ}かります。",
+        "vi": "Tôi hiểu một chút chữ Hán."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "わたしは スポーツ（　）{好|す}きです。",
+        "options": [
+          "が",
+          "を",
+          "に",
+          "で"
+        ],
+        "answer": 0,
+        "explanation_vi": "好きです đi với が: スポーツが好きです."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "わたしは {英語|えいご}が（　）{分|わ}かりません。",
+        "options": [
+          "あまり",
+          "だいたい",
+          "たくさん",
+          "すこし"
+        ],
+        "answer": 0,
+        "explanation_vi": "あまり đi với phủ định: Tôi không hiểu tiếng Anh lắm."
+      }
+    ]
+  },
+  {
+    "slug": "n5-kara-reason",
+    "pattern": "〜から (lý do)",
+    "meaning_vi": "vì…, nên…",
+    "formation": "Câu 1 (lý do) + から、Câu 2 (kết quả)",
+    "explanation_md": "**から** đặt sau mệnh đề lý do. Thứ tự là **lý do trước, kết quả sau**, ngược với cách nói \"…vì…\" quen thuộc của người Việt.\n\n- 時間が ありません**から**、タクシーで 行きます: Vì không có thời gian nên tôi đi taxi.\n\nHỏi lý do bằng **どうして**, trả lời bằng 〜から です: どうして 遅れましたか。— 雨でした**から**。",
+    "nuance_md": "から nêu lý do mang tính chủ quan của người nói. Khi xin lỗi hay giải thích lịch sự, ので (N4) mềm hơn.",
+    "examples": [
+      {
+        "ja": "{暑|あつ}いですから、{窓|まど}を {開|あ}けましょう。",
+        "vi": "Vì nóng nên mình mở cửa sổ nhé."
+      },
+      {
+        "ja": "あした テストが ありますから、{今晩|こんばん} {勉強|べんきょう}します。",
+        "vi": "Vì mai có bài kiểm tra nên tối nay tôi học bài."
+      },
+      {
+        "ja": "A「どうして {食|た}べませんか。」B「おなかが いっぱいですから。」",
+        "vi": "A: Sao bạn không ăn? B: Vì tôi no rồi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-kara-made",
+        "pattern": "〜から〜まで",
+        "note_vi": "から sau danh từ chỉ thời gian/nơi là \"từ\"."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}が {降|ふ}っています（　）、かさを {持|も}って いきます。",
+        "options": [
+          "から",
+          "まで",
+          "が",
+          "で"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vì trời đang mưa nên tôi mang ô: から chỉ lý do."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "A「（　）{日本語|にほんご}を {勉強|べんきょう}しますか。」B「{日本|にほん}で はたらきたいですから。」",
+        "options": [
+          "どうして",
+          "どこで",
+          "いつ",
+          "だれと"
+        ],
+        "answer": 0,
+        "explanation_vi": "B trả lời lý do (〜から), nên A hỏi どうして (tại sao)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-tai",
+    "pattern": "V たいです",
+    "meaning_vi": "muốn làm…",
+    "formation": "Vます → bỏ ます + たいです (たくないです, たかったです)",
+    "explanation_md": "**Vたい** diễn tả mong muốn **của người nói** (hoặc hỏi mong muốn của người nghe).\n\n- 日本へ 行き**たい**です: Tôi muốn đi Nhật.\n- 何を 食べ**たい**ですか: Bạn muốn ăn gì?\n\nたい chia như tính từ い: 行き**たくない**です (không muốn đi), 行き**たかった**です (đã muốn đi).\n\nTân ngữ có thể dùng を hoặc が: 水**が**/**を** 飲みたいです.",
+    "nuance_md": "Không dùng Vたい để nói mong muốn của người thứ ba (田中さんは 行きたいです là không tự nhiên). Cũng tránh hỏi cấp trên 〜たいですか vì hơi suồng sã.",
+    "examples": [
+      {
+        "ja": "{夏休|なつやす}みに {北海道|ほっかいどう}へ {行|い}きたいです。",
+        "vi": "Kỳ nghỉ hè tôi muốn đi Hokkaido."
+      },
+      {
+        "ja": "{今日|きょう}は {何|なに}も {食|た}べたくないです。",
+        "vi": "Hôm nay tôi không muốn ăn gì cả."
+      },
+      {
+        "ja": "{将来|しょうらい}、{何|なに}を したいですか。",
+        "vi": "Sau này bạn muốn làm gì?"
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-ga-hoshii",
+        "pattern": "N が ほしいです",
+        "note_vi": "ほしい là muốn có một vật; Vたい là muốn làm một việc."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "つかれましたから、はやく {寝|ね}（　）です。",
+        "options": [
+          "たい",
+          "たく",
+          "て",
+          "ほしい"
+        ],
+        "answer": 0,
+        "explanation_vi": "Muốn đi ngủ sớm: 寝ます → 寝たいです."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{寒|さむ}いですから、どこへも {行|い}き（　）です。",
+        "options": [
+          "たくない",
+          "たいない",
+          "たいじゃない",
+          "ないたい"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phủ định của たい chia như tính từ い: 行きたくないです."
+      }
+    ]
+  },
+  {
+    "slug": "n5-ni-iku-purpose",
+    "pattern": "V に 行きます",
+    "reading": "V に いきます",
+    "meaning_vi": "đi (đến đâu) để làm gì",
+    "formation": "[Nơi] へ + Vます (bỏ ます) + に + 行きます／来ます／帰ります",
+    "explanation_md": "Diễn tả **mục đích** của việc di chuyển.\n\n- デパートへ くつを 買い**に** 行きます: Đi trung tâm thương mại để mua giày.\n\nVới danh từ chỉ hành động (như 買い物, 食事, 旅行), đặt danh từ trực tiếp trước に: 買い物**に** 行きます (đi mua sắm).",
+    "nuance_md": "Phần đứng trước に là động từ bỏ ます, không phải thể từ điển: 買い**に**, không nói 買う**に**.",
+    "examples": [
+      {
+        "ja": "{郵便局|ゆうびんきょく}へ {切手|きって}を {買|か}いに {行|い}きます。",
+        "vi": "Tôi đến bưu điện để mua tem."
+      },
+      {
+        "ja": "{日本|にほん}へ {経済|けいざい}を {勉強|べんきょう}しに {来|き}ました。",
+        "vi": "Tôi đến Nhật để học kinh tế."
+      },
+      {
+        "ja": "{週末|しゅうまつ}、{友達|ともだち}と {食事|しょくじ}に {行|い}きます。",
+        "vi": "Cuối tuần tôi đi ăn cùng bạn bè."
+      }
+    ],
+    "confusables": [],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "こうえんへ さくらを {見|み}（　）{行|い}きました。",
+        "options": [
+          "に",
+          "を",
+          "で",
+          "と"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mục đích di chuyển: 見に行きました (đi ngắm hoa anh đào)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昼休|ひるやす}みに {銀行|ぎんこう}へ お{金|かね}を（　）に {行|い}きます。",
+        "options": [
+          "おろし",
+          "おろす",
+          "おろして",
+          "おろします"
+        ],
+        "answer": 0,
+        "explanation_vi": "Trước に dùng động từ bỏ ます: おろします → おろしに行きます (đi rút tiền)."
+      }
+    ]
+  },
+  {
+    "slug": "n5-ga-hoshii",
+    "pattern": "N が ほしいです",
+    "meaning_vi": "muốn có N",
+    "formation": "Danh từ + が + ほしいです (ほしくないです, ほしかったです)",
+    "explanation_md": "**ほしい** là tính từ い, nghĩa là *muốn có* một vật. Đối tượng đánh dấu bằng **が**.\n\n- 新しい パソコン**が** ほしいです: Tôi muốn có máy tính mới.\n- 何**が** いちばん ほしいですか: Bạn muốn có gì nhất?\n\nChia như tính từ い: ほし**くない**です, ほし**かった**です.",
+    "nuance_md": "Giống Vたい, ほしい chỉ dùng cho mong muốn của người nói hoặc khi hỏi người nghe, không dùng trực tiếp cho người thứ ba.",
+    "examples": [
+      {
+        "ja": "{車|くるま}が ほしいです。",
+        "vi": "Tôi muốn có ô tô."
+      },
+      {
+        "ja": "{子供|こども}の とき、{犬|いぬ}が ほしかったです。",
+        "vi": "Hồi nhỏ tôi đã muốn có một con chó."
+      },
+      {
+        "ja": "{今|いま}、{何|なに}も ほしくないです。",
+        "vi": "Bây giờ tôi không muốn có gì cả."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-tai",
+        "pattern": "V たいです",
+        "note_vi": "Muốn làm một việc thì dùng Vたい, không dùng ほしい."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{新|あたら}しい スマホ（　）ほしいです。",
+        "options": [
+          "が",
+          "に",
+          "で",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation_vi": "ほしい đi với が."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{誕生日|たんじょうび}に {何|なに}が（　）ですか。",
+        "options": [
+          "ほしい",
+          "ほしく",
+          "ほしいな",
+          "ほしさ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hỏi: Sinh nhật bạn muốn có gì? → 何がほしいですか."
+      }
+    ]
+  }
+]
