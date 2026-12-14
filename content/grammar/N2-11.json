@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n2-you-ga-nai",
+    "pattern": "〜ようがない",
+    "meaning_vi": "Không có cách nào để …",
+    "formation": "V ます bỏ ます + ようがない / ようもない; N + の + しようがない",
+    "explanation_md": "Diễn tả **muốn làm nhưng không có phương pháp, phương tiện nào để làm**: {連絡先|れんらくさき}が わからないので、{連絡|れんらく}の し**ようがない** (Không biết thông tin liên lạc nên không có cách nào liên lạc).",
+    "nuance_md": "しょうがない (= しかたがない) trong văn nói vốn bắt nguồn từ しようがない. Khác っこない (không đời nào): ようがない nhấn mạnh không có cách.",
+    "examples": [
+      {
+        "ja": "こんなに {壊|こわ}れて いては、{直|なお}しようが ない。",
+        "vi": "Hỏng đến mức này thì không có cách nào sửa."
+      },
+      {
+        "ja": "{住所|じゅうしょ}が わからないから、{手紙|てがみ}の {出|だ}しようが ない。",
+        "vi": "Không biết địa chỉ nên chẳng có cách nào gửi thư."
+      },
+      {
+        "ja": "あまりに ひどくて、{言|い}いようも ない。",
+        "vi": "Tệ đến mức không còn lời nào để nói."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-kkonai",
+        "pattern": "〜っこない",
+        "note_vi": "っこない là “không đời nào (có khả năng)”; ようがない là “không có cách nào để làm”."
+      },
+      {
+        "slug": "n3-shika-nai",
+        "pattern": "〜しかない",
+        "note_vi": "しかない là “chỉ còn cách”; ようがない là “không còn cách nào”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{材料|ざいりょう}が {一|ひと}つも ないので、{料理|りょうり}の し（　）。",
+        "options": [
+          "ようが ある",
+          "ようで ない",
+          "ようが ない",
+          "ようと しない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Không có nguyên liệu nào nên chẳng có cách nào nấu: 料理のしようがない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{犯人|はんにん}の {顔|かお}を {見|み}て いないので、{説明|せつめい}の（　）。",
+        "options": [
+          "しようが ない",
+          "しようも ある",
+          "しようと しない",
+          "しよう ない"
+        ],
+        "answer": 0,
+        "explanation_vi": "N の + しようがない: 説明のしようがない (không có cách nào mô tả)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電話番号|でんわばんごう}も メールアドレスも {知|し}らないので、（　）。",
+        "options": [
+          "{連絡|れんらく}しようと {思|おも}う",
+          "{連絡|れんらく}して ください",
+          "{連絡|れんらく}が {来|き}た",
+          "{連絡|れんらく}の しようが ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không biết số điện thoại lẫn email nên không có cách nào liên lạc."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{道|みち}が ＿＿＿ ＿＿＿ ★ ＿＿＿ ない。",
+        "options": [
+          "{雪|ゆき}に",
+          "いては、",
+          "{閉|と}ざされて",
+          "{助|たす}けに {行|い}きようが"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 道が 雪に 閉ざされて いては、助けに行きようが ない (Đường bị tuyết chặn thì không có cách nào đến cứu). Ô ★ là いては、.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-wo-komete",
+    "pattern": "〜をこめて",
+    "meaning_vi": "Gửi gắm, chan chứa (tình cảm)",
+    "formation": "N + をこめて; N + をこめた + N",
+    "explanation_md": "Diễn tả **đặt trọn tình cảm, tâm huyết vào** việc làm: {感謝|かんしゃ}の {気持|きも}ち**をこめて**、{手紙|てがみ}を {書|か}いた (Tôi đã viết thư với tất cả lòng biết ơn).\n\nN thường là: {愛|あい}, {心|こころ}, {感謝|かんしゃ}, {願|ねが}い, {祈|いの}り, {思|おも}い.",
+    "nuance_md": "Viết bằng kanji: を{込|こ}めて. Dạng bổ nghĩa: {心|こころ}をこめた プレゼント (món quà gửi trọn tấm lòng).",
+    "examples": [
+      {
+        "ja": "{母|はは}は {心|こころ}を こめて お{弁当|べんとう}を {作|つく}って くれる。",
+        "vi": "Mẹ làm cơm hộp cho tôi bằng cả tấm lòng."
+      },
+      {
+        "ja": "{平和|へいわ}への {願|ねが}いを こめて、{鶴|つる}を {折|お}った。",
+        "vi": "Tôi gấp hạc giấy, gửi gắm ước mong hòa bình."
+      },
+      {
+        "ja": "{感謝|かんしゃ}を こめた {花束|はなたば}を {先生|せんせい}に {渡|わた}した。",
+        "vi": "Tôi trao bó hoa chan chứa lòng biết ơn cho thầy."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wo-tsuujite",
+        "pattern": "〜を通じて / 〜を通して",
+        "note_vi": "を通じて là “thông qua”; をこめて là “gửi gắm tình cảm vào”."
+      },
+      {
+        "slug": "n2-ni-kotaete",
+        "pattern": "〜にこたえて",
+        "note_vi": "にこたえて là “đáp lại kỳ vọng”; をこめて là “gửi gắm tình cảm”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{誕生日|たんじょうび}の {母|はは}に、{愛|あい}（　）セーターを {編|あ}んだ。",
+        "options": [
+          "を こめて",
+          "を めぐって",
+          "を {問|と}わず",
+          "を もとに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đan áo len tặng mẹ với tất cả tình yêu: 愛をこめて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{祖父|そふ}は {一|ひと}つ {一|ひと}つ {心|こころ}を（　）{野菜|やさい}を {育|そだ}てて いる。",
+        "options": [
+          "こめよう",
+          "こめたら",
+          "こめて",
+          "こめれば"
+        ],
+        "answer": 2,
+        "explanation_vi": "Bổ nghĩa cho động từ 育てている nên dùng をこめて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{怒|いか}りを こめて、（　）。",
+        "options": [
+          "{彼|かれ}は {怒|おこ}らなかった",
+          "{彼|かれ}は {机|つくえ}を {強|つよ}く {叩|たた}いた",
+          "{彼|かれ}は {優|やさ}しく {笑|わら}った",
+          "{彼|かれ}は {静|しず}かに {眠|ねむ}った"
+        ],
+        "answer": 1,
+        "explanation_vi": "Hành động chất chứa cơn giận: đập mạnh xuống bàn."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{卒業生|そつぎょうせい}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {最後|さいご}の {歌|うた}を {歌|うた}った。",
+        "options": [
+          "{感謝|かんしゃ}の",
+          "こめて、",
+          "{先生|せんせい}への",
+          "{気持|きも}ちを"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 卒業生は 先生への 感謝の 気持ちを こめて、最後の歌を 歌った (Học sinh tốt nghiệp hát bài cuối cùng, gửi gắm lòng biết ơn tới thầy cô). Ô ★ là 気持ちを.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-wo-towazu",
+    "pattern": "〜を問わず",
+    "meaning_vi": "Không phân biệt, bất kể …",
+    "formation": "N + を問わず",
+    "explanation_md": "Diễn tả **không coi N là điều kiện, không phân biệt**: {年齢|ねんれい}**を問わず**、{誰|だれ}でも {応募|おうぼ}できます (Không phân biệt tuổi tác, ai cũng có thể ứng tuyển).\n\nN thường là danh từ có tính đối lập hay nhiều loại: {男女|だんじょ}, {昼夜|ちゅうや}, {国籍|こくせき}, {経験|けいけん}の {有無|うむ}, {学歴|がくれき}.",
+    "nuance_md": "Hay gặp trong quảng cáo tuyển dụng, thông báo. Dạng 〜は{問|と}わない (không quan trọng …). Gần nghĩa にかかわらず.",
+    "examples": [
+      {
+        "ja": "この アルバイトは {経験|けいけん}を {問|と}わず、{誰|だれ}でも {働|はたら}けます。",
+        "vi": "Công việc làm thêm này không cần kinh nghiệm, ai cũng làm được."
+      },
+      {
+        "ja": "この {歌|うた}は {世代|せだい}を {問|と}わず {愛|あい}されて いる。",
+        "vi": "Bài hát này được mọi thế hệ yêu thích."
+      },
+      {
+        "ja": "この {店|みせ}は {昼夜|ちゅうや}を {問|と}わず {客|きゃく}で いっぱいだ。",
+        "vi": "Quán này ngày cũng như đêm đều đông khách."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-kakawarazu",
+        "pattern": "〜にかかわらず",
+        "note_vi": "にかかわらず đi được với V る V ない; を問わず chỉ đi với danh từ."
+      },
+      {
+        "slug": "n2-mo-kamawazu",
+        "pattern": "〜もかまわず",
+        "note_vi": "もかまわず là thái độ bất chấp của một người; を問わず là “không phân biệt” khách quan."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {大会|たいかい}には、{国籍|こくせき}（　）{参加|さんか}できる。",
+        "options": [
+          "が {問|と}わず",
+          "を {問|と}わず",
+          "を {問|と}って",
+          "に {問|と}わず"
+        ],
+        "answer": 1,
+        "explanation_vi": "Không phân biệt quốc tịch: 国籍を問わず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{男女|だんじょ}を {問|と}わず、（　）。",
+        "options": [
+          "{男性|だんせい}だけが {参加|さんか}できる",
+          "{女性|じょせい}は {参加|さんか}できない",
+          "{男女|だんじょ}を {分|わ}けて {試合|しあい}を する",
+          "{多|おお}くの {人|ひと}が この スポーツを {楽|たの}しんで いる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không phân biệt nam nữ, nhiều người chơi môn này."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨天|うてん}・{晴天|せいてん}（　）、{試合|しあい}は {予定|よてい}どおり {行|おこな}う。",
+        "options": [
+          "を {問|と}わず",
+          "に {応|おう}じて",
+          "に {伴|ともな}って",
+          "に {先立|さきだ}って"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mưa hay nắng, trận đấu vẫn diễn ra như dự kiến: を問わず."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {公園|こうえん}は ＿＿＿ ＿＿＿ ★ ＿＿＿ いる。",
+        "options": [
+          "{問|と}わず、",
+          "{季節|きせつ}を",
+          "{多|おお}くの",
+          "{人|ひと}で にぎわって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: この公園は 季節を 問わず、多くの 人でにぎわって いる (Công viên này mùa nào cũng đông người). Ô ★ là 多くの.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-wo-megutte",
+    "pattern": "〜をめぐって",
+    "meaning_vi": "Xoay quanh, xung quanh (tranh luận, tranh chấp)",
+    "formation": "N + をめぐって / をめぐり; N + をめぐる + N",
+    "explanation_md": "Diễn tả **N là tâm điểm, xung quanh đó diễn ra tranh luận, đối lập, tranh giành**: {新|あたら}しい {駅|えき}の {建設|けんせつ}**をめぐって**、{住民|じゅうみん}の {意見|いけん}が {分|わ}かれて いる (Xung quanh việc xây ga mới, ý kiến cư dân đang chia rẽ).\n\nVế sau thường là: {議論|ぎろん}, {対立|たいりつ}, {争|あらそ}い, {意見|いけん}が {分|わ}かれる.",
+    "nuance_md": "Khác について: について chỉ chủ đề chung; をめぐって hàm ý nhiều người, nhiều ý kiến xoay quanh, thường có tranh cãi.",
+    "examples": [
+      {
+        "ja": "{遺産|いさん}を めぐって、{兄弟|きょうだい}が {争|あらそ}って いる。",
+        "vi": "Anh em đang tranh chấp xung quanh di sản."
+      },
+      {
+        "ja": "{新|あたら}しい {法律|ほうりつ}を めぐり、{国会|こっかい}で {議論|ぎろん}が {続|つづ}いて いる。",
+        "vi": "Quốc hội vẫn đang tranh luận xoay quanh luật mới."
+      },
+      {
+        "ja": "{環境問題|かんきょうもんだい}を めぐる {意見|いけん}は さまざまだ。",
+        "vi": "Ý kiến xoay quanh vấn đề môi trường rất đa dạng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-tsuite",
+        "pattern": "〜について / 〜に関して",
+        "note_vi": "について chỉ chủ đề chung; をめぐって hàm ý tranh luận, đối lập xoay quanh N."
+      },
+      {
+        "slug": "n2-wo-moto-ni",
+        "pattern": "〜をもとに",
+        "note_vi": "をもとに là “dựa trên”; をめぐって là “xoay quanh”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "ゴミ {処理場|しょりじょう}の {建設|けんせつ}（　）、{市|し}と {住民|じゅうみん}が {対立|たいりつ}して いる。",
+        "options": [
+          "を もとに",
+          "を {問|と}わず",
+          "を めぐって",
+          "を こめて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Xung quanh việc xây nhà máy xử lý rác, thành phố và cư dân đối lập nhau: をめぐって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{一人|ひとり}の {女性|じょせい}を めぐって、（　）。",
+        "options": [
+          "{二人|ふたり}の {男|おとこ}が {争|あらそ}った",
+          "{彼女|かのじょ}は {一人|ひとり}で {住|す}んで いる",
+          "{彼女|かのじょ}は {仕事|しごと}を {始|はじ}めた",
+          "{彼女|かのじょ}に {手紙|てがみ}を {書|か}いた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau của をめぐって là tranh chấp: hai người đàn ông tranh giành một cô gái."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{原発|げんぱつ}の {再稼働|さいかどう}を（　）{議論|ぎろん}は、まだ {結論|けつろん}が {出|で}て いない。",
+        "options": [
+          "めぐれば",
+          "めぐろう",
+          "めぐらない",
+          "めぐる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bổ nghĩa cho danh từ 議論 nên dùng をめぐる."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{土地|とち}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {起|お}きた。",
+        "options": [
+          "{所有権|しょゆうけん}を",
+          "{隣人|りんじん}との",
+          "めぐって、",
+          "トラブルが"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 土地の 所有権を めぐって、隣人との トラブルが 起きた (Xảy ra rắc rối với hàng xóm xoay quanh quyền sở hữu đất). Ô ★ là 隣人との.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-wo-moto-ni",
+    "pattern": "〜をもとに(して)",
+    "meaning_vi": "Dựa trên, lấy … làm chất liệu",
+    "formation": "N + をもとに(して); N + をもとにした + N",
+    "explanation_md": "Diễn tả **lấy N làm nguyên liệu, gợi ý, cơ sở** để tạo ra cái mới: {実際|じっさい}の {事件|じけん}**をもとにして**、{小説|しょうせつ}を {書|か}いた (Viết tiểu thuyết dựa trên vụ án có thật).\n\nN thường là: {経験|けいけん}, {話|はなし}, {資料|しりょう}, データ, アンケート.",
+    "nuance_md": "Viết bằng kanji: を{元|もと}に. Khác に基づいて: に基づいて là căn cứ chặt chẽ (luật, quy định); をもとに là chất liệu để sáng tạo, tham khảo.",
+    "examples": [
+      {
+        "ja": "この ドラマは {漫画|まんが}を もとに して {作|つく}られた。",
+        "vi": "Bộ phim truyền hình này được làm dựa trên truyện tranh."
+      },
+      {
+        "ja": "アンケートの {結果|けっか}を もとに、{新|あたら}しい {商品|しょうひん}を {考|かんが}えた。",
+        "vi": "Dựa trên kết quả khảo sát, chúng tôi đã nghĩ ra sản phẩm mới."
+      },
+      {
+        "ja": "{祖母|そぼ}の {話|はなし}を もとに した {絵本|えほん}です。",
+        "vi": "Đây là cuốn truyện tranh dựa trên chuyện kể của bà."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-motozuite",
+        "pattern": "〜に基づいて",
+        "note_vi": "に基づいて là căn cứ chặt chẽ; をもとに là lấy làm chất liệu, gợi ý."
+      },
+      {
+        "slug": "n2-wo-megutte",
+        "pattern": "〜をめぐって",
+        "note_vi": "をめぐって là “xoay quanh (tranh luận)”; をもとに là “dựa trên”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{自分|じぶん}の {留学経験|りゅうがくけいけん}（　）、{本|ほん}を {書|か}いた。",
+        "options": [
+          "を もとに して",
+          "に {反|はん}して",
+          "を {問|と}わず",
+          "を こめて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Viết sách dựa trên trải nghiệm du học của mình: をもとにして."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{集|あつ}めた データを（　）、グラフを {作|つく}りなさい。",
+        "options": [
+          "もとが",
+          "もとの",
+          "もとに",
+          "もとで"
+        ],
+        "answer": 2,
+        "explanation_vi": "N を + もとに: データをもとに (dựa trên dữ liệu đã thu thập)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {映画|えいが}は、{実際|じっさい}に {起|お}きた {事件|じけん}を もとに（　）。",
+        "options": [
+          "ある",
+          "して いる",
+          "なって いる",
+          "されて いる"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cấu trúc をもとにしている (được dựa trên). がもとになっている mới đi với なる."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{住民|じゅうみん}の ＿＿＿ ★ ＿＿＿ ＿＿＿ {作|つく}られた。",
+        "options": [
+          "{新|あたら}しい {公園|こうえん}が",
+          "{意見|いけん}を",
+          "して、",
+          "もとに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 住民の 意見を もとに して、新しい公園が 作られた (Công viên mới được xây dựa trên ý kiến cư dân). Ô ★ là もとに.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-wo-nozoite",
+    "pattern": "〜を除いて",
+    "meaning_vi": "Ngoại trừ …",
+    "formation": "N + を除いて / を除き / を除けば",
+    "explanation_md": "Diễn tả **loại N ra khỏi phạm vi** (N là ngoại lệ): {日曜日|にちようび}**を除いて**、{毎日|まいにち} {営業|えいぎょう}して います (Mở cửa hằng ngày trừ chủ nhật).\n\n**〜を除けば** hay đi với đánh giá: {値段|ねだん}が {高|たか}い ことを {除|のぞ}けば、いい {店|みせ}だ (Trừ việc giá đắt ra thì là quán tốt).",
+    "nuance_md": "Trang trọng hơn 以外. Văn bản, thông báo hay dùng を除き.",
+    "examples": [
+      {
+        "ja": "{一部|いちぶ}の {地域|ちいき}を {除|のぞ}いて、{全国的|ぜんこくてき}に {晴|は}れる でしょう。",
+        "vi": "Trừ một số khu vực, trời sẽ nắng trên cả nước."
+      },
+      {
+        "ja": "{彼|かれ}を {除|のぞ}いて、{全員|ぜんいん}が {賛成|さんせい}した。",
+        "vi": "Trừ anh ấy, tất cả đều tán thành."
+      },
+      {
+        "ja": "{少|すこ}し {遠|とお}い ことを {除|のぞ}けば、{条件|じょうけん}は {悪|わる}く ない。",
+        "vi": "Trừ việc hơi xa ra thì điều kiện cũng không tệ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-wo-nuki-ni",
+        "pattern": "〜を抜きにして",
+        "note_vi": "を抜きにして là “bỏ qua, không có”; を除いて là “ngoại trừ (một phần)”."
+      },
+      {
+        "slug": "n4-shika-nai",
+        "pattern": "〜しか〜ない",
+        "note_vi": "しか〜ない nhấn mạnh “chỉ có”; を除いて nêu ngoại lệ trong tổng thể."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {美術館|びじゅつかん}は {月曜日|げつようび}（　）、{毎日|まいにち} {開|あ}いて いる。",
+        "options": [
+          "を もとに",
+          "を {除|のぞ}いて",
+          "を めぐって",
+          "を こめて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Bảo tàng mở cửa hằng ngày trừ thứ hai: 月曜日を除いて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{数学|すうがく}を {除|のぞ}けば、（　）。",
+        "options": [
+          "{数学|すうがく}が {一番|いちばん} {得意|とくい}だ",
+          "{数学|すうがく}を {勉強|べんきょう}しよう",
+          "{全部|ぜんぶ} {悪|わる}かった ことは ない",
+          "{彼|かれ}の {成績|せいせき}は どれも いい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Trừ môn toán ra thì điểm các môn của cậu ấy đều tốt."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{参加者|さんかしゃ}は、{子|こ}ども（　）{全員|ぜんいん} {有料|ゆうりょう}です。",
+        "options": [
+          "を {除|のぞ}き",
+          "に {除|のぞ}き",
+          "が {除|のぞ}いて",
+          "を {除|のぞ}こう"
+        ],
+        "answer": 0,
+        "explanation_vi": "Văn thông báo: 子どもを除き (trừ trẻ em), tất cả đều mất phí."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{入院中|にゅういんちゅう}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {集|あつ}まった。",
+        "options": [
+          "{除|のぞ}いて、",
+          "{祖父|そふ}を",
+          "{家族|かぞく}",
+          "{全員|ぜんいん}が"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 入院中の 祖父を 除いて、家族 全員が 集まった (Cả gia đình đã tụ họp, trừ ông đang nằm viện). Ô ★ là 家族.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-wo-keiki-ni",
+    "pattern": "〜を契機に",
+    "meaning_vi": "Nhân dịp …, lấy … làm bước ngoặt",
+    "formation": "N + を契機に(して) / を契機として",
+    "explanation_md": "Diễn tả **một sự kiện trở thành bước ngoặt, cơ hội** dẫn đến thay đổi lớn: {結婚|けっこん}**を契機に**、{仕事|しごと}を {辞|や}めた (Nhân dịp kết hôn, tôi đã nghỉ việc).\n\nThường dùng cho sự kiện lớn của cá nhân hay xã hội.",
+    "nuance_md": "Trang trọng hơn をきっかけに (N3). Hay gặp trong văn viết, tin tức.",
+    "examples": [
+      {
+        "ja": "{入院|にゅういん}を {契機|けいき}に、{健康|けんこう}に {気|き}を つける ように なった。",
+        "vi": "Nhân lần nhập viện, tôi bắt đầu chú ý đến sức khỏe."
+      },
+      {
+        "ja": "オリンピックを {契機|けいき}と して、{町|まち}の {交通|こうつう}が {整備|せいび}された。",
+        "vi": "Nhân dịp Thế vận hội, giao thông thành phố được cải thiện."
+      },
+      {
+        "ja": "{転職|てんしょく}を {契機|けいき}に、{東京|とうきょう}に {引|ひ}っ{越|こ}した。",
+        "vi": "Nhân dịp chuyển việc, tôi đã dọn lên Tokyo."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wo-kikkake-ni",
+        "pattern": "〜をきっかけに",
+        "note_vi": "をきっかけに dùng cả trong hội thoại; を契機に trang trọng hơn."
+      },
+      {
+        "slug": "n2-ni-atatte",
+        "pattern": "〜にあたって",
+        "note_vi": "にあたって là “vào lúc” làm việc quan trọng; を契機に là “lấy … làm bước ngoặt” dẫn tới thay đổi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{震災|しんさい}（　）、{防災|ぼうさい}への {関心|かんしん}が {高|たか}まった。",
+        "options": [
+          "を {除|のぞ}いて",
+          "を こめて",
+          "を {契機|けいき}に",
+          "を {問|と}わず"
+        ],
+        "answer": 2,
+        "explanation_vi": "Trận động đất trở thành bước ngoặt khiến mọi người quan tâm phòng chống thiên tai: 震災を契機に."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもの {誕生|たんじょう}を {契機|けいき}に、（　）。",
+        "options": [
+          "{父|ちち}は たばこを やめた",
+          "{子|こ}どもが {生|う}まれた",
+          "{父|ちち}は まだ たばこを {吸|す}って いる",
+          "{子|こ}どもは {元気|げんき}だ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau là sự thay đổi: nhân dịp con chào đời, bố đã bỏ thuốc."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{東京|とうきょう}オリンピックを（　）、{多|おお}くの {施設|しせつ}が {建|た}てられた。",
+        "options": [
+          "{契機|けいき}で",
+          "{契機|けいき}が",
+          "{契機|けいき}の",
+          "{契機|けいき}に"
+        ],
+        "answer": 3,
+        "explanation_vi": "Danh từ + を契機に: オリンピックを契機に (nhân dịp Thế vận hội, nhiều công trình được xây dựng)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{就職|しゅうしょく}を ＿＿＿ ★ ＿＿＿ ＿＿＿ {始|はじ}めた。",
+        "options": [
+          "{離|はな}れて",
+          "{親|おや}から",
+          "{一人暮|ひとりぐ}らしを",
+          "{契機|けいき}に、"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 就職を 契機に、親から 離れて 一人暮らしを 始めた (Nhân dịp đi làm, tôi rời bố mẹ và bắt đầu sống một mình). Ô ★ là 親から.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ka-to-omou-to",
+    "pattern": "〜かと思うと / 〜かと思ったら",
+    "meaning_vi": "Vừa mới … thì đã (ngay lập tức)",
+    "formation": "V た + かと思うと / かと思ったら",
+    "explanation_md": "Diễn tả **vừa thấy việc A xảy ra thì ngay lập tức việc B (bất ngờ, đối lập) xảy ra**: {空|そら}が {暗|くら}く なった**かと思うと**、{激|はげ}しい {雨|あめ}が {降|ふ}り{出|だ}した (Trời vừa tối sầm lại thì mưa to đã đổ xuống).\n\nNgười nói quan sát sự việc bên ngoài, **không dùng cho hành động của chính mình**.",
+    "nuance_md": "Vế sau là sự việc bất ngờ, không dùng ý chí, mệnh lệnh. Còn dạng 〜かと{思|おも}えば (có lúc … có lúc …).",
+    "examples": [
+      {
+        "ja": "{赤|あか}ちゃんは {泣|な}いた かと {思|おも}うと、もう {笑|わら}って いる。",
+        "vi": "Em bé vừa khóc xong đã cười ngay."
+      },
+      {
+        "ja": "{彼|かれ}は {帰|かえ}って きた かと {思|おも}ったら、また {出|で}かけて しまった。",
+        "vi": "Anh ấy vừa về đã lại đi mất."
+      },
+      {
+        "ja": "{雷|かみなり}が {光|ひか}った かと {思|おも}うと、すぐに {大|おお}きな {音|おと}が した。",
+        "vi": "Sấm vừa lóe sáng là ngay lập tức có tiếng nổ lớn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ta-totan",
+        "pattern": "〜たとたん(に)",
+        "note_vi": "たとたん dùng được cho bản thân người nói; かと思うと chỉ dùng cho sự việc bên ngoài người nói quan sát."
+      },
+      {
+        "slug": "n2-ka-nai-ka-no-uchi-ni",
+        "pattern": "〜か〜ないかのうちに",
+        "note_vi": "か〜ないかのうちに nhấn mạnh thời gian cực ngắn (chưa xong đã …); かと思うと nhấn mạnh sự bất ngờ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{弟|おとうと}は {学校|がっこう}から {帰|かえ}って きた（　）、すぐ {遊|あそ}びに {行|い}って しまった。",
+        "options": [
+          "かと {思|おも}ったら",
+          "ところで",
+          "ばかりに",
+          "からには"
+        ],
+        "answer": 0,
+        "explanation_vi": "Em trai vừa đi học về đã chạy đi chơi ngay: かと思ったら."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今|いま} {晴|は}れて いた かと {思|おも}うと、（　）。",
+        "options": [
+          "{明日|あした}も {晴|は}れる だろう",
+          "ずっと {晴|は}れて いる",
+          "{急|きゅう}に {雨|あめ}が {降|ふ}り{出|だ}した",
+          "{傘|かさ}を {持|も}って {行|い}こう"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau là sự việc bất ngờ, đối lập: vừa nắng đó đã đổ mưa."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{私|わたし}は {家|いえ}に {着|つ}いた（　）、すぐに {寝|ね}て しまった。",
+        "options": [
+          "ばかりに",
+          "とたん",
+          "かと {思|おも}うと",
+          "かと {思|おも}ったら"
+        ],
+        "answer": 1,
+        "explanation_vi": "Chủ ngữ là chính người nói nên dùng たとたん; かと思うと chỉ dùng cho việc người nói quan sát bên ngoài."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{娘|むすめ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {泣|な}き{出|だ}した。",
+        "options": [
+          "{急|きゅう}に",
+          "{笑|わら}って",
+          "かと {思|おも}うと、",
+          "いた"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 娘は 笑って いた かと思うと、急に 泣き出した (Con gái vừa cười đó đã bỗng òa khóc). Ô ★ là いた.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ka-nai-ka-no-uchi-ni",
+    "pattern": "〜か〜ないかのうちに",
+    "meaning_vi": "Vừa mới … (chưa kịp xong) thì đã …",
+    "formation": "V thể từ điển / V た + か + V ない + かのうちに",
+    "explanation_md": "Diễn tả **việc B xảy ra ngay khi việc A vừa bắt đầu, chưa kịp hoàn tất**, nhấn mạnh thời gian cực ngắn: ベルが {鳴|な}る**か**{鳴|な}らない**かのうちに**、{学生|がくせい}たちは {教室|きょうしつ}を {出|で}た (Chuông vừa reo chưa dứt, học sinh đã ra khỏi lớp).",
+    "nuance_md": "Vế sau là sự việc đã xảy ra, không dùng ý chí, mệnh lệnh.",
+    "examples": [
+      {
+        "ja": "{電車|でんしゃ}の ドアが {開|ひら}く か {開|ひら}かないかの うちに、{乗客|じょうきゃく}が {降|お}りて きた。",
+        "vi": "Cửa tàu vừa mở chưa hết, hành khách đã ùa xuống."
+      },
+      {
+        "ja": "{彼|かれ}は {横|よこ}に なる か ならないかの うちに、{寝|ね}て しまった。",
+        "vi": "Anh ấy vừa nằm xuống đã ngủ mất."
+      },
+      {
+        "ja": "{試合|しあい}が {始|はじ}まる か {始|はじ}まらないかの うちに、{雨|あめ}が {降|ふ}り{出|だ}した。",
+        "vi": "Trận đấu vừa bắt đầu thì trời đổ mưa."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ka-to-omou-to",
+        "pattern": "〜かと思うと",
+        "note_vi": "かと思うと nhấn mạnh sự bất ngờ; か〜ないかのうちに nhấn mạnh thời gian cực ngắn."
+      },
+      {
+        "slug": "n3-ta-totan",
+        "pattern": "〜たとたん(に)",
+        "note_vi": "たとたん là “vừa … thì”; か〜ないかのうちに còn ngắn hơn, việc trước chưa kịp xong."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{料理|りょうり}が テーブルに {置|お}かれる か（　）うちに、{子|こ}どもたちは {食|た}べ{始|はじ}めた。",
+        "options": [
+          "{置|お}かれたかの",
+          "{置|お}かれないかの",
+          "{置|お}かれないの",
+          "{置|お}かれるかの"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cấu trúc V る か V ない かのうちに: 置かれるか置かれないかのうちに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{夜|よる}が {明|あ}ける か {明|あ}けないかの うちに、（　）。",
+        "options": [
+          "{早|はや}く {起|お}きよう",
+          "{早|はや}く {起|お}きて ください",
+          "{朝|あさ}ご{飯|はん}を {作|つく}りたい",
+          "{父|ちち}は {漁|りょう}に {出|で}かけた"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là sự việc đã xảy ra: trời vừa hửng sáng bố đã ra khơi."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{授業|じゅぎょう}の {終|お}わりの チャイムが {鳴|な}る（　）、{彼|かれ}は {教室|きょうしつ}を {飛|と}び{出|だ}した。",
+        "options": [
+          "か {鳴|な}らないかの うちに",
+          "か {鳴|な}るかの うちに",
+          "か {鳴|な}らない うちに",
+          "か どうかの うちに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chuông vừa reo chưa dứt, cậu ấy đã lao ra khỏi lớp: 鳴るか鳴らないかのうちに."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼女|かのじょ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {電話|でんわ}を かけた。",
+        "options": [
+          "{着|つ}く か",
+          "{家|いえ}に",
+          "{着|つ}かないかの うちに、",
+          "{母親|ははおや}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 彼女は 家に 着くか 着かないかのうちに、母親に 電話をかけた (Cô ấy vừa về đến nhà đã gọi điện cho mẹ). Ô ★ là 着かないかのうちに、.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-osore-no-aru",
+    "pattern": "〜おそれがある / 〜恐れのある",
+    "meaning_vi": "E rằng, có nguy cơ … (văn tin tức, thông báo)",
+    "formation": "V thể từ điển / N の + おそれがある; 〜恐れのある + N",
+    "explanation_md": "Dùng trong **tin tức, thông báo chính thức** để cảnh báo **khả năng xảy ra điều xấu**: {台風|たいふう}が {上陸|じょうりく}する**おそれがある** (Có nguy cơ bão đổ bộ).\n\nỞ N2 hay gặp dạng bổ nghĩa danh từ **〜恐れのある N**: {絶滅|ぜつめつ}の {恐|おそ}れのある {動物|どうぶつ} (động vật có nguy cơ tuyệt chủng), {感染|かんせん}の {恐|おそ}れのある {病気|びょうき}.",
+    "nuance_md": "Chỉ dùng cho điều xấu. Khác かねない: かねない mang sắc thái lo ngại chủ quan; おそれがある khách quan, trang trọng.",
+    "examples": [
+      {
+        "ja": "{明日|あした}は {大雨|おおあめ}の {恐|おそ}れが あります。",
+        "vi": "Ngày mai có nguy cơ mưa lớn."
+      },
+      {
+        "ja": "{絶滅|ぜつめつ}の {恐|おそ}れの ある {動物|どうぶつ}を {守|まも}る。",
+        "vi": "Bảo vệ các loài động vật có nguy cơ tuyệt chủng."
+      },
+      {
+        "ja": "この {薬|くすり}は {眠|ねむ}く なる {恐|おそ}れが あるので、{運転前|うんてんまえ}には {飲|の}まないで ください。",
+        "vi": "Thuốc này có thể gây buồn ngủ, xin đừng uống trước khi lái xe."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-osore-ga-aru",
+        "pattern": "〜おそれがある (N3)",
+        "note_vi": "N3 học nghĩa cơ bản; N2 nhấn mạnh văn phong tin tức và dạng 恐れのある + N."
+      },
+      {
+        "slug": "n2-kanenai",
+        "pattern": "〜かねない",
+        "note_vi": "かねない là lo ngại chủ quan; おそれがある là cảnh báo khách quan."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今夜|こんや}から {明日|あした}に かけて、{川|かわ}が {氾濫|はんらん}する（　）。",
+        "options": [
+          "おそれて います",
+          "おそれで あります",
+          "おそれが あります",
+          "おそれを あります"
+        ],
+        "answer": 2,
+        "explanation_vi": "Bản tin cảnh báo nguy cơ sông tràn: 氾濫するおそれがあります."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{倒壊|とうかい}の（　）{建物|たてもの}には {近|ちか}づかないで ください。",
+        "options": [
+          "{恐|おそ}れの ある",
+          "{恐|おそ}れを ある",
+          "{恐|おそ}れに ある",
+          "{恐|おそ}れで ある"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho danh từ: 倒壊の恐れのある建物 (tòa nhà có nguy cơ sập)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{個人情報|こじんじょうほう}が {漏|も}れる おそれが あるため、（　）。",
+        "options": [
+          "{安心|あんしん}して {開|ひら}いて ください",
+          "{個人情報|こじんじょうほう}は {漏|も}れません",
+          "メールを たくさん {送|おく}りましょう",
+          "{不審|ふしん}な メールは {開|ひら}かないで ください"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vì có nguy cơ lộ thông tin cá nhân nên đừng mở email đáng ngờ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{気象庁|きしょうちょう}に よると、＿＿＿ ＿＿＿ ★ ＿＿＿ ある そうだ。",
+        "options": [
+          "{今夜|こんや}",
+          "なる",
+          "{大雪|おおゆき}に",
+          "{恐|おそ}れが"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 気象庁によると、今夜 大雪に なる 恐れが あるそうだ (Theo Cục Khí tượng, tối nay có nguy cơ tuyết rơi dày). Ô ★ là なる.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
