@@ -26,7 +26,19 @@ const GRADE_UI: Record<Grade, { label: string; key: string; className: string }>
 /** A card comes back in this session if it is due again within this window. */
 const REQUEUE_WINDOW_MS = 20 * 60 * 1000;
 
-export function ReviewSession({ initialCards, speechRate = 1 }: { initialCards: ReviewCard[]; speechRate?: number }) {
+export function ReviewSession({
+  initialCards,
+  speechRate = 1,
+  learnMore,
+}: {
+  initialCards: ReviewCard[];
+  speechRate?: number;
+  /**
+   * Replaces the "learn new words" link on the finished screen. The learn flow already sits on
+   * /review?learn=…, where a link to that URL would leave this finished session on screen.
+   */
+  learnMore?: { label: string; onClick: () => void };
+}) {
   const [queue, setQueue] = useState(initialCards);
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0);
@@ -105,9 +117,15 @@ export function ReviewSession({ initialCards, speechRate = 1 }: { initialCards: 
           <Button asChild size="xl">
             <Link href="/today">Về trang Hôm nay</Link>
           </Button>
-          <Button asChild size="xl" variant="outline">
-            <Link href="/review?learn=words">Học thêm từ mới</Link>
-          </Button>
+          {learnMore ? (
+            <Button size="xl" variant="outline" onClick={learnMore.onClick}>
+              {learnMore.label}
+            </Button>
+          ) : (
+            <Button asChild size="xl" variant="outline">
+              <Link href="/review?learn=words">Học thêm từ mới</Link>
+            </Button>
+          )}
         </div>
       </div>
     );

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 
 import {
   requestPasswordReset,
@@ -15,9 +15,54 @@ import { Field } from "@/components/forms/field";
 import { FormAlert } from "@/components/forms/form-alert";
 import { SubmitButton } from "@/components/forms/submit-button";
 import { t } from "@/i18n";
+import { suggestEmailFix } from "@/lib/auth/email-typo";
 import { safeNextPath } from "@/lib/routes";
 
 const initial: AuthFormState = {};
+
+// Email input that offers "gmail.com" when someone types "gmai.com", once they leave the field.
+function EmailFieldWithTypoHint({ defaultValue }: { defaultValue?: string }) {
+  const [value, setValue] = useState(defaultValue ?? "");
+  const [suggestion, setSuggestion] = useState<string | null>(null);
+
+  return (
+    <div className="grid gap-1.5">
+      <Field
+        id="email"
+        name="email"
+        type="email"
+        label={t.auth.email}
+        autoComplete="email"
+        inputMode="email"
+        required
+        value={value}
+        onChange={(e) => {
+          setValue(e.target.value);
+          setSuggestion(null);
+        }}
+        onBlur={() => setSuggestion(suggestEmailFix(value))}
+      />
+      <p aria-live="polite" className="text-xs text-muted-foreground empty:hidden">
+        {suggestion && (
+          <>
+            Có phải ý bạn là{" "}
+            <button
+              type="button"
+              className="font-medium text-primary underline underline-offset-2"
+              onClick={() => {
+                setValue(suggestion);
+                setSuggestion(null);
+              }}
+            >
+              {suggestion}
+            </button>
+            ?
+          </>
+        )}
+      </p>
+    </div>
+  );
+}
 
 function queryError(code: string | null): string | null {
   if (code === "oauth") return t.auth.errors.oauthFailed;
@@ -81,16 +126,7 @@ export function RegisterForm() {
         placeholder="Ví dụ: Minh Anh"
         defaultValue={state.values?.displayName}
       />
-      <Field
-        id="email"
-        name="email"
-        type="email"
-        label={t.auth.email}
-        autoComplete="email"
-        inputMode="email"
-        required
-        defaultValue={state.values?.email}
-      />
+      <EmailFieldWithTypoHint defaultValue={state.values?.email} />
       <Field
         id="password"
         name="password"

@@ -29,7 +29,7 @@ export function FormAlert({
       ) : (
         <CircleCheck className="mt-0.5 size-4 shrink-0" aria-hidden />
       )}
-      <p>{error ?? success}</p>
+      <p className="min-w-0 wrap-anywhere">{error ?? success}</p>
     </div>
   );
 }

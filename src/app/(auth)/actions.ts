@@ -74,8 +74,8 @@ export async function signUp(_prev: AuthFormState, formData: FormData): Promise<
   // exist, a fake user when the email is taken). Ask the user to check their inbox either way.
   if (!data.session) {
     return {
-      success:
-        "Đã gửi email xác nhận. Hãy mở hộp thư và bấm vào liên kết để kích hoạt tài khoản.",
+      // Showing the address lets people spot a typo that the domain hint cannot catch.
+      success: `Đã gửi email xác nhận tới ${parsed.data.email}. Hãy mở hộp thư và bấm vào liên kết để kích hoạt tài khoản. Sai địa chỉ? Tải lại trang để đăng ký lại.`,
     };
   }
   redirect("/onboarding");

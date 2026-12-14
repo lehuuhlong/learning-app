@@ -1,6 +1,7 @@
 "use client";
 
 import { Loader2 } from "lucide-react";
+import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -10,6 +11,14 @@ import { startNewCards } from "@/lib/srs/actions";
 import { cn } from "@/lib/utils";
 
 import { ReviewSession } from "./review-session";
+
+/**
+ * Cards a session will really contain: the server caps the request at what is left of today's
+ * new-card limit, so the button must not promise more.
+ */
+export function sessionSize(chosen: number, remaining: number): number {
+  return Math.max(0, Math.min(chosen, remaining));
+}
 
 export function LearnNew({
   type,
@@ -27,10 +36,28 @@ export function LearnNew({
   const [cards, setCards] = useState<ReviewCard[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
-
-  if (cards) return <ReviewSession initialCards={cards} speechRate={speechRate} />;
+  const router = useRouter();
 
   const noun = type === "word" ? "từ" : "chữ kanji";
+  // `count` is chosen once, but `remaining` drops after each session (router.refresh above).
+  const size = sessionSize(count, remaining);
+
+  if (cards) {
+    return (
+      <ReviewSession
+        initialCards={cards}
+        speechRate={speechRate}
+        learnMore={{
+          label: `Học thêm ${noun} mới`,
+          onClick: () => {
+            setCards(null);
+            // `remaining` comes from the server and has just gone down by this session's cards.
+            router.refresh();
+          },
+        }}
+      />
+    );
+  }
 
   return (
     <div className="grid gap-6 rounded-3xl border bg-card p-6 sm:p-8">
@@ -87,18 +114,18 @@ export function LearnNew({
       )}
       <Button
         size="xl"
-        disabled={pending || remaining <= 0}
+        disabled={pending || size <= 0}
         onClick={() =>
           startTransition(async () => {
             setError(null);
-            const result = await startNewCards(type, level, count);
+            const result = await startNewCards(type, level, size);
             if (result.ok) setCards(result.cards);
             else setError(result.error);
           })
         }
       >
         {pending && <Loader2 className="animate-spin" aria-hidden />}
-        Bắt đầu học {count} {noun}
+        {size > 0 ? `Bắt đầu học ${size} ${noun}` : `Hôm nay bạn đã học đủ ${noun} mới`}
       </Button>
     </div>
   );
