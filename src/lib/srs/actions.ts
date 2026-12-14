@@ -3,7 +3,9 @@
 import { updateTag } from "next/cache";
 import { z } from "zod";
 
+import { type EarnedBadge, toEarned } from "@/lib/badges";
 import { getCurrentUser } from "@/lib/dal/auth";
+import { awardBadges } from "@/lib/dal/badges";
 import { getCardsByIds, pickNewItems, type ItemRef, type ReviewCard } from "@/lib/dal/srs";
 import { localDay } from "@/lib/dates";
 import { isLevel } from "@/lib/levels";
@@ -98,7 +100,7 @@ const reviewSchema = z.object({
  * and XP is granted by the service-role function `submit_review`.
  */
 export async function submitReview(input: { cardId: number; rating: number; durationMs: number }): Promise<
-  Result<{ xp: number; due: string }>
+  Result<{ xp: number; due: string; badges: EarnedBadge[] }>
 > {
   const parsed = reviewSchema.safeParse(input);
   if (!parsed.success || !isGrade(parsed.data.rating)) return { ok: false, error: "Dữ liệu không hợp lệ." };
@@ -126,5 +128,6 @@ export async function submitReview(input: { cardId: number; rating: number; dura
   });
   if (rpcError) return { ok: false, error: "Không lưu được kết quả. Vui lòng thử lại." };
   updateTag(`srs:${user.id}`);
-  return { ok: true, xp: xp ?? 0, due: card.due };
+  const badges = toEarned(await awardBadges(user.id));
+  return { ok: true, xp: xp ?? 0, due: card.due, badges };
 }

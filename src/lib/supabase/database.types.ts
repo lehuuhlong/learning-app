@@ -386,6 +386,9 @@ isOneToOne: false
 "ai_reserve_request":
 { Args: { "p_daily_budget_usd": number,"p_day": string,"p_user_id": string,"p_user_limit": number }; Returns: string
                            },
+"badge_stats":
+{ Args: { "p_user_id": string }; Returns: Json
+                           },
 "complete_lesson":
 { Args: { "p_correct": number,"p_day": string,"p_grammar_id": number,"p_passage_id": number,"p_score": number,"p_user_id": string }; Returns: number
                            },

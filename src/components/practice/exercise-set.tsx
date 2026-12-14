@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useState, useTransition } from "react";
 import { toast } from "sonner";
 
+import { celebrateBadges } from "@/components/badges/celebrate";
 import { QuestionAudio } from "@/components/passages/script-player";
 import { Button } from "@/components/ui/button";
 import type { PracticeQuestion } from "@/lib/content/questions";
@@ -46,6 +47,7 @@ export function ExerciseSet({
       const res = await completeLesson({ kind, id: lessonId, answers: next });
       setResult(res);
       if (res.ok && res.xp > 0) toast.success(`+${res.xp} XP. Đã hoàn thành bài học!`);
+      if (res.ok) celebrateBadges(res.badges);
       if (!res.ok) toast.error(res.error);
     });
   }

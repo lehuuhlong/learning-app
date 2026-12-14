@@ -6,6 +6,7 @@ import { z } from "zod";
 
 import { getMockTest, getMockTestById } from "@/lib/content/mock-tests";
 import { getCurrentUser } from "@/lib/dal/auth";
+import { awardBadges } from "@/lib/dal/badges";
 import { type Attempt, getAttempt, getOpenAttempt } from "@/lib/dal/mock-tests";
 import { localDay } from "@/lib/dates";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -141,5 +142,7 @@ export async function submitMockTest(input: z.input<typeof progressSchema>): Pro
     p_day: localDay(user.profile.timezone),
   });
   if (rpcError) return { ok: false, error: "Chưa chấm được bài. Vui lòng thử lại." };
+  // The result page shows badges stored within a minute of submitting.
+  await awardBadges(user.id);
   redirect(`/mock-test/result/${attempt.id}` as Route);
 }

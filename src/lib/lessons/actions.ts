@@ -2,7 +2,9 @@
 
 import { z } from "zod";
 
+import { type EarnedBadge, toEarned } from "@/lib/badges";
 import { getCurrentUser } from "@/lib/dal/auth";
+import { awardBadges } from "@/lib/dal/badges";
 import { localDay } from "@/lib/dates";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createPublicClient } from "@/lib/supabase/public";
@@ -15,7 +17,7 @@ const inputSchema = z.object({
 });
 
 export type LessonResult =
-  | { ok: true; correct: number; total: number; xp: number; signedIn: boolean }
+  | { ok: true; correct: number; total: number; xp: number; signedIn: boolean; badges: EarnedBadge[] }
   | { ok: false; error: string };
 
 /**
@@ -40,7 +42,7 @@ export async function completeLesson(input: z.input<typeof inputSchema>): Promis
   const total = questions.length;
 
   const user = await getCurrentUser();
-  if (!user) return { ok: true, correct, total, xp: 0, signedIn: false };
+  if (!user) return { ok: true, correct, total, xp: 0, signedIn: false, badges: [] };
 
   // Exactly one of the two ids is set; the generated types cannot express the SQL null.
   const none = null as unknown as number;
@@ -53,5 +55,7 @@ export async function completeLesson(input: z.input<typeof inputSchema>): Promis
     p_day: localDay(user.profile.timezone),
   });
   if (rpcError) return { ok: false, error: "Chưa lưu được kết quả. Vui lòng thử lại." };
-  return { ok: true, correct, total, xp: xp ?? 0, signedIn: true };
+  // Only a first completion counts toward a badge.
+  const badges = xp ? toEarned(await awardBadges(user.id)) : [];
+  return { ok: true, correct, total, xp: xp ?? 0, signedIn: true, badges };
 }

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 
+import { BadgeGrid } from "@/components/badges/badge-grid";
 import { Container } from "@/components/content/page-header";
 import { LevelBadge } from "@/components/content/level-badge";
 import { ActivityHeatmap } from "@/components/profile/activity-heatmap";
@@ -12,6 +13,7 @@ import { Progress } from "@/components/ui/progress";
 import { getLevelCounts } from "@/lib/content/queries";
 import { getActivity } from "@/lib/dal/activity";
 import { requireUser } from "@/lib/dal/auth";
+import { getBadges } from "@/lib/dal/badges";
 import { getProgress } from "@/lib/dal/progress";
 import { LEVELS } from "@/lib/levels";
 
@@ -56,7 +58,13 @@ function Meter({ label, done, total }: { label: string; done: number; total: num
 async function ProfileContent() {
   const user = await requireUser("/profile");
   const tz = user.profile.timezone;
-  const [activity, progress, counts] = await Promise.all([getActivity(user.id, tz), getProgress(), getLevelCounts()]);
+  const [activity, progress, counts, badges] = await Promise.all([
+    getActivity(user.id, tz),
+    getProgress(),
+    getLevelCounts(),
+    getBadges(user.id),
+  ]);
+  const earned = badges.filter((b) => b.earned).length;
   const name = user.profile.display_name ?? user.email?.split("@")[0] ?? "Bạn";
   const mature = progress.byType.word.mature + progress.byType.kanji.mature + progress.byType.grammar.mature;
   const levels = LEVELS.filter((l) => counts[l].words + counts[l].kanji + counts[l].grammar > 0);
@@ -101,6 +109,10 @@ async function ProfileContent() {
 
       <Panel title="Hoạt động">
         <ActivityHeatmap days={activity.days} today={activity.today} weeks={26} />
+      </Panel>
+
+      <Panel title={`Huy hiệu · ${earned}/${badges.length}`}>
+        <BadgeGrid badges={badges} />
       </Panel>
 
       <div className="grid gap-6 lg:grid-cols-2">

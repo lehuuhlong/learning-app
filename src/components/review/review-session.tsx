@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { toast } from "sonner";
 
+import { celebrateBadges } from "@/components/badges/celebrate";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import type { ReviewCard } from "@/lib/dal/srs";
@@ -62,8 +63,10 @@ export function ReviewSession({ initialCards, speechRate = 1 }: { initialCards: 
 
       startTransition(async () => {
         const result = await submitReview({ cardId: card.id, rating: grade, durationMs });
-        if (result.ok) setXp((x) => x + result.xp);
-        else toast.error(result.error);
+        if (result.ok) {
+          setXp((x) => x + result.xp);
+          celebrateBadges(result.badges);
+        } else toast.error(result.error);
       });
     },
     [card, flipped],

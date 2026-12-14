@@ -4,11 +4,13 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 
+import { BadgeIcon } from "@/components/badges/badge-icon";
 import { Container } from "@/components/content/page-header";
 import { ResultReview, ScrollToTop } from "@/components/mock-test/result-review";
 import { Button } from "@/components/ui/button";
 import { getAnswerPaper, getMockTestById } from "@/lib/content/mock-tests";
 import { requireUser } from "@/lib/dal/auth";
+import { getBadgesEarnedBetween } from "@/lib/dal/badges";
 import { getAttempt } from "@/lib/dal/mock-tests";
 import { startMockTest } from "@/lib/mock-tests/actions";
 import { SCORING_LABELS, sectionMinimum } from "@/lib/mock-tests/shared";
@@ -52,7 +54,12 @@ async function Result({ params }: { params: PageProps<"/mock-test/result/[attemp
   if (!test) notFound();
   if (attempt.status !== "submitted" || !attempt.result) redirect(`/mock-test/${test.slug}/take` as Route);
   const result = attempt.result;
-  const paper = await getAnswerPaper(test);
+  const submitted = new Date(attempt.submitted_at ?? 0).getTime();
+  const [paper, badges] = await Promise.all([
+    getAnswerPaper(test),
+    // Awarded right after scoring, so stored within moments of submitted_at.
+    getBadgesEarnedBetween(user.id, new Date(submitted).toISOString(), new Date(submitted + 60_000).toISOString()),
+  ]);
   // Scoring sections in exam order (stored json sorts its keys).
   const keys = [...new Set(test.sections.map((s) => s.scoring_section))];
   const order = keys.flatMap((k) => (result.sections[k] ? [[k, result.sections[k]] as const] : []));
@@ -96,6 +103,18 @@ async function Result({ params }: { params: PageProps<"/mock-test/result/[attemp
         <p className="text-xs text-muted-foreground">
           Điểm quy đổi theo tỉ lệ câu đúng ({order.map(([, s]) => `${s.raw}/${s.raw_max}`).join(" và ")} câu), chỉ để tham khảo.
         </p>
+        {badges.length > 0 && (
+          <ul className="flex flex-wrap gap-2" aria-label="Huy hiệu mới">
+            {badges.map((b) => (
+              <li key={b.key} className="flex items-center gap-2 rounded-full border bg-card py-1 pr-3 pl-1 text-sm">
+                <span className="grid size-7 place-items-center rounded-full bg-shu text-white">
+                  <BadgeIcon icon={b.icon} className="size-4 text-sm" />
+                </span>
+                Huy hiệu mới: <span className="font-semibold">{b.name}</span>
+              </li>
+            ))}
+          </ul>
+        )}
         <div className="flex flex-wrap gap-2">
           <form action={startMockTest.bind(null, test.slug)}>
             <Button type="submit" variant="outline">
