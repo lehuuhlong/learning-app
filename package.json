@@ -21,7 +21,8 @@
     "db:types": "supabase gen types typescript --local --schema public > src/lib/supabase/database.types.ts",
     "content:generate": "tsx scripts/content/generate.ts",
     "content:load": "tsx scripts/content/load.ts",
-    "test:db": "supabase test db"
+    "test:db": "supabase test db",
+    "content:lists": "tsx scripts/content/jlpt-lists.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
