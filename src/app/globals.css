@@ -40,6 +40,10 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+  --color-seq-1: var(--seq-1);
+  --color-seq-2: var(--seq-2);
+  --color-seq-3: var(--seq-3);
+  --color-seq-4: var(--seq-4);
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -84,6 +88,12 @@
   --chart-3: oklch(0.55 0.13 155);
   --chart-4: oklch(0.7 0.15 75);
   --chart-5: oklch(0.55 0.12 210);
+  /* Ordinal/sequential ramp (one hue, light to dark). Validated: monotone, visible steps,
+     lightest step at 2.1:1 against the card surface. */
+  --seq-1: oklch(0.76 0.08 265);
+  --seq-2: oklch(0.64 0.11 265);
+  --seq-3: oklch(0.52 0.13 265);
+  --seq-4: oklch(0.38 0.13 265);
 }
 
 .dark {
@@ -118,6 +128,11 @@
   --chart-3: oklch(0.68 0.13 155);
   --chart-4: oklch(0.78 0.14 75);
   --chart-5: oklch(0.7 0.11 210);
+  /* Dark mode: more reads lighter; dimmest step at 2.7:1 against the card surface. */
+  --seq-1: oklch(0.48 0.1 265);
+  --seq-2: oklch(0.6 0.12 265);
+  --seq-3: oklch(0.72 0.11 265);
+  --seq-4: oklch(0.85 0.07 265);
 }
 
 @layer base {

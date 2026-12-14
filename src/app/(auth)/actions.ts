@@ -1,5 +1,6 @@
 "use server";
 
+import type { Route } from "next";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 
@@ -40,7 +41,7 @@ export async function signIn(_prev: AuthFormState, formData: FormData): Promise<
   const { error } = await supabase.auth.signInWithPassword(parsed.data);
   if (error) return { error: authErrorMessage(error.code), values };
 
-  redirect(safeNextPath(field(formData, "next")) as never);
+  redirect(safeNextPath(field(formData, "next")));
 }
 
 export async function signUp(_prev: AuthFormState, formData: FormData): Promise<AuthFormState> {
@@ -88,7 +89,8 @@ export async function signInWithGoogle(formData: FormData): Promise<void> {
     options: { redirectTo: callbackUrl(next) },
   });
   if (error || !data.url) redirect("/login?error=oauth");
-  redirect(data.url as never);
+  // The provider's authorize URL (external), which typed routes cannot describe.
+  redirect(data.url as Route);
 }
 
 export async function signOut(): Promise<void> {

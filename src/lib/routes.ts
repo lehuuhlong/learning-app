@@ -1,3 +1,5 @@
+import type { Route } from "next";
+
 /** Paths that need a signed-in user. The proxy redirects anonymous visitors to /login. */
 export const PROTECTED_PREFIXES = [
   "/today",
@@ -24,14 +26,16 @@ export function isAuthPage(pathname: string): boolean {
  * Only allow same-site relative redirects such as "/vocab/taberu?x=1". Rejects
  * protocol-relative ("//evil.com"), backslash tricks and absolute URLs.
  */
-export function safeNextPath(next: string | null | undefined, fallback = "/today"): string {
+/** A same-origin path to send the user to after auth; anything else becomes `fallback`. */
+export function safeNextPath(next: string | null | undefined, fallback: Route = "/today"): Route {
   if (!next || typeof next !== "string") return fallback;
   if (!next.startsWith("/") || next.startsWith("//") || next.includes("\\")) return fallback;
   if (/[\u0000-\u001f]/.test(next)) return fallback;
   try {
     const url = new URL(next, "http://local.invalid");
     if (url.origin !== "http://local.invalid") return fallback;
-    return `${url.pathname}${url.search}${url.hash}`;
+    // Validated above as a same-origin path; typed routes cannot check runtime strings.
+    return `${url.pathname}${url.search}${url.hash}` as Route;
   } catch {
     return fallback;
   }

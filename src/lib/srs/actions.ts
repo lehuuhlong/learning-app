@@ -49,9 +49,7 @@ export async function removeFromReview(input: ItemRef): Promise<Result> {
 
   const supabase = await createClient();
   const cols = itemColumns(parsed.data);
-  let query = supabase.from("srs_cards").delete().eq("user_id", user.id);
-  for (const [k, v] of Object.entries(cols)) query = query.eq(k, v as never);
-  const { error } = await query;
+  const { error } = await supabase.from("srs_cards").delete().eq("user_id", user.id).match(cols);
   if (error) return { ok: false, error: "Không xoá được thẻ." };
   updateTag(`srs:${user.id}`);
   return { ok: true };

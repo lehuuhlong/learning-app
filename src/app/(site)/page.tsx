@@ -10,7 +10,9 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 
+import { AccountDeletedNotice } from "@/components/profile/account-deleted-notice";
 import { Button } from "@/components/ui/button";
 import { t } from "@/i18n";
 import { LEVELS, LEVEL_INFO } from "@/lib/levels";
@@ -104,6 +106,9 @@ function HeroCard() {
 export default function HomePage() {
   return (
     <>
+      <Suspense fallback={null}>
+        <AccountDeletedNotice />
+      </Suspense>
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-12 pb-16 sm:px-6 md:grid-cols-2 md:pt-20">
         <div className="grid gap-6">
           <p className="inline-flex w-fit items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">

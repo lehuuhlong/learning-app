@@ -1,11 +1,17 @@
 "use server";
 
+import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 
+import { t } from "@/i18n";
+import { authErrorMessage } from "@/lib/auth/errors";
 import { requireUser } from "@/lib/dal/auth";
 import { isValidTimeZone } from "@/lib/dates";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
+
+import { DELETE_CONFIRMATION } from "./constants";
 
 export type ProfileFormState = { error?: string; success?: string };
 
@@ -68,5 +74,43 @@ export async function updateSettings(_prev: ProfileFormState, formData: FormData
     })
     .eq("id", user.id);
   if (error) return { error: "Không lưu được cài đặt. Vui lòng thử lại." };
+  // The header shows the display name: re-render the current route with the new profile.
+  refresh();
   return { success: "Đã lưu cài đặt." };
+}
+
+const passwordSchema = z.string().min(8, t.auth.errors.weakPassword).max(72);
+
+export async function changePassword(_prev: ProfileFormState, formData: FormData): Promise<ProfileFormState> {
+  await requireUser("/settings");
+  const password = formData.get("password");
+  const parsed = passwordSchema.safeParse(typeof password === "string" ? password : "");
+  if (!parsed.success) return { error: parsed.error.issues[0]?.message };
+  if (formData.get("confirm") !== parsed.data) return { error: "Hai mật khẩu chưa khớp nhau." };
+
+  const supabase = await createClient();
+  const { error } = await supabase.auth.updateUser({ password: parsed.data });
+  if (error) {
+    return {
+      error: error.code === "same_password" ? "Mật khẩu mới cần khác mật khẩu cũ." : authErrorMessage(error.code),
+    };
+  }
+  return { success: "Đã đổi mật khẩu." };
+}
+
+/**
+ * Deletes the account and, through `on delete cascade`, every row that belongs to it (profile,
+ * cards, review history, activity, AI history). Content reports are kept without the user id.
+ */
+export async function deleteAccount(_prev: ProfileFormState, formData: FormData): Promise<ProfileFormState> {
+  const user = await requireUser("/settings");
+  const typed = String(formData.get("confirm") ?? "").trim().toUpperCase();
+  if (typed !== DELETE_CONFIRMATION) return { error: `Hãy gõ đúng "${DELETE_CONFIRMATION}" để xác nhận.` };
+
+  const { error } = await createAdminClient().auth.admin.deleteUser(user.id);
+  if (error) return { error: "Chưa xóa được tài khoản. Vui lòng thử lại sau." };
+
+  const supabase = await createClient();
+  await supabase.auth.signOut({ scope: "local" });
+  redirect("/?account=deleted");
 }
