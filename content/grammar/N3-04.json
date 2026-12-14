@@ -1,0 +1,912 @@
+[
+  {
+    "slug": "n3-bakari",
+    "pattern": "〜ばかり / 〜てばかりいる",
+    "meaning_vi": "Toàn là …; suốt ngày chỉ …",
+    "formation": "N + ばかり / V て + ばかりいる",
+    "explanation_md": "**〜ばかり** nói rằng **chỉ toàn một thứ**, thường kèm ý chê hoặc than phiền.\n\n- N + ばかり: この {店|みせ}は {高|たか}い {物|もの}**ばかり**だ (Cửa hàng này toàn đồ đắt).\n- V て + **ばかりいる**: {弟|おとうと}は ゲームを し**てばかりいる** (Em trai suốt ngày chỉ chơi game).",
+    "nuance_md": "Ý chính là “quá nhiều, lặp đi lặp lại” nên thường mang sắc thái tiêu cực. Khác 〜たばかり (vừa mới làm xong) ở N4. Văn nói: 〜てばっかり.",
+    "examples": [
+      {
+        "ja": "{息子|むすこ}は {肉|にく}ばかり {食|た}べて、{野菜|やさい}を {食|た}べない。",
+        "vi": "Con trai tôi toàn ăn thịt, không ăn rau."
+      },
+      {
+        "ja": "{泣|な}いて ばかり いないで、{理由|りゆう}を {話|はな}して ごらん。",
+        "vi": "Đừng cứ khóc mãi thế, kể lý do xem nào."
+      },
+      {
+        "ja": "{最近|さいきん}、{雨|あめ}ばかりで {洗濯物|せんたくもの}が {乾|かわ}かない。",
+        "vi": "Dạo này toàn mưa nên quần áo không khô."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-ta-bakari",
+        "pattern": "V たばかり",
+        "note_vi": "たばかり là vừa mới làm xong; てばかりいる là suốt ngày chỉ làm một việc."
+      },
+      {
+        "slug": "n4-shika-nai",
+        "pattern": "〜しか〜ない",
+        "note_vi": "しか〜ない là “chỉ có” (ít, giới hạn); ばかり là “toàn là” (nhiều, lặp lại)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {授業中|じゅぎょうちゅう}、{寝|ね}て（　）いる。",
+        "options": [
+          "ほど",
+          "ばかり",
+          "しか",
+          "だけで"
+        ],
+        "answer": 1,
+        "explanation_vi": "Suốt giờ học chỉ ngủ: 寝て ばかり いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {町|まち}は {古|ふる}い {家|いえ}（　）で、{若|わか}い {人|ひと}が {少|すく}ない。",
+        "options": [
+          "しか",
+          "さえ",
+          "こそ",
+          "ばかり"
+        ],
+        "answer": 3,
+        "explanation_vi": "Toàn là nhà cũ: 古い 家ばかり で."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{文句|もんく}を（　）ばかり いないで、{自分|じぶん}で やって みたら？",
+        "options": [
+          "{言|い}って",
+          "{言|い}う",
+          "{言|い}った",
+          "{言|い}い"
+        ],
+        "answer": 0,
+        "explanation_vi": "Dạng て + ばかりいる: 言って ばかり いないで."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{姉|あね}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {勉強|べんきょう}を しない。",
+        "options": [
+          "ばかり",
+          "いて",
+          "{見|み}て",
+          "スマホを"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 姉は スマホを 見て ばかり いて 勉強を しない (Chị tôi suốt ngày chỉ xem điện thoại, không học). Ô ★ là 見て.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-bakari-ka",
+    "pattern": "〜ばかりか / 〜ばかりでなく",
+    "meaning_vi": "Không chỉ … mà còn …",
+    "formation": "N / V thường / A い / A な + な + ばかりか / ばかりでなく",
+    "explanation_md": "**〜ばかりか** nêu một điều rồi thêm **một điều còn hơn thế**: {彼|かれ}は {英語|えいご}**ばかりか** {中国語|ちゅうごくご}も {話|はな}せる (Anh ấy không chỉ nói được tiếng Anh mà cả tiếng Trung).\n\n〜**ばかりでなく** cùng nghĩa, trung tính hơn một chút.",
+    "nuance_md": "Vế sau thường có も, まで, さえ để nhấn mạnh. ばかりか có sắc thái ngạc nhiên (điều sau còn hơn điều trước), nên không dùng ở vế sau dạng mệnh lệnh hay rủ rê.",
+    "examples": [
+      {
+        "ja": "{兄|あに}は {料理|りょうり}ばかりか、{掃除|そうじ}も {洗濯|せんたく}も {得意|とくい}だ。",
+        "vi": "Anh tôi không chỉ giỏi nấu ăn mà còn giỏi cả dọn dẹp lẫn giặt giũ."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {約束|やくそく}を {忘|わす}れた ばかりか、{謝|あやま}りも しなかった。",
+        "vi": "Cô ấy không chỉ quên hẹn mà còn chẳng xin lỗi."
+      },
+      {
+        "ja": "この {本|ほん}は {子|こ}ども ばかりでなく、{大人|おとな}にも {人気|にんき}が ある。",
+        "vi": "Cuốn sách này được ưa chuộng không chỉ với trẻ em mà cả người lớn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-dake-de-naku",
+        "pattern": "〜だけでなく",
+        "note_vi": "だけでなく là cách nói trung tính; ばかりか nhấn mạnh hơn, hàm ý điều sau còn bất ngờ hơn."
+      },
+      {
+        "slug": "n3-bakari",
+        "pattern": "〜ばかり",
+        "note_vi": "ばかり là “toàn là”; ばかりか là “không chỉ … mà còn”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {店|みせ}は {値段|ねだん}が {高|たか}い（　）、サービスも {悪|わる}い。",
+        "options": [
+          "ばかりなら",
+          "ばかりだ",
+          "ばかりか",
+          "ばかりに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Không chỉ đắt mà dịch vụ cũng tệ: 高い ばかりか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {漢字|かんじ}が {読|よ}めない ばかりか、ひらがな（　）{書|か}けない。",
+        "options": [
+          "さえ",
+          "こそ",
+          "なら",
+          "ほど"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau nhấn mạnh bằng さえ: ngay cả hiragana cũng không viết được."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {公園|こうえん}は {静|しず}か（　）ばかりでなく、{景色|けしき}も きれいだ。",
+        "options": [
+          "だ",
+          "の",
+          "に",
+          "な"
+        ],
+        "answer": 3,
+        "explanation_vi": "Tính từ な + な + ばかりでなく: 静かな ばかりでなく."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{台風|たいふう}で ＿＿＿ ＿＿＿ ★ ＿＿＿ {止|と}まって しまった。",
+        "options": [
+          "{電車|でんしゃ}",
+          "バスまで",
+          "ばかりか",
+          "{全部|ぜんぶ}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 台風で 電車 ばかりか バスまで 全部 止まって しまった (Vì bão, không chỉ tàu điện mà cả xe buýt cũng ngừng hết). Ô ★ là バスまで.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-dake-de-naku",
+    "pattern": "〜だけでなく",
+    "meaning_vi": "Không chỉ … (mà còn)",
+    "formation": "N / V thường / A い / A な + な + だけでなく",
+    "explanation_md": "**〜だけでなく** nghĩa là **không chỉ dừng ở điều đó mà còn có điều khác**: {日本|にほん}は {夏|なつ}**だけでなく**、{冬|ふゆ}も {楽|たの}しい (Nhật Bản không chỉ mùa hè mà mùa đông cũng vui).",
+    "nuance_md": "Trung tính, dùng được cả văn nói lẫn văn viết. Vế sau thường có も. Trang trọng hơn: 〜だけではなく / 〜のみならず (N2).",
+    "examples": [
+      {
+        "ja": "この アプリは {便利|べんり}な だけでなく、{無料|むりょう}で {使|つか}える。",
+        "vi": "Ứng dụng này không chỉ tiện mà còn dùng miễn phí."
+      },
+      {
+        "ja": "{彼|かれ}は {歌|うた}だけでなく、ダンスも {上手|じょうず}だ。",
+        "vi": "Anh ấy không chỉ hát hay mà nhảy cũng giỏi."
+      },
+      {
+        "ja": "{運動|うんどう}は {体|からだ}だけでなく、{心|こころ}にも いい。",
+        "vi": "Vận động tốt không chỉ cho cơ thể mà cả cho tinh thần."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-bakari-ka",
+        "pattern": "〜ばかりか",
+        "note_vi": "ばかりか mạnh hơn, hàm ý ngạc nhiên; だけでなく là cách nói trung tính, hay gặp nhất."
+      },
+      {
+        "slug": "n4-shika-nai",
+        "pattern": "〜しか〜ない",
+        "note_vi": "しか〜ない giới hạn (chỉ có); だけでなく mở rộng (không chỉ … mà còn)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本|にほん}の {生活|せいかつ}で、{言葉|ことば}（　）、{習慣|しゅうかん}の {違|ちが}いにも {困|こま}った。",
+        "options": [
+          "だけでなく",
+          "だけしか",
+          "だけに",
+          "だけで"
+        ],
+        "answer": 0,
+        "explanation_vi": "Không chỉ ngôn ngữ mà cả khác biệt phong tục: 言葉 だけでなく … にも."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {部屋|へや}は {広|ひろ}い だけでなく、{駅|えき}（　）{近|ちか}い。",
+        "options": [
+          "だけ",
+          "ばかり",
+          "にも",
+          "しか"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau dùng も: 駅にも 近い (cũng gần ga)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {親切|しんせつ}（　）だけでなく、とても {面白|おもしろ}い {人|ひと}だ。",
+        "options": [
+          "の",
+          "な",
+          "で",
+          "に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Tính từ な + な + だけでなく: 親切な だけでなく."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {祭|まつ}りには ＿＿＿ ★ ＿＿＿ ＿＿＿ {来|く}る。",
+        "options": [
+          "たくさん",
+          "{地元|じもと}の {人|ひと}",
+          "{外国人|がいこくじん}も",
+          "だけでなく"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この 祭りには 地元の 人 だけでなく 外国人も たくさん 来る (Lễ hội này không chỉ người địa phương mà nhiều người nước ngoài cũng đến). Ô ★ là だけでなく.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-koso",
+    "pattern": "〜こそ",
+    "meaning_vi": "Chính …; mới chính là …",
+    "formation": "N + こそ / V て + こそ / 〜から + こそ",
+    "explanation_md": "**〜こそ** nhấn mạnh rằng **chính cái này, không phải cái khác**: {今度|こんど}**こそ** {合格|ごうかく}したい (Lần này nhất định phải đỗ).\n\n- こちら**こそ** よろしく お{願|ねが}いします: chính tôi mới phải nhờ anh.\n- 〜から**こそ**: chính vì … nên: {好|す}きだ**からこそ**、{厳|きび}しく {言|い}う.",
+    "nuance_md": "Chỉ dùng cho điều tích cực hay quyết tâm, không dùng để nhấn mạnh điều xấu. Câu chào đáp lại rất hay gặp: こちらこそ.",
+    "examples": [
+      {
+        "ja": "{今年|ことし}こそ、{毎日|まいにち} {日記|にっき}を {書|か}こうと {思|おも}う。",
+        "vi": "Năm nay nhất định tôi sẽ viết nhật ký mỗi ngày."
+      },
+      {
+        "ja": "「ありがとう ございました。」「こちらこそ、ありがとう ございました。」",
+        "vi": "“Cảm ơn anh.” “Chính tôi mới phải cảm ơn.”"
+      },
+      {
+        "ja": "{苦労|くろう}した からこそ、{成功|せいこう}した ときの {喜|よろこ}びが {大|おお}きい。",
+        "vi": "Chính vì đã vất vả nên niềm vui khi thành công mới lớn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-sae",
+        "pattern": "〜さえ",
+        "note_vi": "さえ là “ngay cả” (đưa ví dụ cực đoan); こそ là “chính là” (chọn ra một thứ để nhấn mạnh)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{去年|きょねん}は {負|ま}けたが、{今年|ことし}（　）{優勝|ゆうしょう}したい。",
+        "options": [
+          "ばかり",
+          "こそ",
+          "さえ",
+          "なんか"
+        ],
+        "answer": 1,
+        "explanation_vi": "Quyết tâm cho lần này: 今年こそ 優勝したい."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「いつも お{世話|せわ}に なって います。」「いいえ、（　）お{世話|せわ}に なって います。」",
+        "options": [
+          "こちらさえ",
+          "こちらなんか",
+          "こちらばかり",
+          "こちらこそ"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đáp lễ: こちらこそ (chính tôi mới là người được giúp đỡ)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家族|かぞく}が {大切|たいせつ}だ（　）、{毎日|まいにち} {早|はや}く {帰|かえ}る ように して いる。",
+        "options": [
+          "からこそ",
+          "からさえ",
+          "からまで",
+          "からばかり"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chính vì gia đình quan trọng: 大切だ からこそ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{健康|けんこう}な ＿＿＿ ＿＿＿ ★ ＿＿＿ できるのだ。",
+        "options": [
+          "あって",
+          "{体|からだ}が",
+          "こそ",
+          "{仕事|しごと}も"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 健康な 体が あって こそ 仕事も できるのだ (Chính nhờ có cơ thể khỏe mạnh mới làm việc được). Ô ★ là こそ.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-sae",
+    "pattern": "〜さえ",
+    "meaning_vi": "Ngay cả …, thậm chí …",
+    "formation": "N + さえ / N + で + さえ",
+    "explanation_md": "**〜さえ** đưa ra **một ví dụ cực đoan** để nói rằng những thứ khác thì càng khỏi phải bàn: {忙|いそが}しくて、{水|みず}を {飲|の}む {時間|じかん}**さえ** ない (Bận đến mức ngay cả thời gian uống nước cũng không có).",
+    "nuance_md": "Thường đi với câu phủ định hoặc ý tiêu cực. Khi gắn với chủ ngữ hay trợ từ で, dùng 〜でさえ: {先生|せんせい}**でさえ** わからない (Ngay cả thầy cũng không biết). Gần nghĩa với 〜も và 〜まで.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {自分|じぶん}の {名前|なまえ}さえ {漢字|かんじ}で {書|か}けない。",
+        "vi": "Anh ấy ngay cả tên mình cũng không viết được bằng chữ Hán."
+      },
+      {
+        "ja": "この {問題|もんだい}は {専門家|せんもんか}で さえ {難|むずか}しいと {言|い}う。",
+        "vi": "Vấn đề này ngay cả chuyên gia cũng nói là khó."
+      },
+      {
+        "ja": "{疲|つか}れて、{立|た}って いる ことさえ つらかった。",
+        "vi": "Mệt đến mức ngay cả việc đứng cũng thấy khổ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-made-emphasis",
+        "pattern": "〜まで",
+        "note_vi": "まで là “đến cả” (lan ra đến mức bất ngờ); さえ là “ngay cả” (ví dụ cực đoan, hay đi với phủ định)."
+      },
+      {
+        "slug": "n3-sae-ba",
+        "pattern": "〜さえ〜ば",
+        "note_vi": "さえ〜ば là “chỉ cần … là đủ”, nghĩa khác hẳn さえ đứng một mình."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{引|ひ}っ{越|こ}した ばかりで、{近所|きんじょ}の {人|ひと}の {顔|かお}（　）わからない。",
+        "options": [
+          "ばかり",
+          "なんか",
+          "さえ",
+          "こそ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Ngay cả mặt hàng xóm cũng chưa biết: 顔さえ わからない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {話|はなし}は {子|こ}ども（　）{知|し}って いる。",
+        "options": [
+          "で さえ",
+          "を さえ",
+          "の さえ",
+          "で こそ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Với chủ ngữ dùng でさえ: 子どもで さえ 知って いる (ngay cả trẻ con cũng biết)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{熱|ねつ}が {高|たか}くて、おかゆさえ（　）。",
+        "options": [
+          "{食|た}べた",
+          "{食|た}べたい",
+          "{食|た}べよう",
+          "{食|た}べられなかった"
+        ],
+        "answer": 3,
+        "explanation_vi": "さえ thường đi với ý phủ định: ngay cả cháo cũng không ăn nổi."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{緊張|きんちょう}して ＿＿＿ ＿＿＿ ★ ＿＿＿ しまった。",
+        "options": [
+          "{自分|じぶん}の",
+          "さえ",
+          "{名前|なまえ}",
+          "{言|い}い{間違|まちが}えて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 緊張して 自分の 名前 さえ 言い間違えて しまった (Hồi hộp đến mức nói nhầm cả tên mình). Ô ★ là さえ.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-sae-ba",
+    "pattern": "〜さえ〜ば",
+    "meaning_vi": "Chỉ cần … là …",
+    "formation": "N + さえ + V ば / A ければ / N なら; V ます + さえ + すれば",
+    "explanation_md": "**〜さえ〜ば** nói rằng **chỉ cần một điều kiện đó là đủ**, không cần gì khác: お{金|かね}**さえ** あれ**ば**、{何|なん}でも できると {思|おも}って いる (Nghĩ rằng chỉ cần có tiền là làm gì cũng được).\n\nVới động từ: V ます bỏ ます + **さえ すれば**: {練習|れんしゅう}**さえ すれば** {上手|じょうず}に なる.",
+    "nuance_md": "Với て-form: V て + さえ いれば ({薬|くすり}を {飲|の}んで さえ いれば {大丈夫|だいじょうぶ}). Tính từ: {天気|てんき}さえ よければ.",
+    "examples": [
+      {
+        "ja": "{天気|てんき}さえ よければ、{明日|あした}は {山|やま}に {登|のぼ}れる。",
+        "vi": "Chỉ cần trời đẹp là mai có thể leo núi."
+      },
+      {
+        "ja": "この ボタンを {押|お}しさえ すれば、{電気|でんき}が つく。",
+        "vi": "Chỉ cần ấn nút này là đèn bật."
+      },
+      {
+        "ja": "{子|こ}どもが {元気|げんき}で さえ いれば、{親|おや}は {満足|まんぞく}だ。",
+        "vi": "Chỉ cần con cái khỏe mạnh là cha mẹ mãn nguyện."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-sae",
+        "pattern": "〜さえ",
+        "note_vi": "さえ một mình là “ngay cả”; đi với ば thành “chỉ cần … là”."
+      },
+      {
+        "slug": "n4-ba",
+        "pattern": "V ば",
+        "note_vi": "ば là điều kiện chung; さえ〜ば nhấn mạnh rằng chỉ một điều kiện đó là đủ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{住所|じゅうしょ}（　）わかれば、{地図|ちず}で {探|さが}せます。",
+        "options": [
+          "さえ",
+          "こそ",
+          "ばかり",
+          "しか"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chỉ cần biết địa chỉ: 住所さえ わかれば."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} {少|すこ}しずつ {練習|れんしゅう}（　）すれば、きっと {上手|じょうず}に なる。",
+        "options": [
+          "こそ",
+          "なんて",
+          "さえ",
+          "しか"
+        ],
+        "answer": 2,
+        "explanation_vi": "Danh động từ + さえ すれば: 練習さえ すれば."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{道|みち}が {混|こ}んで（　）、{十分|じっぷん}で {着|つ}きます。",
+        "options": [
+          "まで いなければ",
+          "さえ いなければ",
+          "さえ いても",
+          "こそ いれば"
+        ],
+        "answer": 1,
+        "explanation_vi": "Chỉ cần đường không đông là 10 phút tới: V て さえ いなければ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{必要|ひつよう}な ＿＿＿ ＿＿＿ ★ ＿＿＿ {申|もう}し{込|こ}みが できます。",
+        "options": [
+          "さえ",
+          "すぐに",
+          "{書類|しょるい}",
+          "そろえば"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 必要な 書類 さえ そろえば すぐに 申し込みが できます (Chỉ cần đủ giấy tờ cần thiết là đăng ký được ngay). Ô ★ là そろえば.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-made-emphasis",
+    "pattern": "〜まで",
+    "meaning_vi": "Đến cả …, thậm chí …",
+    "formation": "N + まで",
+    "explanation_md": "Ngoài nghĩa “đến” (giới hạn), **〜まで** còn nhấn mạnh rằng **sự việc lan ra đến cả một đối tượng bất ngờ**: {子|こ}どもに**まで** {笑|わら}われた (Bị cả trẻ con cười).",
+    "nuance_md": "Thường dùng khi kể điều vượt quá mức bình thường. Gần với さえ, nhưng まで hay dùng trong câu khẳng định (lan rộng thêm), còn さえ hay đi với phủ định.",
+    "examples": [
+      {
+        "ja": "{親友|しんゆう}に まで {嘘|うそ}を つかれて、ショックだった。",
+        "vi": "Bị đến cả bạn thân nói dối, tôi bị sốc."
+      },
+      {
+        "ja": "{雨|あめ}だけで なく、{雷|かみなり}まで {鳴|な}り{始|はじ}めた。",
+        "vi": "Không chỉ mưa mà còn bắt đầu có cả sấm."
+      },
+      {
+        "ja": "{彼|かれ}は {仕事|しごと}を {休|やす}んで まで、{試合|しあい}を {見|み}に {行|い}った。",
+        "vi": "Anh ấy thậm chí nghỉ làm để đi xem trận đấu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-sae",
+        "pattern": "〜さえ",
+        "note_vi": "さえ hay đi với phủ định (ngay cả … cũng không); まで nhấn mạnh sự lan rộng đến mức bất ngờ."
+      },
+      {
+        "slug": "n5-kara-made",
+        "pattern": "〜から〜まで",
+        "note_vi": "まで ở N5 là giới hạn thời gian hay nơi chốn; ở đây là nhấn mạnh “đến cả”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{寝坊|ねぼう}した {上|うえ}に、{財布|さいふ}（　）{忘|わす}れて しまった。",
+        "options": [
+          "ほど",
+          "まで",
+          "しか",
+          "こそ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Đã ngủ quên, lại còn quên cả ví: 財布まで."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {借金|しゃっきん}して（　）、ブランドの バッグを {買|か}った。",
+        "options": [
+          "しか",
+          "こそ",
+          "なら",
+          "まで"
+        ],
+        "answer": 3,
+        "explanation_vi": "V て まで: thậm chí vay tiền để mua túi."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家族|かぞく}に {反対|はんたい}された うえ、{友達|ともだち}に まで（　）。",
+        "options": [
+          "{反対|はんたい}された",
+          "{賛成|さんせい}して いない",
+          "{反対|はんたい}しよう",
+          "{反対|はんたい}しない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Lan rộng thêm: đến cả bạn bè cũng phản đối (反対された)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{風邪|かぜ}が ＿＿＿ ＿＿＿ ★ ＿＿＿ しまった。",
+        "options": [
+          "{全員|ぜんいん}に",
+          "{家族|かぞく}",
+          "まで",
+          "うつって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 風邪が 家族 全員に まで うつって しまった (Cảm lây sang đến cả nhà). Ô ★ là まで.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-nanka-nante",
+    "pattern": "〜なんか / 〜なんて",
+    "meaning_vi": "Như là … (xem nhẹ); … gì chứ; thật không ngờ …",
+    "formation": "N + なんか / なんて; câu thường + なんて",
+    "explanation_md": "**〜なんか / 〜なんて** là khẩu ngữ, có ba cách dùng chính.\n\n1. Nêu ví dụ nhẹ nhàng: お{茶|ちゃ}**なんか** どう？ (Uống trà chẳng hạn nhé?)\n2. **Xem nhẹ, khiêm tốn hoặc chê**: {私|わたし}**なんか** まだまだです (Người như tôi thì còn kém lắm). {宿題|しゅくだい}**なんて** やりたくない.\n3. **Ngạc nhiên** (chỉ なんて, sau câu): {彼|かれ}が {結婚|けっこん}した**なんて**、{信|しん}じられない (Anh ấy mà lấy vợ rồi á, không tin nổi).",
+    "nuance_md": "なんか thiên về văn nói thân mật hơn なんて. Trong văn trang trọng dùng 〜など. Nghĩa 3 (ngạc nhiên) chỉ dùng なんて.",
+    "examples": [
+      {
+        "ja": "{私|わたし}なんか、{彼|かれ}に {比|くら}べたら まだまだです。",
+        "vi": "Người như tôi so với anh ấy thì còn kém lắm."
+      },
+      {
+        "ja": "{幽霊|ゆうれい}なんて、いる わけが ない。",
+        "vi": "Ma quỷ gì chứ, làm gì có."
+      },
+      {
+        "ja": "こんな ところで {先生|せんせい}に {会|あ}う なんて、びっくりした。",
+        "vi": "Gặp thầy ở chỗ thế này, thật bất ngờ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-tte",
+        "pattern": "〜って",
+        "note_vi": "って cũng là khẩu ngữ, nêu chủ đề hay trích dẫn; なんて mang thêm sắc thái xem nhẹ hoặc ngạc nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{日本語|にほんご}が お{上手|じょうず}ですね。」「いいえ、{私|わたし}（　）まだまだです。」",
+        "options": [
+          "ばかり",
+          "まで",
+          "なんか",
+          "しか"
+        ],
+        "answer": 2,
+        "explanation_vi": "Khiêm tốn, hạ thấp bản thân: 私なんか まだまだです."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あんなに {元気|げんき}だった {彼|かれ}が {入院|にゅういん}した（　）、{信|しん}じられない。",
+        "options": [
+          "なんて",
+          "なんか",
+          "こそ",
+          "さえ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Ngạc nhiên sau một câu: 入院した なんて (chỉ dùng なんて)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{一緒|いっしょ}に {映画|えいが}（　）どう？」「いいね。」",
+        "options": [
+          "さえ",
+          "こそ",
+          "まで",
+          "なんか"
+        ],
+        "answer": 3,
+        "explanation_vi": "Đưa ví dụ nhẹ nhàng khi rủ: 映画なんか どう？"
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{一人|ひとり}で ＿＿＿ ＿＿＿ ★ ＿＿＿ {寂|さび}しいです。",
+        "options": [
+          "{誕生日|たんじょうび}を",
+          "なんて",
+          "{過|す}ごす",
+          "ちょっと"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 一人で 誕生日を 過ごす なんて ちょっと 寂しいです (Đón sinh nhật một mình thì hơi buồn). Ô ★ là なんて.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-wake-da",
+    "pattern": "〜わけだ",
+    "meaning_vi": "Thảo nào …; tức là …, nghĩa là …",
+    "formation": "V / A い thường + わけだ; A な + な / である + わけだ; N + の / である + わけだ",
+    "explanation_md": "**〜わけだ** dùng khi **rút ra kết luận hợp lý** từ thông tin đã có.\n\n1. **Thảo nào**: {彼|かれ}は {十年|じゅうねん} アメリカに いた。{英語|えいご}が {上手|じょうず}な**わけだ** (Anh ấy sống ở Mỹ mười năm. Thảo nào giỏi tiếng Anh).\n2. **Tức là** (diễn đạt lại): {毎日|まいにち} {二時間|にじかん}、つまり {一週間|いっしゅうかん}で {十四時間|じゅうよじかん} {勉強|べんきょう}する**わけだ**.",
+    "nuance_md": "Hay đi với どうりで (thảo nào), つまり (tức là), だから. Khác 〜はずだ: はずだ là dự đoán dựa trên căn cứ, わけだ là hiểu ra lý do của điều đã thấy.",
+    "examples": [
+      {
+        "ja": "{窓|まど}が {開|あ}いて いる。{寒|さむ}い わけだ。",
+        "vi": "Cửa sổ đang mở. Thảo nào lạnh."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {毎日|まいにち} {走|はし}って いる。どうりで {元気|げんき}な わけだ。",
+        "vi": "Cô ấy chạy bộ mỗi ngày. Thảo nào khỏe thế."
+      },
+      {
+        "ja": "{来月|らいげつ}から {家賃|やちん}が {一万円|いちまんえん} {上|あ}がる。つまり {一年|いちねん}で {十二万円|じゅうにまんえん} {高|たか}く なる わけだ。",
+        "vi": "Từ tháng sau tiền nhà tăng 10.000 yên. Tức là một năm đắt thêm 120.000 yên."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-hazu-da",
+        "pattern": "〜はずだ",
+        "note_vi": "はずだ là suy đoán chắc chắn dựa trên căn cứ; わけだ là hiểu ra lý do hay rút ra hệ quả."
+      },
+      {
+        "slug": "n3-wake-dewa-nai",
+        "pattern": "〜わけではない",
+        "note_vi": "わけではない là phủ định một phần (không hẳn là); わけだ là kết luận."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {昨日|きのう} {徹夜|てつや}した そうだ。{眠|ねむ}そうな（　）。",
+        "options": [
+          "わけだ",
+          "わけがない",
+          "わけではない",
+          "わけにはいかない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hiểu ra lý do: thức trắng đêm, thảo nào trông buồn ngủ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{時給|じきゅう}は {千円|せんえん}だから、{五時間|ごじかん} {働|はたら}けば {五千円|ごせんえん}に なる（　）。",
+        "options": [
+          "ことはない",
+          "はずがない",
+          "わけだ",
+          "わけがない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Diễn đạt lại kết quả tính toán: tức là được 5.000 yên."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{兄|あに}は {中国|ちゅうごく}に {五年|ごねん} {住|す}んで いました。」「だから {中国語|ちゅうごくご}が（　）わけですね。」",
+        "options": [
+          "{上手|じょうず}に",
+          "{上手|じょうず}な",
+          "{上手|じょうず}だ",
+          "{上手|じょうず}の"
+        ],
+        "answer": 1,
+        "explanation_vi": "Tính từ な + な + わけだ: 上手な わけです."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{駅|えき}の {近|ちか}くに ＿＿＿ ＿＿＿ ★ ＿＿＿ わけだ。",
+        "options": [
+          "できたから",
+          "{上|あ}がった",
+          "{大学|だいがく}が",
+          "{家賃|やちん}が"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 駅の 近くに 大学が できたから 家賃が 上がった わけだ (Gần ga có trường đại học mở ra, thảo nào tiền nhà tăng). Ô ★ là 家賃が.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-wake-dewa-nai",
+    "pattern": "〜わけではない",
+    "meaning_vi": "Không hẳn là …, không có nghĩa là …",
+    "formation": "V / A い thường + わけではない; A な + な + わけではない; N + の / という + わけではない",
+    "explanation_md": "**〜わけではない** dùng để **phủ định một phần**, tránh bị hiểu quá mức: {肉|にく}が {嫌|きら}いな**わけではない**が、あまり {食|た}べない (Không hẳn là ghét thịt, nhưng tôi ít ăn).",
+    "nuance_md": "Hay đi với だからといって, 必ずしも (không nhất thiết), 全部 / いつも (không phải tất cả, không phải lúc nào). Văn nói: 〜わけじゃない.",
+    "examples": [
+      {
+        "ja": "{高|たか}い {物|もの}が {必|かなら}ずしも いい わけではない。",
+        "vi": "Đồ đắt không nhất thiết là đồ tốt."
+      },
+      {
+        "ja": "{日本|にほん}に {住|す}んで いても、{日本語|にほんご}が {話|はな}せる わけではない。",
+        "vi": "Sống ở Nhật không có nghĩa là nói được tiếng Nhật."
+      },
+      {
+        "ja": "{毎日|まいにち} {料理|りょうり}を する わけではないが、{週末|しゅうまつ}は よく {作|つく}る。",
+        "vi": "Không phải ngày nào tôi cũng nấu, nhưng cuối tuần hay nấu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wake-ga-nai",
+        "pattern": "〜わけがない",
+        "note_vi": "わけがない phủ định hoàn toàn (không đời nào); わけではない phủ định một phần (không hẳn)."
+      },
+      {
+        "slug": "n3-wake-da",
+        "pattern": "〜わけだ",
+        "note_vi": "わけだ là kết luận, thảo nào; わけではない là đính chính, không hẳn như vậy."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{仕事|しごと}が {嫌|いや}な（　）が、{最近|さいきん}は {少|すこ}し {疲|つか}れて いる。",
+        "options": [
+          "わけにはいかない",
+          "わけではない",
+          "わけがない",
+          "わけだ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Phủ định một phần: không hẳn là ghét công việc."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{外国人|がいこくじん}だからと いって、{全員|ぜんいん}が {英語|えいご}を {話|はな}せる（　）。",
+        "options": [
+          "わけだ",
+          "はずだ",
+          "に{違|ちが}いない",
+          "わけではない"
+        ],
+        "answer": 3,
+        "explanation_vi": "だからといって … わけではない: không phải ai cũng nói được tiếng Anh."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}と {仲|なか}が {悪|わる}い（　）。ただ、あまり {話|はな}さない だけだ。",
+        "options": [
+          "わけではない",
+          "わけだ",
+          "に{違|ちが}いない",
+          "に{決|き}まって いる"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đính chính: không phải quan hệ xấu, chỉ là ít nói chuyện."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{料理|りょうり}が ＿＿＿ ＿＿＿ ★ ＿＿＿ {時間|じかん}が ないだけです。",
+        "options": [
+          "な",
+          "{嫌|きら}い",
+          "わけでは",
+          "なくて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 料理が 嫌い な わけでは なくて 時間が ないだけです (Không phải tôi ghét nấu ăn, chỉ là không có thời gian). Ô ★ là わけでは.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
