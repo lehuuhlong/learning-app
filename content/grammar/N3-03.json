@@ -1,0 +1,907 @@
+[
+  {
+    "slug": "n3-wo-tsuujite",
+    "pattern": "〜を通じて / 〜を通して",
+    "meaning_vi": "Thông qua …; suốt (cả một khoảng thời gian)",
+    "formation": "N + を通じて / を通して",
+    "explanation_md": "**〜を通じて / 〜を通して** có hai nghĩa.\n\n1. **Thông qua** một người, phương tiện hay trải nghiệm: {友人|ゆうじん}**を通じて** {彼女|かのじょ}と {知|し}り{合|あ}った (Tôi quen cô ấy thông qua một người bạn).\n2. **Suốt** cả một khoảng thời gian hay phạm vi: この {地方|ちほう}は {一年|いちねん}**を通じて** {暖|あたた}かい (Vùng này ấm áp quanh năm).",
+    "nuance_md": "を通して nhấn vào việc chủ động dùng làm phương tiện ({実験|じっけん}を{通|とお}して {学|まな}ぶ); を通じて hay dùng cho mạng lưới, quan hệ (インターネットを{通|つう}じて). Ở nghĩa 1, hai cách thường thay cho nhau được.",
+    "examples": [
+      {
+        "ja": "インターネットを {通|つう}じて、{世界中|せかいじゅう}の {人|ひと}と {話|はな}せる。",
+        "vi": "Thông qua Internet, ta có thể nói chuyện với người khắp thế giới."
+      },
+      {
+        "ja": "ボランティア{活動|かつどう}を {通|とお}して、たくさんの ことを {学|まな}んだ。",
+        "vi": "Qua hoạt động tình nguyện, tôi đã học được nhiều điều."
+      },
+      {
+        "ja": "この {島|しま}は {一年|いちねん}を {通|つう}じて {観光客|かんこうきゃく}が {多|おお}い。",
+        "vi": "Hòn đảo này đông khách du lịch quanh năm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-yotte",
+        "pattern": "〜によって",
+        "note_vi": "によって nêu phương tiện, nguyên nhân trực tiếp; を通じて nhấn vào kênh trung gian hay suốt một khoảng thời gian."
+      },
+      {
+        "slug": "n3-wo-kikkake-ni",
+        "pattern": "〜をきっかけに",
+        "note_vi": "をきっかけに là sự việc mở đầu cho thay đổi; を通じて là qua một quá trình, qua trung gian."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先輩|せんぱい}（　）、{今|いま}の {会社|かいしゃ}を {紹介|しょうかい}して もらった。",
+        "options": [
+          "を {通|つう}じて",
+          "に とって",
+          "に {比|くら}べて",
+          "に {加|くわ}えて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Được giới thiệu công ty thông qua đàn anh: 先輩を 通じて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {国|くに}は {一年|いちねん}（　）{気温|きおん}が あまり {変|か}わらない。",
+        "options": [
+          "に したがって",
+          "に {加|くわ}えて",
+          "を {通|とお}して",
+          "に つれて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Suốt cả năm nhiệt độ ít thay đổi: 一年を 通して."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{留学|りゅうがく}を（　）、{自分|じぶん}の {国|くに}の よさが わかった。",
+        "options": [
+          "{通|とお}った",
+          "{通|とお}して",
+          "{通|とお}って",
+          "{通|とお}る"
+        ],
+        "answer": 1,
+        "explanation_vi": "Qua trải nghiệm du học: 留学を 通して."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{私|わたし}たちは ＿＿＿ ＿＿＿ ★ ＿＿＿ ました。",
+        "options": [
+          "{友人|ゆうじん}を",
+          "{知|し}り{合|あ}い",
+          "{共通|きょうつう}の",
+          "{通|つう}じて"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 私たちは 共通の 友人を 通じて 知り合い ました (Chúng tôi quen nhau qua một người bạn chung). Ô ★ là 通じて.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-kawatte",
+    "pattern": "〜にかわって",
+    "meaning_vi": "Thay cho …, thay mặt …",
+    "formation": "N + にかわって / にかわり",
+    "explanation_md": "**〜にかわって** nghĩa là **thay cho người hay vật vốn đảm nhận việc đó**: {病気|びょうき}の {部長|ぶちょう}**にかわって**、{私|わたし}が {会議|かいぎ}に {出|で}ます (Tôi dự họp thay trưởng phòng đang ốm).\n\nCũng dùng cho sự thay thế theo thời đại: {手紙|てがみ}**にかわって**、メールが {使|つか}われる ように なった.",
+    "nuance_md": "Văn viết dùng 〜にかわり. Chữ Hán là {代|か}わって; ở trình độ N3 thường viết bằng kana. Khác 〜かわりに: かわりに còn có nghĩa “bù lại”.",
+    "examples": [
+      {
+        "ja": "{父|ちち}に かわって、{兄|あに}が {店|みせ}を {継|つ}いだ。",
+        "vi": "Anh trai đã thay bố tiếp quản cửa hàng."
+      },
+      {
+        "ja": "{社長|しゃちょう}に かわって、{私|わたし}が ご{挨拶|あいさつ}させて いただきます。",
+        "vi": "Xin phép thay mặt giám đốc gửi lời chào."
+      },
+      {
+        "ja": "{人|ひと}に かわって、ロボットが {工場|こうじょう}で {働|はたら}いて いる。",
+        "vi": "Robot đang làm việc trong nhà máy thay cho con người."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-kawari-ni",
+        "pattern": "〜かわりに",
+        "note_vi": "かわりに cũng là thay vì, nhưng còn nghĩa “bù lại”; にかわって chủ yếu là thay mặt, thay thế."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今日|きょう}は {担任|たんにん}の {先生|せんせい}（　）、{校長先生|こうちょうせんせい}が {授業|じゅぎょう}を しました。",
+        "options": [
+          "に {対|たい}して",
+          "に かわって",
+          "に とって",
+          "を {通|とお}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Hiệu trưởng dạy thay giáo viên chủ nhiệm: 先生に かわって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電話|でんわ}に（　）、SNSで {連絡|れんらく}する {人|ひと}が {増|ふ}えた。",
+        "options": [
+          "よって",
+          "とって",
+          "ついて",
+          "かわって"
+        ],
+        "answer": 3,
+        "explanation_vi": "Phương tiện mới thay cho phương tiện cũ: 電話に かわって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{忙|いそが}しい {母|はは}に かわって、{私|わたし}が {夕飯|ゆうはん}を（　）。",
+        "options": [
+          "{作|つく}った",
+          "{作|つく}って もらった",
+          "{作|つく}らせた",
+          "{作|つく}られた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chính tôi nấu bữa tối thay cho mẹ đang bận: 私が 作った."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{入院中|にゅういんちゅう}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {受|う}け{取|と}りました。",
+        "options": [
+          "かわって",
+          "{祖父|そふ}に",
+          "{孫|まご}の {私|わたし}が",
+          "{賞|しょう}を"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 入院中の 祖父に かわって 孫の 私が 賞を 受け取りました (Tôi, cháu của ông, đã nhận giải thay ông đang nằm viện). Ô ★ là 孫の 私が.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-kurabete",
+    "pattern": "〜に比べて",
+    "meaning_vi": "So với …",
+    "formation": "N / V る の + に比べて / に比べると / に比べ",
+    "explanation_md": "**〜に比べて** dùng để **so sánh hai đối tượng**, hoặc một đối tượng ở hai thời điểm: {去年|きょねん}**に比べて**、{今年|ことし}は {雨|あめ}が {多|おお}い (So với năm ngoái, năm nay mưa nhiều hơn).",
+    "nuance_md": "Vế sau là đánh giá mức độ ({多|おお}い, {高|たか}い, {増|ふ}えた…). Gần nghĩa với より nhưng trang trọng hơn. Động từ thêm の: {話|はな}すのに{比|くら}べて {書|か}くのは {難|むずか}しい.",
+    "examples": [
+      {
+        "ja": "{都会|とかい}に {比|くら}べて、{田舎|いなか}は {物価|ぶっか}が {安|やす}い。",
+        "vi": "So với thành phố, nông thôn giá cả rẻ hơn."
+      },
+      {
+        "ja": "{兄|あに}に {比|くら}べると、{弟|おとうと}の ほうが {背|せ}が {高|たか}い。",
+        "vi": "So với người anh, người em cao hơn."
+      },
+      {
+        "ja": "{十年前|じゅうねんまえ}に {比|くら}べて、{外国人|がいこくじん}の {観光客|かんこうきゃく}が {三倍|さんばい}に {増|ふ}えた。",
+        "vi": "So với mười năm trước, khách du lịch nước ngoài tăng gấp ba."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-yori-hou-ga",
+        "pattern": "N1 より N2 の ほうが",
+        "note_vi": "より là cách so sánh cơ bản; に比べて trang trọng hơn, nhấn vào việc đặt hai thứ cạnh nhau."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今月|こんげつ}は {先月|せんげつ}（　）{売|う}り{上|あ}げが {増|ふ}えた。",
+        "options": [
+          "に かわって",
+          "に つれて",
+          "に {比|くら}べて",
+          "に {加|くわ}えて"
+        ],
+        "answer": 2,
+        "explanation_vi": "So sánh hai tháng: 先月に 比べて 売り上げが 増えた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{読|よ}むの（　）、{書|か}くのは ずっと {難|むずか}しい。",
+        "options": [
+          "に {比|くら}べて",
+          "に よって",
+          "に とって",
+          "に したがって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Động từ + の + に比べて: 読むのに 比べて (so với đọc thì viết khó hơn nhiều)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{東京|とうきょう}に {比|くら}べると、この {町|まち}は（　）。",
+        "options": [
+          "{静|しず}かに しよう",
+          "{静|しず}かに して ください",
+          "{静|しず}かに なりたい",
+          "ずいぶん {静|しず}かだ"
+        ],
+        "answer": 3,
+        "explanation_vi": "Sau に比べると là sự đánh giá mức độ: ずいぶん 静かだ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{今年|ことし}の {冬|ふゆ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {日|ひ}が {多|おお}い。",
+        "options": [
+          "{雪|ゆき}の",
+          "に {比|くら}べて",
+          "{降|ふ}る",
+          "{去年|きょねん}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 今年の 冬は 去年 に 比べて 雪の 降る 日が 多い (Mùa đông năm nay có nhiều ngày tuyết rơi hơn năm ngoái). Ô ★ là に 比べて.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-kuwaete",
+    "pattern": "〜に加えて",
+    "meaning_vi": "Thêm vào …, ngoài … ra còn …",
+    "formation": "N + に加えて / に加え",
+    "explanation_md": "**〜に加えて** nghĩa là **ngoài A ra còn thêm B** (cùng chiều, cộng dồn): {雨|あめ}**に加えて**、{風|かぜ}も {強|つよ}く なって きた (Không chỉ mưa mà gió cũng mạnh lên).",
+    "nuance_md": "Vế sau hay có も. Văn viết dùng 〜に{加|くわ}え. Khác うえに: うえに đi sau mệnh đề (V/A/N thể thường), còn に加えて đi sau danh từ.",
+    "examples": [
+      {
+        "ja": "{日本語|にほんご}に {加|くわ}えて、{英語|えいご}も {話|はな}せる {人|ひと}を {探|さが}して います。",
+        "vi": "Chúng tôi đang tìm người nói được cả tiếng Anh ngoài tiếng Nhật."
+      },
+      {
+        "ja": "{家賃|やちん}に {加|くわ}えて、{電気代|でんきだい}も {上|あ}がった。",
+        "vi": "Ngoài tiền nhà, tiền điện cũng tăng."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {仕事|しごと}に {加|くわ}え、{家事|かじ}も {全部|ぜんぶ} {一人|ひとり}で して いる。",
+        "vi": "Ngoài công việc, cô ấy còn tự làm hết việc nhà."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ue-ni",
+        "pattern": "〜うえに",
+        "note_vi": "うえに đi sau mệnh đề; に加えて đi sau danh từ."
+      },
+      {
+        "slug": "n3-bakari-ka",
+        "pattern": "〜ばかりか",
+        "note_vi": "ばかりか nhấn mạnh hơn: không những … mà còn (điều bất ngờ hơn)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {仕事|しごと}は {高|たか}い {給料|きゅうりょう}（　）、{休|やす}みも {多|おお}い。",
+        "options": [
+          "に {加|くわ}えて",
+          "に {比|くら}べて",
+          "に かわって",
+          "に {対|たい}して"
+        ],
+        "answer": 0,
+        "explanation_vi": "Ngoài lương cao còn được nghỉ nhiều: 高い 給料に 加えて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{台風|たいふう}の {影響|えいきょう}で、{大雨|おおあめ}に {加|くわ}えて {強|つよ}い {風|かぜ}（　）{吹|ふ}いて いる。",
+        "options": [
+          "を",
+          "で",
+          "も",
+          "は"
+        ],
+        "answer": 2,
+        "explanation_vi": "に加えて thường đi với も ở vế sau: 強い 風も 吹いて いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}では {筆記|ひっき}に（　）、{面接|めんせつ}も あります。",
+        "options": [
+          "かわって",
+          "{加|くわ}えて",
+          "{比|くら}べて",
+          "とって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Ngoài bài viết còn có phỏng vấn: 筆記に 加えて."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{最近|さいきん}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {上|あ}がって いる。",
+        "options": [
+          "に {加|くわ}えて",
+          "も",
+          "ガス{代|だい}",
+          "{電気代|でんきだい}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 最近は ガス代 に 加えて 電気代 も 上がって いる (Gần đây ngoài tiền ga, tiền điện cũng đang tăng). Ô ★ là 電気代.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-shitagatte",
+    "pattern": "〜にしたがって",
+    "meaning_vi": "Theo (chỉ thị, quy tắc); càng … thì càng … (thay đổi theo)",
+    "formation": "N + にしたがって / にしたがい; V る + にしたがって",
+    "explanation_md": "**〜にしたがって** có hai nghĩa.\n\n1. **Làm theo** chỉ thị, quy tắc, hướng dẫn: {係員|かかりいん}の {指示|しじ}**にしたがって** {避難|ひなん}して ください.\n2. **Khi A thay đổi thì B cũng thay đổi theo** (giống につれて): {年|とし}を {取|と}る**にしたがって**、{体力|たいりょく}が {落|お}ちて くる (Càng có tuổi thì thể lực càng giảm).",
+    "nuance_md": "Ở nghĩa 2, cả hai vế đều là thay đổi liên tục; vế trước thường là động từ chỉ biến đổi ({増|ふ}える, {進|すす}む, {近|ちか}づく…). Trang trọng hơn につれて.",
+    "examples": [
+      {
+        "ja": "{地図|ちず}に したがって {進|すす}むと、{駅|えき}に {着|つ}きます。",
+        "vi": "Đi theo bản đồ sẽ đến ga."
+      },
+      {
+        "ja": "{山|やま}を {登|のぼ}るに したがって、{気温|きおん}が {下|さ}がって いった。",
+        "vi": "Càng leo lên núi, nhiệt độ càng giảm."
+      },
+      {
+        "ja": "{会社|かいしゃ}の ルールに したがって、{休|やす}みの {申請|しんせい}を して ください。",
+        "vi": "Hãy xin nghỉ theo quy định của công ty."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-tsurete",
+        "pattern": "〜につれて",
+        "note_vi": "につれて chỉ có nghĩa thay đổi theo, không có nghĩa làm theo chỉ thị."
+      },
+      {
+        "slug": "n3-toori-ni",
+        "pattern": "〜とおりに",
+        "note_vi": "とおりに là làm giống y như mẫu; にしたがって là tuân theo quy tắc, chỉ dẫn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先生|せんせい}の {指示|しじ}（　）、{実験|じっけん}を {進|すす}めて ください。",
+        "options": [
+          "に {加|くわ}えて",
+          "に したがって",
+          "に つれて",
+          "に {比|くら}べて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Làm theo chỉ thị: 指示に したがって. につれて không có nghĩa làm theo."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもが {大|おお}きく なるに したがって、{教育費|きょういくひ}も（　）。",
+        "options": [
+          "{増|ふ}やそう",
+          "{増|ふ}やして ください",
+          "{増|ふ}えた ことが ある",
+          "{増|ふ}えて いく"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau cũng là sự thay đổi dần: 増えて いく."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}に {近|ちか}づく（　）、{人|ひと}が {多|おお}く なって きた。",
+        "options": [
+          "に したがって",
+          "に とって",
+          "に {対|たい}して",
+          "の とおりに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Càng đến gần ga, người càng đông: 近づくに したがって."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{案内|あんない}の ＿＿＿ ＿＿＿ ★ ＿＿＿ ください。",
+        "options": [
+          "したがって",
+          "{表示|ひょうじ}に",
+          "{会場|かいじょう}まで",
+          "お{進|すす}み"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 案内の 表示に したがって 会場まで お進み ください (Xin đi theo biển chỉ dẫn đến hội trường). Ô ★ là 会場まで.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-tsurete",
+    "pattern": "〜につれて",
+    "meaning_vi": "Càng … càng …, … kéo theo …",
+    "formation": "V る / N + につれて / につれ",
+    "explanation_md": "**〜につれて** diễn tả **khi A thay đổi thì B cũng dần dần thay đổi theo**: {時間|じかん}が {経|た}つ**につれて**、{悲|かな}しみは {小|ちい}さく なった (Thời gian trôi qua, nỗi buồn cũng vơi dần).",
+    "nuance_md": "Cả hai vế là thay đổi tự nhiên, liên tục; không dùng cho thay đổi một lần hay ý chí của người nói (×{年|とし}を {取|と}るに つれて {運動|うんどう}しよう). Danh từ chỉ sự biến đổi: {成長|せいちょう}に つれて, {時代|じだい}の {変化|へんか}に つれて.",
+    "examples": [
+      {
+        "ja": "{日本|にほん}の {生活|せいかつ}に {慣|な}れるに つれて、{友|とも}だちも {増|ふ}えて きた。",
+        "vi": "Càng quen với cuộc sống ở Nhật, bạn bè càng nhiều lên."
+      },
+      {
+        "ja": "{夜|よる}が {更|ふ}けるに つれて、{寒|さむ}く なった。",
+        "vi": "Đêm càng khuya, trời càng lạnh."
+      },
+      {
+        "ja": "{町|まち}の {発展|はってん}に つれて、{緑|みどり}が {少|すく}なく なった。",
+        "vi": "Cùng với sự phát triển của thị trấn, cây xanh ít đi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-shitagatte",
+        "pattern": "〜にしたがって",
+        "note_vi": "にしたがって cũng có nghĩa này nhưng còn nghĩa làm theo chỉ thị, và trang trọng hơn."
+      },
+      {
+        "slug": "n3-ba-hodo",
+        "pattern": "〜ば〜ほど",
+        "note_vi": "ば〜ほど nhấn mạnh tỉ lệ thuận “càng … càng”, dùng được cho đánh giá chủ quan."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}が {近|ちか}づく（　）、{不安|ふあん}に なって きた。",
+        "options": [
+          "ついでに",
+          "とたんに",
+          "に つれて",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Kỳ thi càng đến gần càng thấy lo: 近づくに つれて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{年|とし}を {取|と}るに つれて、{物|もの}を（　）なった。",
+        "options": [
+          "{忘|わす}れやすく",
+          "{忘|わす}れないように",
+          "{忘|わす}れよう",
+          "{忘|わす}れて ください"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau là thay đổi tự nhiên: 忘れやすく なった (trở nên hay quên)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{経済|けいざい}の {成長|せいちょう}（　）、{人々|ひとびと}の {生活|せいかつ}も {豊|ゆた}かに なった。",
+        "options": [
+          "に {対|たい}して",
+          "に よると",
+          "として",
+          "に つれて"
+        ],
+        "answer": 3,
+        "explanation_vi": "Danh từ chỉ sự biến đổi + につれて: 経済の 成長に つれて."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{日|ひ}が ＿＿＿ ★ ＿＿＿ ＿＿＿ きた。",
+        "options": [
+          "{空|そら}が",
+          "つれて",
+          "{赤|あか}く なって",
+          "{沈|しず}むに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 日が 沈むに つれて 空が 赤く なって きた (Mặt trời càng lặn, bầu trời càng đỏ). Ô ★ là つれて.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-to-tomo-ni",
+    "pattern": "〜とともに",
+    "meaning_vi": "Cùng với …; đồng thời …; … thì … cũng thay đổi theo",
+    "formation": "N / V る + とともに",
+    "explanation_md": "**〜とともに** có ba nghĩa:\n\n1. **Cùng với** (người, tổ chức): {家族|かぞく}**とともに** {日本|にほん}に {来|き}た.\n2. **Đồng thời, vừa … vừa**: {結婚|けっこん}を {喜|よろこ}ぶ**とともに**、{責任|せきにん}も {感|かん}じる.\n3. **Thay đổi theo** (giống につれて): {年齢|ねんれい}**とともに** {体力|たいりょく}が {落|お}ちる.",
+    "nuance_md": "Là cách nói trang trọng, hay gặp trong văn viết và phát biểu. Hội thoại hằng ngày thường dùng と いっしょに (nghĩa 1).",
+    "examples": [
+      {
+        "ja": "{仲間|なかま}と ともに {新|あたら}しい {会社|かいしゃ}を {作|つく}った。",
+        "vi": "Tôi đã cùng các đồng đội lập công ty mới."
+      },
+      {
+        "ja": "{卒業|そつぎょう}を {喜|よろこ}ぶと ともに、{少|すこ}し {寂|さび}しさも {感|かん}じる。",
+        "vi": "Tôi vừa vui vì tốt nghiệp, đồng thời cũng hơi buồn."
+      },
+      {
+        "ja": "{時代|じだい}と ともに、{言葉|ことば}の {使|つか}い{方|かた}も {変|か}わって いく。",
+        "vi": "Cách dùng từ cũng thay đổi theo thời đại."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-tsurete",
+        "pattern": "〜につれて",
+        "note_vi": "につれて chỉ có nghĩa thay đổi theo; とともに còn có nghĩa cùng với, đồng thời."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{社員|しゃいん}{全員|ぜんいん}（　）、この {計画|けいかく}を {成功|せいこう}させたいと {思|おも}います。",
+        "options": [
+          "と ともに",
+          "に とって",
+          "に {比|くら}べて",
+          "に かわって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cùng với toàn thể nhân viên: 社員全員と ともに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{人口|じんこう}が {減|へ}る（　）、{空|あ}き{家|や}が {増|ふ}えて いる。",
+        "options": [
+          "と {同|おな}じに",
+          "と {同時|どうじ}で",
+          "と ともに",
+          "と いっしょに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Thay đổi theo: 人口が 減ると ともに 空き家が 増えて いる. と いっしょに chỉ dùng cho người, vật đi cùng."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{合格|ごうかく}の {知|し}らせを {聞|き}いて、{驚|おどろ}くと ともに（　）。",
+        "options": [
+          "ほっと したい",
+          "ほっと した",
+          "ほっと しよう",
+          "ほっと しなさい"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nghĩa đồng thời: vừa ngạc nhiên vừa nhẹ nhõm (ほっと した)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {写真|しゃしん}は ＿＿＿ ＿＿＿ ★ ＿＿＿ ものです。",
+        "options": [
+          "と ともに",
+          "{夏|なつ}を {写|うつ}した",
+          "{家族|かぞく}",
+          "{過|す}ごした"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この 写真は 家族 と ともに 過ごした 夏を 写した ものです (Bức ảnh này chụp mùa hè tôi đã trải qua cùng gia đình). Ô ★ là 過ごした.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ba-hodo",
+    "pattern": "〜ば〜ほど",
+    "meaning_vi": "Càng … càng …",
+    "formation": "V ば V る ほど; Aい ければ Aい ほど; Aな なら Aな な ほど; N なら N ほど",
+    "explanation_md": "**A ば A ほど** nghĩa là **A càng tăng thì B càng tăng (hoặc giảm) theo**: {練習|れんしゅう}すれ**ば**する**ほど**、{上手|じょうず}に なる (Càng luyện tập càng giỏi). {安|やす}けれ**ば**{安|やす}い**ほど** いい (Càng rẻ càng tốt).",
+    "nuance_md": "Lặp lại cùng một từ: lần đầu ở thể ば, lần sau ở thể từ điển. Có thể bỏ phần ば: {考|かんが}える ほど わからなく なる. Khác につれて, ば〜ほど dùng được cho đánh giá, ý kiến chủ quan.",
+    "examples": [
+      {
+        "ja": "{日本語|にほんご}は {勉強|べんきょう}すれば する ほど {面白|おもしろ}く なる。",
+        "vi": "Tiếng Nhật càng học càng thấy thú vị."
+      },
+      {
+        "ja": "{部屋|へや}は {広|ひろ}ければ {広|ひろ}い ほど いいです。",
+        "vi": "Phòng càng rộng càng tốt."
+      },
+      {
+        "ja": "{考|かんが}えれば {考|かんが}える ほど、わからなく なった。",
+        "vi": "Càng nghĩ càng không hiểu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-tsurete",
+        "pattern": "〜につれて",
+        "note_vi": "につれて là thay đổi theo thời gian một cách tự nhiên; ば〜ほど là tỉ lệ thuận, dùng được cho đánh giá chủ quan."
+      },
+      {
+        "slug": "n3-hodo-kurai",
+        "pattern": "〜ほど / 〜くらい",
+        "note_vi": "ほど đứng một mình chỉ mức độ “đến mức”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{野菜|やさい}は {新|あたら}しければ（　）ほど おいしい。",
+        "options": [
+          "{新|あたら}しかった",
+          "{新|あたら}しい",
+          "{新|あたら}しく",
+          "{新|あたら}しくて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Aい ければ Aい ほど: 新しければ 新しい ほど (rau càng tươi càng ngon)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{便利|べんり}なら（　）ほど、{値段|ねだん}も {高|たか}く なる。",
+        "options": [
+          "{便利|べんり}",
+          "{便利|べんり}で",
+          "{便利|べんり}だ",
+          "{便利|べんり}な"
+        ],
+        "answer": 3,
+        "explanation_vi": "Tính từ な: 便利なら 便利な ほど."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {本|ほん}は {読|よ}めば（　）ほど、{新|あたら}しい {発見|はっけん}が ある。",
+        "options": [
+          "{読|よ}む",
+          "{読|よ}んで",
+          "{読|よ}んだ",
+          "{読|よ}み"
+        ],
+        "answer": 0,
+        "explanation_vi": "Động từ dùng V ば V る ほど: 読めば 読む ほど (càng đọc càng phát hiện điều mới)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{外国語|がいこくご}は ＿＿＿ ＿＿＿ ★ ＿＿＿ と {言|い}われて いる。",
+        "options": [
+          "{年齢|ねんれい}が",
+          "{始|はじ}める",
+          "{若|わか}ければ {若|わか}い",
+          "ほど {覚|おぼ}えやすい"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 外国語は 始める 年齢が 若ければ 若い ほど 覚えやすい と 言われて いる (Người ta nói bắt đầu học ngoại ngữ càng trẻ càng dễ nhớ). Ô ★ là 若ければ 若い.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-hodo-kurai",
+    "pattern": "〜ほど / 〜くらい",
+    "meaning_vi": "Đến mức …, đến nỗi …",
+    "formation": "V る / V ない / Aい / Aな な / N + ほど・くらい(ぐらい)",
+    "explanation_md": "**〜ほど / 〜くらい** dùng để **nêu mức độ bằng một ví dụ cụ thể**: {泣|な}きたい**ほど** {痛|いた}かった (Đau đến mức muốn khóc). {足|あし}が {動|うご}かない**くらい** {疲|つか}れた (Mệt đến nỗi không nhấc nổi chân).",
+    "nuance_md": "ほど thường cho mức độ cao, trang trọng hơn; くらい thân mật hơn và còn dùng cho mức độ thấp, coi nhẹ: {自分|じぶん}の {部屋|へや}くらい {自分|じぶん}で {掃除|そうじ}しなさい (Ít nhất phòng mình thì tự dọn đi). Đi với số lượng, cả hai có nghĩa “khoảng”.",
+    "examples": [
+      {
+        "ja": "{死|し}ぬ ほど {笑|わら}った。",
+        "vi": "Cười muốn chết."
+      },
+      {
+        "ja": "{声|こえ}が {出|で}なく なる くらい {大声|おおごえ}で {応援|おうえん}した。",
+        "vi": "Tôi cổ vũ to đến mức mất cả giọng."
+      },
+      {
+        "ja": "{挨拶|あいさつ}ぐらい ちゃんと しなさい。",
+        "vi": "Ít nhất cũng phải chào hỏi cho đàng hoàng chứ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-hodo-wa-nai",
+        "pattern": "〜ほど〜はない",
+        "note_vi": "ほど〜はない là so sánh nhất “không gì … bằng”."
+      },
+      {
+        "slug": "n4-hodo-nai",
+        "pattern": "〜ほど〜ない",
+        "note_vi": "ほど〜ない là so sánh kém “không … bằng”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昨日|きのう}は {立|た}って いられない（　）{疲|つか}れて いた。",
+        "options": [
+          "だけ",
+          "しか",
+          "ほど",
+          "ばかり"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nêu mức độ bằng ví dụ: mệt đến mức không đứng nổi (立って いられない ほど)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{簡単|かんたん}な {料理|りょうり}（　）、{自分|じぶん}で {作|つく}れるように なりたい。",
+        "options": [
+          "くらい",
+          "ほど",
+          "しか",
+          "ばかり"
+        ],
+        "answer": 0,
+        "explanation_vi": "くらい cho mức độ thấp, coi nhẹ: ít nhất món đơn giản thì muốn tự nấu được."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {映画|えいが}は {何度|なんど} {見|み}ても {泣|な}いて しまう（　）{感動的|かんどうてき}だ。",
+        "options": [
+          "ばかりか",
+          "おかげで",
+          "ついでに",
+          "ほど"
+        ],
+        "answer": 3,
+        "explanation_vi": "Cảm động đến mức xem bao nhiêu lần cũng khóc: 泣いて しまう ほど."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}の {話|はなし}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {面白|おもしろ}かった。",
+        "options": [
+          "お{腹|なか}が",
+          "なる",
+          "{痛|いた}く",
+          "ほど"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 彼の 話は お腹が 痛く なる ほど 面白かった (Câu chuyện của anh ấy buồn cười đến mức đau cả bụng). Ô ★ là なる.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-hodo-wa-nai",
+    "pattern": "〜ほど〜はない",
+    "meaning_vi": "Không gì … bằng …",
+    "formation": "N + ほど + Aい / Aな な + N は ない; V る ほど … ことは ない",
+    "explanation_md": "**A ほど B は ない** nghĩa là **không có cái gì B bằng A**, tức A là nhất: {母|はは}の {料理|りょうり}**ほど** おいしい もの**は ない** (Không có gì ngon bằng món mẹ nấu).",
+    "nuance_md": "Thường thể hiện cảm nhận chủ quan của người nói. Với động từ: 〜ほど {楽|たの}しい ことは ない. Khác 〜ほど〜ない (không … bằng) ở N4: đây là so sánh nhất.",
+    "examples": [
+      {
+        "ja": "{健康|けんこう}ほど {大切|たいせつ}な ものは ない。",
+        "vi": "Không có gì quý bằng sức khỏe."
+      },
+      {
+        "ja": "{今年|ことし}ほど {暑|あつ}い {夏|なつ}は なかった。",
+        "vi": "Chưa có mùa hè nào nóng bằng năm nay."
+      },
+      {
+        "ja": "{友|とも}だちと {旅行|りょこう}する ほど {楽|たの}しい ことは ない。",
+        "vi": "Không có gì vui bằng đi du lịch với bạn bè."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-hodo-nai",
+        "pattern": "〜ほど〜ない",
+        "note_vi": "ほど〜ない so sánh hai thứ “A không … bằng B”; ほど〜はない là “không gì … bằng A”."
+      },
+      {
+        "slug": "n3-hodo-kurai",
+        "pattern": "〜ほど / 〜くらい",
+        "note_vi": "ほど đứng một mình chỉ mức độ “đến mức”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本|にほん}で {富士山|ふじさん}（　）{高|たか}い {山|やま}は ありません。",
+        "options": [
+          "ほど",
+          "ばかり",
+          "だけ",
+          "しか"
+        ],
+        "answer": 0,
+        "explanation_vi": "Không có núi nào ở Nhật cao bằng núi Phú Sĩ: 富士山ほど 高い 山は ありません."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{一人|ひとり}で {食|た}べる {食事|しょくじ}ほど {寂|さび}しい（　）。",
+        "options": [
+          "ことに する",
+          "ように なる",
+          "ものは ない",
+          "ものだ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cấu trúc ほど 〜 ものは ない: không gì buồn bằng ăn cơm một mình."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{彼|かれ}ほど まじめな {人|ひと}は いない。」の {意味|いみ}は（　）。",
+        "options": [
+          "{彼|かれ}は まじめな ふりを して いる",
+          "{彼|かれ}は {一番|いちばん} まじめだ",
+          "{彼|かれ}は あまり まじめでは ない",
+          "{彼|かれ}より まじめな {人|ひと}が いる"
+        ],
+        "answer": 1,
+        "explanation_vi": "彼ほど まじめな 人は いない = không ai nghiêm túc bằng anh ấy, tức anh ấy nghiêm túc nhất."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{仕事|しごと}の ＿＿＿ ★ ＿＿＿ ＿＿＿ ない。",
+        "options": [
+          "おいしい ものは",
+          "{後|あと}の",
+          "ほど",
+          "ビール"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 仕事の 後の ビール ほど おいしい ものは ない (Không có gì ngon bằng cốc bia sau giờ làm). Ô ★ là ビール.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  }
+]
