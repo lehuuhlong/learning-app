@@ -1,0 +1,451 @@
+# N2 – phần 2
+水分 ;; độ ẩm, lượng nước
+杉 ;; cây tuyết tùng Nhật
+税関 ;; hải quan
+全集 ;; toàn tập
+属する ;; thuộc về
+太鼓 ;; trống
+大分 ;; khá nhiều, đáng kể
+中途 ;; giữa chừng
+貯蔵 ;; dự trữ, tích trữ
+直径 ;; đường kính
+綱 ;; dây thừng
+電池 ;; pin
+内科 ;; khoa nội
+筆者 ;; người viết, tác giả
+文献 ;; văn liệu, tài liệu tham khảo
+閉会 ;; bế mạc
+防犯 ;; phòng chống tội phạm
+牧場 ;; trang trại chăn nuôi, đồng cỏ
+真っ暗 ;; tối om
+満点 ;; điểm tuyệt đối
+群れ ;; bầy, đàn
+名所 ;; danh lam thắng cảnh
+目下 ;; người dưới, cấp dưới
+催し ;; sự kiện, buổi tổ chức
+宴会 ;; tiệc
+屋外 ;; ngoài trời
+〜科 ;; khoa, ngành; họ (sinh vật)
+感激 ;; cảm kích, xúc động
+鑑賞 ;; thưởng thức (nghệ thuật)
+間接 ;; gián tiếp
+区分 ;; phân chia, phân loại
+現に ;; thực tế là
+山林 ;; rừng núi
+縛る ;; trói, buộc
+絞る ;; vắt; thu hẹp
+車庫 ;; nhà để xe
+重力 ;; trọng lực
+出勤 ;; đi làm
+消化 ;; tiêu hóa
+食器 ;; bát đĩa
+侵入 ;; xâm nhập
+先祖 ;; tổ tiên
+大小 ;; lớn nhỏ, kích cỡ
+直線 ;; đường thẳng
+動作 ;; động tác
+破片 ;; mảnh vỡ
+引分け ;; hòa (trận đấu)
+美容 ;; làm đẹp
+見詰める ;; nhìn chằm chằm
+見直す ;; xem lại; nhìn nhận lại
+民謡 ;; dân ca
+無数 ;; vô số
+名物 ;; đặc sản
+郵送 ;; gửi bưu điện
+要領 ;; yếu lĩnh, bí quyết ;; YẾU LĨNH
+余計 ;; thừa, không cần thiết
+園芸 ;; làm vườn
+温室 ;; nhà kính
+改札 ;; soát vé
+果実 ;; quả
+箇所 ;; chỗ, điểm
+休養 ;; nghỉ dưỡng
+唇 ;; môi
+月給 ;; lương tháng
+傑作 ;; kiệt tác
+謙虚 ;; khiêm tốn
+孝行 ;; hiếu thảo ;; HIẾU HẠNH
+口実 ;; cái cớ
+効力 ;; hiệu lực
+小遣い ;; tiền tiêu vặt
+採点 ;; chấm điểm
+三角 ;; hình tam giác
+鈴 ;; cái chuông nhỏ
+葬式 ;; đám tang
+短編 ;; truyện ngắn, phim ngắn
+超過 ;; vượt quá
+通路 ;; lối đi
+〜付 ;; kèm theo ...
+出入り ;; ra vào
+手入れ ;; chăm sóc, bảo dưỡng
+峠 ;; đèo
+盗難 ;; mất trộm
+狙う ;; nhắm vào
+灰色 ;; màu xám
+反映 ;; phản ánh
+半径 ;; bán kính
+踏切 ;; chỗ chắn tàu
+分布 ;; phân bố
+望遠鏡 ;; kính viễn vọng
+枚数 ;; số tờ, số tấm
+危うい ;; nguy hiểm
+以降 ;; từ đó trở đi
+受取 ;; biên nhận
+応接 ;; tiếp khách
+応対 ;; tiếp đón, ứng xử
+開通 ;; thông xe
+書留 ;; thư bảo đảm
+垣根 ;; hàng rào
+下降 ;; đi xuống, giảm
+缶詰 ;; đồ hộp
+記号 ;; ký hiệu
+刻む ;; băm, khắc
+配る ;; phân phát
+毛皮 ;; lông thú
+刺身 ;; gỏi cá sống (sashimi)
+実例 ;; ví dụ thực tế
+頭脳 ;; đầu óc, trí tuệ
+大木 ;; cây to
+地下水 ;; nước ngầm
+力強い ;; mạnh mẽ
+地名 ;; địa danh
+伝記 ;; tiểu sử
+並木 ;; hàng cây
+日差し ;; ánh nắng
+皮肉 ;; mỉa mai
+風船 ;; bóng bay
+武士 ;; võ sĩ, samurai
+分類 ;; phân loại
+兵隊 ;; binh lính
+方言 ;; phương ngữ
+街角 ;; góc phố
+真っ先 ;; trước tiên
+水着 ;; đồ bơi
+無限 ;; vô hạn
+輸血 ;; truyền máu
+両側 ;; hai bên
+漁師 ;; ngư dân
+釜 ;; nồi
+月末 ;; cuối tháng
+高等学校 ;; trường trung học phổ thông
+〜集 ;; tuyển tập
+乗車 ;; lên xe
+人命 ;; mạng người
+水平 ;; nằm ngang
+西暦 ;; dương lịch, Công nguyên
+接続 ;; kết nối
+送料 ;; phí gửi
+測量 ;; đo đạc
+抽象 ;; trừu tượng
+長所 ;; sở trường, ưu điểm ;; TRƯỜNG SỞ
+調節 ;; điều tiết
+通帳 ;; sổ tài khoản
+転々 ;; chuyển hết nơi này đến nơi khác
+電流 ;; dòng điện
+灯油 ;; dầu hỏa
+斜め ;; xiên, chéo
+花嫁 ;; cô dâu
+反〜 ;; phản ..., chống ...
+標識 ;; biển báo
+分解 ;; phân giải, tháo rời
+法則 ;; quy luật
+真っ白 ;; trắng tinh
+遊園地 ;; công viên giải trí
+留守番 ;; trông nhà
+余る ;; thừa
+恨み ;; oán hận
+運河 ;; kênh đào
+絵の具 ;; màu vẽ
+伯父 ;; bác trai, chú
+驚かす ;; làm ngạc nhiên
+親指 ;; ngón cái
+解答 ;; lời giải, đáp án
+各自 ;; mỗi người
+口紅 ;; son môi
+〜系 ;; hệ, dòng
+香水 ;; nước hoa
+紅葉/こうよう ;; lá đỏ mùa thu
+削除 ;; xóa bỏ
+持参 ;; mang theo
+締め切る ;; đóng lại; hết hạn
+受話器 ;; ống nghe điện thoại
+白髪 ;; tóc bạc
+素質 ;; tố chất
+祖先 ;; tổ tiên
+淡水 ;; nước ngọt
+出迎える ;; ra đón
+売店 ;; quầy bán hàng
+鉢 ;; chậu, bát
+岬 ;; mũi đất
+免税 ;; miễn thuế
+薬局 ;; hiệu thuốc
+呼び掛ける ;; kêu gọi
+植木 ;; cây cảnh
+加熱 ;; gia nhiệt, đun nóng
+乾電池 ;; pin khô
+観念 ;; quan niệm
+下水 ;; nước thải
+光線 ;; tia sáng
+交通機関 ;; phương tiện giao thông
+校庭 ;; sân trường
+個体 ;; cá thể
+差し引き ;; khấu trừ
+算数 ;; số học
+実物 ;; vật thật
+車掌 ;; nhân viên soát vé (trên tàu)
+車輪 ;; bánh xe
+集金 ;; thu tiền
+重役 ;; ban giám đốc
+図鑑 ;; sách tranh minh họa
+増減 ;; tăng giảm
+代名詞 ;; đại từ
+田植え ;; cấy lúa
+地質 ;; địa chất
+停車 ;; dừng xe
+丼 ;; bát cơm (có món phủ)
+虹 ;; cầu vồng
+吐き気 ;; buồn nôn
+発揮 ;; phát huy
+浴衣 ;; yukata (kimono mùa hè)
+容積 ;; dung tích
+脅かす ;; đe dọa, dọa
+思い切り ;; hết sức, thỏa thích
+換気 ;; thông gió
+原産 ;; nguồn gốc (xuất xứ)
+原始 ;; nguyên thủy
+工員 ;; công nhân
+公衆 ;; công chúng
+献立 ;; thực đơn
+社会科学 ;; khoa học xã hội
+垂直 ;; thẳng đứng
+随筆 ;; tùy bút
+赤道 ;; xích đạo
+詰まる ;; bị tắc; bị lấp đầy
+出入口 ;; cửa ra vào
+手頃 ;; vừa phải, hợp túi tiền
+能率 ;; năng suất ;; NĂNG SUẤT
+残らず ;; không sót, toàn bộ
+歯車 ;; bánh răng
+日帰り ;; đi về trong ngày
+筆記 ;; ghi chép, viết
+瞳 ;; con ngươi
+日の出 ;; mặt trời mọc
+膨らます ;; làm phồng
+膨らむ ;; phồng lên
+乱暴 ;; thô bạo
+和服 ;; trang phục Nhật
+浮かべる ;; thả nổi; hiện lên (nét mặt)
+英和 ;; Anh – Nhật (từ điển)
+格別 ;; đặc biệt
+片道 ;; một chiều
+曲線 ;; đường cong
+金魚 ;; cá vàng
+顕微鏡 ;; kính hiển vi
+鉱物 ;; khoáng vật
+磁石 ;; nam châm
+自然科学 ;; khoa học tự nhiên
+湿気 ;; hơi ẩm
+消毒 ;; khử trùng
+食塩 ;; muối ăn
+真空 ;; chân không
+調味料 ;; gia vị
+直通 ;; đi thẳng, trực tiếp
+ついで ;; nhân tiện, tiện thể
+定期券 ;; vé tháng
+手首 ;; cổ tay
+出迎え ;; sự ra đón
+万歳 ;; vạn tuế
+標本 ;; mẫu vật
+不規則 ;; bất quy tắc
+吹雪 ;; bão tuyết
+文体 ;; văn phong
+北極 ;; Bắc Cực
+餅 ;; bánh dày (mochi)
+盛る ;; xới, bày (đồ ăn); đắp
+領事 ;; lãnh sự
+王女 ;; công chúa
+伯母 ;; bác gái, cô
+機関車 ;; đầu máy xe lửa
+削る ;; gọt, bào; cắt giảm
+心得る ;; hiểu rõ, nắm vững
+索引 ;; mục lục tra cứu
+雑音 ;; tạp âm
+順序 ;; thứ tự
+図形 ;; hình vẽ
+正門 ;; cổng chính
+電柱 ;; cột điện
+床の間 ;; hốc tường trang trí (tokonoma)
+日用品 ;; đồ dùng hằng ngày
+日課 ;; việc làm hằng ngày
+乗換 ;; chuyển tàu, chuyển xe
+文脈 ;; văn cảnh
+干す ;; phơi
+見本 ;; hàng mẫu
+物差し ;; thước kẻ
+問答 ;; hỏi đáp
+家主 ;; chủ nhà
+荒れる ;; nổi sóng, dữ dội; hoang tàn
+大通り ;; đường lớn
+乾杯 ;; cạn ly
+材木 ;; gỗ
+酒場 ;; quán rượu
+座敷 ;; phòng trải chiếu tatami
+芯 ;; lõi, bấc
+栓 ;; nút
+〜通 ;; bức (đếm thư)
+電球 ;; bóng đèn
+当番 ;; trực nhật
+不運 ;; vận rủi
+文房具 ;; văn phòng phẩm
+並行 ;; song song
+隔てる ;; ngăn cách
+坊さん ;; nhà sư
+快晴 ;; trời quang
+看病 ;; chăm sóc người bệnh
+苦心 ;; khổ tâm, dày công
+小指 ;; ngón út
+逆さ ;; lộn ngược
+修繕 ;; sửa chữa
+初歩 ;; sơ cấp, cơ bản
+水蒸気 ;; hơi nước
+寸法 ;; kích thước
+断水 ;; cắt nước
+断定 ;; khẳng định, kết luận
+近々 ;; sắp tới
+出来上がり ;; hoàn thành
+鉄砲 ;; súng
+早口 ;; nói nhanh
+ひゃっかじてん ;; bách khoa toàn thư
+昼寝 ;; ngủ trưa
+分量 ;; lượng, phân lượng
+丸ごと ;; nguyên cả
+油断 ;; lơ là, chủ quan
+暴れる ;; quậy phá, hung hăng
+貸家 ;; nhà cho thuê
+兼ねる ;; kiêm
+枯れる ;; khô héo
+空想 ;; không tưởng, mơ mộng
+言葉遣い ;; cách dùng từ
+爪 ;; móng tay, móng chân
+艶 ;; độ bóng
+取り消す ;; hủy bỏ
+日陰 ;; bóng râm
+引き出す ;; rút ra, kéo ra
+日日 ;; ngày (ấn định)
+盆地 ;; lòng chảo
+枕 ;; gối
+明け方 ;; rạng sáng
+飢える ;; đói khát
+薄暗い ;; tối mờ
+裏口 ;; cửa sau
+煙突 ;; ống khói
+起床 ;; thức dậy
+蛇口 ;; vòi nước
+終点 ;; ga cuối, điểm cuối
+消耗 ;; tiêu hao
+初級 ;; sơ cấp
+寝台 ;; giường
+灯台 ;; ngọn hải đăng
+仲良し ;; bạn thân
+懐かしい ;; nhớ nhung, hoài niệm
+なにしろ ;; dù sao thì, bởi vì
+挟む ;; kẹp
+歯磨き ;; đánh răng; kem đánh răng
+稀 ;; hiếm
+物置 ;; nhà kho
+夕日 ;; mặt trời lặn
+呼び出す ;; gọi ra
+アイデア ;; ý tưởng
+扇ぐ ;; quạt
+呆れる ;; sửng sốt, chán ngán
+アクセント ;; trọng âm
+あくび ;; ngáp
+明くる〜 ;; (ngày, năm) tiếp theo
+憧れる ;; ngưỡng mộ, khao khát
+あちらこちら ;; đây đó
+厚かましい ;; trơ trẽn
+宛名 ;; tên người nhận
+当てはまる ;; phù hợp
+当てはめる ;; áp dụng
+あふれる ;; tràn ra
+あれこれ ;; cái này cái kia
+アンテナ ;; ăng-ten
+〜位 ;; hạng ...
+幾〜 ;; bao nhiêu, mấy
+イコール ;; bằng
+一旦 ;; một khi, tạm thời
+いってきます ;; con đi đây
+行ってらっしゃい ;; đi nhé (lời tiễn người ra khỏi nhà)
+いよいよ ;; cuối cùng thì; ngày càng
+インキ ;; mực
+ウーマン ;; phụ nữ
+ウール ;; len
+浮く ;; nổi
+打合せ ;; họp bàn trước
+うどん ;; mì udon
+うなずく ;; gật đầu
+敬う ;; kính trọng
+売り切れ ;; bán hết
+売り切れる ;; được bán hết
+うろうろ ;; đi lang thang
+エチケット ;; phép lịch sự
+エプロン ;; tạp dề
+〜園 ;; vườn ...
+円周 ;; chu vi đường tròn
+追いかける ;; đuổi theo
+オイル ;; dầu
+欧米 ;; Âu Mỹ
+オーケストラ ;; dàn nhạc
+オートメーション ;; tự động hóa
+お帰り ;; mừng về nhà
+おかげさまで ;; nhờ trời, nhờ anh chị
+おかず ;; thức ăn (ăn kèm cơm)
+お代わり ;; thêm suất
+送り仮名 ;; okurigana (phần kana đi sau kanji)
+お先に ;; xin phép đi trước
+おしまい ;; kết thúc
+お邪魔します ;; xin phép làm phiền
+お大事に ;; giữ gìn sức khỏe nhé
+お出掛け ;; đi ra ngoài
+お手伝いさん ;; người giúp việc
+お願いします ;; xin nhờ, làm ơn
+おはよう ;; chào buổi sáng
+お待たせしました ;; xin lỗi đã để chờ
+思いっ切り ;; hết sức, thỏa thích
+重たい ;; nặng
+お休み ;; ngày nghỉ; chúc ngủ ngon
+おやつ ;; đồ ăn vặt
+オルガン ;; đàn organ
+御〜 ;; (tiền tố kính ngữ)
+御中 ;; kính gửi (công ty, tổ chức)
+女の人 ;; người phụ nữ
+カーブ ;; đường cong, khúc cua
+〜外 ;; ngoài ...
+却って ;; ngược lại
+係わる ;; liên quan
+書取 ;; chính tả
+各〜 ;; mỗi ...
+各地 ;; các nơi
+掛け算 ;; phép nhân
+かしこまりました ;; vâng, tôi hiểu rồi
+貸間 ;; phòng cho thuê
+カセット ;; băng cát-xét
+傾く ;; nghiêng
+括弧 ;; dấu ngoặc
+仮名 ;; chữ kana
+仮名遣い ;; cách viết kana
+カバー ;; bìa, vỏ bọc
+かび ;; nấm mốc
+被せる ;; đậy, phủ lên
+紙屑 ;; giấy vụn
+剃刀 ;; dao cạo
+ガム ;; kẹo cao su
+カラー ;; màu; cổ áo
+からかう ;; trêu chọc
+かるた ;; bài karuta
+カロリー ;; calo
+可愛がる ;; yêu thương, cưng chiều
+〜間 ;; trong khoảng, giữa
+〜感 ;; cảm giác
+関東 ;; vùng Kanto

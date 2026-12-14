@@ -1,0 +1,451 @@
+# N2 – phần 1. Dòng: từ[/cách đọc] ;; nghĩa tiếng Việt [;; HÁN VIỆT]
+改正 ;; sửa đổi (luật, quy định)
+基準 ;; tiêu chuẩn
+〜業 ;; ngành, nghề (kinh doanh)
+強化 ;; tăng cường
+構造 ;; cấu tạo, cấu trúc
+交流 ;; giao lưu; dòng điện xoay chiều
+姿勢 ;; tư thế; thái độ
+自宅 ;; nhà riêng
+周辺 ;; xung quanh, vùng lân cận
+政党 ;; chính đảng
+対策 ;; đối sách, biện pháp
+体制 ;; thể chế
+段階 ;; giai đoạn
+調整 ;; điều chỉnh
+長男 ;; con trai trưởng ;; TRƯỞNG NAM
+問い合わせ ;; hỏi thông tin, liên hệ
+統一 ;; thống nhất
+方針 ;; phương châm
+本部 ;; trụ sở chính
+自ら ;; tự mình
+民間 ;; dân gian, tư nhân
+民主〜 ;; dân chủ
+連合 ;; liên hợp, liên minh
+一昨年 ;; năm kia
+延長 ;; kéo dài, gia hạn ;; DIÊN TRƯỜNG
+〜画 ;; tranh, họa
+会館 ;; hội quán
+解散 ;; giải tán
+回答 ;; trả lời
+開放 ;; mở cửa
+関西 ;; vùng Kansai
+観測 ;; quan trắc
+基礎 ;; nền tảng, cơ sở
+基地 ;; căn cứ
+公共 ;; công cộng
+工事 ;; công trình
+公式 ;; chính thức; công thức
+国立 ;; quốc lập
+自治 ;; tự trị
+実績 ;; thành tích thực tế
+集会 ;; tập hội, mít tinh
+就任 ;; nhậm chức
+受験 ;; dự thi
+焦点 ;; tiêu điểm
+資料 ;; tài liệu
+人事 ;; nhân sự
+整備 ;; chỉnh bị, bảo dưỡng
+成立 ;; thành lập
+相互 ;; tương hỗ, lẫn nhau
+対立 ;; đối lập
+中間 ;; trung gian, khoảng giữa
+直後 ;; ngay sau
+直前 ;; ngay trước
+停止 ;; đình chỉ, dừng
+手続き ;; thủ tục
+展開 ;; triển khai
+天皇 ;; Thiên hoàng
+南北 ;; nam bắc
+日程 ;; lịch trình
+狙い ;; mục tiêu, sự nhắm tới
+〜年生 ;; học sinh năm thứ ...
+編集 ;; biên tập
+防止 ;; phòng chống
+行方 ;; tung tích
+輸送 ;; vận chuyển
+臨時 ;; lâm thời, tạm thời
+一定 ;; nhất định, cố định
+売上 ;; doanh thu
+解放 ;; giải phóng
+課税 ;; đánh thuế
+為替 ;; hối đoái, chuyển tiền
+きっかけ ;; cơ hội, nguyên cớ
+基盤 ;; nền tảng
+継続 ;; tiếp tục
+下車 ;; xuống xe
+研修 ;; tập huấn, đào tạo
+講師 ;; giảng viên
+交替 ;; thay ca, luân phiên
+合同 ;; hợp nhất, chung
+撮影 ;; chụp ảnh, quay phim
+指定 ;; chỉ định
+氏名 ;; họ tên
+勝負 ;; thắng thua; trận đấu
+職場 ;; nơi làm việc
+私立 ;; tư thục, tư lập
+新幹線 ;; tàu Shinkansen (tàu cao tốc)
+申請 ;; xin, đăng ký
+深夜 ;; đêm khuya
+相撲 ;; sumo
+制作 ;; chế tác, sản xuất (tác phẩm)
+迫る ;; tới gần; ép buộc
+全力 ;; toàn lực
+追加 ;; bổ sung, thêm
+低下 ;; suy giảm
+電力 ;; điện năng
+東西 ;; đông tây
+特定 ;; đặc định, cụ thể
+年度 ;; năm tài chính, niên độ
+売買 ;; mua bán
+発売 ;; phát hành, bán ra
+話合い ;; thảo luận
+普及 ;; phổ cập
+付近 ;; vùng lân cận
+複数 ;; nhiều, số nhiều
+部品 ;; linh kiện
+本来 ;; vốn dĩ
+来日 ;; đến Nhật
+意義 ;; ý nghĩa
+一斉 ;; đồng loạt
+移転 ;; di dời
+演劇 ;; kịch
+開会 ;; khai mạc
+解説 ;; giải thích, bình luận
+改造 ;; cải tạo
+火山 ;; núi lửa
+学会 ;; hội nghị học thuật
+過半数 ;; quá bán, đa số
+共産〜 ;; cộng sản
+警備 ;; bảo vệ, an ninh
+原理 ;; nguyên lý
+公害 ;; ô nhiễm môi trường
+高級 ;; cao cấp
+項目 ;; hạng mục
+重点 ;; trọng điểm
+小学生 ;; học sinh tiểu học
+商業 ;; thương nghiệp
+賞金 ;; tiền thưởng
+商社 ;; công ty thương mại
+正面 ;; chính diện, mặt trước
+助教授 ;; phó giáo sư
+書店 ;; hiệu sách
+森林 ;; rừng
+製作 ;; chế tác, sản xuất
+先頭 ;; dẫn đầu
+大学院 ;; cao học, sau đại học
+竹 ;; tre
+短期 ;; ngắn hạn
+知人 ;; người quen
+地帯 ;; vùng, khu vực
+〜庁 ;; cục, sở
+長女 ;; con gái trưởng ;; TRƯỞNG NỮ
+定員 ;; số người quy định
+統計 ;; thống kê
+特殊 ;; đặc thù
+入社 ;; vào công ty
+農村 ;; nông thôn
+農薬 ;; thuốc trừ sâu
+発想 ;; ý tưởng, cách nghĩ
+標準 ;; tiêu chuẩn
+夫妻 ;; vợ chồng
+保健 ;; bảo vệ sức khỏe, y tế
+募集 ;; tuyển, chiêu mộ
+摩擦 ;; ma sát; xích mích
+窓口 ;; quầy (giao dịch)
+未満 ;; chưa đầy, dưới
+面積 ;; diện tích
+予備 ;; dự bị
+〜羽 ;; con (đếm chim, thỏ)
+育児 ;; nuôi dạy con
+回数 ;; số lần
+海洋 ;; đại dương
+官庁 ;; cơ quan nhà nước
+看板 ;; biển hiệu
+給与 ;; tiền lương
+行事 ;; sự kiện, nghi lễ
+漁業 ;; ngư nghiệp
+工夫 ;; công phu, sáng kiến
+形式 ;; hình thức
+芸能 ;; nghệ thuật biểu diễn, giải trí
+競馬 ;; đua ngựa
+下旬 ;; hạ tuần
+懸命 ;; hết sức, cố gắng
+公表 ;; công bố
+国王 ;; quốc vương
+作成 ;; soạn thảo, tạo lập
+終了 ;; kết thúc
+主人 ;; chồng; chủ nhân
+主役 ;; vai chính
+将棋 ;; cờ tướng Nhật ;; TƯỚNG KỲ
+消極的 ;; tiêu cực, thụ động
+上下 ;; trên dưới, lên xuống
+商店 ;; cửa hàng
+診断 ;; chẩn đoán
+推定 ;; suy đoán, ước tính
+卒直 ;; thẳng thắn
+地点 ;; địa điểm
+中旬 ;; trung tuần
+電波 ;; sóng điện
+当日 ;; ngày hôm đó
+登場 ;; xuất hiện (trên sân khấu)
+透明 ;; trong suốt
+都心 ;; trung tâm thành phố
+俳句 ;; thơ haiku
+発電 ;; phát điện
+広場 ;; quảng trường
+附属 ;; phụ thuộc, trực thuộc
+間も無く ;; sắp, chẳng bao lâu
+要旨 ;; ý chính, tóm tắt
+以後 ;; sau đó, từ nay về sau
+売れ行き ;; tình hình bán hàng
+往復 ;; khứ hồi
+温泉 ;; suối nước nóng
+外部 ;; bên ngoài
+学科 ;; khoa, môn học
+貨物 ;; hàng hóa
+冠 ;; vương miện
+区域 ;; khu vực
+気配 ;; dấu hiệu, cảm giác (có gì đó)
+原稿 ;; bản thảo
+高層 ;; cao tầng
+高度 ;; độ cao; trình độ cao
+高等 ;; cao đẳng, cao cấp
+作者 ;; tác giả
+敷地 ;; khu đất
+死体 ;; xác chết
+実用 ;; thực dụng
+地盤 ;; nền đất
+締切 ;; hạn chót
+縮小 ;; thu nhỏ
+水面 ;; mặt nước
+前後 ;; trước sau
+彫刻 ;; điêu khắc
+務める ;; đảm nhiệm
+努める ;; nỗ lực
+強気 ;; cứng rắn, tự tin
+銅 ;; đồng (kim loại)
+農産物 ;; nông sản
+果して ;; quả nhiên; thật sự
+〜発 ;; phát (đếm đạn)
+判事 ;; thẩm phán
+半島 ;; bán đảo
+父母 ;; cha mẹ
+故郷 ;; quê hương
+噴火 ;; phun trào (núi lửa)
+文芸 ;; văn nghệ
+膨大 ;; đồ sộ
+方面 ;; phương diện; hướng
+放る ;; ném, bỏ mặc
+夜間 ;; ban đêm
+役所 ;; cơ quan hành chính
+欄 ;; cột (báo)
+列島 ;; quần đảo
+安易 ;; dễ dãi ;; AN DỊ
+一流 ;; hạng nhất
+回転 ;; quay vòng
+架空 ;; hư cấu
+学術 ;; học thuật
+休業 ;; nghỉ kinh doanh
+空中 ;; trên không
+苦情 ;; than phiền
+外科 ;; khoa ngoại
+限度 ;; giới hạn
+原料 ;; nguyên liệu
+古典 ;; cổ điển
+再三 ;; nhiều lần
+産地 ;; nơi sản xuất
+自衛 ;; tự vệ
+時速 ;; tốc độ mỗi giờ
+重量 ;; trọng lượng
+出張 ;; công tác
+書道 ;; thư pháp
+素直 ;; ngoan ngoãn, thẳng thắn
+青少年 ;; thanh thiếu niên ;; THANH THIẾU NIÊN
+生存 ;; sinh tồn
+成分 ;; thành phần ;; THÀNH PHẦN
+先端 ;; đầu mút; tiên tiến
+全般 ;; toàn bộ, nói chung
+倉庫 ;; nhà kho
+大工 ;; thợ mộc
+体系 ;; hệ thống
+体操 ;; thể dục
+〜着 ;; bộ (quần áo); về đích thứ ...
+通知 ;; thông báo
+特色 ;; đặc sắc
+南米 ;; Nam Mỹ
+濃度 ;; nồng độ
+ほんの〜 ;; chỉ là, chút ít
+矛盾 ;; mâu thuẫn
+木材 ;; gỗ
+役者 ;; diễn viên
+有料 ;; mất phí
+用語 ;; thuật ngữ
+幼児 ;; trẻ nhỏ
+幼稚園 ;; nhà trẻ, mẫu giáo
+足元 ;; dưới chân
+拡充 ;; mở rộng
+貸し出し ;; cho mượn
+過失 ;; lỗi lầm, sơ suất
+過剰 ;; thừa thãi
+活力 ;; sức sống
+元日 ;; ngày mồng một Tết
+〜行 ;; dòng, hàng ;; HÀNG
+教養 ;; học vấn, giáo dưỡng
+崩れる ;; sụp đổ
+見学 ;; tham quan học hỏi
+強引 ;; ép buộc, cưỡng ép
+工芸 ;; thủ công mỹ nghệ
+寺院 ;; chùa chiền
+司会 ;; dẫn chương trình
+実感 ;; cảm nhận thực tế
+執筆 ;; viết, chấp bút
+住居 ;; nhà ở
+親類 ;; họ hàng
+神話 ;; thần thoại
+水産 ;; thủy sản
+性能 ;; tính năng
+創作 ;; sáng tác
+造船 ;; đóng tàu
+増大 ;; tăng lên
+続々 ;; liên tục, lần lượt
+測定 ;; đo đạc
+団地 ;; khu nhà tập thể
+中年 ;; trung niên
+長短 ;; dài ngắn; ưu nhược ;; TRƯỜNG ĐOẢN
+頂点 ;; đỉnh điểm
+手前 ;; phía trước; trước mặt
+殿 ;; ngài (kính xưng)
+皮膚 ;; da
+評論 ;; bình luận
+広さ ;; độ rộng
+別荘 ;; biệt thự
+盆 ;; lễ Obon; khay
+見送る ;; tiễn; bỏ qua
+見出し ;; tiêu đề, đầu mục
+見舞う ;; thăm hỏi
+目安 ;; tiêu chuẩn, mục tiêu ước chừng
+役人 ;; quan chức
+夕刊 ;; báo buổi chiều
+溶岩 ;; dung nham
+利害 ;; lợi hại
+一応 ;; tạm thời, đại khái
+井戸 ;; giếng
+応用 ;; ứng dụng
+恩恵 ;; ân huệ
+角度 ;; góc độ
+加速 ;; tăng tốc
+瓦 ;; ngói
+儀式 ;; nghi thức
+境界 ;; ranh giới
+厳重 ;; nghiêm ngặt
+功績 ;; công lao
+娯楽 ;; giải trí ;; NGU LẠC
+在学 ;; đang theo học
+私鉄 ;; đường sắt tư nhân
+集合 ;; tập hợp
+寿命 ;; tuổi thọ
+巡査 ;; cảnh sát tuần tra
+純粋 ;; thuần túy
+〜商 ;; thương nhân, buôn bán
+上旬 ;; thượng tuần
+職人 ;; thợ thủ công
+書籍 ;; sách
+素人 ;; người nghiệp dư
+清掃 ;; dọn dẹp vệ sinh
+性別 ;; giới tính
+接近 ;; tiếp cận
+総理大臣 ;; thủ tướng
+的確 ;; chính xác
+手帳 ;; sổ tay
+南極 ;; Nam Cực
+平日 ;; ngày thường
+平野 ;; đồng bằng
+〜歩 ;; bước
+満員 ;; kín chỗ
+身分 ;; thân phận ;; THÂN PHẬN
+〜問 ;; câu (đếm câu hỏi)
+用途 ;; công dụng
+理科 ;; môn khoa học tự nhiên
+録音 ;; ghi âm
+割引 ;; giảm giá
+足跡 ;; dấu chân
+いちいち ;; từng cái một
+学年 ;; năm học, khối lớp
+確率 ;; xác suất ;; XÁC SUẤT
+学級 ;; lớp học
+活字 ;; chữ in
+神様 ;; thần, Chúa
+気圧 ;; khí áp
+客席 ;; ghế khán giả
+系統 ;; hệ thống, dòng dõi
+血圧 ;; huyết áp
+県庁 ;; ủy ban tỉnh
+肯定 ;; khẳng định
+下町 ;; khu phố cổ (bình dân)
+紙幣 ;; tiền giấy
+祝日 ;; ngày lễ
+蒸気 ;; hơi nước
+上級 ;; cao cấp
+勝敗 ;; thắng bại
+初旬 ;; thượng tuần (mười ngày đầu tháng)
+心身 ;; thân tâm
+水曜 ;; thứ Tư
+接する ;; tiếp xúc
+線路 ;; đường ray
+相違 ;; khác biệt
+滝 ;; thác nước
+炭鉱 ;; mỏ than
+中世 ;; trung cổ
+〜長 ;; trưởng, người đứng đầu ;; TRƯỞNG
+粒 ;; hạt
+定価 ;; giá niêm yết
+弟子 ;; đệ tử
+点数 ;; điểm số
+投書 ;; thư gửi báo
+童話 ;; truyện cổ tích
+内線 ;; số máy lẻ
+なんとも ;; thật là; không ... chút nào
+日時 ;; ngày giờ
+女房 ;; vợ (cách gọi thân mật)
+上り ;; đi lên; tàu về Tokyo
+花火 ;; pháo hoa
+表紙 ;; bìa
+別々 ;; riêng biệt
+〜弁 ;; giọng (địa phương)
+包丁 ;; dao làm bếp
+紫 ;; màu tím
+名作 ;; kiệt tác
+物語る ;; kể lại; cho thấy
+薬品 ;; dược phẩm, hóa chất
+役目 ;; nhiệm vụ
+流域 ;; lưu vực
+冷凍 ;; đông lạnh
+我〜 ;; của chúng ta
+圧縮 ;; nén
+改める ;; thay đổi, sửa đổi
+生き生き ;; sinh động, đầy sức sống
+英文 ;; câu tiếng Anh
+液体 ;; chất lỏng
+家屋 ;; nhà cửa
+限り ;; giới hạn; trong phạm vi
+拡張 ;; mở rộng
+学力 ;; học lực
+可決 ;; thông qua (nghị quyết)
+塊 ;; khối, cục
+器具 ;; dụng cụ
+行列 ;; hàng người; ma trận ;; HÀNG LIỆT
+規律 ;; kỷ luật
+〜号 ;; số (tạp chí, tàu)
+公務 ;; công vụ
+合理 ;; hợp lý
+紺 ;; màu xanh đậm
+混合 ;; hỗn hợp
+子孫 ;; con cháu
+実習 ;; thực tập
+地面 ;; mặt đất
+弱点 ;; điểm yếu
+社説 ;; xã luận
+循環 ;; tuần hoàn
+汁 ;; nước, súp
+水素 ;; hy-đrô

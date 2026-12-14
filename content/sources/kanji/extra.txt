@@ -85,3 +85,62 @@
 蕎 ;; KIỀU ;; kiều mạch
 咥 ;; ĐIỆT ;; ngậm, cắn
 宛 ;; UYỂN ;; gửi đến; giống như
+狙 ;; THƯ ;; nhắm, rình
+瓦 ;; NGÕA ;; ngói
+寿 ;; THỌ ;; sống lâu, chúc thọ
+孝 ;; HIẾU ;; hiếu thảo
+釜 ;; PHỦ ;; nồi
+丼 ;; TỈNH ;; bát tô; giếng
+餅 ;; BÍNH ;; bánh dày
+芯 ;; TÂM ;; lõi, bấc
+爪 ;; TRẢO ;; móng
+枕 ;; CHẨM ;; gối
+呆 ;; NGỐC ;; ngây ngô, sững sờ
+屑 ;; TIẾT ;; vụn
+剃 ;; THẾ ;; cạo
+遜 ;; TỐN ;; khiêm nhường
+遡 ;; TỐ ;; ngược dòng
+囁 ;; NHIẾP ;; thì thầm
+錆 ;; THƯƠNG ;; gỉ sét
+狡 ;; GIẢO ;; xảo quyệt
+巾 ;; CÂN ;; khăn
+塵 ;; TRẦN ;; bụi
+潰 ;; HỘI ;; đè bẹp, vỡ
+吊 ;; ĐIẾU ;; treo
+尖 ;; TIÊM ;; nhọn
+撫 ;; PHỦ ;; vuốt ve
+睨 ;; NGHỄ ;; lườm
+俄 ;; NGA ;; đột ngột
+呑 ;; THÔN ;; nuốt
+這 ;; GIÁ ;; bò
+秤 ;; XỨNG ;; cái cân
+梯 ;; THÊ ;; cái thang
+肘 ;; TRỬU ;; khuỷu tay
+捻 ;; NIỆP ;; vặn, xoắn
+塞 ;; TẮC ;; lấp, chặn
+箒 ;; TRỬU ;; cái chổi
+儲 ;; TRỮ ;; kiếm lời; tích trữ
+揉 ;; NHU ;; xoa, vò
+煉 ;; LUYỆN ;; luyện, nung
+詫 ;; SÁ ;; xin lỗi
+櫛 ;; TRẤT ;; cái lược
+稽 ;; KÊ ;; xem xét; luyện tập
+麓 ;; LỘC ;; chân núi
+蓋 ;; CÁI ;; nắp, che đậy
+饉 ;; CẬN ;; mất mùa, đói kém
+縞 ;; CẢO ;; sọc
+糊 ;; HỒ ;; hồ dán
+楕 ;; THỎA ;; hình bầu dục
+釘 ;; ĐINH ;; cái đinh
+襖 ;; ÁO ;; cửa kéo; áo khoác
+姪 ;; ĐIỆT ;; cháu gái
+匙 ;; THI ;; cái thìa
+隙 ;; KHÍCH ;; khe hở, sơ hở
+斬 ;; TRẢM ;; chém
+桁 ;; HÀNG ;; xà ngang; hàng (chữ số)
+蘇 ;; TÔ ;; sống lại
+煎 ;; TIỄN ;; rang, sắc (thuốc)
+怯 ;; KHIẾP ;; nhút nhát, sợ
+箋 ;; TIÊN ;; giấy viết
+捩 ;; LIỆT ;; vặn, xoắn
+艘 ;; TAO ;; chiếc (thuyền)
