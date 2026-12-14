@@ -36,6 +36,7 @@ test("editors fix content in the CMS; learners cannot reach it", async ({ page }
   await page.goto(`/admin/content/words?q=${SLUG}`);
   await page.getByRole("link", { name: /試験/ }).first().click();
   await page.waitForURL(`**/admin/content/words/${SLUG}`);
+  await expect(page.getByRole("heading", { level: 1, name: /試験/ })).toBeVisible();
   expect(await a11yViolations(page), "editor").toEqual([]);
 
   await page.getByLabel("Nghĩa tiếng Việt").fill("kỳ thi, bài kiểm tra");
