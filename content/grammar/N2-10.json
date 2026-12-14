@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n2-mai",
+    "pattern": "〜まい",
+    "meaning_vi": "Quyết không …; có lẽ không …",
+    "formation": "V thể từ điển + まい (nhóm 2: V ます bỏ ます + まい cũng được; する → するまい / すまい, 来る → 来るまい / こまい)",
+    "explanation_md": "1. **Ý chí phủ định mạnh** của người nói (= ないつもりだ): もう {二度|にど}と {遅刻|ちこく}する**まい** (Quyết không bao giờ đi muộn nữa).\n2. **Suy đoán phủ định** (= ないだろう): この {雨|あめ}では、{彼|かれ}は {来|く}る**まい** (Mưa thế này chắc anh ấy không đến).",
+    "nuance_md": "Văn viết, trang trọng. Dạng 〜まいと {思|おも}う / 〜まいと {決|き}める cho ý chí. Cụm cố định: V (よ)うが V まいが (dù có … hay không).",
+    "examples": [
+      {
+        "ja": "あんな {店|みせ}には {二度|にど}と {行|い}く まいと {思|おも}った。",
+        "vi": "Tôi đã nghĩ sẽ không bao giờ đến quán đó nữa."
+      },
+      {
+        "ja": "{彼|かれ}は {真面目|まじめ}だから、そんな {嘘|うそ}は つく まい。",
+        "vi": "Anh ấy nghiêm túc nên chắc không nói dối như vậy đâu."
+      },
+      {
+        "ja": "{親|おや}に {心配|しんぱい}を かける まいと、{病気|びょうき}の ことは {話|はな}さなかった。",
+        "vi": "Để không làm bố mẹ lo, tôi đã không kể chuyện bị bệnh."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-you-to-omou",
+        "pattern": "V (よ)うと 思う",
+        "note_vi": "(よ)うと思う là ý chí khẳng định; まいと思う là ý chí phủ định “quyết không”."
+      },
+      {
+        "slug": "n4-kamoshirenai",
+        "pattern": "〜かもしれない",
+        "note_vi": "かもしれない là suy đoán không chắc; まい (nghĩa 2) là suy đoán phủ định khá chắc."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{失敗|しっぱい}から {学|まな}んで、{同|おな}じ ミスは {二度|にど}と {繰|く}り{返|かえ}す（　）。",
+        "options": [
+          "ものの",
+          "まい",
+          "まいか",
+          "べし"
+        ],
+        "answer": 1,
+        "explanation_vi": "Quyết không lặp lại lỗi cũ lần nữa: 繰り返すまい (ý chí phủ định)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {慎重|しんちょう}な {人|ひと}が、そんな {危険|きけん}な ことは（　）。",
+        "options": [
+          "する まいか",
+          "しよう まい",
+          "した まい",
+          "する まい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Suy đoán phủ định: người thận trọng như thế chắc không làm chuyện nguy hiểm vậy."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{泣|な}く（　）と {思|おも}っても、{涙|なみだ}が {出|で}て しまった。",
+        "options": [
+          "まい",
+          "まま",
+          "よう",
+          "ない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Ý chí phủ định まいと思う: định không khóc mà nước mắt vẫn rơi."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもを ＿＿＿ ★ ＿＿＿ ＿＿＿ {話|はな}した。",
+        "options": [
+          "{優|やさ}しい",
+          "{声|こえ}で",
+          "まいと、",
+          "{怖|こわ}がらせ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 子どもを 怖がらせ まいと、優しい 声で 話した (Để không làm đứa trẻ sợ, tôi nói bằng giọng dịu dàng). Ô ★ là まいと、.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-made-mo-nai",
+    "pattern": "〜までもない",
+    "meaning_vi": "Không cần phải …, chẳng cần …",
+    "formation": "V thể từ điển + までもない; 言うまでもなく",
+    "explanation_md": "Diễn tả **việc đó quá rõ ràng / quá đơn giản nên không cần phải làm**: そんな {簡単|かんたん}な こと、{先生|せんせい}に {聞|き}く**までもない** (Chuyện đơn giản thế, chẳng cần phải hỏi thầy).\n\nCụm cố định: {言|い}う**までもなく** (khỏi phải nói, đương nhiên).",
+    "nuance_md": "Hay đi với: {言|い}う, {聞|き}く, {調|しら}べる, {説明|せつめい}する, {心配|しんぱい}する. Khác ことはない: ことはない là lời khuyên “không cần đâu”; までもない nhấn mạnh việc đó là thừa.",
+    "examples": [
+      {
+        "ja": "{言|い}う までもなく、{健康|けんこう}は {何|なに}より {大切|たいせつ}だ。",
+        "vi": "Khỏi phải nói, sức khỏe quan trọng hơn hết."
+      },
+      {
+        "ja": "{近|ちか}いので、タクシーに {乗|の}る までも ない。",
+        "vi": "Gần nên chẳng cần đi taxi."
+      },
+      {
+        "ja": "{結果|けっか}は {見|み}る までも なく {明|あき}らかだ。",
+        "vi": "Kết quả chẳng cần xem cũng rõ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-wa-nai",
+        "pattern": "〜ことはない",
+        "note_vi": "ことはない là lời khuyên “không cần phải”; までもない nhấn mạnh việc đó quá rõ nên thừa."
+      },
+      {
+        "slug": "n2-zu-ni-sumu",
+        "pattern": "〜ずにすむ",
+        "note_vi": "ずにすむ là may mắn khỏi phải làm; までもない là không cần làm vì quá hiển nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "こんな {小|ちい}さな けがなら、{病院|びょういん}に {行|い}く（　）。",
+        "options": [
+          "に {越|こ}した ことは ない",
+          "ざるを {得|え}ない",
+          "までも ない",
+          "ほか ない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vết thương nhỏ thế thì chẳng cần đến bệnh viện: 行くまでもない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）、{日本|にほん}の {首都|しゅと}は {東京|とうきょう}だ。",
+        "options": [
+          "{言|い}う までもなく",
+          "{言|い}う までもない",
+          "{言|い}う ほか なく",
+          "{言|い}わず には"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cụm cố định 言うまでもなく (khỏi phải nói)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{答|こた}えは {辞書|じしょ}で {調|しら}べる（　）、{誰|だれ}でも {知|し}って いる。",
+        "options": [
+          "までに",
+          "ばかりに",
+          "ところで",
+          "までも なく"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không cần tra từ điển, ai cũng biết: 調べるまでもなく."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}が ＿＿＿ ＿＿＿ ★ ＿＿＿ {明|あき}らかだ。",
+        "options": [
+          "{犯人|はんにん}で ある",
+          "{調|しら}べる",
+          "ことは",
+          "までも なく"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 彼が 犯人である ことは 調べる までもなく 明らかだ (Hắn là thủ phạm thì chẳng cần điều tra cũng rõ). Ô ★ là 調べる.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mo-kamawazu",
+    "pattern": "〜もかまわず",
+    "meaning_vi": "Bất chấp …, không để ý đến …",
+    "formation": "N / V thể thường + の + もかまわず",
+    "explanation_md": "Diễn tả **không bận tâm đến điều mà bình thường người ta sẽ để ý** (ánh mắt người khác, hoàn cảnh…), thường mang ý phê phán: {人目|ひとめ}**もかまわず**、{大声|おおごえ}で {泣|な}いた (Bất chấp ánh mắt người khác, khóc to).\n\nHay đi với: {人目|ひとめ}, {周|まわ}り, {服|ふく}が {汚|よご}れる の, {雨|あめ}に {濡|ぬ}れる の.",
+    "nuance_md": "Viết bằng kanji: も{構|かま}わず. Khác を問わず (không phân biệt) và にかかわらず (bất kể): もかまわず là thái độ không để ý của một người cụ thể.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {雨|あめ}に {濡|ぬ}れるのも かまわず、{走|はし}り{続|つづ}けた。",
+        "vi": "Anh ấy cứ chạy mãi, bất chấp bị ướt mưa."
+      },
+      {
+        "ja": "{電車|でんしゃ}の {中|なか}で {周|まわ}りの {迷惑|めいわく}も かまわず {電話|でんわ}を する {人|ひと}が いる。",
+        "vi": "Có người gọi điện trên tàu, chẳng để ý đến phiền hà cho người xung quanh."
+      },
+      {
+        "ja": "{子|こ}どもは {服|ふく}が {汚|よご}れるのも かまわず、{泥|どろ}の {中|なか}で {遊|あそ}んで いる。",
+        "vi": "Lũ trẻ chơi trong bùn, chẳng màng quần áo bị bẩn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-wo-towazu",
+        "pattern": "〜を問わず",
+        "note_vi": "を問わず là “không phân biệt” (khách quan); もかまわず là thái độ bất chấp của một người."
+      },
+      {
+        "slug": "n2-ni-kakawarazu",
+        "pattern": "〜にかかわらず",
+        "note_vi": "にかかわらず là “bất kể” (quy định chung); もかまわず là hành động không để tâm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {人目|ひとめ}（　）、{道|みち}で {泣|な}き{出|だ}した。",
+        "options": [
+          "も かまわず",
+          "を {問|と}わず",
+          "に かかわらず",
+          "に {応|おう}じて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bất chấp ánh mắt người khác, cô ấy òa khóc giữa đường: 人目もかまわず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{夜|よる} {遅|おそ}い（　）かまわず、{隣|となり}の {人|ひと}は {大声|おおごえ}で {歌|うた}って いる。",
+        "options": [
+          "ので",
+          "のに",
+          "のも",
+          "のを"
+        ],
+        "answer": 2,
+        "explanation_vi": "V / A thể thường + の + もかまわず: 遅いのもかまわず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{父|ちち}は {医者|いしゃ}の {注意|ちゅうい}も かまわず、（　）。",
+        "options": [
+          "{健康|けんこう}に {気|き}を つけて いる",
+          "{毎晩|まいばん} お{酒|さけ}を {飲|の}んで いる",
+          "お{酒|さけ}を やめた",
+          "{医者|いしゃ}の {言|い}う ことを よく {聞|き}く"
+        ],
+        "answer": 1,
+        "explanation_vi": "Bất chấp lời dặn của bác sĩ, bố vẫn uống rượu mỗi tối."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {飛|と}び{込|こ}んだ。",
+        "options": [
+          "{川|かわ}に",
+          "{服|ふく}が",
+          "かまわず、",
+          "{濡|ぬ}れるのも"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 彼は 服が 濡れるのも かまわず、川に 飛び込んだ (Anh ấy nhảy xuống sông, chẳng màng quần áo ướt). Ô ★ là 濡れるのも.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mono-ka",
+    "pattern": "〜ものか / 〜もんか",
+    "meaning_vi": "Không đời nào …, đâu thèm …",
+    "formation": "V thể từ điển / A い / A な な / N な + ものか",
+    "explanation_md": "Phủ định **mạnh mẽ bằng cảm xúc** (quyết tâm hoặc phản bác): あんな {店|みせ}、{二度|にど}と {行|い}く**ものか** (Quán đó, không đời nào tôi đến lần nữa).\n\nVăn nói thân mật: もんか; nữ giới hay nói: ものですか.",
+    "nuance_md": "Hình thức là câu hỏi nhưng nghĩa là phủ định. Gần nghĩa っこない (không thể), nhưng ものか thể hiện ý chí, cảm xúc mạnh của người nói.",
+    "examples": [
+      {
+        "ja": "あんな {失礼|しつれい}な {人|ひと}に、{二度|にど}と {会|あ}う ものか。",
+        "vi": "Người bất lịch sự như thế, không đời nào tôi gặp lại."
+      },
+      {
+        "ja": "こんな {難|むずか}しい {問題|もんだい}、{子|こ}どもに わかる ものか。",
+        "vi": "Bài khó thế này, trẻ con hiểu sao nổi."
+      },
+      {
+        "ja": "{負|ま}けて たまる もんか。{最後|さいご}まで {頑張|がんば}るぞ。",
+        "vi": "Thua sao được. Phải cố đến cùng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-kkonai",
+        "pattern": "〜っこない",
+        "note_vi": "っこない phủ định khả năng; ものか thể hiện ý chí, cảm xúc mạnh."
+      },
+      {
+        "slug": "n3-mono-da",
+        "pattern": "〜ものだ",
+        "note_vi": "ものだ là nêu bản chất, hồi tưởng; ものか là phủ định mạnh."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あんな まずい レストラン、もう {行|い}く（　）。",
+        "options": [
+          "もので",
+          "ものか",
+          "ものだ",
+          "ものの"
+        ],
+        "answer": 1,
+        "explanation_vi": "Không đời nào đến nhà hàng dở đó nữa: 行くものか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}の {言|い}う ことなんか、{誰|だれ}が {信|しん}じる（　）。",
+        "options": [
+          "ものだから",
+          "ものなら",
+          "ものの",
+          "ものか"
+        ],
+        "answer": 3,
+        "explanation_vi": "Ai mà tin lời hắn chứ: 誰が信じるものか (phủ định mạnh)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{疲|つか}れた？」「（　）。まだ {走|はし}れるよ。」",
+        "options": [
+          "{疲|つか}れる もんか",
+          "{疲|つか}れた もんだ",
+          "{疲|つか}れる もので",
+          "{疲|つか}れた ものの"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phủ định mạnh trong hội thoại: 疲れるもんか (mệt gì mà mệt)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "あんな ＿＿＿ ＿＿＿ ＿＿＿ ★。",
+        "options": [
+          "{約束|やくそく}を {守|まも}らない",
+          "{二度|にど}と",
+          "{仕事|しごと}を する ものか",
+          "{人|ひと}と"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: あんな 約束を守らない 人と 二度と 仕事をするものか (Không đời nào làm việc với kẻ không giữ lời như thế lần nữa). Ô ★ là 仕事をするものか.",
+        "meta": {
+          "order": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mono-ga-aru",
+    "pattern": "〜ものがある",
+    "meaning_vi": "Thật là …, có gì đó … (cảm nhận)",
+    "formation": "V thể từ điển / A い / A な な + ものがある",
+    "explanation_md": "Người nói **bày tỏ cảm nhận mạnh mẽ** về một điều toát ra từ sự vật, sự việc: {彼|かれ}の {演奏|えんそう}には {人|ひと}の {心|こころ}を {動|うご}かす**ものがある** (Màn trình diễn của anh ấy có gì đó lay động lòng người).\n\nHay đi với: {感動|かんどう}する, {心|こころ}を {打|う}つ, {見|み}る べき, {寂|さび}しい, つらい.",
+    "nuance_md": "Không dùng cho sự thật khách quan, chỉ dùng cho cảm nhận. Khác ものだ (bản chất, chân lý).",
+    "examples": [
+      {
+        "ja": "{若|わか}い {選手|せんしゅ}の {成長|せいちょう}には {目|め}を {見張|みは}る ものが ある。",
+        "vi": "Sự trưởng thành của tuyển thủ trẻ thật đáng kinh ngạc."
+      },
+      {
+        "ja": "{毎日|まいにち} {同|おな}じ {仕事|しごと}を {続|つづ}けるのは、つらい ものが ある。",
+        "vi": "Ngày nào cũng làm một việc giống nhau thì thật là cực."
+      },
+      {
+        "ja": "この {小説|しょうせつ}には {心|こころ}を {打|う}つ ものが ある。",
+        "vi": "Cuốn tiểu thuyết này có gì đó chạm đến trái tim."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-mono-da",
+        "pattern": "〜ものだ",
+        "note_vi": "ものだ là nêu bản chất, chân lý chung; ものがある là cảm nhận chủ quan về một điều cụ thể."
+      },
+      {
+        "slug": "n2-te-naranai",
+        "pattern": "〜てならない",
+        "note_vi": "てならない là cảm xúc của bản thân trào lên; ものがある là cảm nhận toát ra từ sự vật."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{新人|しんじん}の {彼|かれ}の {作品|さくひん}には、{何|なに}か {光|ひか}る（　）。",
+        "options": [
+          "ものか",
+          "ものの",
+          "ものが ある",
+          "ものだ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cảm nhận: tác phẩm của người mới ấy có gì đó tỏa sáng: 光るものがある."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{故郷|こきょう}の {家|いえ}が {壊|こわ}されるのは、{寂|さび}しい（　）。",
+        "options": [
+          "ものが ある",
+          "ものか",
+          "ものなら",
+          "ものの"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bày tỏ cảm nhận: nhà ở quê bị phá thì thật buồn."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}の スピーチには、（　）。",
+        "options": [
+          "{聞|き}く {人|ひと}が {少|すく}ない ものか",
+          "{聞|き}く {人|ひと}に {引|ひ}きつける ものの",
+          "{聞|き}く {人|ひと}が いる もので",
+          "{聞|き}く {人|ひと}を {引|ひ}きつける ものが ある"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bài phát biểu của anh ấy có gì đó cuốn hút người nghe: ものがある."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{八十歳|はちじゅっさい}で ＿＿＿ ＿＿＿ ★ ＿＿＿ ある。",
+        "options": [
+          "マラソンを",
+          "{元気|げんき}さには {驚|おどろ}く",
+          "{完走|かんそう}した {彼|かれ}の",
+          "ものが"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 八十歳で マラソンを 完走した彼の 元気さには驚く ものが ある (Sức khỏe của ông ấy chạy hết marathon ở tuổi tám mươi thật đáng kinh ngạc). Ô ★ là 元気さには驚く.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mono-dakara",
+    "pattern": "〜ものだから / 〜もので",
+    "meaning_vi": "Vì … (nên) — giải thích, biện minh",
+    "formation": "V / A thể thường / A な な / N な + ものだから / もので",
+    "explanation_md": "Nêu **lý do để giải thích, biện minh** cho việc không hay mà mình đã làm (thường kèm ý “không thể tránh”): {電車|でんしゃ}が {遅|おく}れた**ものだから**、{遅刻|ちこく}して しまいました (Vì tàu trễ nên tôi đã đến muộn).\n\nDạng もので lịch sự hơn, hay dùng khi xin lỗi. Văn nói: もんだから / もんで.",
+    "nuance_md": "Vế sau không dùng mệnh lệnh, rủ rê, ý chí (×{寒|さむ}いものだから、{窓|まど}を {閉|し}めて ください).",
+    "examples": [
+      {
+        "ja": "あまりに {安|やす}かった ものだから、つい {買|か}いすぎて しまった。",
+        "vi": "Rẻ quá nên tôi lỡ mua nhiều quá."
+      },
+      {
+        "ja": "{道|みち}が {混|こ}んで いた もので、{遅|おく}れて しまって すみません。",
+        "vi": "Đường đông quá nên tôi đến muộn, xin lỗi."
+      },
+      {
+        "ja": "{子|こ}どもが {熱|ねつ}を {出|だ}した ものだから、{今日|きょう}は {休|やす}みます。",
+        "vi": "Con tôi bị sốt nên hôm nay tôi xin nghỉ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-node",
+        "pattern": "〜ので",
+        "note_vi": "ので nêu lý do khách quan; ものだから nhấn mạnh biện minh cho bản thân."
+      },
+      {
+        "slug": "n5-kara-reason",
+        "pattern": "〜から (lý do)",
+        "note_vi": "から dùng được với mệnh lệnh, ý chí; ものだから thì không."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{目覚|めざ}まし{時計|どけい}が {鳴|な}らなかった（　）、{寝坊|ねぼう}して しまいました。",
+        "options": [
+          "ものだから",
+          "ものか",
+          "ものの",
+          "ものなら"
+        ],
+        "answer": 0,
+        "explanation_vi": "Biện minh lý do ngủ quên: vì đồng hồ báo thức không kêu."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{寒|さむ}かった もので、（　）。",
+        "options": [
+          "{窓|まど}を {閉|し}めましょう",
+          "{窓|まど}を {閉|し}めなさい",
+          "{窓|まど}を {閉|し}めて しまいました",
+          "{窓|まど}を {閉|し}めて ください"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau của もので không dùng yêu cầu, rủ rê, mệnh lệnh."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{初|はじ}めての {場所|ばしょ}な（　）、{道|みち}に {迷|まよ}って しまって。",
+        "options": [
+          "ものを",
+          "もので",
+          "ものの",
+          "ものか"
+        ],
+        "answer": 1,
+        "explanation_vi": "N な + もので: 初めての場所なもので (vì là nơi lần đầu đến)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "すみません、＿＿＿ ★ ＿＿＿ ＿＿＿ しまいました。",
+        "options": [
+          "{約束|やくそく}を {忘|わす}れて",
+          "{急|きゅう}な",
+          "できた ものだから、",
+          "{用事|ようじ}が"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: すみません、急な 用事が できたものだから、約束を忘れて しまいました (Xin lỗi, vì có việc gấp nên tôi quên mất cuộc hẹn). Ô ★ là 用事が.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mono-nara",
+    "pattern": "〜ものなら",
+    "meaning_vi": "Nếu có thể … thì; nếu lỡ … thì (sẽ tệ)",
+    "formation": "V khả năng + ものなら; V (よ)う + ものなら",
+    "explanation_md": "1. **V khả năng + ものなら**: nếu (điều khó thực hiện) mà làm được thì: {戻|もど}れる**ものなら**、{子|こ}どもの ころに {戻|もど}りたい (Nếu có thể quay lại thì tôi muốn trở về thời thơ ấu).\n2. **V (よ)う + ものなら**: nếu lỡ làm vậy thì **sẽ có hậu quả nghiêm trọng**: {授業中|じゅぎょうちゅう}に スマホを {見|み}よう**ものなら**、すぐに {取|と}り{上|あ}げられる (Trong giờ học mà lỡ xem điện thoại thì bị tịch thu ngay).",
+    "nuance_md": "Nghĩa 1 dùng cho điều khó xảy ra, vế sau là mong muốn. Nghĩa 2 vế sau là kết quả xấu.",
+    "examples": [
+      {
+        "ja": "できる ものなら、もう {一度|いちど} {学生|がくせい}に {戻|もど}りたい。",
+        "vi": "Nếu có thể, tôi muốn được làm sinh viên lại một lần nữa."
+      },
+      {
+        "ja": "あの {先生|せんせい}に {口答|くちごた}え しよう ものなら、{大変|たいへん}な ことに なる。",
+        "vi": "Lỡ cãi lại thầy đó thì sẽ to chuyện."
+      },
+      {
+        "ja": "{行|い}ける ものなら {行|い}って みなさい。",
+        "vi": "Đi được thì cứ thử đi xem."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-nara",
+        "pattern": "〜なら",
+        "note_vi": "なら là điều kiện thông thường; ものなら nhấn mạnh điều khó thực hiện hoặc hậu quả nghiêm trọng."
+      },
+      {
+        "slug": "n2-mono-dakara",
+        "pattern": "〜ものだから",
+        "note_vi": "ものだから là “vì” (biện minh); ものなら là “nếu”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{代|か}われる（　）、{私|わたし}が {代|か}わって あげたい。",
+        "options": [
+          "ものか",
+          "ものなら",
+          "ものだから",
+          "ものの"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nếu có thể thay được thì tôi muốn thay cho: 代われるものなら."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}に {秘密|ひみつ}を {話|はな}そう ものなら、（　）。",
+        "options": [
+          "{秘密|ひみつ}を {守|まも}って くれる",
+          "{話|はな}して みたい",
+          "とても {安心|あんしん}だ",
+          "すぐに みんなに {広|ひろ}まって しまう"
+        ],
+        "answer": 3,
+        "explanation_vi": "V よう + ものなら + hậu quả xấu: lỡ kể bí mật cho hắn thì cả làng biết ngay."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会議|かいぎ}に {一分|いっぷん}でも {遅|おく}れよう（　）、{部長|ぶちょう}に {怒|おこ}られる。",
+        "options": [
+          "ものなら",
+          "ものの",
+          "ものか",
+          "もので"
+        ],
+        "answer": 0,
+        "explanation_vi": "Lỡ muộn họp dù một phút thôi là bị trưởng phòng mắng: 遅れようものなら."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{時間|じかん}を ＿＿＿ ＿＿＿ ★ ＿＿＿ {戻|もど}りたい。",
+        "options": [
+          "ものなら、",
+          "{戻|もど}せる",
+          "{高校生|こうこうせい}の",
+          "{頃|ころ}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 時間を 戻せる ものなら、高校生の 頃に 戻りたい (Nếu có thể quay ngược thời gian, tôi muốn trở về thời học cấp ba). Ô ★ là 高校生の.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mono-no",
+    "pattern": "〜ものの",
+    "meaning_vi": "Tuy … nhưng",
+    "formation": "V / A thể thường / A な な (である) / N である + ものの",
+    "explanation_md": "Thừa nhận vế trước là sự thật, nhưng **vế sau không diễn ra như điều được kỳ vọng từ đó**: {免許|めんきょ}は {取|と}った**ものの**、{一度|いちど}も {運転|うんてん}して いない (Tuy đã lấy bằng lái nhưng chưa lái lần nào).\n\nCụm cố định: とは {言|い}うものの (tuy nói vậy nhưng).",
+    "nuance_md": "Văn viết hơn けれども / が. Vế sau không dùng ý chí, mệnh lệnh, rủ rê.",
+    "examples": [
+      {
+        "ja": "{新|あたら}しい パソコンを {買|か}った ものの、{使|つか}い{方|かた}が よく わからない。",
+        "vi": "Tuy đã mua máy tính mới nhưng không biết dùng lắm."
+      },
+      {
+        "ja": "{春|はる}とは {言|い}う ものの、まだ {寒|さむ}い {日|ひ}が {続|つづ}いて いる。",
+        "vi": "Tuy nói là mùa xuân nhưng những ngày lạnh vẫn tiếp diễn."
+      },
+      {
+        "ja": "{引|ひ}き{受|う}けた ものの、{自信|じしん}が ない。",
+        "vi": "Tuy đã nhận lời nhưng tôi không tự tin."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-to-wa-ie",
+        "pattern": "〜とはいえ",
+        "note_vi": "とはいえ cũng là “tuy … nhưng”; ものの hay dùng khi việc sau không tiến triển như mong đợi."
+      },
+      {
+        "slug": "n4-noni",
+        "pattern": "〜のに",
+        "note_vi": "のに kèm bất mãn, ngạc nhiên; ものの trung tính, văn viết."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大学|だいがく}を {卒業|そつぎょう}した（　）、まだ {仕事|しごと}が {見|み}つからない。",
+        "options": [
+          "ものだから",
+          "ものか",
+          "ものの",
+          "ものなら"
+        ],
+        "answer": 2,
+        "explanation_vi": "Tuy đã tốt nghiệp nhưng vẫn chưa tìm được việc: 卒業したものの."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{材料|ざいりょう}は {全部|ぜんぶ} {買|か}って きた ものの、（　）。",
+        "options": [
+          "{作|つく}る {時間|じかん}が ない",
+          "{早速|さっそく} {作|つく}ろう",
+          "{作|つく}って ください",
+          "{材料|ざいりょう}が {足|た}りた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau không như kỳ vọng: mua đủ nguyên liệu rồi nhưng không có thời gian nấu."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本語|にほんご}が {話|はな}せる とは {言|い}う（　）、{敬語|けいご}は まだ {苦手|にがて}だ。",
+        "options": [
+          "もので",
+          "ものか",
+          "ものを",
+          "ものの"
+        ],
+        "answer": 3,
+        "explanation_vi": "Cụm cố định とは言うものの: tuy nói là nói được tiếng Nhật nhưng kính ngữ vẫn kém."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{旅行|りょこう}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {行|い}けなく なった。",
+        "options": [
+          "{計画|けいかく}を",
+          "ものの、",
+          "{立|た}てた",
+          "{仕事|しごと}で"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 旅行の 計画を 立てた ものの、仕事で 行けなくなった (Tuy đã lên kế hoạch du lịch nhưng vì công việc nên không đi được). Ô ★ là ものの、.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mo-ba-mo",
+    "pattern": "〜も〜ば〜も",
+    "meaning_vi": "Vừa … vừa …, cũng … mà cũng …",
+    "formation": "N1 も + V ば / A ければ / A な なら + N2 も",
+    "explanation_md": "**Liệt kê hai sự việc cùng loại** để nhấn mạnh (tốt cũng như xấu): {彼女|かのじょ}は {頭|あたま}**も**よけれ**ば**、{性格|せいかく}**も** いい (Cô ấy vừa thông minh, tính cách lại tốt).\n\nCâu cố định: {人生|じんせい}には {楽|たの}しい ことも あれば、つらい ことも ある (Đời có chuyện vui, cũng có chuyện buồn).",
+    "nuance_md": "Hai vế cùng chiều (cùng tốt hoặc cùng xấu), hoặc hai mặt đối lập trong cụm 〜もあれば〜もある.",
+    "examples": [
+      {
+        "ja": "この {店|みせ}は {値段|ねだん}も {安|やす}ければ、{味|あじ}も いい。",
+        "vi": "Quán này vừa rẻ lại vừa ngon."
+      },
+      {
+        "ja": "{雨|あめ}の {日|ひ}も あれば、{晴|は}れの {日|ひ}も ある。",
+        "vi": "Có ngày mưa thì cũng có ngày nắng."
+      },
+      {
+        "ja": "{彼|かれ}は {英語|えいご}も {話|はな}せれば、{中国語|ちゅうごくご}も {話|はな}せる。",
+        "vi": "Anh ấy vừa nói được tiếng Anh vừa nói được tiếng Trung."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-shi",
+        "pattern": "〜し、〜し",
+        "note_vi": "し〜し liệt kê lý do, sự việc trong hội thoại; も〜ば〜も nhấn mạnh hai mặt cùng chiều."
+      },
+      {
+        "slug": "n2-yara-yara",
+        "pattern": "〜やら〜やら",
+        "note_vi": "やら〜やら liệt kê nhiều thứ lộn xộn, thường kèm cảm giác mệt mỏi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {人|ひと}は {料理|りょうり}も {上手|じょうず}なら、{掃除|そうじ}（　）{得意|とくい}だ。",
+        "options": [
+          "も",
+          "は",
+          "が",
+          "を"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cấu trúc N1 も〜なら N2 も: nấu ăn giỏi, dọn dẹp cũng giỏi."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{人生|じんせい}には {成功|せいこう}する {時|とき}も（　）、{失敗|しっぱい}する {時|とき}も ある。",
+        "options": [
+          "あるし",
+          "あるなら",
+          "あれば",
+          "あって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cụm 〜もあれば〜もある: có lúc thành công, cũng có lúc thất bại."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {部屋|へや}は {日当|ひあ}たりも {悪|わる}ければ、（　）。",
+        "options": [
+          "{窓|まど}も {大|おお}きい",
+          "{駅|えき}からも {遠|とお}い",
+          "{駅|えき}からも {近|ちか}い",
+          "{家賃|やちん}も {安|やす}くて いい"
+        ],
+        "answer": 1,
+        "explanation_vi": "Hai vế cùng chiều (cùng xấu): thiếu nắng mà còn xa ga."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は {音楽|おんがく}の ＿＿＿ ★ ＿＿＿ ＿＿＿ ある。",
+        "options": [
+          "{根気|こんき}も",
+          "{才能|さいのう}も",
+          "{努力|どりょく}を {続|つづ}ける",
+          "あれば、"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 彼は音楽の 才能も あれば、努力を続ける 根気も ある (Anh ấy vừa có tài âm nhạc, vừa có sự bền bỉ để nỗ lực). Ô ★ là あれば、.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-yara-yara",
+    "pattern": "〜やら〜やら",
+    "meaning_vi": "Nào là … nào là …",
+    "formation": "N / V thể từ điển / A い + やら + N / V thể từ điển / A い + やら",
+    "explanation_md": "**Liệt kê vài ví dụ** trong nhiều thứ, thường kèm cảm giác **lộn xộn, mệt mỏi, rối bời**: {引|ひ}っ{越|こ}しの {準備|じゅんび}で、{荷造|にづく}り**やら** {掃除|そうじ}**やら** {大変|たいへん}だった (Chuẩn bị chuyển nhà, nào là đóng đồ nào là dọn dẹp, vất vả lắm).",
+    "nuance_md": "Khác とか〜とか (liệt kê trung tính): やら〜やら nhấn mạnh sự bộn bề. Dạng {嬉|うれ}しいやら {恥|は}ずかしいやら: cảm xúc lẫn lộn.",
+    "examples": [
+      {
+        "ja": "{年末|ねんまつ}は {大掃除|おおそうじ}やら {年賀状|ねんがじょう}やらで {忙|いそが}しい。",
+        "vi": "Cuối năm nào là tổng vệ sinh nào là thiệp mừng năm mới, bận rộn lắm."
+      },
+      {
+        "ja": "{褒|ほ}められて、{嬉|うれ}しい やら {恥|は}ずかしい やら。",
+        "vi": "Được khen, vừa vui lại vừa ngượng."
+      },
+      {
+        "ja": "{旅行先|りょこうさき}で {財布|さいふ}を なくす やら {風邪|かぜ}を ひく やら、{散々|さんざん}だった。",
+        "vi": "Đi du lịch, nào là mất ví nào là bị cảm, thật thảm hại."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-mo-ba-mo",
+        "pattern": "〜も〜ば〜も",
+        "note_vi": "も〜ば〜も nhấn mạnh hai mặt cùng chiều; やら〜やら liệt kê lộn xộn."
+      },
+      {
+        "slug": "n2-to-itta",
+        "pattern": "〜といった",
+        "note_vi": "といった liệt kê ví dụ rồi gộp thành danh từ chung, trung tính; やら〜やら kèm cảm giác bộn bề."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験前|しけんまえ}は レポート やら {発表|はっぴょう}（　）で、{寝|ね}る {時間|じかん}も ない。",
+        "options": [
+          "ほど",
+          "やら",
+          "なり",
+          "だけ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Liệt kê bộn bề: レポートやら発表やら (nào là báo cáo nào là thuyết trình)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{合格|ごうかく}の {知|し}らせを {聞|き}いて、{嬉|うれ}しい やら（　）やら、{涙|なみだ}が {止|と}まらなかった。",
+        "options": [
+          "{嬉|うれ}しくない",
+          "{悲|かな}しくない",
+          "{合格|ごうかく}した",
+          "ほっとした"
+        ],
+        "answer": 3,
+        "explanation_vi": "Cảm xúc lẫn lộn: vừa vui vừa nhẹ nhõm."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもが {熱|ねつ}を {出|だ}す やら {車|くるま}が {故障|こしょう}する やら、（　）。",
+        "options": [
+          "{今週|こんしゅう}は {大変|たいへん}だった",
+          "{今週|こんしゅう}は {楽|たの}しかった",
+          "{何|なに}も {起|お}きなかった",
+          "{今週|こんしゅう}は {暇|ひま}だった"
+        ],
+        "answer": 0,
+        "explanation_vi": "やら〜やら kèm cảm giác vất vả: tuần này thật vất vả."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会場|かいじょう}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {大混乱|だいこんらん}だった。",
+        "options": [
+          "やら",
+          "{泣|な}き{出|だ}す {子|こ}ども",
+          "{怒|おこ}る {客|きゃく}",
+          "やらで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 会場は 泣き出す子ども やら 怒る客 やらで 大混乱だった (Hội trường hỗn loạn, nào là trẻ con khóc ré nào là khách nổi giận). Ô ★ là 怒る客.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
