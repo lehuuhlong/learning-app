@@ -1,0 +1,66 @@
+# Địa điểm, giao thông, trường học, đồ vật
+家 ;; いえ ;; noun ;; nhà ;; GIA ;; {私|わたし}の{家|いえ}は{駅|えき}から{近|ちか}いです。 ;; Nhà tôi gần ga. ;; places,home
+部屋 ;; へや ;; noun ;; căn phòng ;; BỘ ỐC ;; {部屋|へや}をきれいにしてください。 ;; Hãy dọn phòng cho sạch. ;; home
+学校 ;; がっこう ;; noun ;; trường học ;; HỌC HIỆU ;; {学校|がっこう}まで{歩|ある}いて{十分|じゅっぷん}です。 ;; Đi bộ đến trường mất mười phút. ;; school,places
+大学 ;; だいがく ;; noun ;; trường đại học ;; ĐẠI HỌC ;; {兄|あに}は{東京|とうきょう}の{大学|だいがく}に{通|かよ}っています。 ;; Anh tôi học đại học ở Tokyo. ;; school,places
+教室 ;; きょうしつ ;; noun ;; lớp học, phòng học ;; GIÁO THẤT ;; {教室|きょうしつ}に{学生|がくせい}が{二十人|にじゅうにん}います。 ;; Trong lớp có hai mươi học sinh. ;; school
+図書館 ;; としょかん ;; noun ;; thư viện ;; ĐỒ THƯ QUÁN ;; {図書館|としょかん}で{本|ほん}を{借|か}ります。 ;; Tôi mượn sách ở thư viện. ;; places
+会社 ;; かいしゃ ;; noun ;; công ty ;; HỘI XÃ ;; {父|ちち}は{八時|はちじ}に{会社|かいしゃ}へ{行|い}きます。 ;; Bố tôi đi làm lúc tám giờ. ;; places,work
+会社員 ;; かいしゃいん ;; noun ;; nhân viên công ty ;; HỘI XÃ VIÊN ;; {私|わたし}は{会社員|かいしゃいん}です。 ;; Tôi là nhân viên công ty. ;; people,work
+銀行 ;; ぎんこう ;; noun ;; ngân hàng ;; NGÂN HÀNG ;; {銀行|ぎんこう}は{三時|さんじ}までです。 ;; Ngân hàng mở cửa đến ba giờ. ;; places
+郵便局 ;; ゆうびんきょく ;; noun ;; bưu điện ;; BƯU TIỆN CỤC ;; {郵便局|ゆうびんきょく}で{切手|きって}を{買|か}いました。 ;; Tôi đã mua tem ở bưu điện. ;; places
+病院 ;; びょういん ;; noun ;; bệnh viện ;; BỆNH VIỆN ;; {病院|びょういん}は{何時|なんじ}からですか。 ;; Bệnh viện mở cửa từ mấy giờ? ;; places,health
+駅 ;; えき ;; noun ;; nhà ga ;; DỊCH ;; {駅|えき}の{前|まえ}で{待|ま}っています。 ;; Tôi đang đợi trước nhà ga. ;; places,transport
+店 ;; みせ ;; noun ;; cửa hàng, quán ;; ĐIẾM ;; この{店|みせ}のラーメンはおいしいです。 ;; Mì ramen của quán này ngon. ;; places,shopping
+公園 ;; こうえん ;; noun ;; công viên ;; CÔNG VIÊN ;; {日曜日|にちようび}は{公園|こうえん}を{散歩|さんぽ}します。 ;; Chủ nhật tôi đi dạo công viên. ;; places
+レストラン ;; レストラン ;; noun ;; nhà hàng ;;  ;; {駅|えき}の{近|ちか}くにいいレストランがあります。 ;; Gần ga có một nhà hàng ngon. ;; places,food
+トイレ ;; トイレ ;; noun ;; nhà vệ sinh ;;  ;; すみません、トイレはどこですか。 ;; Xin lỗi, nhà vệ sinh ở đâu ạ? ;; places,home
+町 ;; まち ;; noun ;; thị trấn, khu phố ;; ĐINH ;; この{町|まち}は{静|しず}かです。 ;; Thị trấn này yên tĩnh. ;; places
+道 ;; みち ;; noun ;; con đường ;; ĐẠO ;; この{道|みち}をまっすぐ{行|い}ってください。 ;; Hãy đi thẳng con đường này. ;; places,transport
+近く ;; ちかく ;; noun ;; gần đây, vùng lân cận ;; CẬN ;; {近|ちか}くにコンビニがありますか。 ;; Gần đây có cửa hàng tiện lợi không? ;; places
+前 ;; まえ ;; noun ;; phía trước; trước (thời gian) ;; TIỀN ;; {銀行|ぎんこう}の{前|まえ}にバス{停|てい}があります。 ;; Trước ngân hàng có trạm xe buýt. ;; positions
+後ろ ;; うしろ ;; noun ;; phía sau ;; HẬU ;; {私|わたし}の{後|うし}ろにだれかいます。 ;; Có ai đó ở phía sau tôi. ;; positions
+上 ;; うえ ;; noun ;; trên ;; THƯỢNG ;; {机|つくえ}の{上|うえ}に{本|ほん}があります。 ;; Trên bàn có quyển sách. ;; positions
+下 ;; した ;; noun ;; dưới ;; HẠ ;; {猫|ねこ}は{椅子|いす}の{下|した}にいます。 ;; Con mèo ở dưới ghế. ;; positions
+中 ;; なか ;; noun ;; trong, bên trong ;; TRUNG ;; かばんの{中|なか}に{何|なに}がありますか。 ;; Trong túi có gì vậy? ;; positions
+外 ;; そと ;; noun ;; bên ngoài ;; NGOẠI ;; {外|そと}は{寒|さむ}いです。 ;; Bên ngoài trời lạnh. ;; positions
+右 ;; みぎ ;; noun ;; bên phải ;; HỮU ;; {右|みぎ}に{曲|ま}がってください。 ;; Hãy rẽ phải. ;; positions
+左 ;; ひだり ;; noun ;; bên trái ;; TẢ ;; {駅|えき}は{左|ひだり}にあります。 ;; Nhà ga ở bên trái. ;; positions
+隣 ;; となり ;; noun ;; bên cạnh, kế bên ;; LÂN ;; {隣|となり}の{人|ひと}は{親切|しんせつ}です。 ;; Người hàng xóm bên cạnh rất tốt bụng. ;; positions
+東 ;; ひがし ;; noun ;; phía đông ;; ĐÔNG ;; {太陽|たいよう}は{東|ひがし}から{上|のぼ}ります。 ;; Mặt trời mọc ở phía đông. ;; positions
+西 ;; にし ;; noun ;; phía tây ;; TÂY ;; {西|にし}の{空|そら}が{赤|あか}いです。 ;; Bầu trời phía tây đỏ rực. ;; positions
+南 ;; みなみ ;; noun ;; phía nam ;; NAM ;; {南|みなみ}の{島|しま}へ{行|い}きたいです。 ;; Tôi muốn đến hòn đảo phía nam. ;; positions
+北 ;; きた ;; noun ;; phía bắc ;; BẮC ;; {北|きた}の{国|くに}は{冬|ふゆ}が{長|なが}いです。 ;; Xứ phía bắc có mùa đông dài. ;; positions
+電車 ;; でんしゃ ;; noun ;; tàu điện ;; ĐIỆN XA ;; {毎朝|まいあさ}{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。 ;; Sáng nào tôi cũng đi tàu điện đến công ty. ;; transport
+車 ;; くるま ;; noun ;; xe hơi, ô tô ;; XA ;; {車|くるま}の{運転|うんてん}ができますか。 ;; Bạn có lái ô tô được không? ;; transport
+自転車 ;; じてんしゃ ;; noun ;; xe đạp ;; TỰ CHUYỂN XA ;; {自転車|じてんしゃ}で{学校|がっこう}に{行|い}きます。 ;; Tôi đi xe đạp đến trường. ;; transport
+バス ;; バス ;; noun ;; xe buýt ;;  ;; バスは{十分|じゅっぷん}{後|ご}に{来|き}ます。 ;; Mười phút nữa xe buýt sẽ đến. ;; transport
+タクシー ;; タクシー ;; noun ;; taxi ;;  ;; {駅|えき}からタクシーに{乗|の}りました。 ;; Tôi đã đi taxi từ ga. ;; transport
+飛行機 ;; ひこうき ;; noun ;; máy bay ;; PHI HÀNH CƠ ;; {飛行機|ひこうき}でベトナムに{帰|かえ}ります。 ;; Tôi về Việt Nam bằng máy bay. ;; transport
+地下鉄 ;; ちかてつ ;; noun ;; tàu điện ngầm ;; ĐỊA HẠ THIẾT ;; {地下鉄|ちかてつ}は{便利|べんり}です。 ;; Tàu điện ngầm rất tiện. ;; transport
+本 ;; ほん ;; noun ;; sách ;; BẢN ;; {寝|ね}る{前|まえ}に{本|ほん}を{読|よ}みます。 ;; Tôi đọc sách trước khi ngủ. ;; objects,school
+辞書 ;; じしょ ;; noun ;; từ điển ;; TỪ THƯ ;; {辞書|じしょ}で{言葉|ことば}の{意味|いみ}を{調|しら}べます。 ;; Tôi tra nghĩa của từ bằng từ điển. ;; objects,school
+新聞 ;; しんぶん ;; noun ;; báo giấy ;; TÂN VĂN ;; {父|ちち}は{毎朝|まいあさ}{新聞|しんぶん}を{読|よ}みます。 ;; Sáng nào bố tôi cũng đọc báo. ;; objects
+雑誌 ;; ざっし ;; noun ;; tạp chí ;; TẠP CHÍ ;; {電車|でんしゃ}の{中|なか}で{雑誌|ざっし}を{読|よ}みました。 ;; Tôi đã đọc tạp chí trên tàu. ;; objects
+手紙 ;; てがみ ;; noun ;; lá thư ;; THỦ CHỈ ;; {母|はは}に{手紙|てがみ}を{書|か}きました。 ;; Tôi đã viết thư cho mẹ. ;; objects
+宿題 ;; しゅくだい ;; noun ;; bài tập về nhà ;; TÚC ĐỀ ;; {宿題|しゅくだい}はもう{終|お}わりましたか。 ;; Bạn đã làm xong bài tập về nhà chưa? ;; school
+試験 ;; しけん ;; noun ;; kỳ thi ;; THÍ NGHIỆM ;; {来月|らいげつ}、{日本語|にほんご}の{試験|しけん}があります。 ;; Tháng sau có kỳ thi tiếng Nhật. ;; school
+言葉 ;; ことば ;; noun ;; từ ngữ, lời nói ;; NGÔN DIỆP ;; この{言葉|ことば}の{意味|いみ}がわかりません。 ;; Tôi không hiểu nghĩa của từ này. ;; school
+鉛筆 ;; えんぴつ ;; noun ;; bút chì ;; DUYÊN BÚT ;; {鉛筆|えんぴつ}で{書|か}いてください。 ;; Hãy viết bằng bút chì. ;; objects,school
+机 ;; つくえ ;; noun ;; cái bàn (học, làm việc) ;; KỶ ;; {机|つくえ}の{上|うえ}にパソコンがあります。 ;; Trên bàn có máy tính. ;; objects,home
+椅子 ;; いす ;; noun ;; cái ghế ;; Ỷ TỬ ;; {椅子|いす}に{座|すわ}ってください。 ;; Mời ngồi ghế. ;; objects,home
+かばん ;; かばん ;; noun ;; cặp, túi xách ;;  ;; かばんの{中|なか}に{財布|さいふ}があります。 ;; Trong túi có cái ví. ;; objects
+傘 ;; かさ ;; noun ;; cái ô, dù ;; TẢN ;; {雨|あめ}ですから、{傘|かさ}を{持|も}って{行|い}きます。 ;; Trời mưa nên tôi mang theo ô. ;; objects,weather
+財布 ;; さいふ ;; noun ;; cái ví ;; TÀI BỐ ;; {財布|さいふ}を{忘|わす}れました。 ;; Tôi quên ví rồi. ;; objects,shopping
+鍵 ;; かぎ ;; noun ;; chìa khóa ;; KIỆN ;; ドアの{鍵|かぎ}をかけてください。 ;; Hãy khóa cửa lại. ;; objects,home
+電話 ;; でんわ ;; noun,verb-3 ;; điện thoại; gọi điện ;; ĐIỆN THOẠI ;; {夜|よる}、{母|はは}に{電話|でんわ}します。 ;; Buổi tối tôi gọi điện cho mẹ. ;; objects
+写真 ;; しゃしん ;; noun ;; ảnh, bức ảnh ;; TẢ CHÂN ;; ここで{写真|しゃしん}を{撮|と}ってもいいですか。 ;; Tôi chụp ảnh ở đây có được không? ;; objects,hobbies
+テレビ ;; テレビ ;; noun ;; tivi ;;  ;; {晩|ばん}ごはんの{後|あと}でテレビを{見|み}ます。 ;; Sau bữa tối tôi xem tivi. ;; objects,home
+窓 ;; まど ;; noun ;; cửa sổ ;; SONG ;; {窓|まど}を{開|あ}けてもいいですか。 ;; Tôi mở cửa sổ được không? ;; home
+ドア ;; ドア ;; noun ;; cửa ra vào ;;  ;; ドアを{閉|し}めてください。 ;; Hãy đóng cửa lại. ;; home
+服 ;; ふく ;; noun ;; quần áo ;; PHỤC ;; {新|あたら}しい{服|ふく}を{買|か}いました。 ;; Tôi đã mua quần áo mới. ;; clothes
+靴 ;; くつ ;; noun ;; giày ;; NGOA ;; ここで{靴|くつ}を{脱|ぬ}いでください。 ;; Xin hãy cởi giày ở đây. ;; clothes
+帽子 ;; ぼうし ;; noun ;; mũ, nón ;; MẠO TỬ ;; {暑|あつ}いので{帽子|ぼうし}をかぶります。 ;; Vì nóng nên tôi đội mũ. ;; clothes
+眼鏡 ;; めがね ;; noun ;; kính đeo mắt ;; NHÃN KÍNH ;; {眼鏡|めがね}をかけている{人|ひと}が{田中|たなか}さんです。 ;; Người đeo kính là anh Tanaka. ;; objects,clothes
+お金 ;; おかね ;; noun ;; tiền ;; KIM ;; お{金|かね}がもう{少|すこ}ししかありません。 ;; Tôi chỉ còn một ít tiền. ;; shopping
+切手 ;; きって ;; noun ;; tem thư ;; THIẾT THỦ ;; {切手|きって}を{貼|は}って{出|だ}してください。 ;; Hãy dán tem rồi gửi đi. ;; objects

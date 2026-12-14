@@ -1,0 +1,649 @@
+# Nghĩa tiếng Việt cho từ N4 (danh sách JLPT mở). Dòng: từ[/cách đọc] ;; nghĩa [;; HÁN VIỆT]
+安全 ;; an toàn
+意見 ;; ý kiến
+運動 ;; vận động, tập thể dục
+行う ;; tiến hành, thực hiện
+夫 ;; chồng (mình)
+会議 ;; cuộc họp, hội nghị
+形 ;; hình dạng
+関係 ;; quan hệ, liên quan
+気 ;; tinh thần, tâm trạng; khí
+技術 ;; kỹ thuật, công nghệ
+気持ち ;; cảm giác, tâm trạng
+客 ;; khách
+教育 ;; giáo dục
+空港 ;; sân bay
+計画 ;; kế hoạch ;; KẾ HOẠCH
+経済 ;; kinh tế
+警察 ;; cảnh sát
+原因 ;; nguyên nhân
+研究 ;; nghiên cứu
+子 ;; đứa trẻ, con
+高校 ;; trường cấp ba (THPT)
+工場 ;; nhà máy
+国際 ;; quốc tế
+最近 ;; gần đây, dạo này
+最後 ;; cuối cùng
+最初 ;; đầu tiên, ban đầu
+産業 ;; ngành công nghiệp, sản xuất
+試合 ;; trận đấu
+事故 ;; tai nạn, sự cố
+時代 ;; thời đại
+市民 ;; thị dân, người dân thành phố
+事務所 ;; văn phòng
+社会 ;; xã hội
+社長 ;; giám đốc ;; XÃ TRƯỞNG
+自由 ;; tự do
+将来 ;; tương lai
+女性 ;; phụ nữ, nữ giới
+人口 ;; dân số
+生活 ;; cuộc sống, sinh hoạt
+生産 ;; sản xuất
+政治 ;; chính trị
+世界 ;; thế giới
+戦争 ;; chiến tranh
+男性 ;; đàn ông, nam giới
+妻 ;; vợ (mình)
+特に ;; đặc biệt là
+特別 ;; đặc biệt
+場所 ;; địa điểm, chỗ
+番組 ;; chương trình (TV, radio)
+反対 ;; phản đối; ngược lại
+光 ;; ánh sáng
+必要 ;; cần thiết
+部長 ;; trưởng phòng ;; BỘ TRƯỞNG
+文化 ;; văn hóa
+貿易 ;; thương mại, mậu dịch ;; MẬU DỊCH
+放送 ;; phát sóng
+最も ;; nhất
+輸出 ;; xuất khẩu
+輸入 ;; nhập khẩu
+予定 ;; dự định, kế hoạch
+理由 ;; lý do
+歴史 ;; lịch sử
+医学 ;; y học
+以内 ;; trong vòng
+運転 ;; lái xe; vận hành
+選ぶ ;; chọn
+音 ;; âm thanh, tiếng
+親 ;; bố mẹ
+会場 ;; hội trường, nơi tổ chức
+科学 ;; khoa học
+〜学部 ;; khoa (đại học)
+課長 ;; trưởng ban, trưởng nhóm ;; KHÓA TRƯỞNG
+壁 ;; bức tường
+彼ら ;; họ, bọn họ
+簡単 ;; đơn giản, dễ
+機会 ;; cơ hội
+危険 ;; nguy hiểm
+競争 ;; cạnh tranh, thi đua
+比べる ;; so sánh
+経験 ;; kinh nghiệm, trải nghiệm
+工業 ;; công nghiệp
+交通 ;; giao thông
+今度 ;; lần này; lần tới
+地震 ;; động đất
+島 ;; hòn đảo
+十分 ;; đủ, đầy đủ
+準備 ;; chuẩn bị
+説明 ;; giải thích
+専門 ;; chuyên môn, chuyên ngành
+相談 ;; bàn bạc, trao đổi, xin lời khuyên
+確か ;; chắc chắn; hình như là
+例えば ;; ví dụ như
+寺 ;; ngôi chùa
+途中 ;; giữa đường, giữa chừng
+林 ;; rừng thưa
+火 ;; lửa
+普通 ;; bình thường, thông thường
+文学 ;; văn học
+法律 ;; pháp luật
+昔 ;; ngày xưa
+娘 ;; con gái (mình)
+森 ;; rừng
+夢 ;; giấc mơ, ước mơ
+利用 ;; sử dụng, tận dụng
+連絡 ;; liên lạc
+味 ;; vị, mùi vị
+一度 ;; một lần
+必ず ;; nhất định, chắc chắn
+代わり ;; thay thế, thay cho
+変わる ;; thay đổi
+気分 ;; tâm trạng, cảm giác (trong người)
+急 ;; gấp, đột ngột; dốc
+空気 ;; không khí
+首 ;; cổ
+決して ;; tuyệt đối (không)
+高校生 ;; học sinh cấp ba
+校長 ;; hiệu trưởng ;; HIỆU TRƯỞNG
+残念 ;; đáng tiếc
+住所 ;; địa chỉ
+出席 ;; có mặt, tham dự
+小学校 ;; trường tiểu học
+小説 ;; tiểu thuyết
+食事 ;; bữa ăn; dùng bữa
+卒業 ;; tốt nghiệp
+血 ;; máu
+日/ひ ;; mặt trời; ngày
+美術館 ;; bảo tàng mỹ thuật
+複雑 ;; phức tạp
+息子 ;; con trai (mình)
+割合 ;; tỷ lệ
+遊び ;; trò chơi, việc vui chơi
+以下 ;; dưới, trở xuống
+生きる ;; sống
+裏 ;; mặt sau, phía sau
+運転手 ;; tài xế
+会話 ;; hội thoại
+格好 ;; dáng vẻ, bề ngoài
+看護婦 ;; y tá (nữ)
+季節 ;; mùa
+興味 ;; hứng thú, quan tâm
+郊外 ;; ngoại ô
+答え ;; câu trả lời, đáp án
+仕方 ;; cách làm
+失敗 ;; thất bại
+心配 ;; lo lắng
+席 ;; chỗ ngồi
+線 ;; đường kẻ, tuyến
+台風 ;; bão
+楽しみ ;; niềm vui, mong chờ
+注意 ;; chú ý, cẩn thận; nhắc nhở
+中学校 ;; trường trung học cơ sở
+入院 ;; nhập viện
+入学 ;; nhập học
+値段 ;; giá cả
+葉 ;; lá cây
+舟 ;; thuyền
+港 ;; bến cảng
+間 ;; khoảng giữa; trong lúc
+明日/あす ;; ngày mai
+安心 ;; yên tâm
+腕 ;; cánh tay
+枝 ;; cành cây
+おかしい ;; buồn cười; kỳ lạ
+終わり ;; sự kết thúc, phần cuối
+海岸 ;; bờ biển
+教会 ;; nhà thờ
+公務員 ;; công chức
+故障 ;; hỏng hóc
+盛ん ;; thịnh hành, sôi nổi
+柔道 ;; nhu đạo, judo
+出発 ;; xuất phát
+趣味 ;; sở thích
+紹介 ;; giới thiệu
+招待 ;; mời
+神社 ;; đền thần đạo
+新聞社 ;; tòa soạn báo
+是非 ;; nhất định, bằng mọi giá
+世話 ;; chăm sóc, giúp đỡ
+先輩 ;; đàn anh, đàn chị, tiền bối
+駐車場 ;; bãi đỗ xe
+点 ;; điểm số; dấu chấm
+人形 ;; búp bê
+熱 ;; sốt; nhiệt
+熱心 ;; nhiệt tình, chăm chỉ
+星 ;; ngôi sao
+周り ;; xung quanh
+漫画 ;; truyện tranh
+皆 ;; mọi người, tất cả
+無理 ;; vô lý; quá sức, không thể
+約束 ;; lời hứa, hẹn
+用意 ;; chuẩn bị sẵn
+赤ちゃん ;; em bé
+一生懸命 ;; hết sức, chăm chỉ
+打つ ;; đánh; gõ
+売り場 ;; quầy bán hàng
+送る ;; gửi; tiễn
+表 ;; mặt trước; bên ngoài
+鏡 ;; gương
+髪 ;; tóc
+規則 ;; quy tắc
+近所 ;; hàng xóm, khu lân cận
+草 ;; cỏ
+雲 ;; mây
+毛 ;; lông, tóc
+習慣 ;; thói quen, tập quán
+正月 ;; Tết, năm mới ;; CHÍNH NGUYỆT
+水道 ;; nước máy
+砂 ;; cát
+訪ねる ;; đến thăm
+包む ;; gói, bọc
+適当 ;; thích hợp; qua loa, tùy tiện
+運ぶ ;; vận chuyển, mang
+翻訳 ;; biên dịch, dịch thuật
+虫 ;; côn trùng, sâu bọ
+湯 ;; nước nóng
+指 ;; ngón tay
+予約 ;; đặt trước
+集める ;; thu thập, tập hợp
+案内 ;; hướng dẫn
+糸 ;; sợi chỉ
+帰り ;; lúc về, đường về
+具合 ;; tình trạng (sức khỏe, máy móc)
+下げる ;; hạ xuống; treo
+水泳 ;; bơi lội
+背中 ;; lưng
+都合 ;; điều kiện, sự thuận tiện
+店員 ;; nhân viên cửa hàng
+道具 ;; dụng cụ
+動物園 ;; vườn thú
+日記 ;; nhật ký
+久しぶり ;; lâu rồi mới
+僕 ;; tôi, tớ (nam)
+両方 ;; cả hai
+合う ;; hợp, vừa
+内 ;; bên trong; trong lúc
+美しい ;; đẹp
+踊り ;; điệu nhảy, múa
+会議室 ;; phòng họp
+研究室 ;; phòng nghiên cứu
+講義 ;; bài giảng
+事 ;; việc, chuyện
+西洋 ;; phương Tây
+大事 ;; quan trọng, quý giá
+展覧会 ;; triển lãm
+昼間 ;; ban ngày
+返事 ;; trả lời, hồi âm
+真ん中 ;; chính giữa
+湖 ;; hồ
+田舎 ;; nông thôn, quê
+受付 ;; quầy lễ tân
+着物 ;; kimono
+〜区 ;; quận
+細かい ;; nhỏ, vụn; chi tiết, tỉ mỉ
+坂 ;; con dốc
+食料品 ;; thực phẩm
+数学 ;; toán học
+隅 ;; góc (phòng)
+祖父 ;; ông (mình)
+為 ;; để, vì
+注射 ;; tiêm
+丁寧 ;; lịch sự; cẩn thận
+盗む ;; ăn trộm
+場合 ;; trường hợp
+倍 ;; gấp đôi; lần
+旅館 ;; nhà nghỉ kiểu Nhật
+屋上 ;; sân thượng
+落ちる ;; rơi; trượt (kỳ thi)
+火事 ;; hỏa hoạn
+考える ;; suy nghĩ
+講堂 ;; giảng đường, hội trường
+辞典 ;; từ điển
+祖母 ;; bà (mình)
+倒れる ;; đổ, ngã
+地理 ;; địa lý
+特急 ;; tàu tốc hành đặc biệt
+布団 ;; chăn đệm futon
+下着 ;; đồ lót
+承知 ;; biết, đồng ý
+大分 ;; khá, đáng kể
+棚 ;; cái kệ, giá
+苦い ;; đắng
+引き出し ;; ngăn kéo
+見つかる ;; được tìm thấy
+留守 ;; vắng nhà
+以上 ;; trở lên; trên đây là hết
+飾る ;; trang trí
+絹 ;; lụa
+暮れる ;; (trời) tối; (năm) hết
+消しゴム ;; cục tẩy
+退院 ;; ra viện
+畳 ;; chiếu tatami
+花見 ;; ngắm hoa anh đào
+冷房 ;; điều hòa (làm mát)
+上がる ;; tăng lên, đi lên
+起こす ;; đánh thức; gây ra
+ご存じ ;; biết (kính ngữ)
+大体 ;; đại khái, khoảng
+赤ん坊 ;; em bé
+贈り物 ;; quà tặng
+かまう ;; bận tâm, để ý
+決まる ;; được quyết định
+景色 ;; phong cảnh
+見物 ;; tham quan
+騒ぐ ;; làm ồn
+品物 ;; hàng hóa
+邪魔 ;; cản trở, làm phiền
+漬ける ;; ngâm; muối (dưa)
+電報 ;; điện báo
+通る ;; đi qua; đỗ (kỳ thi)
+飛行場 ;; sân bay
+指輪 ;; nhẫn
+一杯 ;; đầy; một cốc
+思い出す ;; nhớ ra
+支度 ;; chuẩn bị
+暖房 ;; máy sưởi
+泥棒 ;; kẻ trộm
+逃げる ;; chạy trốn
+変 ;; lạ, kỳ quặc
+または ;; hoặc
+回す ;; xoay, vặn
+喜ぶ ;; vui mừng
+受ける ;; nhận; dự (thi)
+探す ;; tìm kiếm
+素晴らしい ;; tuyệt vời
+全然 ;; hoàn toàn (không)
+楽しむ ;; tận hưởng, vui thú
+連れる ;; dẫn theo
+見える ;; nhìn thấy được
+落とす ;; đánh rơi, làm rơi
+下宿 ;; nhà trọ, ở trọ
+手袋 ;; găng tay
+始める ;; bắt đầu
+発音 ;; phát âm
+申し上げる ;; nói (khiêm nhường)
+厳しい ;; nghiêm khắc, khắt khe
+くださる ;; cho, tặng (tôi) (tôn kính)
+小鳥 ;; chim nhỏ
+今夜 ;; tối nay
+できるだけ ;; càng ... càng tốt, hết mức có thể
+残る ;; còn lại, ở lại
+引っ越す ;; chuyển nhà
+昼休み ;; nghỉ trưa
+遠慮 ;; ngại, khách sáo; kiêng, xin phép không
+おる ;; có, ở (khiêm nhường)
+汽車 ;; tàu hỏa (chạy bằng hơi nước)
+怖い ;; đáng sợ, sợ
+壊す ;; làm hỏng, phá hỏng
+乗り物 ;; phương tiện đi lại
+踏む ;; giẫm, đạp
+集まる ;; tập trung, tụ tập
+怒る ;; tức giận; mắng
+家内 ;; vợ (tôi)
+通う ;; đi lại (thường xuyên), đi học, đi làm
+急行 ;; tàu (xe) tốc hành
+間に合う ;; kịp giờ
+柔らかい ;; mềm
+お嬢さん ;; con gái (người khác); cô gái
+壊れる ;; bị hỏng, vỡ
+払う ;; trả (tiền)
+増える ;; tăng lên
+申す ;; nói, tên là (khiêm nhường)
+急ぐ ;; vội, khẩn trương
+嘘 ;; lời nói dối
+おもちゃ ;; đồ chơi
+決める ;; quyết định
+不便 ;; bất tiện
+文法 ;; ngữ pháp
+木綿 ;; vải bông, cotton
+訳 ;; lý do; ý nghĩa
+笑う ;; cười
+頑張る ;; cố gắng
+乗り換える ;; đổi (tàu, xe)
+深い ;; sâu
+向かう ;; hướng về, đi về phía
+役に立つ ;; có ích
+沸かす ;; đun sôi
+別れる ;; chia tay
+挨拶 ;; chào hỏi
+致す ;; làm (khiêm nhường)
+写す ;; chép lại; chụp (ảnh)
+下がる ;; giảm, hạ xuống; lùi lại
+進む ;; tiến lên, tiến triển
+大抵 ;; thường thì, hầu hết
+正しい ;; đúng, chính xác
+だめ ;; không được, vô ích
+電灯 ;; đèn điện
+冷える ;; lạnh đi, nguội
+迎える ;; đón
+あ ;; a, à (ngạc nhiên)
+アクセサリー ;; đồ trang sức, phụ kiện
+アジア ;; châu Á
+アナウンサー ;; phát thanh viên
+アフリカ ;; châu Phi
+アメリカ ;; nước Mỹ
+アルコール ;; cồn, rượu
+アルバイト ;; việc làm thêm
+あんな ;; như thế kia
+石 ;; hòn đá
+いじめる ;; bắt nạt
+頂く ;; nhận; ăn, uống (khiêm nhường)
+いらっしゃる ;; đi, đến, ở (tôn kính)
+〜員 ;; nhân viên, thành viên
+動く ;; chuyển động, hoạt động
+うまい ;; ngon; giỏi
+嬉しい ;; vui mừng
+うん ;; ừ
+エスカレーター ;; thang cuốn
+お祝い ;; chúc mừng; quà mừng
+オートバイ ;; xe máy
+オーバー ;; áo khoác ngoài; vượt quá; phóng đại
+お金持ち ;; người giàu
+押し入れ ;; tủ âm tường (đựng chăn đệm)
+お宅 ;; nhà (của người khác, lịch sự)
+おっしゃる ;; nói (tôn kính)
+おつり ;; tiền thối lại
+踊る ;; nhảy, múa
+驚く ;; ngạc nhiên
+お土産 ;; quà lưu niệm
+折れる ;; gãy, bị gập; rẽ
+カーテン ;; rèm cửa
+〜会 ;; buổi, hội (họp)
+ガス ;; ga, khí đốt
+ガソリン ;; xăng
+ガソリンスタンド ;; cây xăng
+噛む ;; cắn, nhai
+ガラス ;; kính, thủy tinh
+乾く ;; khô
+きっと ;; chắc chắn
+君 ;; cậu, em (thân mật)
+くれる ;; cho (tôi), làm cho (tôi)
+〜君 ;; cậu, em (gọi tên nam nhỏ tuổi)
+ケーキ ;; bánh ngọt
+けが ;; vết thương, bị thương
+けれど ;; nhưng, tuy
+御〜 ;; (tiền tố lịch sự)
+こう ;; như thế này
+心 ;; trái tim, tấm lòng
+〜ございます ;; có, là (lịch sự)
+ご主人 ;; chồng (người khác)
+ごちそう ;; bữa ăn thịnh soạn; khao, đãi
+この間 ;; hôm trước, mới đây
+この頃 ;; dạo này
+米 ;; gạo
+ごらんになる ;; xem (tôn kính)
+これから ;; từ bây giờ, sau đây
+コンサート ;; buổi hòa nhạc
+コンピュータ ;; máy tính
+さっき ;; lúc nãy
+〜様 ;; ngài, quý ông, quý bà
+再来月 ;; tháng sau nữa
+再来週 ;; tuần sau nữa
+サラダ ;; sa-lát
+サンダル ;; dép xăng-đan
+サンドイッチ ;; bánh mì kẹp
+市 ;; thành phố
+字 ;; chữ
+叱る ;; mắng, la rầy
+〜式 ;; lễ ...; kiểu ...
+しっかり ;; chắc chắn, vững vàng
+しばらく ;; một lúc, một thời gian
+ジャム ;; mứt
+知らせる ;; thông báo
+スーツ ;; bộ com-lê
+スーツケース ;; va li
+スーパー ;; siêu thị
+空く ;; vắng, trống
+スクリーン ;; màn hình, màn chiếu
+凄い ;; ghê gớm, tuyệt vời
+すっかり ;; hoàn toàn
+すっと ;; nhanh, nhẹ nhàng; nhẹ nhõm
+ステーキ ;; bít tết
+ステレオ ;; dàn âm thanh
+すり ;; kẻ móc túi
+すると ;; thế là, vậy thì
+〜製 ;; sản xuất tại; làm bằng
+育てる ;; nuôi dưỡng
+ソフト ;; mềm mại; phần mềm
+それで ;; vì vậy, thế rồi
+それに ;; hơn nữa
+それほど ;; đến mức đó
+そろそろ ;; sắp sửa, đã đến lúc
+そんな ;; như thế
+そんなに ;; đến thế, như vậy
+大学生 ;; sinh viên đại học
+タイプ ;; kiểu, loại
+だから ;; vì vậy
+建てる ;; xây dựng
+立てる ;; dựng lên; lập (kế hoạch)
+たまに ;; thỉnh thoảng
+チェック ;; kiểm tra
+力 ;; sức mạnh
+ちっとも ;; chẳng ... chút nào
+〜ちゃん ;; bé, em (gọi thân mật)
+〜月/つき ;; tháng
+点く ;; (đèn) bật sáng
+伝える ;; truyền đạt, nhắn
+続く ;; tiếp tục, kéo dài
+〜続ける ;; tiếp tục (làm)
+テキスト ;; giáo trình
+テニス ;; quần vợt
+天気予報 ;; dự báo thời tiết
+とうとう ;; cuối cùng thì
+遠く ;; ở xa
+通り ;; đường phố
+床屋 ;; tiệm cắt tóc
+届ける ;; gửi đến, giao
+止める/とめる ;; dừng, đỗ (xe)
+どんどん ;; dần dần, liên tục
+直る ;; được sửa
+中々 ;; khá, mãi (không)
+泣く ;; khóc
+無くなる ;; mất, hết
+亡くなる ;; qua đời
+なさる ;; làm (tôn kính)
+なるべく ;; càng ... càng tốt
+なるほど ;; ra là vậy
+寝坊 ;; ngủ dậy muộn
+パート ;; làm bán thời gian
+〜ばかり ;; vừa mới; toàn là
+パソコン ;; máy tính cá nhân
+はっきり ;; rõ ràng
+パパ ;; bố
+ハンバーグ ;; thịt băm viên kiểu Nhật (hamburg)
+ピアノ ;; đàn piano
+ひげ ;; râu
+非常に ;; cực kỳ
+びっくり ;; giật mình, ngạc nhiên
+ひどい ;; tồi tệ, quá đáng
+開く/ひらく ;; mở; tổ chức
+ビル ;; tòa nhà
+ファックス ;; fax
+プレゼント ;; quà tặng
+別 ;; khác, riêng
+ベル ;; chuông
+ほとんど ;; hầu hết, gần như
+まず ;; trước hết
+〜まま ;; giữ nguyên
+もし ;; nếu
+もちろん ;; tất nhiên
+焼く ;; nướng
+焼ける ;; cháy; được nướng
+〜やすい ;; dễ (làm)
+痩せる ;; gầy đi
+やっと ;; cuối cùng cũng
+やはり ;; quả nhiên, vẫn
+止む ;; (mưa) tạnh, ngừng
+止める/やめる ;; bỏ, thôi
+揺れる ;; rung, lắc
+用 ;; việc (bận)
+様/よう ;; cách, kiểu; như là
+よろしい ;; được, tốt (lịch sự)
+レジ ;; quầy thu ngân
+レポート ;; báo cáo
+ワープロ ;; máy đánh chữ điện tử
+沸く ;; sôi
+割れる ;; vỡ
+聞こえる ;; nghe thấy
+取り替える ;; đổi, thay
+用事 ;; việc (cần làm)
+以外 ;; ngoài ra
+治る ;; khỏi (bệnh)
+尋ねる ;; hỏi
+塗る ;; sơn, bôi
+程 ;; mức độ, khoảng
+汚れる ;; bẩn
+勝つ ;; thắng
+〜にくい ;; khó (làm)
+恥ずかしい ;; xấu hổ
+光る ;; chiếu sáng, lấp lánh
+固い ;; cứng
+滑る ;; trơn, trượt
+泊まる ;; trọ lại, ngủ lại
+匂い ;; mùi
+似る ;; giống
+負ける ;; thua
+随分 ;; khá là, rất
+眠い ;; buồn ngủ
+失礼 ;; thất lễ; xin phép
+拝見 ;; xem (khiêm nhường)
+間違える ;; nhầm lẫn
+謝る ;; xin lỗi
+差し上げる ;; biếu, tặng (khiêm nhường)
+喉 ;; họng
+歯医者 ;; nha sĩ
+味噌 ;; tương miso
+寂しい ;; buồn, cô đơn
+珍しい ;; hiếm, hiếm có
+忘れ物 ;; đồ bỏ quên
+変える ;; thay đổi
+過ぎる ;; quá, vượt qua
+悲しい ;; buồn
+捕まえる ;; bắt, tóm
+つもり ;; định, dự định
+釣る ;; câu (cá)
+参る ;; đi, đến (khiêm nhường)
+ごみ ;; rác
+触る ;; chạm vào, sờ
+真面目 ;; nghiêm túc, chăm chỉ
+予習 ;; chuẩn bị bài
+折る ;; bẻ gãy; gấp
+お礼 ;; lời cảm ơn; quà cảm ơn
+片付ける ;; dọn dẹp
+けんか ;; cãi nhau, đánh nhau
+復習 ;; ôn tập
+見つける ;; tìm thấy
+移る ;; di chuyển, chuyển (sang)
+済む ;; xong, kết thúc
+直す ;; sửa
+眠る ;; ngủ
+拾う ;; nhặt
+褒める ;; khen
+足す ;; cộng thêm
+足りる ;; đủ
+鳴る ;; kêu, reo
+濡れる ;; ướt
+調べる ;; tra cứu, điều tra
+はず ;; chắc chắn là, lẽ ra
+慣れる ;; quen
+億 ;; trăm triệu
+投げる ;; ném
+戻る ;; quay lại
+浅い ;; nông
+植える ;; trồng (cây)
+うかがう ;; hỏi; đến thăm (khiêm nhường)
+太る ;; béo lên
+召し上がる ;; ăn, uống (tôn kính)
+寄る ;; ghé qua
+祈る ;; cầu nguyện
+込む ;; đông đúc
+捨てる ;; vứt bỏ
+手伝う ;; giúp đỡ
+ぶどう ;; nho
+回る ;; quay, đi vòng quanh
+遅れる ;; muộn, chậm
+挙げる ;; đưa ra, nêu (ví dụ); tổ chức (lễ)
+おいでになる ;; đến, đi, ở (tôn kính)
+お陰 ;; nhờ có
+〜おき ;; cách (mỗi)
+お子さん ;; con (của người khác)
+お祭り ;; lễ hội
+お見舞い ;; thăm người ốm
+〜家 ;; nhà (chuyên gia) ...
+〜軒 ;; căn, ngôi (đếm nhà)
+〜代 ;; độ tuổi; thời kỳ; phí
+建て ;; (nhà) ... tầng
+〜町 ;; khu phố, thị trấn
+都 ;; thủ đô; Tokyo (đơn vị hành chính)
+もうすぐ ;; sắp, chẳng mấy chốc

@@ -1,0 +1,451 @@
+# N3 – phần 4
+衣服 ;; quần áo, y phục
+老い ;; tuổi già, người già
+負う ;; gánh, chịu (trách nhiệm); mắc (nợ)
+殻 ;; vỏ, vỏ trấu
+掲示 ;; thông báo, yết thị
+粉 ;; bột
+策 ;; sách lược, kế sách
+商人 ;; thương nhân, nhà buôn
+食欲 ;; sự thèm ăn
+診察 ;; khám bệnh
+墨 ;; mực tàu
+前者 ;; cái trước, người trước
+像 ;; tượng, hình ảnh
+題名 ;; tên (sách, phim), nhan đề
+便り ;; tin tức, thư từ
+段 ;; bậc, cấp; đoạn
+頂上 ;; đỉnh, chóp
+梅雨/つゆ ;; mùa mưa (đầu hè)
+梅雨/ばいう ;; mùa mưa (đầu hè) (cách đọc Hán)
+版 ;; bản, ấn bản
+不思議 ;; kỳ lạ, bí ẩn
+双子 ;; sinh đôi
+振り ;; dáng vẻ; sự giả vờ
+塀 ;; tường rào
+真っ赤 ;; đỏ rực, đỏ ửng
+迎え ;; sự đón, người ra đón
+毛布 ;; chăn (len)
+物事 ;; mọi việc, sự vật
+夜中 ;; nửa đêm
+楽 ;; thoải mái, nhàn, dễ dàng
+綿/わた ;; bông
+意志 ;; ý chí
+疑う ;; nghi ngờ
+駆ける ;; chạy
+我慢 ;; chịu đựng, nhẫn nại
+起源 ;; khởi nguồn, nguồn gốc
+丘陵 ;; đồi núi
+偶然 ;; tình cờ, ngẫu nhiên
+極 ;; rất, cực kỳ
+猿 ;; con khỉ
+したがって ;; do đó, vì vậy
+芝生 ;; bãi cỏ
+書物 ;; sách vở
+親友 ;; bạn thân
+酢 ;; giấm
+題 ;; đề, chủ đề, nhan đề
+体温 ;; thân nhiệt
+単語 ;; từ vựng, từ
+勤め ;; công việc, sự làm việc
+道徳 ;; đạo đức
+謎 ;; câu đố, bí ẩn
+外す ;; tháo ra, gỡ ra; rời (chỗ)
+経る ;; trải qua
+無視 ;; phớt lờ, bỏ qua
+破る ;; xé rách; vi phạm; đánh bại
+夜明け ;; bình minh, rạng đông
+悪口 ;; lời nói xấu
+明かり ;; ánh sáng, đèn
+脂 ;; mỡ
+案外 ;; không ngờ, ngoài dự đoán
+あんまり ;; không ... lắm; quá
+裏切る ;; phản bội
+王様 ;; nhà vua
+起こる ;; xảy ra
+恐らく ;; có lẽ
+恐れる ;; sợ hãi
+加味 ;; thêm vào; tính đến
+歌謡 ;; bài hát, ca khúc
+狩り ;; săn bắn
+完了 ;; hoàn thành, kết thúc
+記入 ;; ghi vào, điền vào
+享受 ;; hưởng thụ
+幸い ;; may mắn thay
+作物 ;; cây trồng, nông sản
+湿度 ;; độ ẩm
+少々 ;; một chút, một lát
+正体 ;; bản chất thật, chân tướng
+救う ;; cứu
+すてき ;; tuyệt vời, đẹp
+対照 ;; đối chiếu, tương phản
+達する ;; đạt tới
+何で ;; tại sao, vì sao
+煮る ;; nấu, ninh
+無駄 ;; lãng phí, vô ích
+合図 ;; ra hiệu, tín hiệu
+渦 ;; xoáy nước
+追い付く ;; đuổi kịp
+沖 ;; ngoài khơi
+学期 ;; học kỳ
+機嫌 ;; tâm trạng
+嫌う ;; ghét
+組む ;; ghép, lắp; khoác (tay), hợp tác
+決心 ;; quyết tâm
+次第 ;; thứ tự; tùy thuộc; ngay khi
+退学 ;; thôi học
+ただ ;; miễn phí; chỉ
+次ぐ ;; tiếp theo, đứng sau
+積む ;; chất đống, xếp chồng; tích lũy
+年中 ;; quanh năm, suốt
+発明 ;; phát minh
+非行 ;; hành vi sai trái (của thanh thiếu niên)
+深まる ;; trở nên sâu sắc
+ほぼ ;; hầu như, gần như
+万一 ;; vạn nhất, lỡ như
+燃える ;; cháy
+礼儀 ;; lễ nghi, phép lịch sự
+慌てる ;; luống cuống, hoảng hốt
+引用 ;; trích dẫn
+写る ;; được chụp, hiện lên (trong ảnh)
+害 ;; tác hại
+数える ;; đếm
+下る ;; đi xuống
+券 ;; vé, phiếu
+硬貨 ;; tiền xu
+荒廃 ;; hoang phế, đổ nát
+好む ;; thích
+賞品 ;; phần thưởng (hiện vật)
+生理 ;; sinh lý; kinh nguyệt
+禅 ;; thiền
+尊敬 ;; tôn kính
+建つ ;; được xây dựng
+連れ ;; người đi cùng
+伝言 ;; lời nhắn
+答案 ;; bài thi, bài làm
+年月/としつき ;; năm tháng
+年月/ねんげつ ;; năm tháng, thời gian (cách đọc Hán)
+軒 ;; mái hiên
+虫歯 ;; răng sâu
+動かす ;; di chuyển, làm chuyển động
+恩 ;; ân huệ, ơn
+借り ;; khoản vay, món nợ
+刈る ;; cắt (tóc, cỏ), gặt
+苦しい ;; khổ sở, khó nhọc
+幸運 ;; may mắn
+更に ;; hơn nữa
+上京 ;; lên thủ đô (Tokyo)
+生長 ;; sinh trưởng (của cây) ;; SINH TRƯỞNG
+成年 ;; tuổi trưởng thành
+膳 ;; mâm, khay (cơm); bữa ăn
+注ぐ/そそぐ ;; rót, đổ vào; dồn (tâm sức)
+断つ ;; cắt đứt
+束 ;; bó
+試す ;; thử
+悩む ;; phiền muộn, trăn trở
+羽 ;; lông vũ, cánh
+不可 ;; không được, không thể
+貧しい ;; nghèo
+予期 ;; dự kiến, lường trước
+格 ;; địa vị, đẳng cấp; cách (ngữ pháp)
+貸し ;; khoản cho vay
+髪の毛 ;; tóc
+郡 ;; quận, huyện
+見当 ;; ước đoán, phỏng chừng
+降伏 ;; đầu hàng ;; HÀNG PHỤC
+作法 ;; phép tắc, nghi thức
+湿気 ;; hơi ẩm
+衆 ;; quần chúng, số đông
+粗末 ;; sơ sài, thô sơ; coi thường
+戦う ;; chiến đấu, đấu tranh
+頼る ;; dựa vào, nhờ cậy
+知能 ;; trí năng, trí thông minh
+出会う ;; tình cờ gặp
+適度 ;; vừa phải, điều độ
+供 ;; người đi theo, tùy tùng
+引っ張る ;; kéo
+不通 ;; bị gián đoạn (giao thông, liên lạc)
+有能 ;; có năng lực
+愉快 ;; vui vẻ, thú vị
+両替 ;; đổi tiền
+脇 ;; bên cạnh; nách
+辺り ;; vùng lân cận, xung quanh
+炒める ;; xào
+恐ろしい ;; đáng sợ
+泳ぎ ;; bơi lội
+加減 ;; điều chỉnh, mức độ; cộng trừ
+鎖 ;; dây xích
+黒板 ;; bảng đen
+刺す ;; đâm, chích, đốt
+書斎 ;; phòng đọc sách, thư phòng
+尻 ;; mông
+確かめる ;; xác nhận, kiểm tra lại
+助ける ;; cứu, giúp đỡ
+伝わる ;; được truyền lại, lan truyền
+握る ;; nắm, cầm chặt
+広まる ;; lan rộng
+減らす ;; làm giảm
+減る ;; giảm
+預ける ;; gửi (đồ, tiền)
+収める ;; cất, thu; đạt được
+蚊 ;; muỗi
+季刊 ;; (tạp chí) ra theo quý
+加わる ;; tham gia; được thêm vào
+訓 ;; âm Nhật (của kanji)
+正確 ;; chính xác
+生年月日 ;; ngày tháng năm sinh
+育つ ;; lớn lên, trưởng thành
+眺める ;; ngắm nhìn
+縄 ;; dây thừng
+申し訳 ;; lời xin lỗi, lời bào chữa
+陽気 ;; vui tươi; thời tiết
+粋 ;; sành điệu, phong nhã
+今に ;; chẳng bao lâu nữa
+お前 ;; mày, em (cách gọi suồng sã)
+癌 ;; ung thư
+小包 ;; bưu kiện
+精巧 ;; tinh xảo
+倒す ;; làm đổ, đánh ngã
+激しい ;; dữ dội, mãnh liệt
+蒸す ;; hấp; oi bức
+命じる ;; ra lệnh
+用いる ;; sử dụng
+預かる ;; giữ hộ, trông nom
+籠 ;; giỏ, lồng
+悲しむ ;; buồn bã, đau buồn
+可愛そう ;; tội nghiệp, đáng thương
+休息 ;; nghỉ ngơi
+癖 ;; thói quen, tật
+計器 ;; dụng cụ đo
+たびたび ;; thường xuyên, nhiều lần
+計る ;; đo, tính
+診る ;; khám (bệnh)
+戻す ;; trả lại (chỗ cũ), khôi phục
+厄介 ;; phiền phức, rắc rối
+暖まる ;; ấm lên
+現れる ;; xuất hiện
+祝う ;; chúc mừng
+噂 ;; tin đồn
+代える ;; thay thế
+決まり ;; quy tắc; sự giải quyết
+加える ;; thêm vào, cộng vào
+採集 ;; sưu tầm, thu thập
+刺さる ;; bị đâm, cắm vào
+親しい ;; thân thiết
+試し ;; sự thử
+継ぐ ;; kế thừa, nối tiếp
+閉じる ;; đóng, nhắm (mắt)
+外れる ;; tuột ra; trật, trượt
+冷やす ;; làm lạnh
+雇う ;; thuê, tuyển dụng
+アイスクリーム ;; kem
+あいにく ;; không may, tiếc là
+アウト ;; ngoài, hỏng (out)
+諦める ;; từ bỏ
+暖める ;; làm ấm, hâm nóng
+あちこち ;; chỗ này chỗ kia
+アップ ;; tăng, lên
+あらゆる ;; tất cả, mọi
+著す ;; viết, xuất bản (sách)
+あるいは ;; hoặc là; có lẽ
+アルバム ;; album
+案 ;; phương án, đề xuất
+アンケート ;; bảng câu hỏi, khảo sát
+いけない ;; không được; tồi, hỏng
+いずれ ;; cái nào; dù sao cũng, sớm muộn
+抱く/いだく ;; ôm ấp, mang (hoài bão, cảm xúc)
+いたずら ;; trò nghịch ngợm
+傷める ;; làm hỏng, làm tổn thương
+市 ;; chợ, phiên chợ
+一度に ;; cùng một lúc
+いつでも ;; bất cứ lúc nào
+いつのまにか ;; lúc nào không hay
+いつまでも ;; mãi mãi
+従兄弟 ;; anh em họ (nam)
+従姉妹 ;; chị em họ (nữ)
+今にも ;; sắp sửa, chực
+イメージ ;; hình ảnh, ấn tượng
+否 ;; không
+いらいら ;; bực bội, sốt ruột
+いらっしゃい ;; xin mời vào, chào mừng
+いわゆる ;; cái gọi là
+インク ;; mực
+インタビュー ;; phỏng vấn
+ウイスキー ;; rượu whisky
+うがい ;; súc miệng
+うっかり ;; lơ đãng, sơ ý
+うなる ;; rên, gầm gừ
+生まれ ;; sự ra đời, nơi sinh
+羨ましい ;; ghen tị, đáng ghen tị
+売れる ;; bán chạy, được bán
+柄/え ;; cán, chuôi
+描く/えがく ;; vẽ, miêu tả
+エネルギー ;; năng lượng
+得る/える ;; có được, đạt được
+エンジン ;; động cơ
+お喋り ;; nói chuyện phiếm; người lắm mồm
+お洒落 ;; diện, ăn mặc đẹp
+男の人 ;; người đàn ông
+大人しい ;; ngoan ngoãn, hiền lành
+帯 ;; dây thắt lưng (kimono)
+オフィス ;; văn phòng
+溺れる ;; chết đuối; đắm chìm
+おめでとう ;; chúc mừng
+およそ ;; khoảng, đại khái
+下す ;; hạ xuống; đưa ra (quyết định)
+音/おん ;; âm, âm thanh
+カー ;; xe hơi
+カード ;; thẻ
+輝く ;; tỏa sáng, lấp lánh
+罹る ;; mắc (bệnh)
+掻く ;; gãi
+描く/かく ;; vẽ
+欠く ;; thiếu
+角 ;; góc
+嗅ぐ ;; ngửi
+隠れる ;; trốn, ẩn nấp
+陰 ;; bóng râm, chỗ khuất
+欠ける ;; thiếu, mẻ
+がっかり ;; thất vọng
+かなり ;; khá, tương đối
+金/かね ;; tiền
+上/かみ ;; phía trên; thượng nguồn; quyển thượng
+かもしれない ;; có lẽ, không chừng
+かゆい ;; ngứa
+可愛らしい ;; dễ thương, đáng yêu
+渇く ;; khát
+〜観 ;; quan niệm về ..., -quan (vd: nhân sinh quan)
+効く ;; có hiệu quả, công hiệu
+築く ;; xây dựng
+きちんと ;; ngăn nắp, đâu ra đấy
+きつい ;; chật; vất vả, gay gắt
+キャプテン ;; đội trưởng
+キャンプ ;; cắm trại
+旧 ;; cũ, cựu
+急に ;; đột nhiên
+切れ ;; mảnh, miếng
+切れる ;; sắc bén; bị đứt; hết (hạn, hàng)
+金/きん ;; vàng (kim loại)
+臭い ;; hôi, thối
+管/くだ ;; ống (cách đọc thuần Nhật)
+ぐっすり ;; (ngủ) say
+汲む ;; múc, bơm (nước)
+位 ;; khoảng; cấp bậc
+クラシック ;; cổ điển (nhạc)
+グラス ;; cốc thủy tinh
+グランド ;; sân vận động; lớn (grand)
+クリーム ;; kem (bôi), kem sữa
+クリスマス ;; Giáng sinh
+グループ ;; nhóm
+ケース ;; hộp, vỏ; trường hợp
+ゲーム ;; trò chơi
+蹴る ;; đá
+県 ;; tỉnh
+後/ご ;; sau (khi)
+コーチ ;; huấn luyện viên
+コード ;; mã; dây điện
+ゴール ;; khung thành, đích, bàn thắng
+故郷 ;; quê hương
+胡椒 ;; hạt tiêu
+諺 ;; tục ngữ
+こぼす ;; làm đổ, làm tràn
+こぼれる ;; bị đổ, tràn ra
+これら ;; những cái này
+コンテスト ;; cuộc thi
+こんなに ;; như thế này
+サービス ;; dịch vụ; khuyến mãi miễn phí
+サイン ;; chữ ký; dấu hiệu
+裂く ;; xé
+柵 ;; hàng rào
+避ける ;; tránh
+裂ける ;; bị rách, nứt
+支える ;; chống đỡ, hỗ trợ
+注す ;; rót, nhỏ (thuốc)
+射す ;; chiếu (ánh sáng)
+札 ;; tiền giấy; thẻ
+ざっと ;; sơ qua, đại khái
+さっぱり ;; sảng khoái, gọn gàng; hoàn toàn (không)
+さて ;; nào, thế thì
+裁く ;; xét xử, phán xử
+冷ます ;; làm nguội
+ジーンズ ;; quần jean
+ジェット機 ;; máy bay phản lực
+直に ;; trực tiếp
+しかも ;; hơn nữa, vả lại
+しきりに ;; liên tục, mãi
+じっと ;; yên, chăm chú
+品/しな ;; hàng hóa, đồ vật
+しばしば ;; thường, nhiều lần
+しまった ;; chết rồi!, hỏng rồi!
+占める ;; chiếm
+しゃべる ;; nói chuyện
+ジュース ;; nước ép
+小 ;; nhỏ
+上/じょう ;; trên, thượng; quyển thượng
+ショック ;; cú sốc
+知らせ ;; thông báo, tin tức
+身体 ;; cơ thể
+スイッチ ;; công tắc
+数/すう ;; số; vài (vd: vài ngày)
+スープ ;; súp
+スキー ;; trượt tuyết
+優れる ;; vượt trội, xuất sắc
+スケート ;; trượt băng
+スケジュール ;; lịch trình
+少しも ;; một chút cũng (không)
+進める ;; xúc tiến, đẩy mạnh
+スター ;; ngôi sao
+スタイル ;; phong cách; vóc dáng
+スタンド ;; khán đài; đèn bàn; quầy
+ずっと ;; suốt, mãi; hơn hẳn
+ストレス ;; căng thẳng, stress
+スピーチ ;; bài phát biểu
+全て ;; tất cả
+済ませる ;; làm xong, hoàn tất
+ずれる ;; lệch, trượt
+性 ;; giới tính; tính
+所為 ;; lỗi, do (ai, cái gì)
+精々 ;; nhiều nhất là, cùng lắm
+説 ;; học thuyết, ý kiến
+セット ;; bộ
+全 ;; toàn
+センター ;; trung tâm
+添う ;; đi kèm; đáp ứng (mong đợi)
+象 ;; con voi
+そこで ;; vì thế, thế là
+そっくり ;; giống hệt; toàn bộ
+そっと ;; nhẹ nhàng, khẽ
+そのうえ ;; thêm vào đó
+そのうち ;; chẳng bao lâu, rồi sẽ
+そのまま ;; cứ thế, giữ nguyên
+ソファー ;; ghế sofa
+それぞれ ;; mỗi, từng
+それでも ;; dù vậy
+それとも ;; hay là
+揃う ;; đủ, tề tựu
+揃える ;; sắp cho đều, chuẩn bị đầy đủ
+田 ;; ruộng lúa
+対/たい ;; đối, so với; cặp
+大 ;; lớn
+大した ;; đáng kể, ghê gớm
+タイトル ;; tiêu đề
+タイプライター ;; máy đánh chữ
+ダイヤ ;; lịch chạy tàu; kim cương
+平ら ;; bằng phẳng
+ダウン ;; xuống, giảm
+タオル ;; khăn tắm
+だが ;; nhưng
+炊く ;; nấu (cơm)
+焚く ;; đốt, nhóm (lửa)
+抱く/だく ;; ôm
+だけど ;; nhưng mà
+叩く ;; đánh, gõ
+畳む ;; gấp (quần áo)
+たった ;; chỉ, vỏn vẹn
+だって ;; nhưng mà, vì; ngay cả
+たっぷり ;; đầy ắp, nhiều
+種 ;; hạt giống; nguồn gốc
+度 ;; lần, mỗi khi
+騙す ;; lừa gạt
+偶々 ;; tình cờ
+たまらない ;; không chịu nổi

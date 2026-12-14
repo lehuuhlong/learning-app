@@ -1,0 +1,115 @@
+# Mẫu ngữ pháp N3 cần soạn. Mỗi dòng: mẫu ;; ghi chú để phân biệt nghĩa (không bắt buộc)
+# npm run content:generate -- grammar --level N3 --from content/sources/n3-grammar.txt
+〜うちに ;; trong lúc còn, nhân lúc; trong khi (thay đổi lúc nào không hay)
+〜ないうちに ;; trước khi (điều không mong muốn xảy ra)
+〜最中に ;; đúng lúc đang
+〜たとたん(に) ;; vừa … thì ngay lập tức (bất ngờ)
+〜たびに ;; mỗi khi
+〜ついでに ;; nhân tiện
+〜てからでないと ;; nếu chưa … thì không
+〜ところに / 〜ところへ / 〜ところを ;; đúng lúc (bị chen ngang, bắt gặp)
+〜ところだった ;; suýt nữa thì
+〜て以来 ;; kể từ khi
+〜をきっかけに ;; nhân dịp, nhờ cơ hội
+〜とおりに / 〜どおりに ;; theo như, đúng như
+〜によって / 〜による ;; bởi, tùy theo, do, bằng
+〜によると / 〜によれば ;; theo (nguồn tin)
+〜にとって ;; đối với (lập trường)
+〜に対して ;; đối với, hướng tới; trái lại
+〜について / 〜に関して ;; về, liên quan đến
+〜として ;; với tư cách là
+〜をはじめ ;; tiêu biểu là, trước tiên là
+〜を中心に ;; lấy … làm trung tâm
+〜を通じて / 〜を通して ;; thông qua; suốt
+〜にかわって ;; thay cho
+〜に比べて ;; so với
+〜に加えて ;; thêm vào
+〜にしたがって ;; theo; càng … càng
+〜につれて ;; càng … càng (thay đổi theo)
+〜とともに ;; cùng với; đồng thời
+〜ば〜ほど ;; càng … càng
+〜ほど / 〜くらい ;; đến mức
+〜ほど〜はない ;; không gì … bằng
+〜ばかり / 〜てばかりいる ;; toàn là, suốt ngày chỉ
+〜ばかりか / 〜ばかりでなく ;; không chỉ … mà còn
+〜だけでなく ;; không chỉ
+〜こそ ;; chính là
+〜さえ ;; ngay cả
+〜さえ〜ば ;; chỉ cần … là
+〜まで ;; thậm chí, ngay cả (nhấn mạnh)
+〜なんか / 〜なんて ;; như là (xem nhẹ); thật không ngờ
+〜わけだ ;; thảo nào, tức là
+〜わけではない ;; không hẳn là
+〜わけがない ;; không đời nào
+〜わけにはいかない ;; không thể (vì đạo lý, hoàn cảnh)
+〜ことはない ;; không cần phải
+〜ことにしている ;; có thói quen tự đặt ra
+〜ことになっている ;; theo quy định
+〜ことだ ;; nên (lời khuyên)
+〜ものだ ;; vốn dĩ; thường hay (hồi tưởng); nên
+〜べきだ / 〜べきではない ;; nên, không nên
+〜はずがない ;; không thể nào
+〜はずだった ;; lẽ ra
+〜に違いない ;; chắc chắn là
+〜に決まっている ;; nhất định là
+〜おそれがある ;; e rằng, có nguy cơ
+〜っぽい ;; có vẻ, hay (dễ) …
+〜らしい ;; đúng chất, ra dáng (男らしい)
+〜ように言う / 〜ように頼む ;; bảo, nhờ ai làm gì
+〜ように ;; hãy (chỉ thị, nội quy); như (次のように)
+〜っけ ;; nhỉ (hỏi lại điều đã quên)
+〜って ;; nghe nói; tên là; cái gọi là (khẩu ngữ)
+〜とか ;; nghe nói là (không chắc chắn)
+〜という / 〜というのは ;; tên là; cái gọi là, nghĩa là
+〜ということだ ;; nghe nói; tức là
+〜というより ;; đúng hơn là
+〜というと / 〜といえば ;; nói đến … thì
+〜とすれば / 〜としたら ;; giả sử
+〜としても ;; dù cho
+たとえ〜ても ;; cho dù
+〜ても〜なくても ;; dù … hay không
+〜ないと / 〜なくちゃ / 〜なきゃ ;; phải (khẩu ngữ)
+〜ちゃう / 〜じゃう / 〜とく ;; khẩu ngữ của てしまう, ておく
+〜てほしい / 〜てもらいたい ;; muốn ai đó làm gì
+〜てみせる ;; làm cho xem; nhất định làm được
+〜たらいい / 〜ばいい ;; nên làm; giá mà
+〜かける / 〜かけの ;; đang dở dang
+〜きる / 〜きれない ;; làm hết; không thể hết
+〜出す ;; bắt đầu (đột ngột)
+〜合う ;; làm cùng nhau, lẫn nhau
+〜直す ;; làm lại
+〜がる / 〜がっている ;; tỏ ra (cảm xúc của người khác)
+〜ふりをする ;; giả vờ
+〜ようとする ;; định làm, sắp sửa
+〜ようとしない ;; không chịu làm
+〜わりに(は) ;; so với … thì
+〜にしては ;; so với … thì (ngạc nhiên)
+〜くせに ;; vậy mà (trách móc)
+〜にもかかわらず ;; mặc dù
+〜ため(に) ;; vì, do (nguyên nhân)
+〜せいで / 〜せいだ ;; tại vì (kết quả xấu)
+〜おかげで ;; nhờ có
+〜から〜にかけて ;; từ … đến (khoảng)
+〜から見ると / 〜から言うと ;; nhìn từ góc độ
+〜うえに ;; hơn nữa, thêm vào đó
+〜向き / 〜向け ;; phù hợp với; dành cho
+〜がち ;; hay, thường dễ
+〜気味 ;; hơi có vẻ
+〜だらけ ;; đầy, toàn là (không tốt)
+〜おきに ;; cách (mỗi)
+〜ごとに ;; mỗi
+〜とは限らない ;; không hẳn là, chưa chắc
+〜ないことはない ;; không phải là không
+〜しかない ;; chỉ còn cách
+〜てたまらない ;; … không chịu nổi
+〜てしかたがない / 〜てしょうがない ;; … không chịu được
+〜ば〜のに ;; giá mà
+〜たて ;; vừa mới (焼きたて)
+〜かわりに ;; thay vì; bù lại
+〜はもちろん ;; đương nhiên là … cả
+〜ことは〜が ;; thì có … nhưng
+〜させていただく ;; xin phép làm (khiêm nhường)
+〜ていただけないでしょうか ;; nhờ vả rất lịch sự
+〜(さ)せられる ;; bị bắt làm (bị động sai khiến)
+Kính ngữ đặc biệt (いらっしゃる, 召し上がる, 申す, 参る…) ;; tôn kính và khiêm nhường đặc biệt
+〜こと ;; phải … (quy định viết, nội quy)

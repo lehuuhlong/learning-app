@@ -1,0 +1,649 @@
+headword	reading	pos	note	en	jmdict	rank
+安全	あんぜん	noun,na-adj		safety, security	1153930	250
+意見	いけん	noun		opinion, view, idea	1156530	250
+運動	うんどう	noun,verb-3		exercise	1172910	250
+行う	おこなう	verb-1		to carry out; to conduct (typically used in written language)	1589060	250
+夫	おっと	noun		husband	1496480	250
+会議	かいぎ	noun,verb-3		business meeting; conference	1198360	250
+形	かたち	noun		shape	1250220	250
+関係	かんけい	noun,verb-3		relation(ship), connection	1215810	250
+気	き	noun		spirit, mood	1221520	250
+技術	ぎじゅつ	noun		technique, technology, skill	1225130	250
+気持ち	きもち	noun		feeling, sensation, mood	1591430	250
+客	きゃく	noun		guest, customer	1226630	250
+教育	きょういく	noun,verb-3		education	1236950	250
+空港	くうこう	noun		airport	1245570	250
+計画	けいかく	noun,verb-3		plan, project, schedule	1252090	250
+経済	けいざい	noun		economics, finance, economy	1251320	250
+警察	けいさつ	noun		police; police station	1252390	250
+原因	げんいん	noun,verb-3		cause, origin, source	1261190	250
+研究	けんきゅう	noun,verb-3		study, research, investigation	1258520	250
+子	こ	noun		child	1307770	250
+高校	こうこう	noun		high school; senior high school	1283500	250
+工場	こうじょう	noun		factory	1578700	250
+国際	こくさい	noun		international	1286400	250
+最近	さいきん	noun,adverb		recently, nowadays, in recent years, most recent, latest	1293780	250
+最後	さいご	noun		last, end	1293810	250
+最初	さいしょ	noun,adverb		beginning, first	1293990	250
+産業	さんぎょう	noun		industry	1303770	250
+試合	しあい	noun,verb-3		match, game, competition	1312420	250
+事故	じこ	noun		accident	1313850	250
+時代	じだい	noun		age, period, epoch, era	1316300	250
+市民	しみん	noun		citizen	1308690	250
+事務所	じむしょ	noun		office	1314400	250
+社会	しゃかい	noun		society	1322700	250
+社長	しゃちょう	noun		president of a company	1322920	250
+自由	じゆう	noun,na-adj		freedom	1318720	250
+将来	しょうらい	noun,adverb		(in the) future; prospects	1347710	250
+女性	じょせい	noun		woman	1345250	250
+人口	じんこう	noun		population	1367300	250
+生活	せいかつ	noun,verb-3		living, life; to live	1378860	250
+生産	せいさん	noun,verb-3		production; to produce	1378990	250
+政治	せいじ	noun		politics	1375970	250
+世界	せかい	noun		world	1373860	250
+戦争	せんそう	noun,verb-3		war	1390360	250
+男性	だんせい	noun		man; male	1420160	250
+妻	つま	noun		wife (humble)	1294330	250
+特に	とくに	adverb		particularly	1454670	250
+特別	とくべつ	noun,na-adj,adverb		special	1455280	250
+場所	ばしょ	noun		place, location	1355850	250
+番組	ばんぐみ	noun		broadcast program	1482340	250
+反対	はんたい	noun,verb-3,na-adj		oppose, opposition, resistance	1480670	250
+光	ひかり	noun		light	1272780	250
+必要	ひつよう	na-adj		necessary	1487660	250
+部長	ぶちょう	noun		department (division) manager	1499460	250
+文化	ぶんか	noun		culture	1505120	250
+貿易	ぼうえき	noun,verb-3		trade	1520120	250
+放送	ほうそう	noun,verb-3		broadcasting	1516750	250
+最も	もっとも	adverb		most	1293700	250
+輸出	ゆしゅつ	noun,verb-3		export	1538820	250
+輸入	ゆにゅう	noun,verb-3		import	1538870	250
+予定	よてい	noun,verb-3		plans, arrangement, schedule	1543240	250
+理由	りゆう	noun		reason	1550140	250
+歴史	れきし	noun		history	1558050	250
+医学	いがく	noun		medical science	1159810	750
+以内	いない	noun,adverb		within, less (no more) than	1155180	750
+運転	うんてん	noun,verb-3		driving	1172830	750
+選ぶ	えらぶ	verb-1		to choose; to select	1588730	750
+音	おと	noun		sound, note	1576900	750
+親	おや	noun		a parent	1365040	750
+会場	かいじょう	noun		venue, meeting place	1198660	750
+科学	かがく	noun		science	1192700	750
+〜学部	がくぶ	suffix,noun		department of a university	1207080	750
+課長	かちょう	noun		section manager	1195840	750
+壁	かべ	noun		wall	1509290	750
+彼ら	かれら	pronoun		they (usually male)	1483090	750
+簡単	かんたん	noun,na-adj		simple	1214330	750
+機会	きかい	noun		chance, opportunity	1220800	750
+危険	きけん	noun,na-adj		danger, risk, hazard	1218560	750
+競争	きょうそう	noun,verb-3		competition, contest	1234140	750
+比べる	くらべる	verb-2		to compare	1483540	750
+経験	けいけん	noun,verb-3		experience	1251270	750
+工業	こうぎょう	noun		(manufacturing) industry	1278040	750
+交通	こうつう	noun,verb-3		traffic, transportation	1272280	750
+今度	こんど	noun,adverb		now, this time, near future, one of these days, next time	1289370	750
+地震	じしん	noun		earthquake	1421210	750
+島	しま	noun		island	1446760	750
+十分	じゅうぶん	na-adj		enough	1335080	750
+準備	じゅんび	noun,verb-3		prepare	1341670	750
+説明	せつめい	noun,verb-3		explanation	1386460	750
+専門	せんもん	noun		major; speciality	1389880	750
+相談	そうだん	noun,verb-3		consultation	1401210	750
+確か	たしか	na-adj		if I remember correctly; certain, definite	1596930	750
+例えば	たとえば	adverb		for example, e.g.	1556370	750
+寺	てら	noun		Buddhist temple	1315240	750
+途中	とちゅう	noun,adverb		on the way, midway	1582200	750
+林	はやし	noun		woods, forest	1555440	750
+火	ひ	noun		fire	1193610	750
+普通	ふつう	noun,na-adj		common; usual	1497190	750
+文学	ぶんがく	noun		literature	1505190	750
+法律	ほうりつ	noun		law	1517480	750
+昔	むかし	noun,adverb		old days; past	1382370	750
+娘	むすめ	noun		daughter (humble)	1531190	750
+森	もり	noun		forest	1362490	750
+夢	ゆめ	noun		a dream	1529410	750
+利用	りよう	noun,verb-3		use, utilization	1549660	750
+連絡	れんらく	noun,verb-3		communication, contact, connection	1559900	750
+味	あじ	noun		flavor, taste	1526960	1250
+一度	いちど	noun,adverb		once, one time	1576250	1250
+必ず	かならず	adverb		surely, certainly	1487400	1250
+代わり	かわり	noun		substitute, replacement	1590770	1250
+変わる	かわる	verb-1		to change (v.i.), to be transformed, to vary	1510790	1250
+気分	きぶん	noun		feeling, mood	1222590	1250
+急	きゅう	na-adj		urgent, sudden; steep	1228560	1250
+空気	くうき	noun		air, atmosphere	1245470	1250
+首	くび	noun		neck	1592270	1250
+決して	けっして	adverb		never	1254130	1250
+高校生	こうこうせい	noun		high school student	1283510	1250
+校長	こうちょう	noun		principal, headmaster	1279590	1250
+残念	ざんねん	noun,na-adj		regret; regrettable	1304680	1250
+住所	じゅうしょ	noun		address; place of residence	1334080	1250
+出席	しゅっせき	noun,verb-3		attendance	1339460	1250
+小学校	しょうがっこう	noun		elementary school	1347870	1250
+小説	しょうせつ	noun		novel	1348430	1250
+食事	しょくじ	noun,verb-3		meal	1358490	1250
+卒業	そつぎょう	noun,verb-3		graduation	1405890	1250
+血	ち	noun		blood	1255060	1250
+日	ひ	noun		sun, sunshine, day	1463770	1250
+美術館	びじゅつかん	noun		art gallery, art museum	1486460	1250
+複雑	ふくざつ	noun,na-adj		complexity, complication	1501350	1250
+息子	むすこ	noun		(humble) son	1404390	1250
+割合	わりあい	noun		rate, ratio, percentage	1606810	1250
+遊び	あそび	noun		play	1542070	1750
+以下	いか	noun		less than, below	1155060	1750
+生きる	いきる	verb-2		to live	1378520	1750
+裏	うら	noun		reverse side, back	1550190	1750
+運転手	うんてんしゅ	noun		driver (by occupation)	1172870	1750
+会話	かいわ	noun,verb-3		conversation	1198880	1750
+格好	かっこう	noun		appearance, manner, shape, form, posture	1590480	1750
+看護婦	かんごふ	noun		(female) nurse	1213870	1750
+季節	きせつ	noun		season (in reference to weather)	1222840	1750
+興味	きょうみ	noun		interest (in something)	1238410	1750
+郊外	こうがい	noun		suburb, outskirts	1282490	1750
+答え	こたえ	noun		answer, response	1449530	1750
+仕方	しかた	noun		way (of doing something)	1594110	1750
+失敗	しっぱい	noun,verb-3		failure, mistake	1320140	1750
+心配	しんぱい	noun,verb-3,na-adj		worry, concern	1360930	1750
+席	せき	noun		a seat	1382250	1750
+線	せん	noun		line, wire	1391780	1750
+台風	たいふう	noun		typhoon	1596780	1750
+楽しみ	たのしみ	noun,na-adj		pleasure, joy	1207250	1750
+注意	ちゅうい	noun,verb-3		caution, attention	1426530	1750
+中学校	ちゅうがっこう	noun		junior high school pupil	1423650	1750
+入院	にゅういん	noun,verb-3		hospitalization	1465720	1750
+入学	にゅうがく	noun,verb-3		entry to school or university	1465850	1750
+値段	ねだん	noun		price	1600160	1750
+葉	は	noun		leaf	1546550	1750
+舟	ふね	noun		ship, boat	1602800	1750
+港	みなと	noun		harbor, port	1279990	1750
+間	あいだ	noun		space, interval	1215230	2250
+明日	あす	noun,adverb		tomorrow	1584660	2250
+安心	あんしん	noun,verb-3,na-adj		peace of mind, relief	1153890	2250
+腕	うで	noun		arm (in reference to body)	1562850	2250
+枝	えだ	noun		branch, twig	1310530	2250
+おかしい	おかしい	i-adj		strange; odd; funny	1190860	2250
+終わり	おわり	noun		end	1589590	2250
+海岸	かいがん	noun		coast, seashore	1201280	2250
+教会	きょうかい	noun		church	1237030	2250
+公務員	こうむいん	noun		government worker, public servant	1274820	2250
+故障	こしょう	noun,verb-3		breakdown	1267180	2250
+盛ん	さかん	na-adj		prosperous, active, thriving	1379750	2250
+柔道	じゅうどう	noun		judo	1335440	2250
+出発	しゅっぱつ	noun,verb-3		departure	1340000	2250
+趣味	しゅみ	noun		hobby; pastime	1329000	2250
+紹介	しょうかい	noun,verb-3		an introduction	1351430	2250
+招待	しょうたい	noun,verb-3		invitation	1349610	2250
+神社	じんじゃ	noun		Shinto shrine	1364670	2250
+新聞社	しんぶんしゃ	noun		newspaper company	1362400	2250
+是非	ぜひ	adverb		certainly, by all means; without fail	1374530	2250
+世話	せわ	noun,verb-3		looking after; to look after	1374300	2250
+先輩	せんぱい	noun,suffix		senior members of a group	1388410	2250
+駐車場	ちゅうしゃじょう	noun		parking lot	1426920	2250
+点	てん	noun		mark, score, grade; point, dot	1441390	2250
+人形	にんぎょう	noun		doll, figure	1367120	2250
+熱	ねつ	noun		fever, temperature	1467710	2250
+熱心	ねっしん	noun,na-adj		enthusiasm	1467910	2250
+星	ほし	noun		star	1376310	2250
+周り	まわり	noun		surroundings	1604290	2250
+漫画	まんが	noun		comic (book), cartoon	1526920	2250
+皆	みな	noun,pronoun,adverb		everyone	1202150	2250
+無理	むり	noun,na-adj		unreasonable, impossible	1530970	2250
+約束	やくそく	noun,verb-3		arrangement, appointment, promise	1538130	2250
+用意	ようい	noun,verb-3		preparation	1546220	2250
+赤ちゃん	あかちゃん	noun		baby, infant	1383260	2750
+一生懸命	いっしょうけんめい	noun,na-adj,adverb		very hard (as in "to work hard"), with utmost effort	1164010	2750
+打つ	うつ	verb-1		to hit, to strike	1408810	2750
+売り場	うりば	noun		place where things are sold	1588550	2750
+送る	おくる	verb-1		to send, to dispatch	1402730	2750
+表	おもて	noun		surface; front; outside	1489340	2750
+鏡	かがみ	noun		mirror	1238550	2750
+髪	かみ	noun		hair	1477950	2750
+規則	きそく	noun		rule, regulation	1223021	2750
+近所	きんじょ	noun		neighborhood	1242350	2750
+草	くさ	noun		grass	1401910	2750
+雲	くも	noun		cloud	1173100	2750
+毛	け	noun		hair, fur	1533820	2750
+習慣	しゅうかん	noun		custom (in reference to culture)	1333090	2750
+正月	しょうがつ	noun		New Year, New Year's Day	1377030	2750
+水道	すいどう	noun		water service, water line	1371920	2750
+砂	すな	noun		sand	1291500	2750
+訪ねる	たずねる	verb-2		to visit	1518070	2750
+包む	つつむ	verb-1		to wrap, to cover	1584060	2750
+適当	てきとう	noun,na-adj		fitness, suitability	1437450	2750
+運ぶ	はこぶ	verb-1		to transport, to carry	1172660	2750
+翻訳	ほんやく	noun,verb-3		translation	1523400	2750
+虫	むし	noun		insect	1426680	2750
+湯	ゆ	noun		hot water	1448580	2750
+指	ゆび	noun		finger	1309650	2750
+予約	よやく	noun,verb-3		reservation	1543750	2750
+集める	あつめる	verb-2		to collect, to gather (v.t.), to assemble	1333560	3250
+案内	あんない	noun,verb-3		information, guidance	1154860	3250
+糸	いと	noun		thread	1311450	3250
+帰り	かえり	noun		return, coming back	1221250	3250
+具合	ぐあい	noun		condition, state, health	1592500	3250
+下げる	さげる	verb-2		to lower (v.t.); to hang	1184170	3250
+水泳	すいえい	noun,verb-3		swimming	1371320	3250
+背中	せなか	noun		back (of body)	1472800	3250
+都合	つごう	noun		circumstances, convenience	1444980	3250
+店員	てんいん	noun		clerk; shop-employee	1440670	3250
+道具	どうぐ	noun		tool	1454180	3250
+動物園	どうぶつえん	noun		zoo	1451490	3250
+日記	にっき	noun		diary, journal	1463930	3250
+久しぶり	ひさしぶり	noun,na-adj		it has been a long time; for the first time in a long time	1227370	3250
+僕	ぼく	pronoun		I (used by men towards those of equal or lower status)	1521400	3250
+両方	りょうほう	noun		both sides, both parties	1554010	3250
+合う	あう	verb-1		to fit, to match	1284430	3750
+内	うち	noun,adverb		within, inside	1457730	3750
+美しい	うつくしい	i-adj		beautiful, lovely	1486360	3750
+踊り	おどり	noun		dance	1546880	3750
+会議室	かいぎしつ	noun		conference room	1198380	3750
+研究室	けんきゅうしつ	noun		the professor's office; laboratory	1258570	3750
+講義	こうぎ	noun,verb-3		a lecture	1282260	3750
+事	こと	noun		thing(s), matter(s), fact	1313580	3750
+西洋	せいよう	noun		the West, Western countries	1381100	3750
+大事	だいじ	na-adj		important, valuable, serious matter	1413940	3750
+展覧会	てんらんかい	noun		exhibition	1440660	3750
+昼間	ひるま	noun,adverb		daytime, during the day	1581710	3750
+返事	へんじ	noun,verb-3		reply, answer	1512220	3750
+真ん中	まんなか	noun		middle, center	1604350	3750
+湖	みずうみ	noun		lake	1267280	3750
+田舎	いなか	noun		rural, countryside	1442750	4250
+受付	うけつけ	noun		reception(ist) desk	1588060	4250
+着物	きもの	noun		kimono; Japanese traditional dress	1423240	4250
+〜区	く	suffix,noun		~ district, ~ ward, ~ borough	1244080	4250
+細かい	こまかい	i-adj		small; fine, minute	1295530	4250
+坂	さか	noun		slope, hill	1297110	4250
+食料品	しょくりょうひん	noun		foodstuff, groceries	1358680	4250
+数学	すうがく	noun		mathematics	1372980	4250
+隅	すみ	noun		corner	1246440	4250
+祖父	そふ	noun		grandfather	1396840	4250
+為	ため	noun,adverb		good, advantage, in order to	1157080	4250
+注射	ちゅうしゃ	noun,verb-3		injection	1426590	4250
+丁寧	ていねい	noun,na-adj		polite, courteous, careful	1427360	4250
+盗む	ぬすむ	verb-1		to steal; to rob	1448440	4250
+場合	ばあい	noun		case, situation	1355810	4250
+倍	ばい	noun		double	1473230	4250
+旅館	りょかん	noun		a Japanese inn	1553130	4250
+屋上	おくじょう	noun		rooftop	1182710	4750
+落ちる	おちる	verb-2		to fall, to drop	1548550	4750
+火事	かじ	noun		fire	1193950	4750
+考える	かんがえる	verb-2		to think (about); to consider	1281020	4750
+講堂	こうどう	noun		auditorium	1282340	4750
+辞典	じてん	noun		encyclopedia, reference book	1595270	4750
+祖母	そぼ	noun		grandmother	1396860	4750
+倒れる	たおれる	verb-2		to collapse, to break down	1445790	4750
+地理	ちり	noun		geography	1421540	4750
+特急	とっきゅう	noun		limited express (train faster than an express)	1454750	4750
+布団	ふとん	noun		futon	1496890	4750
+下着	したぎ	noun		underwear	1185930	5250
+承知	しょうち	noun,verb-3		consent, acceptance	1349480	5250
+大分	だいぶ	adverb		fairly well, to a large extent, considerably, pretty much	1414920	5250
+棚	たな	noun		shelves, rack	1416700	5250
+苦い	にがい	i-adj		bitter	1244310	5250
+引き出し	ひきだし	noun		drawer	1601650	5250
+見つかる	みつかる	verb-1		to be found (v.i.), to be discovered	1604550	5250
+留守	るす	noun,verb-3		absence; not at home	1552760	5250
+以上	いじょう	noun		more than; this is all	1155120	5750
+飾る	かざる	verb-1		to decorate, to adorn	1357210	5750
+絹	きぬ	noun		silk	1258710	5750
+暮れる	くれる	verb-2		to get dark, to come to an end	1514960	5750
+消しゴム	けしゴム	noun		eraser	1350080	5750
+退院	たいいん	noun,verb-3		leaving hospital	1411300	5750
+畳	たたみ	noun		tatami mat (Japanese straw mat)	1356750	5750
+花見	はなみ	noun,verb-3		cherry-blossom viewing	1194660	5750
+冷房	れいぼう	noun,verb-3		cooling, air conditioning	1557290	5750
+上がる	あがる	verb-1		to rise, to go up	1352290	6250
+起こす	おこす	verb-1		to wake (someone) up	1223660	6250
+ご存じ	ごぞんじ	noun		knowing, acquaintance	1593570	6250
+大体	だいたい	adverb		approximately; in most cases; in general; to begin with (same as もともと)	1414470	6250
+赤ん坊	あかんぼう	noun		baby	1383310	6750
+贈り物	おくりもの	noun		a gift; a present	1589030	6750
+かまう	かまう	verb-1		to mind, to care about, to be concerned about	1279680	6750
+決まる	きまる	verb-1		to be set; fixed (v.i.)	1591420	6750
+景色	けしき	noun		scenery, landscape	1250870	6750
+見物	けんぶつ	noun,verb-3		sightseeing	1260000	6750
+騒ぐ	さわぐ	verb-1		to make noise, to clamor	1403040	6750
+品物	しなもの	noun		goods	1490670	6750
+邪魔	じゃま	noun,verb-3,na-adj		hindrance, intrusion	1323500	6750
+漬ける	つける	verb-2		to soak, to moisten, to pickle	1433680	6750
+電報	でんぽう	noun		telegram	1443760	6750
+通る	とおる	verb-1		to pass (by), to go through	1433030	6750
+飛行場	ひこうじょう	noun		airport	1485520	6750
+指輪	ゆびわ	noun		(finger) ring	1310050	6750
+一杯	いっぱい	noun		full, to the utmost	1165670	7250
+思い出す	おもいだす	verb-1		to recall, to remember	1309260	7250
+支度	したく	noun,verb-3		preparation	1310260	7250
+暖房	だんぼう	noun,verb-3		heating	1419860	7250
+泥棒	どろぼう	noun		thief; burglar	1599340	7250
+逃げる	にげる	verb-2		to escape, to run away	1450330	7250
+変	へん	na-adj		strange, odd	1510640	7250
+または	または	conjunction		or, otherwise	1524990	7250
+回す	まわす	verb-1		to go around, to revolve	1199350	7250
+喜ぶ	よろこぶ	verb-1		to rejoice, to be delighted, to be glad	1218760	7250
+受ける	うける	verb-2		to take (an examination, interview, etc.); to receive	1329590	7750
+探す	さがす	verb-1		to search, to seek, to look for	1593670	7750
+素晴らしい	すばらしい	i-adj		wonderful; terrific	1397300	7750
+全然	ぜんぜん	adverb		not at all; wholly, entirely	1395620	7750
+楽しむ	たのしむ	verb-1		to enjoy	1207270	7750
+連れる	つれる	verb-2		to lead, to take (a person)	1559290	7750
+見える	みえる	verb-2		to be visible; -- polite verb meaning 来る (くる) --	1259140	7750
+落とす	おとす	verb-1		to drop, to lose	1589260	8250
+下宿	げしゅく	noun,verb-3		lodging, boarding house	1185290	8250
+手袋	てぶくろ	noun		glove(s)	1328090	8250
+始める	はじめる	verb-2		to start, to begin	1307550	8250
+発音	はつおん	noun,verb-3		pronunciation	1477170	8250
+申し上げる	もうしあげる	verb-2		(humble)to say, to tell	1362950	8250
+厳しい	きびしい	i-adj		hard; rigorous; strict	1262530	8750
+くださる	くださる	verb-1		(hon.) to give, to confer	1184280	8750
+小鳥	ことり	noun		small bird	1348530	8750
+今夜	こんや	noun,adverb		this evening, tonight	1289520	8750
+できるだけ	できるだけ	noun,adverb,expression		if at all possible, as much as possible	1340460	8750
+残る	のこる	verb-1		to remain (v.i.), to be left	1304510	8750
+引っ越す	ひっこす	verb-1		to move to a new place of residence	1169340	8750
+昼休み	ひるやすみ	noun,adverb		lunch break, noon recess	1426290	8750
+遠慮	えんりょ	noun,verb-3		restraint, reserve, hesitate	1178450	9250
+おる	おる	verb-1		-- extra-modest expression for いる --	1577985	9250
+汽車	きしゃ	noun		train (steam)	1222700	9250
+怖い	こわい	i-adj		scary, frightening	1593480	9250
+壊す	こわす	verb-1		to break, to break down	1199890	9250
+乗り物	のりもの	noun		vehicle	1600530	9250
+踏む	ふむ	verb-1		to step on, to tread on	1450270	9250
+集まる	あつまる	verb-1		to gather (v.i.), to collect	1333550	9750
+怒る	おこる	verb-1		to get angry; to scold angrily	1445690	9750
+家内	かない	noun		(one's own) wife	1192420	9750
+通う	かよう	verb-1		to go back and forth; to commute	1432850	9750
+急行	きゅうこう	noun,verb-3		express train or bus	1228690	9750
+間に合う	まにあう	verb-1		to be in time for	1215260	9750
+柔らかい	やわらかい	i-adj		soft (in reference to texture), tender	1605630	9750
+お嬢さん	おじょうさん	noun		(someone's) daughter (polite)	1002170	10250
+壊れる	こわれる	verb-2		to be broken, to break	1199900	10250
+払う	はらう	verb-1		to pay	1501620	10250
+増える	ふえる	verb-2		to increase, to multiply	1602440	10250
+申す	もうす	verb-1		-- extra-modest (humble) expression for 言う (いう) --	1363090	10250
+急ぐ	いそぐ	verb-1		to hurry, to be in a hurry, to rush	1228650	10750
+嘘	うそ	noun		lie	1172400	10750
+おもちゃ	おもちゃ	noun		a toy	1217070	10750
+決める	きめる	verb-2		to decide (v.t.)	1254180	10750
+不便	ふべん	noun,na-adj		inconvenience	1494860	10750
+文法	ぶんぽう	noun		grammar	1505600	10750
+木綿	もめん	noun		cotton	1534870	10750
+訳	わけ	noun		reason; explanation	1538330	10750
+笑う	わらう	verb-1		to laugh, to smile	1351360	10750
+頑張る	がんばる	verb-1		to try one's best, to try hard, to persist	1217700	11250
+乗り換える	のりかえる	verb-2		to transfer (trains), to change (bus, train, etc.)	1600470	11250
+深い	ふかい	i-adj		deep, profound	1362640	11250
+向かう	むかう	verb-1		to face, to go towards	1604800	11250
+役に立つ	やくにたつ	verb-1,expression		to be helpful, to be useful	1537980	11250
+沸かす	わかす	verb-1		to boil	1501660	11250
+別れる	わかれる	verb-2		to part from, to separate	1606590	11250
+挨拶	あいさつ	noun,verb-3		greet(ing)	1151120	11750
+致す	いたす	verb-1		-- extra-modest expression for する --	1421900	11750
+写す	うつす	verb-1		to copy (v.t.); to photograph	1588320	11750
+下がる	さがる	verb-1		to descend, to drop, to fall	1184160	11750
+進む	すすむ	verb-1		to advance, to proceed	1365980	11750
+大抵	たいてい	noun,na-adj,adverb		generally, usually	1414580	11750
+正しい	ただしい	i-adj		correct	1376600	11750
+だめ	だめ	noun,na-adj		useless, no good, hopeless	1409110	11750
+電灯	でんとう	noun		electric light	1443660	11750
+冷える	ひえる	verb-2		to grow cold, to cool down	1556630	11750
+迎える	むかえる	verb-2		to welcome; to meet; to greet	1253190	11750
+あ	あ	interjection		Ah	2394370	12000
+アクセサリー	アクセサリー	noun		accessory	1015220	12000
+アジア	アジア	noun		Asia	1015840	12000
+アナウンサー	アナウンサー	noun		announcer	1017330	12000
+アフリカ	アフリカ	noun		Africa	1929050	12000
+アメリカ	アメリカ	noun		America, U.S.A.	1149830	12000
+アルコール	アルコール	noun		alcohol	1019280	12000
+アルバイト	アルバイト	noun,verb-3		part-time job	1019420	12000
+あんな	あんな	adnominal		such, like that	1000590	12000
+石	いし	noun		stone	1382440	12000
+いじめる	いじめる	verb-2		to bully, to torment	1195140	12000
+頂く	いただく	verb-1		-- extra-modest expression for たべる and のむ; humble expression for もらう --	1587290	12000
+いらっしゃる	いらっしゃる	verb-1		-- honorific expression for いく, くる, and いる --	1000940	12000
+〜員	いん	suffix,noun		member of ~	1168610	12000
+動く	うごく	verb-1		to move	1451210	12000
+うまい	うまい	i-adj		delicious; skillful; fortunate	1310460	12000
+嬉しい	うれしい	i-adj		to be happy; to be glad	1219510	12000
+うん	うん	interjection		yes (informal), all right (ok)	1001090	12000
+エスカレーター	エスカレーター	noun		escalator	1028580	12000
+お祝い	おいわい	noun		congratulation, celebration	1612770	12000
+オートバイ	オートバイ	noun		motorcycle (lit: auto-bi(ke))	1032030	12000
+オーバー	オーバー	noun		overcoat; over, exceeding, exaggeration	1032390	12000
+お金持ち	おかねもち	noun		rich person	2429350	12000
+押し入れ	おしいれ	noun		closet	1589110	12000
+お宅	おたく	noun		(someone else's) house; home -- polite word for 家 (いえ) --	1002400	12000
+おっしゃる	おっしゃる	verb-1		-- honorific expression for いう --	1238840	12000
+おつり	おつり	noun		change; balance of money returned to the purchaser	1270550	12000
+踊る	おどる	verb-1		to dance	1538440	12000
+驚く	おどろく	verb-1		to be surprised, to be astonished	1238680	12000
+お土産	おみやげ	noun		souvenir	1002500	12000
+折れる	おれる	verb-2		to break, to be folded, to give in; to turn (a corner)	1385920	12000
+カーテン	カーテン	noun		curtain	1036290	12000
+〜会	かい	suffix,noun		~ meeting	1198170	12000
+ガス	ガス	noun		gas	1040060	12000
+ガソリン	ガソリン	noun		gasoline, petrol	1040250	12000
+ガソリンスタンド	ガソリンスタンド	noun		gas station, service station	1040260	12000
+噛む	かむ	verb-1		to bite, to chew	1209240	12000
+ガラス	ガラス	noun		glass, pane	1040380	12000
+乾く	かわく	verb-1		to get dry	1209650	12000
+きっと	きっと	adverb		surely, definitely, undoubtedly, certainly	1003430	12000
+君	きみ	pronoun		you (informal for men)	1247250	12000
+くれる	くれる	verb-2		to give, to do for	1269130	12000
+〜君	くん	suffix		Mr. (junior) ~, master ~	1247260	12000
+ケーキ	ケーキ	noun		cake	1047860	12000
+けが	けが	noun,verb-3		injury (to animate object), hurt	1200220	12000
+けれど	けれど	conjunction,particle		but, although	2853889	12000
+御〜	ご	prefix		honorable ~	1270190	12000
+こう	こう	adverb		like this, this way	1004310	12000
+心	こころ	noun		heart, mind	1360480	12000
+〜ございます	ございます	suffix,expression		to be (polite), to exist	1612690	12000
+ご主人	ごしゅじん	noun		(your, her) husband	1270390	12000
+ごちそう	ごちそう	noun,verb-3		feast, treating (someone)	1593590	12000
+この間	このあいだ	noun,adverb		the other day, recently	1004690	12000
+この頃	このごろ	noun,adverb		these days, nowadays	1004710	12000
+米	こめ	noun		uncooked rice	1508750	12000
+ごらんになる	ごらんになる	verb-1,expression		-- honorific expression for みる --	2217040	12000
+これから	これから	expression		from now on, after this	1004790	12000
+コンサート	コンサート	noun		concert	1051970	12000
+コンピュータ	コンピュータ	noun		computer	1053350	12000
+さっき	さっき	noun,adverb		a little while ago	1005180	12000
+〜様	さま	suffix		Mr., Mrs., Ms.	1545790	12000
+再来月	さらいげつ	noun,adverb		the month after next	1293640	12000
+再来週	さらいしゅう	noun,adverb		the week after next	1293650	12000
+サラダ	サラダ	noun		salad	1057850	12000
+サンダル	サンダル	noun		sandal	1058480	12000
+サンドイッチ	サンドイッチ	noun		sandwich	1058580	12000
+市	し	noun		city	1308090	12000
+字	じ	noun		letter; character	1315130	12000
+叱る	しかる	verb-1		to scold	1319580	12000
+〜式	しき	suffix,noun		~ ceremony; ~ style	1319060	12000
+しっかり	しっかり	verb-3,adverb		firmly, steady	1594400	12000
+しばらく	しばらく	verb-3,adverb		little while	1304420	12000
+ジャム	ジャム	noun		jam	1065680	12000
+知らせる	しらせる	verb-2		to notify	1420410	12000
+スーツ	スーツ	noun		suit	1066680	12000
+スーツケース	スーツケース	noun		suitcase	1066690	12000
+スーパー	スーパー	noun		supermarket	1066710	12000
+空く	すく	verb-1		to be empty (in reference to people), to be less crowded	1586265	12000
+スクリーン	スクリーン	noun		screen	1068550	12000
+凄い	すごい	i-adj		terrific, great	1374550	12000
+すっかり	すっかり	adverb		all, completely	1006110	12000
+すっと	すっと	verb-3,adverb		straight, quickly	1006140	12000
+ステーキ	ステーキ	noun		steak	1070280	12000
+ステレオ	ステレオ	noun		stereo	1070650	12000
+すり	すり	noun		pickpocket	1567450	12000
+すると	すると	conjunction		and, then	1006280	12000
+〜製	せい	suffix,noun		made in ~	1380580	12000
+育てる	そだてる	verb-2		to raise (v.t.); to bring up	1160570	12000
+ソフト	ソフト	noun,na-adj		soft; soft hat; software	1075500	12000
+それで	それで	conjunction		and (conj.), thereupon, because of that	1007000	12000
+それに	それに	conjunction		moreover; besides	1007040	12000
+それほど	それほど	adverb		to that degree; extent	1007060	12000
+そろそろ	そろそろ	adverb		gradually, soon	1345605	12000
+そんな	そんな	adnominal		such, like that, that sort of	1007130	12000
+そんなに	そんなに	adverb		so much, like that	2008740	12000
+大学生	だいがくせい	noun		college student, university student	1413260	12000
+タイプ	タイプ	noun		type, style	1075940	12000
+だから	だから	conjunction		so; therefore	1007310	12000
+建てる	たてる	verb-2		to build	1257330	12000
+立てる	たてる	verb-2		to stand (something) up, to erect (something)	1551530	12000
+たまに	たまに	adverb		occasionally	1634500	12000
+チェック	チェック	noun,verb-3		check	1077550	12000
+力	ちから	noun		strength, power	1554820	12000
+ちっとも	ちっとも	adverb		not at all (neg. verb)	1007560	12000
+〜ちゃん	ちゃん	suffix		suffix for familiar (female) person	1007660	12000
+〜月	つき	suffix,noun		month	1255430	12000
+点く	つく	verb-1		to be started, to be switched on	1441400	12000
+伝える	つたえる	verb-2		to convey (a message); to tell, to report	1441870	12000
+続く	つづく	verb-1		to be continued	1405790	12000
+〜続ける	つづける	suffix,verb-2		to continue doing ~	1405800	12000
+テキスト	テキスト	noun		text; text book	1079290	12000
+テニス	テニス	noun		tennis	1080000	12000
+天気予報	てんきよほう	noun		weather forecast	1438770	12000
+とうとう	とうとう	adverb		finally, at last	1449890	12000
+遠く	とおく	noun,adverb		far away, distant	1177820	12000
+通り	とおり	noun		~ Street, ~ Avenue	1432920	12000
+床屋	とこや	noun		barber's (shop)	1349410	12000
+届ける	とどける	verb-2		to deliver (v.t.)	1457210	12000
+止める	とめる	verb-2		to stop (something)	1310670	12000
+どんどん	どんどん	adverb		quickly and steadily; at a rapid pace	1009320	12000
+直る	なおる	verb-1		to be fixed	2846390	12000
+中々	なかなか	na-adj,adverb		very, considerably, quite	1599420	12000
+泣く	なく	verb-1		to cry	1229840	12000
+無くなる	なくなる	verb-1		to disappear, to get lost	1529550	12000
+亡くなる	なくなる	verb-1		to pass away	1518540	12000
+なさる	なさる	verb-1		-- honorific expression for する --	1157090	12000
+なるべく	なるべく	adverb		if possible, as much as possible	1375620	12000
+なるほど	なるほど	interjection		I see; I now understand	1375820	12000
+寝坊	ねぼう	noun,verb-3,na-adj		sleeping in late	1360320	12000
+パート	パート	noun		part time (esp. female part time employees)	1100810	12000
+〜ばかり	ばかり	suffix,particle		just did ~, only	1010240	12000
+パソコン	パソコン	noun		(personal) computer	1101570	12000
+はっきり	はっきり	adverb		clearly, distinctly	1010150	12000
+パパ	パパ	noun		papa, daddy	1102140	12000
+ハンバーグ	ハンバーグ	noun		hamburger steak	1096870	12000
+ピアノ	ピアノ	noun		piano	1106400	12000
+ひげ	ひげ	noun		beard	1601810	12000
+非常に	ひじょうに	adverb		extremely; very	1484930	12000
+びっくり	びっくり	verb-3,adverb		to be surprised	1226360	12000
+ひどい	ひどい	i-adj		terrible, awful, unfair, cruel	1602060	12000
+開く	ひらく	verb-1		to open; to hold (an event)	1202440	12000
+ビル	ビル	noun		(abbr.) building	1106010	12000
+ファックス	ファックス	noun,verb-3		fax	1108180	12000
+プレゼント	プレゼント	noun,verb-3		present, gift	1116840	12000
+別	べつ	noun		distinction, different	1509430	12000
+ベル	ベル	noun		bell	1120010	12000
+ほとんど	ほとんど	adverb		mostly, almost	1522050	12000
+まず	まず	adverb		first (of all), to start with	1387240	12000
+〜まま	まま	suffix,noun,adverb		as it is	1585410	12000
+もし	もし	adverb		if	1012500	12000
+もちろん	もちろん	adverb		certainly, of course	1535780	12000
+焼く	やく	verb-1		to bake, to grill	1350600	12000
+焼ける	やける	verb-2		to burn, to be roasted	1350610	12000
+〜やすい	やすい	suffix,i-adj		easy to do ~	1156990	12000
+痩せる	やせる	verb-2		to lose weight	1605510	12000
+やっと	やっと	adverb		at last, finally	1012800	12000
+やはり	やはり	adverb		as I thought, absolutely	2772770	12000
+止む	やむ	verb-1		to cease, to stop	1310640	12000
+止める	やめる	verb-2		to end, to stop	1310680	12000
+揺れる	ゆれる	verb-2		to shake, to sway	1545710	12000
+用	よう	noun		errand, task, business (to take care of)	1546200	12000
+様	よう	noun		way, manner, kind	1605840	12000
+よろしい	よろしい	i-adj		(hon.) good, OK, all right	1224880	12000
+レジ	レジ	noun		register	1145130	12000
+レポート	レポート	noun,verb-3		report	1145990	12000
+ワープロ	ワープロ	noun		word processor	1148520	12000
+沸く	わく	verb-1		to boil, to grow hot	1606680	12000
+割れる	われる	verb-2		to break	1208020	12000
+聞こえる	きこえる	verb-2		to be heard, to be audible	1591150	12250
+取り替える	とりかえる	verb-2		to exchange, to replace	1326830	12250
+用事	ようじ	noun		business to take care of; tasks; errands	1546300	12250
+以外	いがい	noun		other than, with the exception of, excepting	1155090	12750
+治る	なおる	verb-1		to get better; to recover from illness (v.i.)	1599400	12750
+尋ねる	たずねる	verb-2		to inquire (same as 質問する)	1369940	13250
+塗る	ぬる	verb-1		to paint, to plaster	1444270	13250
+程	ほど	noun,adverb		degree, extent	1436510	13250
+汚れる	よごれる	verb-2		to become dirty	1179005	13250
+勝つ	かつ	verb-1		to win	1346150	13750
+〜にくい	にくい	i-adj,suffix		difficult to do ~	2772730	13750
+恥ずかしい	はずかしい	i-adj		ashamed, embarrassed	1421630	13750
+光る	ひかる	verb-1		to shine, to glitter	1272820	13750
+固い	かたい	i-adj		solid, hard, firm	1257110	14250
+滑る	すべる	verb-1		to slide, to slip	1208640	14250
+泊まる	とまる	verb-1		to stay (over night) (v.i.)	1474850	14250
+匂い	におい	noun		odor, smell	1599760	14250
+似る	にる	verb-2		to resemble, to be similar	1314600	14250
+負ける	まける	verb-2		to lose (a game) (v.i.), to be defeated	1497980	14250
+随分	ずいぶん	adverb		extremely	1372800	14750
+眠い	ねむい	i-adj		sleepy, drowsy	1529330	14750
+失礼	しつれい	noun,verb-3,na-adj		discourtesy, impoliteness; Excuse me	1320230	15250
+拝見	はいけん	noun,verb-3		(humble) (polite) seeing, look at	1472270	15250
+間違える	まちがえる	verb-2		to make a mistake	1215330	15250
+謝る	あやまる	verb-1		to apologize	1323010	15750
+差し上げる	さしあげる	verb-2		-- humble expression for あげる --	1291270	15750
+喉	のど	noun		throat	1600280	15750
+歯医者	はいしゃ	noun		dentist	1313080	15750
+味噌	みそ	noun		miso, bean paste	1527040	15750
+寂しい	さびしい	i-adj		lonely, lonesome	1579720	16250
+珍しい	めずらしい	i-adj		unusual, rare	1431850	16250
+忘れ物	わすれもの	noun		lost article, something forgotten	1519230	16250
+変える	かえる	verb-2		to change, to alter, to vary	1510650	16750
+過ぎる	すぎる	verb-2		to exceed, to go beyond	1195970	16750
+悲しい	かなしい	i-adj		sad, sorrowful	1483190	17250
+捕まえる	つかまえる	verb-2		to catch, to arrest	1597780	17250
+つもり	つもり	noun		intention, plan	1382980	17250
+釣る	つる	verb-1		to fish	1434120	17250
+参る	まいる	verb-1		humble expression for 行く and 来る	1302070	17250
+ごみ	ごみ	noun		trash, garbage	1369900	17750
+触る	さわる	verb-1		to touch, to feel	1357980	17750
+真面目	まじめ	noun,na-adj		diligent, serious	1364360	17750
+予習	よしゅう	noun,verb-3		preparation of lessons (for class)	1543070	17750
+折る	おる	verb-1		to snap, to break; to bend	1385910	18250
+お礼	おれい	noun		expression of gratitude; thanking; gift of appreciation; bow	1270810	18250
+片付ける	かたづける	verb-2		to (clean) tidy up (v.t.), to put away	1511790	18250
+けんか	けんか	noun,verb-3		quarrel	1257040	18250
+復習	ふくしゅう	noun,verb-3		review (of lessons), revision	1500800	18250
+見つける	みつける	verb-2		to discover, to find (v.t.)	1604570	18250
+移る	うつる	verb-1		to move (from a house); to transfer (from a department); to shift	1158210	18750
+済む	すむ	verb-1		to finish, to end	1295070	18750
+直す	なおす	verb-1		to correct (v.t.); to fix	1599390	18750
+眠る	ねむる	verb-1		to sleep	1529390	19250
+拾う	ひろう	verb-1		to pick up (something), to find	1332570	19250
+褒める	ほめる	verb-2		to praise; to say nice things	1603550	19250
+足す	たす	verb-1		to add (numbers)	1404700	19750
+足りる	たりる	verb-2		to be sufficient; to be enough	1404740	20250
+鳴る	なる	verb-1		to sound, to ring (v.i.)	1532910	20250
+濡れる	ぬれる	verb-2		to get wet	1467620	20250
+調べる	しらべる	verb-2		to check; to look up; to inquire; to search	1429060	20750
+はず	はず			it should be so	1476430	20750
+慣れる	なれる	verb-2		to grow accustomed to	1212670	21250
+億	おく	noun		hundred million	1182620	21750
+投げる	なげる	verb-2		to pitch, to cast away	1447000	21750
+戻る	もどる	verb-1		to return (v.i.); to come back	1535880	21750
+浅い	あさい	i-adj		shallow, superficial	1390800	22250
+植える	うえる	verb-2		to plant	1357250	22250
+うかがう	うかがう	verb-1		to ask	1305700	22250
+太る	ふとる	verb-1		to gain weight	1408220	22250
+召し上がる	めしあがる	verb-1		-- honorific form of 食べる (たべる) and 飲む (のむ) --	1346370	22250
+寄る	よる	verb-1		to stop by	1219680	22250
+祈る	いのる	verb-1		to pray; to wish	1222770	22750
+込む	こむ	verb-1		to be crowded	1593410	22750
+捨てる	すてる	verb-2		throw away (trash), dump, discard	1322320	22750
+手伝う	てつだう	verb-1		to help	1328190	22750
+ぶどう	ぶどう	noun		grapes	1499230	22750
+回る	まわる	verb-1		to go around, to revolve	1604300	22750
+遅れる	おくれる	verb-2		to (be) become late	1589040	23250
+挙げる	あげる	verb-2		to give	2864818	100000
+おいでになる	おいでになる	verb-1,expression		(hon.) to be	1001180	100000
+お陰	おかげ	noun		thanks or owing to	1001640	100000
+〜おき	おき	suffix		after every ~	2854117	100000
+お子さん	おこさん	noun		(someone else's) child (polite)	1002000	100000
+お祭り	おまつり	noun		festival	1604135	100000
+お見舞い	おみまい	noun		calling on someone who is ill, visit	1001870	100000
+〜家	か	suffix		person who is specialized in ~	2220280	100000
+〜軒	けん	counter,suffix		counter for houses	2078590	100000
+〜代	だい	suffix,noun		~ age; period	1982860	100000
+建て	だて	suffix		~ storied, separate housing	2609780	100000
+〜町	ちょう	suffix,noun		the town of ~	2853569	100000
+都	と	noun		metropolitan	1621470	100000
+もうすぐ	もうすぐ	adverb,expression		very soon; in a few moments; days	2015610	100000

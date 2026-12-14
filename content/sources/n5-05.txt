@@ -1,0 +1,69 @@
+# Động từ
+行く ;; いく ;; verb-1 ;; đi ;; HÀNH ;; {明日|あした}、{東京|とうきょう}へ{行|い}きます。 ;; Ngày mai tôi đi Tokyo. ;; verbs,transport
+来る ;; くる ;; verb-3 ;; đến ;; LAI ;; {友達|ともだち}が{家|いえ}に{来|き}ます。 ;; Bạn tôi sẽ đến nhà. ;; verbs
+帰る ;; かえる ;; verb-1 ;; về (nhà, nước) ;; QUY ;; {六時|ろくじ}に{家|いえ}へ{帰|かえ}ります。 ;; Tôi về nhà lúc sáu giờ. ;; verbs
+する ;; する ;; verb-3 ;; làm ;;  ;; {週末|しゅうまつ}はテニスをします。 ;; Cuối tuần tôi chơi tennis. ;; verbs
+食べる ;; たべる ;; verb-2 ;; ăn ;; THỰC ;; {毎朝|まいあさ}パンを{食|た}べます。 ;; Sáng nào tôi cũng ăn bánh mì. ;; verbs,food
+飲む ;; のむ ;; verb-1 ;; uống ;; ẨM ;; {水|みず}をたくさん{飲|の}みましょう。 ;; Hãy uống nhiều nước. ;; verbs,food
+見る ;; みる ;; verb-2 ;; xem, nhìn ;; KIẾN ;; {夜|よる}、テレビを{見|み}ます。 ;; Buổi tối tôi xem tivi. ;; verbs
+聞く ;; きく ;; verb-1 ;; nghe; hỏi ;; VĂN ;; {先生|せんせい}に{聞|き}いてください。 ;; Hãy hỏi giáo viên. ;; verbs
+読む ;; よむ ;; verb-1 ;; đọc ;; ĐỘC ;; {電車|でんしゃ}で{本|ほん}を{読|よ}みます。 ;; Tôi đọc sách trên tàu. ;; verbs
+書く ;; かく ;; verb-1 ;; viết ;; THƯ ;; ノートに{名前|なまえ}を{書|か}きます。 ;; Viết tên vào vở. ;; verbs
+話す ;; はなす ;; verb-1 ;; nói chuyện ;; THOẠI ;; {日本語|にほんご}で{話|はな}しましょう。 ;; Hãy nói chuyện bằng tiếng Nhật. ;; verbs
+言う ;; いう ;; verb-1 ;; nói ;; NGÔN ;; もう{一度|いちど}{言|い}ってください。 ;; Xin hãy nói lại một lần nữa. ;; verbs
+買う ;; かう ;; verb-1 ;; mua ;; MÃI ;; スーパーで{野菜|やさい}を{買|か}います。 ;; Tôi mua rau ở siêu thị. ;; verbs,shopping
+売る ;; うる ;; verb-1 ;; bán ;; MẠI ;; この{店|みせ}は{古|ふる}い{本|ほん}を{売|う}っています。 ;; Cửa hàng này bán sách cũ. ;; verbs,shopping
+会う ;; あう ;; verb-1 ;; gặp ;; HỘI ;; {駅|えき}で{友達|ともだち}に{会|あ}います。 ;; Tôi gặp bạn ở ga. ;; verbs
+待つ ;; まつ ;; verb-1 ;; đợi, chờ ;; ĐÃI ;; ちょっと{待|ま}ってください。 ;; Xin đợi một chút. ;; verbs
+持つ ;; もつ ;; verb-1 ;; cầm, mang; có ;; TRÌ ;; {重|おも}い{荷物|にもつ}を{持|も}ちましょうか。 ;; Để tôi xách hành lý nặng giúp nhé? ;; verbs
+使う ;; つかう ;; verb-1 ;; dùng, sử dụng ;; SỬ ;; このパソコンを{使|つか}ってもいいですか。 ;; Tôi dùng máy tính này được không? ;; verbs
+作る ;; つくる ;; verb-1 ;; làm, chế tạo, nấu ;; TÁC ;; {母|はは}は{毎日|まいにち}{料理|りょうり}を{作|つく}ります。 ;; Mẹ tôi nấu ăn mỗi ngày. ;; verbs,food
+休む ;; やすむ ;; verb-1 ;; nghỉ ngơi; nghỉ (học, làm) ;; HƯU ;; {疲|つか}れたから、{少|すこ}し{休|やす}みます。 ;; Mệt rồi nên tôi nghỉ một chút. ;; verbs
+働く ;; はたらく ;; verb-1 ;; làm việc ;; ĐỘNG ;; {姉|あね}は{病院|びょういん}で{働|はたら}いています。 ;; Chị tôi làm việc ở bệnh viện. ;; verbs,work
+起きる ;; おきる ;; verb-2 ;; thức dậy ;; KHỞI ;; {毎朝|まいあさ}{六時|ろくじ}に{起|お}きます。 ;; Sáng nào tôi cũng dậy lúc sáu giờ. ;; verbs
+寝る ;; ねる ;; verb-2 ;; ngủ, đi ngủ ;; TẨM ;; {昨日|きのう}は{十一時|じゅういちじ}に{寝|ね}ました。 ;; Hôm qua tôi ngủ lúc mười một giờ. ;; verbs
+入る ;; はいる ;; verb-1 ;; vào ;; NHẬP ;; {部屋|へや}に{入|はい}ってもいいですか。 ;; Tôi vào phòng được không? ;; verbs
+出る ;; でる ;; verb-2 ;; ra, rời khỏi ;; XUẤT ;; {八時|はちじ}に{家|いえ}を{出|で}ます。 ;; Tôi rời nhà lúc tám giờ. ;; verbs
+出す ;; だす ;; verb-1 ;; đưa ra, nộp, gửi ;; XUẤT ;; {宿題|しゅくだい}を{出|だ}してください。 ;; Hãy nộp bài tập về nhà. ;; verbs
+乗る ;; のる ;; verb-1 ;; lên (xe, tàu), đi (phương tiện) ;; THỪA ;; {駅|えき}でバスに{乗|の}ります。 ;; Tôi lên xe buýt ở ga. ;; verbs,transport
+降りる ;; おりる ;; verb-2 ;; xuống (xe, tàu) ;; GIÁNG ;; {次|つぎ}の{駅|えき}で{降|お}ります。 ;; Tôi xuống ở ga tiếp theo. ;; verbs,transport
+歩く ;; あるく ;; verb-1 ;; đi bộ ;; BỘ ;; {駅|えき}まで{歩|ある}いて{行|い}きます。 ;; Tôi đi bộ đến ga. ;; verbs
+走る ;; はしる ;; verb-1 ;; chạy ;; TẨU ;; {毎朝|まいあさ}{公園|こうえん}を{走|はし}ります。 ;; Sáng nào tôi cũng chạy ở công viên. ;; verbs
+泳ぐ ;; およぐ ;; verb-1 ;; bơi ;; VỊNH ;; {私|わたし}は{泳|およ}ぐのが{好|す}きです。 ;; Tôi thích bơi. ;; verbs,hobbies
+遊ぶ ;; あそぶ ;; verb-1 ;; chơi ;; DU ;; {子供|こども}たちが{庭|にわ}で{遊|あそ}んでいます。 ;; Bọn trẻ đang chơi ngoài vườn. ;; verbs
+習う ;; ならう ;; verb-1 ;; học (từ ai đó) ;; TẬP ;; {日本人|にほんじん}の{先生|せんせい}にピアノを{習|なら}っています。 ;; Tôi đang học piano với một giáo viên người Nhật. ;; verbs,school
+教える ;; おしえる ;; verb-2 ;; dạy; chỉ cho ;; GIÁO ;; {駅|えき}への{道|みち}を{教|おし}えてください。 ;; Xin chỉ cho tôi đường đến ga. ;; verbs,school
+覚える ;; おぼえる ;; verb-2 ;; nhớ, ghi nhớ ;; GIÁC ;; {新|あたら}しい{言葉|ことば}を{覚|おぼ}えました。 ;; Tôi đã nhớ được từ mới. ;; verbs,school
+忘れる ;; わすれる ;; verb-2 ;; quên ;; VONG ;; {宿題|しゅくだい}を{忘|わす}れました。 ;; Em quên bài tập về nhà rồi. ;; verbs
+分かる ;; わかる ;; verb-1 ;; hiểu, biết ;; PHÂN ;; {日本語|にほんご}が{少|すこ}し{分|わ}かります。 ;; Tôi hiểu một chút tiếng Nhật. ;; verbs
+知る ;; しる ;; verb-1 ;; biết ;; TRI ;; {田中|たなか}さんの{電話番号|でんわばんごう}を{知|し}っていますか。 ;; Bạn có biết số điện thoại của anh Tanaka không? ;; verbs
+思う ;; おもう ;; verb-1 ;; nghĩ ;; TƯ ;; {明日|あした}は{雨|あめ}だと{思|おも}います。 ;; Tôi nghĩ ngày mai trời mưa. ;; verbs
+ある ;; ある ;; verb-1 ;; có (đồ vật), ở ;;  ;; {机|つくえ}の{上|うえ}に{本|ほん}があります。 ;; Trên bàn có quyển sách. ;; verbs
+いる ;; いる ;; verb-2 ;; có (người, động vật), ở ;;  ;; {教室|きょうしつ}に{先生|せんせい}がいます。 ;; Trong lớp có giáo viên. ;; verbs
+開ける ;; あける ;; verb-2 ;; mở (cái gì đó) ;; KHAI ;; {窓|まど}を{開|あ}けてください。 ;; Hãy mở cửa sổ ra. ;; verbs
+閉める ;; しめる ;; verb-2 ;; đóng (cái gì đó) ;; BẾ ;; ドアを{閉|し}めましょうか。 ;; Tôi đóng cửa lại nhé? ;; verbs
+始まる ;; はじまる ;; verb-1 ;; bắt đầu (tự động từ) ;; THỦY ;; {授業|じゅぎょう}は{九時|くじ}に{始|はじ}まります。 ;; Giờ học bắt đầu lúc chín giờ. ;; verbs
+終わる ;; おわる ;; verb-1 ;; kết thúc ;; CHUNG ;; {仕事|しごと}は{五時|ごじ}に{終|お}わります。 ;; Công việc kết thúc lúc năm giờ. ;; verbs
+立つ ;; たつ ;; verb-1 ;; đứng ;; LẬP ;; {名前|なまえ}を{呼|よ}ばれたら、{立|た}ってください。 ;; Khi được gọi tên, hãy đứng lên. ;; verbs
+座る ;; すわる ;; verb-1 ;; ngồi ;; TỌA ;; どうぞ、{座|すわ}ってください。 ;; Mời bạn ngồi. ;; verbs
+住む ;; すむ ;; verb-1 ;; sống, cư trú ;; TRÚ ;; {私|わたし}は{大阪|おおさか}に{住|す}んでいます。 ;; Tôi sống ở Osaka. ;; verbs
+着る ;; きる ;; verb-2 ;; mặc (áo) ;; TRƯỚC ;; {寒|さむ}いから、コートを{着|き}ます。 ;; Lạnh nên tôi mặc áo khoác. ;; verbs,clothes
+脱ぐ ;; ぬぐ ;; verb-1 ;; cởi (quần áo, giày) ;; THOÁT ;; {玄関|げんかん}で{靴|くつ}を{脱|ぬ}ぎます。 ;; Cởi giày ở lối vào. ;; verbs,clothes
+洗う ;; あらう ;; verb-1 ;; rửa, giặt ;; TẨY ;; {食事|しょくじ}の{後|あと}で{皿|さら}を{洗|あら}います。 ;; Sau bữa ăn tôi rửa bát. ;; verbs,home
+撮る ;; とる ;; verb-1 ;; chụp (ảnh) ;; TOÁT ;; {一緒|いっしょ}に{写真|しゃしん}を{撮|と}りましょう。 ;; Cùng chụp ảnh đi. ;; verbs,hobbies
+取る ;; とる ;; verb-1 ;; lấy, cầm lấy ;; THỦ ;; その{塩|しお}を{取|と}ってください。 ;; Lấy giúp tôi lọ muối đó. ;; verbs
+貸す ;; かす ;; verb-1 ;; cho mượn ;; THẢI ;; ペンを{貸|か}してくれませんか。 ;; Cho tôi mượn cây bút được không? ;; verbs
+借りる ;; かりる ;; verb-2 ;; mượn ;; TÁ ;; {図書館|としょかん}で{本|ほん}を{借|か}りました。 ;; Tôi đã mượn sách ở thư viện. ;; verbs
+返す ;; かえす ;; verb-1 ;; trả lại ;; PHẢN ;; {来週|らいしゅう}{本|ほん}を{返|かえ}します。 ;; Tuần sau tôi sẽ trả sách. ;; verbs
+あげる ;; あげる ;; verb-2 ;; cho, tặng ;;  ;; {妹|いもうと}に{誕生日|たんじょうび}のプレゼントをあげました。 ;; Tôi đã tặng quà sinh nhật cho em gái. ;; verbs
+もらう ;; もらう ;; verb-1 ;; nhận ;;  ;; {友達|ともだち}から{手紙|てがみ}をもらいました。 ;; Tôi đã nhận thư từ bạn. ;; verbs
+呼ぶ ;; よぶ ;; verb-1 ;; gọi ;; HÔ ;; タクシーを{呼|よ}んでください。 ;; Hãy gọi taxi giúp tôi. ;; verbs
+答える ;; こたえる ;; verb-2 ;; trả lời ;; ĐÁP ;; {質問|しつもん}に{答|こた}えてください。 ;; Hãy trả lời câu hỏi. ;; verbs,school
+並ぶ ;; ならぶ ;; verb-1 ;; xếp hàng ;; TỊNH ;; {人気|にんき}の{店|みせ}の{前|まえ}に{人|ひと}が{並|なら}んでいます。 ;; Người ta xếp hàng trước quán nổi tiếng. ;; verbs
+曲がる ;; まがる ;; verb-1 ;; rẽ, quẹo ;; KHÚC ;; {次|つぎ}の{角|かど}を{右|みぎ}に{曲|ま}がってください。 ;; Hãy rẽ phải ở góc đường tiếp theo. ;; verbs,transport
+渡る ;; わたる ;; verb-1 ;; băng qua (đường, cầu) ;; ĐỘ ;; {橋|はし}を{渡|わた}って、{左|ひだり}に{行|い}きます。 ;; Qua cầu rồi đi về bên trái. ;; verbs,transport
+降る ;; ふる ;; verb-1 ;; rơi (mưa, tuyết) ;; GIÁNG ;; {朝|あさ}から{雨|あめ}が{降|ふ}っています。 ;; Mưa từ sáng tới giờ. ;; verbs,weather
+吸う ;; すう ;; verb-1 ;; hút (thuốc); hít ;; HẤP ;; ここでたばこを{吸|す}わないでください。 ;; Xin đừng hút thuốc ở đây. ;; verbs
+弾く ;; ひく ;; verb-1 ;; chơi (đàn) ;; ĐÀN ;; {姉|あね}はギターを{弾|ひ}きます。 ;; Chị tôi chơi ghi-ta. ;; verbs,hobbies
+歌う ;; うたう ;; verb-1 ;; hát ;; CA ;; カラオケで{歌|うた}いましょう。 ;; Đi hát karaoke đi. ;; verbs,hobbies
+死ぬ ;; しぬ ;; verb-1 ;; chết ;; TỬ ;; {祖父|そふ}は{去年|きょねん}{死|し}にました。 ;; Ông tôi đã mất năm ngoái. ;; verbs

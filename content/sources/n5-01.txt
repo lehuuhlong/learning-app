@@ -1,0 +1,60 @@
+# Người, gia đình, đại từ
+私 ;; わたし ;; pronoun ;; tôi ;; TƯ ;; {私|わたし}は{学生|がくせい}です。 ;; Tôi là sinh viên. ;; people
+あなた ;; あなた ;; pronoun ;; bạn, anh, chị (ngôi thứ hai) ;;  ;; あなたのお{名前|なまえ}は? ;; Tên bạn là gì? ;; people
+彼 ;; かれ ;; pronoun ;; anh ấy; bạn trai ;; BỈ ;; {彼|かれ}は{医者|いしゃ}です。 ;; Anh ấy là bác sĩ. ;; people
+彼女 ;; かのじょ ;; pronoun ;; cô ấy; bạn gái ;; BỈ NỮ ;; {彼女|かのじょ}はとても{親切|しんせつ}です。 ;; Cô ấy rất tốt bụng. ;; people
+人 ;; ひと ;; noun ;; người ;; NHÂN ;; あの{人|ひと}はだれですか。 ;; Người kia là ai vậy? ;; people
+男 ;; おとこ ;; noun ;; đàn ông, nam ;; NAM ;; {男|おとこ}の{人|ひと}が{三人|さんにん}います。 ;; Có ba người đàn ông. ;; people
+女 ;; おんな ;; noun ;; phụ nữ, nữ ;; NỮ ;; {女|おんな}の{子|こ}が{歌|うた}っています。 ;; Bé gái đang hát. ;; people
+子供 ;; こども ;; noun ;; trẻ em, con cái ;; TỬ CUNG ;; {子供|こども}が{公園|こうえん}で{遊|あそ}んでいます。 ;; Trẻ con đang chơi ở công viên. ;; people,family
+大人 ;; おとな ;; noun ;; người lớn ;; ĐẠI NHÂN ;; {大人|おとな}は{千円|せんえん}です。 ;; Vé người lớn là 1.000 yên. ;; people
+友達 ;; ともだち ;; noun ;; bạn bè ;; HỮU ĐẠT ;; {週末|しゅうまつ}は{友達|ともだち}と{映画|えいが}を{見|み}ます。 ;; Cuối tuần tôi xem phim với bạn. ;; people
+先生 ;; せんせい ;; noun ;; giáo viên, thầy cô; bác sĩ ;; TIÊN SINH ;; {田中|たなか}{先生|せんせい}は{優|やさ}しいです。 ;; Thầy Tanaka rất hiền. ;; people,school
+学生 ;; がくせい ;; noun ;; học sinh, sinh viên ;; HỌC SINH ;; {私|わたし}は{大学|だいがく}の{学生|がくせい}です。 ;; Tôi là sinh viên đại học. ;; people,school
+医者 ;; いしゃ ;; noun ;; bác sĩ ;; Y GIẢ ;; {熱|ねつ}があるので、{医者|いしゃ}に{行|い}きます。 ;; Vì bị sốt nên tôi đi khám bác sĩ. ;; people,health
+家族 ;; かぞく ;; noun ;; gia đình ;; GIA TỘC ;; {私|わたし}の{家族|かぞく}は{四人|よにん}です。 ;; Gia đình tôi có bốn người. ;; family
+父 ;; ちち ;; noun ;; bố (của mình) ;; PHỤ ;; {父|ちち}は{会社員|かいしゃいん}です。 ;; Bố tôi là nhân viên công ty. ;; family
+母 ;; はは ;; noun ;; mẹ (của mình) ;; MẪU ;; {母|はは}は{料理|りょうり}が{上手|じょうず}です。 ;; Mẹ tôi nấu ăn giỏi. ;; family
+お父さん ;; おとうさん ;; noun ;; bố (cách gọi lịch sự, bố người khác) ;; PHỤ ;; お{父|とう}さんはお{元気|げんき}ですか。 ;; Bố bạn có khỏe không? ;; family
+お母さん ;; おかあさん ;; noun ;; mẹ (cách gọi lịch sự, mẹ người khác) ;; MẪU ;; お{母|かあ}さん、ただいま。 ;; Mẹ ơi, con về rồi. ;; family
+兄 ;; あに ;; noun ;; anh trai (của mình) ;; HUYNH ;; {兄|あに}は{東京|とうきょう}に{住|す}んでいます。 ;; Anh trai tôi sống ở Tokyo. ;; family
+姉 ;; あね ;; noun ;; chị gái (của mình) ;; TỶ ;; {姉|あね}は{銀行|ぎんこう}で{働|はたら}いています。 ;; Chị gái tôi làm việc ở ngân hàng. ;; family
+弟 ;; おとうと ;; noun ;; em trai ;; ĐỆ ;; {弟|おとうと}は{十歳|じゅっさい}です。 ;; Em trai tôi mười tuổi. ;; family
+妹 ;; いもうと ;; noun ;; em gái ;; MUỘI ;; {妹|いもうと}と{一緒|いっしょ}に{買|か}い{物|もの}に{行|い}きました。 ;; Tôi đã đi mua sắm cùng em gái. ;; family
+お兄さん ;; おにいさん ;; noun ;; anh trai (lịch sự, anh người khác) ;; HUYNH ;; お{兄|にい}さんは{何|なん}{歳|さい}ですか。 ;; Anh trai bạn bao nhiêu tuổi? ;; family
+お姉さん ;; おねえさん ;; noun ;; chị gái (lịch sự, chị người khác) ;; TỶ ;; お{姉|ねえ}さんはきれいですね。 ;; Chị gái bạn xinh nhỉ. ;; family
+両親 ;; りょうしん ;; noun ;; bố mẹ ;; LƯỠNG THÂN ;; {両親|りょうしん}はベトナムにいます。 ;; Bố mẹ tôi ở Việt Nam. ;; family
+兄弟 ;; きょうだい ;; noun ;; anh chị em ;; HUYNH ĐỆ ;; {兄弟|きょうだい}はいますか。 ;; Bạn có anh chị em không? ;; family
+これ ;; これ ;; pronoun ;; cái này ;;  ;; これは{私|わたし}の{本|ほん}です。 ;; Đây là sách của tôi. ;; demonstratives
+それ ;; それ ;; pronoun ;; cái đó ;;  ;; それは{何|なん}ですか。 ;; Đó là cái gì vậy? ;; demonstratives
+あれ ;; あれ ;; pronoun ;; cái kia ;;  ;; あれは{富士山|ふじさん}です。 ;; Kia là núi Phú Sĩ. ;; demonstratives
+どれ ;; どれ ;; pronoun ;; cái nào ;;  ;; あなたの{傘|かさ}はどれですか。 ;; Ô của bạn là cái nào? ;; demonstratives,questions
+ここ ;; ここ ;; pronoun ;; chỗ này, ở đây ;;  ;; ここは{図書館|としょかん}です。 ;; Đây là thư viện. ;; demonstratives,places
+そこ ;; そこ ;; pronoun ;; chỗ đó, ở đó ;;  ;; そこに{座|すわ}ってください。 ;; Mời ngồi ở chỗ đó. ;; demonstratives,places
+あそこ ;; あそこ ;; pronoun ;; chỗ kia, đằng kia ;;  ;; トイレはあそこです。 ;; Nhà vệ sinh ở đằng kia. ;; demonstratives,places
+どこ ;; どこ ;; pronoun ;; ở đâu ;;  ;; {駅|えき}はどこですか。 ;; Nhà ga ở đâu vậy? ;; questions,places
+だれ ;; だれ ;; pronoun ;; ai ;;  ;; あの{人|ひと}はだれですか。 ;; Người kia là ai? ;; questions
+何 ;; なに ;; pronoun ;; cái gì ;; HÀ ;; {朝|あさ}ごはんに{何|なに}を{食|た}べましたか。 ;; Bữa sáng bạn đã ăn gì? ;; questions
+いつ ;; いつ ;; pronoun ;; khi nào ;;  ;; {誕生日|たんじょうび}はいつですか。 ;; Sinh nhật bạn là khi nào? ;; questions,time
+どうして ;; どうして ;; adverb ;; tại sao ;;  ;; どうして{昨日|きのう}{来|こ}なかったんですか。 ;; Tại sao hôm qua bạn không đến? ;; questions
+いくら ;; いくら ;; adverb ;; bao nhiêu (tiền) ;;  ;; このかばんはいくらですか。 ;; Cái túi này bao nhiêu tiền? ;; questions,shopping
+いくつ ;; いくつ ;; adverb ;; mấy cái; mấy tuổi ;;  ;; りんごはいくつありますか。 ;; Có mấy quả táo? ;; questions,numbers
+こんにちは ;; こんにちは ;; expression ;; xin chào (ban ngày) ;;  ;; こんにちは、いい{天気|てんき}ですね。 ;; Xin chào, trời đẹp nhỉ. ;; greetings
+おはようございます ;; おはようございます ;; expression ;; chào buổi sáng ;;  ;; {先生|せんせい}、おはようございます。 ;; Em chào thầy ạ (buổi sáng). ;; greetings
+こんばんは ;; こんばんは ;; expression ;; chào buổi tối ;;  ;; こんばんは、お{元気|げんき}ですか。 ;; Chào buổi tối, bạn khỏe không? ;; greetings
+ありがとう ;; ありがとう ;; expression ;; cảm ơn ;;  ;; {手伝|てつだ}ってくれて、ありがとう。 ;; Cảm ơn vì đã giúp mình. ;; greetings
+すみません ;; すみません ;; expression ;; xin lỗi; làm phiền một chút ;;  ;; すみません、{駅|えき}はどこですか。 ;; Xin lỗi, cho hỏi nhà ga ở đâu ạ? ;; greetings
+さようなら ;; さようなら ;; expression ;; tạm biệt ;;  ;; みなさん、さようなら。 ;; Tạm biệt mọi người. ;; greetings
+おやすみなさい ;; おやすみなさい ;; expression ;; chúc ngủ ngon ;;  ;; もう{遅|おそ}いですね。おやすみなさい。 ;; Muộn rồi nhỉ. Chúc ngủ ngon. ;; greetings
+いただきます ;; いただきます ;; expression ;; mời mọi người ăn (nói trước bữa ăn) ;;  ;; では、いただきます。 ;; Vậy thì, mời mọi người ăn ạ. ;; greetings,food
+ごちそうさまでした ;; ごちそうさまでした ;; expression ;; cảm ơn vì bữa ăn (nói sau khi ăn) ;;  ;; とてもおいしかったです。ごちそうさまでした。 ;; Ngon lắm ạ. Cảm ơn vì bữa ăn. ;; greetings,food
+はじめまして ;; はじめまして ;; expression ;; rất vui được gặp (lần đầu) ;;  ;; はじめまして、リンです。 ;; Rất vui được gặp, tôi là Linh. ;; greetings
+どうぞよろしく ;; どうぞよろしく ;; expression ;; rất mong được giúp đỡ ;;  ;; これからどうぞよろしくお{願|ねが}いします。 ;; Từ nay mong được anh chị giúp đỡ. ;; greetings
+はい ;; はい ;; expression ;; vâng, có ;;  ;; はい、そうです。 ;; Vâng, đúng vậy. ;; greetings
+いいえ ;; いいえ ;; expression ;; không ;;  ;; いいえ、{違|ちが}います。 ;; Không, không phải ạ. ;; greetings
+名前 ;; なまえ ;; noun ;; tên ;; DANH TIỀN ;; ここに{名前|なまえ}を{書|か}いてください。 ;; Hãy viết tên vào đây. ;; people
+国 ;; くに ;; noun ;; đất nước ;; QUỐC ;; お{国|くに}はどちらですか。 ;; Bạn đến từ nước nào? ;; places
+日本 ;; にほん ;; noun ;; Nhật Bản ;; NHẬT BẢN ;; {来年|らいねん}、{日本|にほん}へ{行|い}きます。 ;; Năm sau tôi sẽ sang Nhật. ;; places
+日本語 ;; にほんご ;; noun ;; tiếng Nhật ;; NHẬT BẢN NGỮ ;; {毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}します。 ;; Hằng ngày tôi học tiếng Nhật. ;; school
+外国 ;; がいこく ;; noun ;; nước ngoài ;; NGOẠI QUỐC ;; {外国|がいこく}に{行|い}ったことがありますか。 ;; Bạn đã từng ra nước ngoài chưa? ;; places
+外国人 ;; がいこくじん ;; noun ;; người nước ngoài ;; NGOẠI QUỐC NHÂN ;; この{町|まち}には{外国人|がいこくじん}が{多|おお}いです。 ;; Thị trấn này có nhiều người nước ngoài. ;; people

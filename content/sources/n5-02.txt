@@ -1,0 +1,59 @@
+# Thời gian, số đếm
+今 ;; いま ;; noun,adverb ;; bây giờ ;; KIM ;; {今|いま}、{何時|なんじ}ですか。 ;; Bây giờ là mấy giờ? ;; time
+今日 ;; きょう ;; noun ;; hôm nay ;; KIM NHẬT ;; {今日|きょう}は{日曜日|にちようび}です。 ;; Hôm nay là chủ nhật. ;; time
+明日 ;; あした ;; noun ;; ngày mai ;; MINH NHẬT ;; {明日|あした}また{来|き}ます。 ;; Ngày mai tôi lại đến. ;; time
+昨日 ;; きのう ;; noun ;; hôm qua ;; TẠC NHẬT ;; {昨日|きのう}は{雨|あめ}でした。 ;; Hôm qua trời mưa. ;; time
+毎日 ;; まいにち ;; noun,adverb ;; hằng ngày ;; MỖI NHẬT ;; {毎日|まいにち}{七時|しちじ}に{起|お}きます。 ;; Ngày nào tôi cũng dậy lúc bảy giờ. ;; time
+朝 ;; あさ ;; noun ;; buổi sáng ;; TRIÊU ;; {朝|あさ}はコーヒーを{飲|の}みます。 ;; Buổi sáng tôi uống cà phê. ;; time
+昼 ;; ひる ;; noun ;; buổi trưa, ban ngày ;; TRÚ ;; {昼|ひる}は{学校|がっこう}で{食|た}べます。 ;; Buổi trưa tôi ăn ở trường. ;; time
+晩 ;; ばん ;; noun ;; buổi tối ;; VÃN ;; {晩|ばん}ごはんは{何|なに}がいいですか。 ;; Bữa tối ăn gì thì được? ;; time
+夜 ;; よる ;; noun ;; ban đêm ;; DẠ ;; {夜|よる}{遅|おそ}くまで{勉強|べんきょう}しました。 ;; Tôi đã học đến khuya. ;; time
+午前 ;; ごぜん ;; noun ;; buổi sáng (trước 12 giờ), giờ sáng ;; NGỌ TIỀN ;; {午前|ごぜん}{十時|じゅうじ}に{会|あ}いましょう。 ;; Gặp nhau lúc 10 giờ sáng nhé. ;; time
+午後 ;; ごご ;; noun ;; buổi chiều (sau 12 giờ), giờ chiều ;; NGỌ HẬU ;; {午後|ごご}は{図書館|としょかん}にいます。 ;; Buổi chiều tôi ở thư viện. ;; time
+時間 ;; じかん ;; noun ;; thời gian; giờ đồng hồ ;; THỜI GIAN ;; {時間|じかん}がありません。 ;; Tôi không có thời gian. ;; time
+時計 ;; とけい ;; noun ;; đồng hồ ;; THỜI KẾ ;; この{時計|とけい}は{父|ちち}にもらいました。 ;; Chiếc đồng hồ này tôi được bố tặng. ;; time,objects
+週 ;; しゅう ;; noun ;; tuần ;; CHU ;; {週|しゅう}に{三回|さんかい}プールに{行|い}きます。 ;; Tôi đi bơi ba lần một tuần. ;; time
+今週 ;; こんしゅう ;; noun ;; tuần này ;; KIM CHU ;; {今週|こんしゅう}はとても{忙|いそが}しいです。 ;; Tuần này tôi rất bận. ;; time
+来週 ;; らいしゅう ;; noun ;; tuần sau ;; LAI CHU ;; {来週|らいしゅう}、テストがあります。 ;; Tuần sau có bài kiểm tra. ;; time
+先週 ;; せんしゅう ;; noun ;; tuần trước ;; TIÊN CHU ;; {先週|せんしゅう}{京都|きょうと}へ{行|い}きました。 ;; Tuần trước tôi đã đi Kyoto. ;; time
+今月 ;; こんげつ ;; noun ;; tháng này ;; KIM NGUYỆT ;; {今月|こんげつ}は{雨|あめ}が{多|おお}いです。 ;; Tháng này mưa nhiều. ;; time
+来月 ;; らいげつ ;; noun ;; tháng sau ;; LAI NGUYỆT ;; {来月|らいげつ}{引|ひ}っ{越|こ}します。 ;; Tháng sau tôi chuyển nhà. ;; time
+今年 ;; ことし ;; noun ;; năm nay ;; KIM NIÊN ;; {今年|ことし}はN5に{合格|ごうかく}したいです。 ;; Năm nay tôi muốn đỗ N5. ;; time
+去年 ;; きょねん ;; noun ;; năm ngoái ;; KHỨ NIÊN ;; {去年|きょねん}{日本|にほん}に{来|き}ました。 ;; Tôi đến Nhật năm ngoái. ;; time
+来年 ;; らいねん ;; noun ;; năm sau ;; LAI NIÊN ;; {来年|らいねん}{大学|だいがく}に{入|はい}ります。 ;; Năm sau tôi vào đại học. ;; time
+誕生日 ;; たんじょうび ;; noun ;; sinh nhật ;; ĐẢN SINH NHẬT ;; {誕生日|たんじょうび}おめでとう。 ;; Chúc mừng sinh nhật. ;; time
+休み ;; やすみ ;; noun ;; ngày nghỉ, kỳ nghỉ ;; HƯU ;; {明日|あした}は{休|やす}みです。 ;; Ngày mai là ngày nghỉ. ;; time
+夏休み ;; なつやすみ ;; noun ;; kỳ nghỉ hè ;; HẠ HƯU ;; {夏休|なつやす}みに{海|うみ}へ{行|い}きます。 ;; Kỳ nghỉ hè tôi sẽ đi biển. ;; time
+春 ;; はる ;; noun ;; mùa xuân ;; XUÂN ;; {春|はる}になると、{桜|さくら}が{咲|さ}きます。 ;; Đến mùa xuân, hoa anh đào nở. ;; time,nature
+夏 ;; なつ ;; noun ;; mùa hè ;; HẠ ;; {日本|にほん}の{夏|なつ}は{暑|あつ}いです。 ;; Mùa hè ở Nhật nóng. ;; time,nature
+秋 ;; あき ;; noun ;; mùa thu ;; THU ;; {秋|あき}は{涼|すず}しくて{好|す}きです。 ;; Mùa thu mát mẻ nên tôi thích. ;; time,nature
+冬 ;; ふゆ ;; noun ;; mùa đông ;; ĐÔNG ;; {冬|ふゆ}は{雪|ゆき}が{降|ふ}ります。 ;; Mùa đông có tuyết rơi. ;; time,nature
+月曜日 ;; げつようび ;; noun ;; thứ hai ;; NGUYỆT DIỆU NHẬT ;; {月曜日|げつようび}の{朝|あさ}は{忙|いそが}しいです。 ;; Sáng thứ hai rất bận. ;; time
+火曜日 ;; かようび ;; noun ;; thứ ba ;; HỎA DIỆU NHẬT ;; {火曜日|かようび}に{会議|かいぎ}があります。 ;; Thứ ba có cuộc họp. ;; time
+水曜日 ;; すいようび ;; noun ;; thứ tư ;; THỦY DIỆU NHẬT ;; {水曜日|すいようび}はプールに{行|い}きます。 ;; Thứ tư tôi đi bơi. ;; time
+木曜日 ;; もくようび ;; noun ;; thứ năm ;; MỘC DIỆU NHẬT ;; {木曜日|もくようび}は{授業|じゅぎょう}がありません。 ;; Thứ năm không có giờ học. ;; time
+金曜日 ;; きんようび ;; noun ;; thứ sáu ;; KIM DIỆU NHẬT ;; {金曜日|きんようび}の{夜|よる}、{飲|の}みに{行|い}きませんか。 ;; Tối thứ sáu đi uống gì đó không? ;; time
+土曜日 ;; どようび ;; noun ;; thứ bảy ;; THỔ DIỆU NHẬT ;; {土曜日|どようび}は{家|いえ}で{休|やす}みます。 ;; Thứ bảy tôi nghỉ ở nhà. ;; time
+日曜日 ;; にちようび ;; noun ;; chủ nhật ;; NHẬT DIỆU NHẬT ;; {日曜日|にちようび}に{買|か}い{物|もの}をします。 ;; Chủ nhật tôi đi mua sắm. ;; time
+何時 ;; なんじ ;; noun ;; mấy giờ ;; HÀ THỜI ;; {毎朝|まいあさ}{何時|なんじ}に{起|お}きますか。 ;; Mỗi sáng bạn dậy lúc mấy giờ? ;; time,questions
+半 ;; はん ;; noun,suffix ;; rưỡi, một nửa ;; BÁN ;; {六時半|ろくじはん}に{家|いえ}を{出|で}ます。 ;; Tôi ra khỏi nhà lúc sáu rưỡi. ;; time,numbers
+一 ;; いち ;; noun ;; một ;; NHẤT ;; {一|いち}から{十|じゅう}まで{数|かぞ}えてください。 ;; Hãy đếm từ một đến mười. ;; numbers
+二 ;; に ;; noun ;; hai ;; NHỊ ;; {二|に}かける{三|さん}は{六|ろく}です。 ;; Hai nhân ba bằng sáu. ;; numbers
+百 ;; ひゃく ;; noun ;; một trăm ;; BÁCH ;; このペンは{百円|ひゃくえん}です。 ;; Cây bút này giá 100 yên. ;; numbers
+千 ;; せん ;; noun ;; một nghìn ;; THIÊN ;; {入場料|にゅうじょうりょう}は{千円|せんえん}です。 ;; Phí vào cửa là 1.000 yên. ;; numbers
+万 ;; まん ;; noun ;; mười nghìn, vạn ;; VẠN ;; この{自転車|じてんしゃ}は{三万円|さんまんえん}でした。 ;; Chiếc xe đạp này giá 30.000 yên. ;; numbers
+円 ;; えん ;; noun,counter ;; yên (tiền Nhật) ;; VIÊN ;; りんごは{一|ひと}つ{百五十円|ひゃくごじゅうえん}です。 ;; Táo giá 150 yên một quả. ;; numbers,shopping
+一つ ;; ひとつ ;; noun ;; một cái ;; NHẤT ;; ケーキを{一|ひと}つください。 ;; Cho tôi một cái bánh ngọt. ;; numbers,counters
+二つ ;; ふたつ ;; noun ;; hai cái ;; NHỊ ;; かばんを{二|ふた}つ{持|も}っています。 ;; Tôi có hai cái túi. ;; numbers,counters
+三つ ;; みっつ ;; noun ;; ba cái ;; TAM ;; みかんを{三|みっ}つ{買|か}いました。 ;; Tôi đã mua ba quả quýt. ;; numbers,counters
+一人 ;; ひとり ;; noun ;; một người ;; NHẤT NHÂN ;; {一人|ひとり}で{旅行|りょこう}するのが{好|す}きです。 ;; Tôi thích du lịch một mình. ;; numbers,counters
+二人 ;; ふたり ;; noun ;; hai người ;; NHỊ NHÂN ;; {二人|ふたり}で{映画|えいが}を{見|み}ました。 ;; Hai người đã cùng xem phim. ;; numbers,counters
+一日 ;; ついたち ;; noun ;; ngày mồng một ;; NHẤT NHẬT ;; {四月|しがつ}{一日|ついたち}から{学校|がっこう}が{始|はじ}まります。 ;; Trường bắt đầu từ ngày 1 tháng 4. ;; time,numbers
+二十歳 ;; はたち ;; noun ;; hai mươi tuổi ;; NHỊ THẬP TUẾ ;; {日本|にほん}では{二十歳|はたち}でお{酒|さけ}が{飲|の}めます。 ;; Ở Nhật, 20 tuổi thì được uống rượu. ;; numbers,people
+〜歳 ;; さい ;; counter ;; tuổi ;; TUẾ ;; {弟|おとうと}は{八歳|はっさい}です。 ;; Em trai tôi tám tuổi. ;; counters
+〜回 ;; かい ;; counter ;; lần ;; HỒI ;; {一日|いちにち}に{三回|さんかい}{薬|くすり}を{飲|の}みます。 ;; Tôi uống thuốc ba lần một ngày. ;; counters
+〜枚 ;; まい ;; counter ;; tờ, tấm (vật mỏng, dẹt) ;; MAI ;; {切手|きって}を{五枚|ごまい}ください。 ;; Cho tôi năm con tem. ;; counters
+〜本 ;; ほん ;; counter ;; cây, chai (vật dài) ;; BẢN ;; ビールを{二本|にほん}{買|か}いました。 ;; Tôi đã mua hai chai bia. ;; counters
+〜冊 ;; さつ ;; counter ;; cuốn, quyển ;; SÁCH ;; {本|ほん}を{三冊|さんさつ}{借|か}りました。 ;; Tôi đã mượn ba cuốn sách. ;; counters
+〜匹 ;; ひき ;; counter ;; con (động vật nhỏ) ;; THẤT ;; {猫|ねこ}を{二匹|にひき}{飼|か}っています。 ;; Tôi nuôi hai con mèo. ;; counters
+〜台 ;; だい ;; counter ;; chiếc (máy móc, xe) ;; ĐÀI ;; {車|くるま}が{一台|いちだい}あります。 ;; Có một chiếc ô tô. ;; counters

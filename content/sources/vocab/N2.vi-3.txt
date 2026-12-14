@@ -1,0 +1,451 @@
+# N2 – phần 3
+漢和 ;; Hán – Nhật (từ điển)
+〜機 ;; máy ...
+ぎっしり ;; chật ních, kín đặc
+〜気味 ;; hơi có vẻ ...
+客間 ;; phòng khách
+ギャング ;; băng đảng
+キャンパス ;; khuôn viên trường
+気を付ける ;; chú ý, cẩn thận
+クーラー ;; máy lạnh
+くしゃみ ;; hắt hơi
+屑 ;; rác, vụn
+砕く ;; đập vỡ
+砕ける ;; bị vỡ vụn
+くたびれる ;; mệt mỏi; sờn cũ
+くだらない ;; vớ vẩn, vô giá trị
+くっつく ;; dính vào, bám sát
+くっつける ;; dán vào, gắn vào
+くどい ;; lải nhải, dài dòng; (vị) đậm, ngấy
+組合せ ;; sự kết hợp
+クリーニング ;; giặt là
+くるむ ;; gói, bọc
+くれぐれも ;; mong ... thật kỹ, nhiều lần
+〜家 ;; nhà (họ) ...
+煙い ;; đầy khói, cay mắt vì khói
+謙遜 ;; khiêm tốn
+小〜 ;; nhỏ, tiểu ...
+コース ;; khóa học; đường đi
+コーラス ;; hợp xướng
+凍える ;; lạnh cóng
+こしらえる ;; làm, chế tạo
+擦る ;; chà xát, cọ
+ごちそうさま ;; cảm ơn vì bữa ăn
+こっそり ;; lén lút
+〜毎 ;; mỗi ...
+御無沙汰 ;; lâu không liên lạc
+ゴム ;; cao su
+御免 ;; xin lỗi; từ chối
+ごめんください ;; xin lỗi, có ai ở nhà không
+コレクション ;; bộ sưu tập
+コンクール ;; cuộc thi
+コンクリート ;; bê tông
+コンセント ;; ổ cắm điện
+サークル ;; câu lạc bộ
+再〜 ;; tái ..., lại
+祭日 ;; ngày lễ
+サイレン ;; còi báo động
+遡る ;; truy ngược, ngược dòng
+先程 ;; lúc nãy
+囁く ;; thì thầm
+流石 ;; quả là, đúng là
+さっさと ;; nhanh chóng
+錆びる ;; gỉ sét
+サラリーマン ;; nhân viên văn phòng
+さわやか ;; sảng khoái, trong lành
+サンプル ;; hàng mẫu
+〜史 ;; lịch sử ...
+明明後日 ;; ba ngày nữa (ngày kìa)
+シーズン ;; mùa (thể thao, du lịch)
+シーツ ;; ga trải giường
+敷く ;; trải
+〜室 ;; phòng
+しつこい ;; dai dẳng, lằng nhằng
+しっぽ ;; cái đuôi
+しつれいしました ;; xin lỗi (vì đã thất lễ)
+しびれる ;; tê
+しぼむ ;; héo, xẹp
+しみじみ ;; sâu sắc, thấm thía
+ジャーナリスト ;; nhà báo
+しゃがむ ;; ngồi xổm
+しゃっくり ;; nấc cụt
+シャッター ;; cửa chớp; màn trập (máy ảnh)
+じゃんけん ;; oẳn tù tì
+じゅうたん ;; thảm
+諸〜 ;; các, chư ...
+〜畳 ;; chiếu (đơn vị diện tích phòng)
+しょうがない ;; đành chịu, không còn cách nào
+小数 ;; số thập phân
+生ずる ;; phát sinh
+消防署 ;; trạm cứu hỏa
+ショップ ;; cửa hàng
+シリーズ ;; loạt, chuỗi
+図々しい ;; trơ tráo
+スカーフ ;; khăn quàng
+好き好き ;; tùy sở thích
+スクール ;; trường học
+涼む ;; hóng mát
+スタート ;; xuất phát
+スチュワーデス ;; tiếp viên hàng không
+すっきり ;; gọn gàng, khoan khoái
+ステージ ;; sân khấu
+ストッキング ;; tất da
+ストップ ;; dừng
+スピーカー ;; loa
+スマート ;; thon thả; thông minh, sành điệu
+住まい ;; chỗ ở
+すまない ;; xin lỗi
+スライド ;; trượt; trang chiếu
+ずらす ;; dịch chuyển; lùi (lịch)
+ずらり ;; xếp thành hàng
+スリッパ ;; dép đi trong nhà
+狡い ;; xảo quyệt, ăn gian
+清書 ;; chép sạch
+整数 ;; số nguyên
+折角 ;; mất công, đã cất công
+せっせと ;; cần mẫn
+瀬戸物 ;; đồ gốm sứ
+ぜひとも ;; nhất định
+ゼミ ;; xê-mi-na, nhóm nghiên cứu
+せめて ;; ít nhất
+セメント ;; xi măng
+〜前 ;; trước ...
+センチ ;; xăng-ti-mét
+総〜 ;; tổng ...
+そういえば ;; nói mới nhớ
+雑巾 ;; giẻ lau
+そうっと ;; nhẹ nhàng, khẽ
+そそっかしい ;; hấp tấp, cẩu thả
+その他 ;; ngoài ra, khác
+剃る ;; cạo
+それなのに ;; vậy mà
+それなら ;; nếu vậy thì
+逸れる ;; lệch, lạc (đề)
+算盤 ;; bàn tính
+第〜 ;; thứ ...
+タイア ;; lốp xe
+第一 ;; thứ nhất; trước hết
+大して ;; (không) ... lắm
+大層 ;; rất, vô cùng
+ダイヤグラム ;; biểu đồ
+ダイヤモンド ;; kim cương
+ダイヤル ;; quay số
+絶えず ;; không ngừng
+ただいま ;; con đã về; ngay bây giờ
+但し ;; tuy nhiên, với điều kiện
+たちまち ;; ngay lập tức
+ダブル ;; gấp đôi
+ダム ;; đập nước
+溜息 ;; tiếng thở dài
+ためらう ;; do dự
+〜だらけ ;; đầy ..., toàn là ...
+だらしない ;; luộm thuộm, bừa bãi
+単数 ;; số ít
+田んぼ ;; ruộng lúa
+ちぎる ;; xé nhỏ
+縮める ;; rút ngắn
+縮れる ;; quăn lại
+チップ ;; tiền boa; con chip
+チョーク ;; phấn
+散らかす ;; bày bừa
+塵紙 ;; giấy vệ sinh
+突き当たり ;; cuối đường
+繋がり ;; mối liên hệ
+潰す ;; đè bẹp; giết (thời gian)
+潰れる ;; bị bẹp; phá sản
+つまずく ;; vấp ngã
+釣り合う ;; cân bằng, cân xứng
+吊る ;; treo
+吊す ;; treo lên
+テーマ ;; chủ đề
+でたらめ ;; bừa bãi, vô căn cứ
+テニスコート ;; sân quần vợt
+テンポ ;; nhịp độ
+〜頭 ;; con (đếm thú lớn)
+どういたしまして ;; không có gì
+どうせ ;; đằng nào cũng
+尖る ;; nhọn
+どきどき ;; hồi hộp, tim đập thình thịch
+退ける ;; dẹp sang một bên
+とっくに ;; từ lâu rồi
+どっと ;; ùa, ồ (cùng lúc)
+留まる ;; dừng lại, lưu lại
+ともかく ;; dù sao đi nữa
+取り入れる ;; thu hoạch; tiếp thu
+〜内 ;; trong ...
+ナイロン ;; ni-lông
+仲直り ;; làm lành
+慰める ;; an ủi
+為す ;; làm, thực hiện
+謎謎 ;; câu đố
+撫でる ;; vuốt ve
+なんとなく ;; không hiểu sao
+ナンバー ;; số
+匂う ;; tỏa mùi
+憎らしい ;; đáng ghét
+にこにこ ;; tươi cười
+睨む ;; lườm, trừng mắt
+俄 ;; đột ngột
+ねじ ;; đinh vít
+ネックレス ;; vòng cổ
+乗り越し ;; đi quá ga
+鈍い/のろい ;; chậm chạp
+のろのろ ;; lề mề
+呑気 ;; vô tư, thong thả
+這う ;; bò
+剥す ;; bóc, lột
+ばからしい ;; ngớ ngẩn
+秤 ;; cái cân
+バケツ ;; xô
+梯子 ;; cái thang
+始めに ;; trước tiên
+パターン ;; mẫu, khuôn mẫu
+バック ;; phía sau; lùi
+ばね ;; lò xo
+はめる ;; lắp vào, đeo vào
+判子 ;; con dấu
+パンツ ;; quần lót; quần dài
+バンド ;; ban nhạc; dây đai
+ハンドル ;; tay lái
+〜番目 ;; thứ ...
+〜費 ;; phí ...
+非〜 ;; phi ..., không ...
+ぴかぴか ;; sáng bóng, lấp lánh
+引算 ;; phép trừ
+引き止める ;; giữ lại
+肘 ;; khuỷu tay
+ピストル ;; súng lục
+ビタミン ;; vitamin
+ぴたり ;; chính xác; khít
+引っ繰り返る ;; lật ngược
+必需品 ;; nhu yếu phẩm
+一〜 ;; một ...
+人差し指 ;; ngón trỏ
+ひとまず ;; tạm thời
+一休み ;; nghỉ một chút
+ひとりでに ;; tự nó, tự động
+ビニール ;; nhựa vinyl
+捻る ;; vặn, xoay
+日の入り ;; hoàng hôn
+響き ;; tiếng vang
+響く ;; vang lên; ảnh hưởng
+ビルディング ;; tòa nhà
+広々 ;; rộng rãi
+ピンク ;; màu hồng
+〜部 ;; bộ phận
+ファスナー ;; khóa kéo
+〜風 ;; kiểu ...
+副〜 ;; phó ...
+副詞 ;; phó từ
+塞がる ;; bị chặn, bị lấp
+塞ぐ ;; bịt, chặn
+ふざける ;; đùa giỡn
+ぶつぶつ ;; lẩm bẩm, càu nhàu
+フライパン ;; chảo rán
+ブラウス ;; áo sơ mi nữ
+ぶらさげる ;; treo lủng lẳng
+ブラシ ;; bàn chải
+プラットホーム ;; sân ga
+〜振り ;; sau ... (lâu)
+フリー ;; tự do; miễn phí
+振り仮名 ;; furigana (kana ghi cách đọc)
+振り向く ;; quay lại nhìn
+プリント ;; bản in, tài liệu phát tay
+ブローチ ;; trâm cài áo
+プログラム ;; chương trình
+風呂敷 ;; khăn gói đồ
+ふわふわ ;; mềm mại, bồng bềnh
+分数 ;; phân số
+凹む ;; bị lõm
+へそ ;; rốn
+ベテラン ;; người kỳ cựu
+ヘリコプター ;; trực thăng
+ペンチ ;; kìm
+〜ぽい ;; có vẻ ..., hay ...
+箒 ;; chổi
+ボーナス ;; tiền thưởng
+朗らか ;; vui vẻ, sáng sủa
+ポスター ;; áp phích
+解く ;; tháo, cởi
+まあまあ ;; tàm tạm
+毎〜 ;; mỗi ...
+まごまご ;; lúng túng
+マスク ;; khẩu trang, mặt nạ
+またぐ ;; bước qua
+待合室 ;; phòng chờ
+真っ黒 ;; đen kịt
+真似る ;; bắt chước
+マフラー ;; khăn quàng cổ
+マラソン ;; chạy marathon
+マンション ;; chung cư
+未〜 ;; chưa ...
+ミシン ;; máy khâu
+〜みたい ;; giống như ...
+みっともない ;; xấu hổ, khó coi
+ミリ ;; mi-li
+〜向け ;; dành cho ...
+銘々 ;; mỗi người
+恵まれる ;; được ban cho, may mắn có
+めちゃくちゃ ;; lộn xộn, tan nát
+めっきり ;; rõ rệt
+めでたい ;; đáng mừng
+メニュー ;; thực đơn
+めまい ;; chóng mặt
+面倒臭い ;; phiền phức
+儲かる ;; có lãi
+儲ける ;; kiếm lời
+モーター ;; động cơ
+もしかしたら ;; có lẽ
+もたれる ;; dựa vào
+モダン ;; hiện đại
+モデル ;; người mẫu; mô hình
+物凄い ;; kinh khủng, ghê gớm
+モノレール ;; tàu một ray
+紅葉/もみじ ;; cây phong; lá đỏ
+揉む ;; xoa bóp, vò
+やかましい ;; ồn ào; khó tính
+やかん ;; ấm đun nước
+やっぱり ;; quả nhiên, rốt cuộc vẫn
+やむをえない ;; bất đắc dĩ
+湯飲み ;; chén uống trà
+漸く ;; cuối cùng thì
+よこす ;; gửi đến, đưa cho
+余所 ;; nơi khác
+四つ角 ;; ngã tư
+〜等/ら ;; những (người) ..., bọn ...
+ラッシュアワー ;; giờ cao điểm
+ランチ ;; bữa trưa
+ランニング ;; chạy bộ; áo ba lỗ
+リズム ;; nhịp điệu
+リットル ;; lít
+リポート ;; báo cáo
+リボン ;; ruy băng
+略す ;; viết tắt, lược bỏ
+〜流 ;; kiểu, phong cách ...
+〜料 ;; phí ...
+両〜 ;; cả hai ...
+〜力 ;; năng lực ...
+レインコート ;; áo mưa
+レクリェーション ;; giải trí
+レジャー ;; hoạt động giải trí
+煉瓦 ;; gạch
+レンズ ;; ống kính, thấu kính
+ろうそく ;; nến
+ローマ字 ;; chữ La-tinh (romaji)
+ロッカー ;; tủ có khóa
+ロビー ;; sảnh
+和〜 ;; kiểu Nhật
+詫びる ;; xin lỗi
+割合に ;; tương đối
+割算 ;; phép chia
+割と ;; tương đối
+ワンピース ;; váy liền
+改めて ;; lại lần nữa
+生け花 ;; nghệ thuật cắm hoa
+遠足 ;; dã ngoại
+温帯 ;; ôn đới
+海水浴 ;; tắm biển
+着替え ;; thay quần áo; quần áo để thay
+恐縮 ;; ngại, áy náy
+蛍光灯 ;; đèn huỳnh quang
+焦げる ;; bị cháy (khét)
+障子 ;; cửa giấy kéo (shoji)
+末っ子 ;; con út
+好き嫌い ;; thích và ghét, kén chọn
+専制 ;; chuyên chế
+扇風機 ;; quạt điện
+足る ;; đủ
+長方形 ;; hình chữ nhật
+月日 ;; ngày tháng, thời gian
+溶かす ;; làm tan
+日当たり ;; đón nắng
+人通り ;; người qua lại
+便所 ;; nhà vệ sinh
+方程式 ;; phương trình
+見掛け ;; vẻ bề ngoài
+巡る ;; đi vòng quanh
+衣食住 ;; ăn, mặc, ở
+応ずる ;; đáp ứng
+回数券 ;; vé nhiều lượt
+加速度 ;; gia tốc
+着替える ;; thay quần áo
+毛糸 ;; len sợi
+耕地 ;; đất canh tác
+五十音 ;; bảng 50 âm
+四角い ;; vuông
+写生 ;; vẽ phác họa
+針路 ;; hướng đi
+図表 ;; biểu đồ
+扇子 ;; quạt xếp
+鉄橋 ;; cầu sắt
+捕る ;; bắt (cá, thú)
+熱する ;; đun nóng
+針金 ;; dây thép
+包帯 ;; băng gạc
+見慣れる ;; quen mắt
+醜い ;; xấu xí
+名字 ;; họ
+夜行 ;; tàu đêm, đi đêm
+悠々 ;; thong dong
+味わう ;; nếm, thưởng thức
+編み物 ;; đan len
+空っぽ ;; trống rỗng
+感ずる ;; cảm thấy
+勘違い ;; hiểu nhầm
+〜期 ;; thời kỳ ...
+敬語 ;; kính ngữ
+合流 ;; hợp lưu
+災難 ;; tai họa
+座布団 ;; đệm ngồi
+炊事 ;; nấu nướng
+損得 ;; lỗ lãi, thiệt hơn
+体積 ;; thể tích
+短所 ;; khuyết điểm
+中性 ;; trung tính
+特売 ;; bán hạ giá
+捕える ;; bắt, nắm bắt
+噴水 ;; đài phun nước
+方角 ;; phương hướng
+掘る ;; đào
+羊毛 ;; lông cừu
+論ずる ;; bàn luận
+慌ただしい ;; vội vã, bận rộn
+幾分 ;; phần nào
+占う ;; bói toán
+櫛 ;; lược
+稽古 ;; luyện tập
+形容詞 ;; tính từ
+御覧 ;; xem (kính ngữ)
+転がす ;; lăn
+転がる ;; lăn, lăn lóc
+作製 ;; chế tạo
+習字 ;; tập viết chữ
+正味 ;; trọng lượng tịnh; thực chất
+洗面 ;; rửa mặt
+送別 ;; tiễn biệt
+例える ;; ví von, so sánh
+手洗い ;; nhà vệ sinh; rửa tay
+整う ;; được chuẩn bị đầy đủ, ngăn nắp
+怒鳴る ;; quát tháo
+濁る ;; vẩn đục
+複写 ;; sao chép
+麓 ;; chân núi
+坊や ;; bé trai
+真っ青 ;; xanh thẫm; tái mét
+無地 ;; trơn (không hoa văn)
+打ち消す ;; phủ nhận
+おおざっぱ ;; đại khái, qua loa
+怠る ;; sao nhãng
+心当たり ;; có manh mối, biết qua
+熟語 ;; từ ghép, thành ngữ
+蒸発 ;; bay hơi; mất tích
+人文科学 ;; khoa học nhân văn
+存じる ;; biết (khiêm nhường)
+縫う ;; may, khâu
+物騒 ;; bất an, nguy hiểm
+平凡 ;; bình thường
+目印 ;; dấu hiệu, mốc
+緯度 ;; vĩ độ
+浮かぶ ;; nổi lên; hiện ra
+悔やむ ;; hối tiếc; chia buồn
+激増 ;; tăng đột biến

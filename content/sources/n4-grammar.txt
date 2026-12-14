@@ -1,0 +1,58 @@
+# Mẫu ngữ pháp N4 cần soạn. Mỗi dòng: mẫu ;; ghi chú để phân biệt nghĩa (không bắt buộc)
+# npm run content:generate -- grammar --level N4 --from content/sources/n4-grammar.txt
+〜んです ;; giải thích, hỏi lý do, nêu hoàn cảnh
+〜ていただけませんか ;; nhờ vả lịch sự
+〜たら ;; điều kiện, giả định; và "sau khi … thì"
+〜ても ;; dù … cũng
+〜ば ;; thể điều kiện
+〜なら ;; nếu là … thì (tiếp lời người khác)
+〜と ;; điều kiện tất yếu, hễ … là
+〜ように ;; mục đích (động từ không chủ ý, thể khả năng)
+〜ようになる ;; thay đổi khả năng, thói quen
+〜ようにする ;; cố gắng tạo thói quen
+Thể khả năng (〜られる / 〜える) ;; có thể làm
+〜ことにする ;; tự quyết định
+〜ことになる ;; được quyết định, thành ra
+〜てしまう ;; hoàn tất; lỡ làm, tiếc nuối
+〜ておく ;; làm sẵn, để nguyên
+〜てある ;; trạng thái kết quả của hành động có chủ ý
+〜てみる ;; thử làm
+〜ていく / 〜てくる ;; hướng thay đổi theo thời gian và không gian
+〜やすい / 〜にくい ;; dễ, khó làm
+〜すぎる ;; quá
+〜そうだ ;; trông có vẻ (dáng vẻ)
+〜そうだ ;; nghe nói (truyền đạt)
+〜らしい ;; hình như (theo thông tin nghe được)
+〜ようだ / 〜みたいだ ;; có vẻ như, giống như
+〜かもしれない ;; có lẽ
+〜はずだ ;; chắc chắn là (theo suy luận)
+〜(よ)うと思う ;; định làm
+〜つもりだ ;; dự định
+〜予定だ ;; theo kế hoạch
+〜ながら ;; vừa … vừa
+〜し、〜し ;; liệt kê lý do
+〜のに ;; vậy mà, thế mà
+〜ので ;; vì (khách quan, lịch sự)
+〜ために ;; để, vì mục đích
+〜場合は ;; trong trường hợp
+〜かどうか ;; có … hay không (câu hỏi lồng)
+〜か (câu hỏi lồng với từ để hỏi) ;; 何時に来るか知っていますか
+〜と言っていました / 〜と伝えていただけませんか ;; truyền lời
+Thể bị động 〜られる ;; bị, được
+Thể sai khiến 〜させる ;; bắt, cho phép làm
+〜させてください ;; xin phép làm
+〜てあげる / 〜てくれる / 〜てもらう ;; cho và nhận hành động
+〜なさい ;; mệnh lệnh nhẹ (cha mẹ, thầy cô)
+〜ばよかった ;; giá mà, hối tiếc
+〜たばかり ;; vừa mới
+〜ところだ ;; sắp, đang, vừa (ところ)
+〜まま ;; để nguyên trạng thái
+〜ずに ;; mà không
+〜てもかまわない ;; làm cũng không sao
+〜さ ;; danh từ hóa tính từ (高さ, 大きさ)
+お〜になります ;; tôn kính ngữ
+お〜します ;; khiêm nhường ngữ
+〜しか〜ない ;; chỉ (nhấn mạnh ít)
+〜ほど〜ない ;; không … bằng
+〜までに ;; trước thời hạn
+〜あいだに ;; trong khoảng thời gian

@@ -1,0 +1,368 @@
+# Lớp tiếng Việt cho kanji N2: 字 ;; ÂM HÁN VIỆT (phổ biến nhất trước) ;; nghĩa [;; mẹo nhớ]
+党 ;; ĐẢNG ;; đảng, phe phái
+協 ;; HIỆP ;; hợp tác, hiệp lực
+総 ;; TỔNG ;; tổng, toàn bộ
+区 ;; KHU ;; khu, quận
+領 ;; LÃNH,LĨNH ;; lãnh thổ; lĩnh nhận; cổ áo
+県 ;; HUYỆN ;; tỉnh (Nhật)
+設 ;; THIẾT ;; thiết lập, xây dựng
+改 ;; CẢI ;; cải cách, sửa đổi
+府 ;; PHỦ ;; phủ (đơn vị hành chính); cơ quan nhà nước
+査 ;; TRA ;; điều tra
+委 ;; ỦY ;; ủy thác, ủy ban
+軍 ;; QUÂN ;; quân đội
+団 ;; ĐOÀN ;; đoàn, nhóm
+各 ;; CÁC ;; mỗi, các
+島 ;; ĐẢO ;; đảo
+革 ;; CÁCH ;; da thuộc; cải cách
+村 ;; THÔN ;; làng, thôn
+勢 ;; THẾ ;; thế, sức mạnh; tình thế
+減 ;; GIẢM ;; giảm
+再 ;; TÁI ;; lại, lần nữa
+税 ;; THUẾ ;; thuế
+営 ;; DOANH ;; kinh doanh, vận hành; doanh trại
+比 ;; TỶ ;; so sánh; tỷ lệ
+防 ;; PHÒNG ;; phòng ngừa, phòng thủ
+補 ;; BỔ ;; bổ sung, bù vào
+境 ;; CẢNH ;; ranh giới, biên giới; hoàn cảnh
+導 ;; ĐẠO ;; dẫn dắt, chỉ đạo
+副 ;; PHÓ ;; phó, phụ
+算 ;; TOÁN ;; tính toán
+輸 ;; THÂU ;; vận chuyển
+述 ;; THUẬT ;; trình bày, kể lại
+線 ;; TUYẾN ;; đường, tuyến
+農 ;; NÔNG ;; nông nghiệp
+州 ;; CHÂU ;; châu, bang
+武 ;; VŨ,VÕ ;; võ, quân sự
+象 ;; TƯỢNG ;; con voi; hình tượng
+域 ;; VỰC ;; khu vực, lĩnh vực
+額 ;; NGẠCH ;; trán; khung tranh; số tiền
+欧 ;; ÂU ;; châu Âu
+担 ;; ĐẢM ;; gánh vác, đảm nhận
+準 ;; CHUẨN ;; tiêu chuẩn; chuẩn bị
+賞 ;; THƯỞNG ;; giải thưởng; khen thưởng
+辺 ;; BIÊN ;; vùng lân cận, xung quanh; cạnh
+造 ;; TẠO ;; tạo ra, chế tạo
+被 ;; BỊ ;; bị, chịu; che phủ
+技 ;; KỸ ;; kỹ thuật, kỹ năng
+低 ;; ĐÊ ;; thấp
+復 ;; PHỤC ;; khôi phục; trở lại
+移 ;; DI ;; di chuyển, dời
+個 ;; CÁ ;; cá nhân; cái (đếm đồ vật)
+門 ;; MÔN ;; cổng; môn phái
+課 ;; KHÓA ;; bài học; phòng, ban
+脳 ;; NÃO ;; não
+極 ;; CỰC ;; cực, cùng cực
+含 ;; HÀM ;; bao gồm, ngậm
+蔵 ;; TÀNG ;; kho; cất giữ
+量 ;; LƯỢNG ;; lượng, số lượng; đo lường
+型 ;; HÌNH ;; khuôn, kiểu mẫu
+況 ;; HUỐNG ;; tình huống, tình hình
+針 ;; CHÂM ;; kim; phương châm
+専 ;; CHUYÊN ;; chuyên môn
+谷 ;; CỐC ;; thung lũng
+史 ;; SỬ ;; lịch sử
+階 ;; GIAI ;; tầng, bậc
+管 ;; QUẢN ;; ống; quản lý
+兵 ;; BINH ;; binh lính
+接 ;; TIẾP ;; tiếp xúc, nối
+細 ;; TẾ ;; nhỏ, mảnh; chi tiết
+効 ;; HIỆU ;; hiệu quả, hiệu lực
+丸 ;; HOÀN ;; tròn; viên
+湾 ;; LOAN ;; vịnh
+録 ;; LỤC ;; ghi chép, ghi lại
+省 ;; TỈNH ;; bộ (chính phủ); lược bỏ; tự xét mình
+旧 ;; CỰU ;; cũ, xưa
+橋 ;; KIỀU ;; cây cầu
+岸 ;; NGẠN ;; bờ
+周 ;; CHU ;; chu vi, vòng quanh
+材 ;; TÀI ;; vật liệu, gỗ; nhân tài
+戸 ;; HỘ ;; cửa; hộ (gia đình)
+央 ;; ƯƠNG ;; trung tâm, giữa
+券 ;; KHOÁN ;; vé, phiếu
+編 ;; BIÊN ;; biên soạn; đan
+捜 ;; SƯU ;; tìm kiếm, lục soát
+竹 ;; TRÚC ;; tre, trúc
+超 ;; SIÊU ;; vượt quá; siêu
+並 ;; TỊNH ;; xếp hàng; bình thường
+療 ;; LIỆU ;; chữa bệnh, trị liệu
+採 ;; THÁI ;; hái, lấy; tuyển chọn
+森 ;; SÂM ;; rừng
+競 ;; CẠNH ;; cạnh tranh, thi đua
+介 ;; GIỚI ;; giới thiệu, làm trung gian
+根 ;; CĂN ;; rễ, gốc
+販 ;; PHIẾN ;; buôn bán
+歴 ;; LỊCH ;; lịch sử, trải qua
+将 ;; TƯƠNG,TƯỚNG ;; sắp sửa; tướng
+幅 ;; PHÚC ;; bề rộng, khổ
+般 ;; BAN ;; chung, nói chung
+貿 ;; MẬU ;; buôn bán, mậu dịch
+講 ;; GIẢNG ;; giảng bài
+林 ;; LÂM ;; rừng thưa
+装 ;; TRANG ;; trang phục; trang bị; giả vờ
+諸 ;; CHƯ ;; các, nhiều
+劇 ;; KỊCH ;; kịch
+河 ;; HÀ ;; sông
+航 ;; HÀNG ;; đi thuyền, bay; hàng hải
+鉄 ;; THIẾT ;; sắt
+児 ;; NHI ;; trẻ con
+禁 ;; CẤM ;; cấm
+印 ;; ẤN ;; con dấu; dấu hiệu; in
+逆 ;; NGHỊCH ;; ngược lại
+換 ;; HOÁN ;; đổi, trao đổi
+久 ;; CỬU ;; lâu
+短 ;; ĐOẢN ;; ngắn
+油 ;; DU ;; dầu
+暴 ;; BẠO ;; bạo lực, hung bạo
+輪 ;; LUÂN ;; bánh xe, vòng
+占 ;; CHIẾM ;; chiếm; bói toán
+植 ;; THỰC ;; trồng cây
+清 ;; THANH ;; trong sạch, thanh khiết
+倍 ;; BỘI ;; gấp (lần)
+均 ;; QUÂN ;; đều, bình quân
+億 ;; ỨC ;; trăm triệu
+圧 ;; ÁP ;; áp lực, đè nén
+芸 ;; NGHỆ ;; nghệ thuật, tài nghệ
+署 ;; THỰ ;; ký tên; sở, cơ quan
+伸 ;; THÂN ;; duỗi ra, kéo dài
+停 ;; ĐÌNH ;; dừng lại
+爆 ;; BỘC,BẠO ;; nổ
+陸 ;; LỤC ;; đất liền, lục địa
+玉 ;; NGỌC ;; ngọc; viên tròn
+波 ;; BA ;; sóng
+帯 ;; ĐỚI,ĐÁI ;; đai, thắt lưng; vùng
+延 ;; DIÊN ;; kéo dài, trì hoãn
+羽 ;; VŨ ;; lông vũ, cánh; (đếm chim)
+固 ;; CỐ ;; cứng; cố định
+則 ;; TẮC ;; quy tắc, phép tắc
+乱 ;; LOẠN ;; rối loạn
+普 ;; PHỔ ;; phổ biến, rộng khắp
+測 ;; TRẮC ;; đo lường
+豊 ;; PHONG ;; phong phú, giàu có
+厚 ;; HẬU ;; dày; nồng hậu
+齢 ;; LINH ;; tuổi tác
+囲 ;; VI ;; bao quanh, vây
+卒 ;; TỐT ;; tốt nghiệp; lính
+略 ;; LƯỢC ;; tóm lược, lược bỏ
+承 ;; THỪA ;; chấp nhận, thừa nhận; kế thừa
+順 ;; THUẬN ;; thứ tự, lượt; thuận theo
+岩 ;; NHAM ;; đá tảng
+練 ;; LUYỆN ;; luyện tập
+軽 ;; KHINH ;; nhẹ
+了 ;; LIỄU ;; xong, kết thúc
+庁 ;; SẢNH ;; cơ quan nhà nước
+城 ;; THÀNH ;; lâu đài, thành
+患 ;; HOẠN ;; mắc bệnh; lo âu
+層 ;; TẦNG ;; tầng, lớp
+版 ;; BẢN ;; bản in, ấn bản
+令 ;; LỆNH ;; mệnh lệnh
+角 ;; GIÁC ;; góc; sừng
+絡 ;; LẠC ;; quấn, vướng; liên lạc
+損 ;; TỔN ;; tổn thất, thiệt hại
+募 ;; MỘ ;; chiêu mộ, tuyển
+裏 ;; LÝ ;; mặt sau, bên trong
+仏 ;; PHẬT ;; Phật; nước Pháp
+績 ;; TÍCH ;; thành tích
+築 ;; TRÚC ;; xây dựng, kiến trúc
+貨 ;; HÓA ;; hàng hóa; tiền tệ
+混 ;; HỖN ;; trộn lẫn, hỗn hợp
+昇 ;; THĂNG ;; lên cao, thăng tiến
+池 ;; TRÌ ;; ao, hồ
+血 ;; HUYẾT ;; máu
+温 ;; ÔN ;; ấm áp; ôn lại
+季 ;; QUÝ ;; mùa
+星 ;; TINH ;; ngôi sao
+永 ;; VĨNH ;; vĩnh viễn, lâu dài
+著 ;; TRỨ ;; tác giả, sáng tác; nổi bật
+誌 ;; CHÍ ;; tạp chí; ghi chép
+庫 ;; KHỐ ;; kho
+刊 ;; SAN ;; xuất bản, ấn hành
+像 ;; TƯỢNG ;; tượng; hình ảnh
+香 ;; HƯƠNG ;; hương thơm
+坂 ;; PHẢN ;; con dốc
+底 ;; ĐỂ ;; đáy
+布 ;; BỐ ;; vải; trải ra, ban bố
+寺 ;; TỰ ;; chùa
+宇 ;; VŨ ;; vũ trụ; mái hiên
+巨 ;; CỰ ;; to lớn, khổng lồ
+震 ;; CHẤN ;; rung, chấn động
+希 ;; HY ;; hy vọng; hiếm
+触 ;; XÚC ;; chạm, tiếp xúc
+依 ;; Y ;; dựa vào, ỷ lại
+籍 ;; TỊCH ;; hộ tịch, quốc tịch
+汚 ;; Ô ;; bẩn, ô nhiễm
+枚 ;; MAI ;; tờ, tấm (đếm vật mỏng)
+複 ;; PHỨC ;; phức tạp; kép
+郵 ;; BƯU ;; bưu điện
+仲 ;; TRỌNG ;; quan hệ; trung gian
+栄 ;; VINH ;; vinh quang, thịnh vượng
+札 ;; TRÁT ;; thẻ, biển; tiền giấy
+板 ;; BẢN ;; tấm ván
+骨 ;; CỐT ;; xương; cốt lõi
+傾 ;; KHUYNH ;; nghiêng; khuynh hướng
+届 ;; GIỚI ;; gửi tới, đến nơi; đơn khai báo
+巻 ;; QUYỂN ;; cuộn; quyển, tập
+燃 ;; NHIÊN ;; cháy, đốt
+跡 ;; TÍCH ;; dấu vết
+包 ;; BAO ;; gói, bọc
+駐 ;; TRÚ ;; dừng lại, đóng quân
+弱 ;; NHƯỢC ;; yếu
+紹 ;; THIỆU ;; giới thiệu
+雇 ;; CỐ ;; thuê, mướn
+替 ;; THẾ ;; thay thế, đổi
+預 ;; DỰ ;; gửi, ký gửi
+焼 ;; THIÊU ;; đốt, nướng
+簡 ;; GIẢN ;; đơn giản
+章 ;; CHƯƠNG ;; chương; huy hiệu
+臓 ;; TẠNG ;; nội tạng
+律 ;; LUẬT ;; luật lệ; nhịp điệu
+贈 ;; TẶNG ;; tặng
+照 ;; CHIẾU ;; chiếu sáng; đối chiếu
+薄 ;; BẠC ;; mỏng, nhạt
+群 ;; QUẦN ;; bầy, đàn, nhóm
+秒 ;; MIỂU ;; giây
+奥 ;; ÁO ;; bên trong, sâu; vợ (người khác)
+詰 ;; CẬT ;; nhồi nhét, chật; tra hỏi
+双 ;; SONG ;; đôi, cặp
+刺 ;; THÍCH ;; đâm, chích; kích thích
+純 ;; THUẦN ;; thuần khiết, tinh khiết
+翌 ;; DỰC ;; (ngày, năm) tiếp theo
+快 ;; KHOÁI ;; vui vẻ, dễ chịu
+片 ;; PHIẾN ;; mảnh; một phía
+敬 ;; KÍNH ;; tôn kính
+悩 ;; NÃO ;; phiền não, lo lắng
+泉 ;; TUYỀN ;; suối
+皮 ;; BÌ ;; da; vỏ
+漁 ;; NGƯ ;; đánh cá
+荒 ;; HOANG ;; hoang dã; thô bạo
+貯 ;; TRỮ ;; tích trữ, để dành
+硬 ;; NGẠNH ;; cứng
+埋 ;; MAI ;; chôn, lấp
+柱 ;; TRỤ ;; cột trụ
+祭 ;; TẾ ;; lễ hội; cúng tế
+袋 ;; ĐẠI ;; túi
+筆 ;; BÚT ;; bút lông; chữ viết
+訓 ;; HUẤN ;; huấn luyện, dạy bảo; âm kun
+浴 ;; DỤC ;; tắm
+童 ;; ĐỒNG ;; trẻ em
+宝 ;; BẢO ;; báu vật, của quý
+封 ;; PHONG ;; phong bì; niêm phong
+胸 ;; HUNG ;; ngực
+砂 ;; SA ;; cát
+塩 ;; DIÊM ;; muối
+賢 ;; HIỀN ;; khôn ngoan, hiền tài
+腕 ;; OẢN ;; cánh tay; tay nghề
+兆 ;; TRIỆU ;; nghìn tỷ; điềm báo
+床 ;; SÀNG ;; sàn nhà; giường
+毛 ;; MAO ;; lông, tóc
+緑 ;; LỤC ;; màu xanh lá
+尊 ;; TÔN ;; tôn kính, quý
+祝 ;; CHÚC ;; chúc mừng
+柔 ;; NHU ;; mềm mại
+殿 ;; ĐIỆN ;; cung điện; ngài
+濃 ;; NỒNG ;; đậm, đặc
+液 ;; DỊCH ;; chất lỏng
+衣 ;; Y ;; quần áo
+肩 ;; KIÊN ;; vai
+零 ;; LINH ;; số không; rơi rớt
+幼 ;; ẤU ;; nhỏ tuổi, ấu thơ
+荷 ;; HÀ ;; hành lý, hàng hóa
+泊 ;; BẠC ;; nghỉ trọ, ở qua đêm
+黄 ;; HOÀNG ;; màu vàng
+甘 ;; CAM ;; ngọt; nuông chiều
+臣 ;; THẦN ;; bề tôi, quan thần
+浅 ;; THIỂN ;; nông, cạn
+掃 ;; TẢO ;; quét
+雲 ;; VÂN ;; mây
+掘 ;; QUẬT ;; đào
+捨 ;; XẢ ;; vứt bỏ
+軟 ;; NHUYỄN ;; mềm
+沈 ;; TRẦM ;; chìm
+凍 ;; ĐÔNG ;; đông cứng, đóng băng
+乳 ;; NHŨ ;; sữa; vú
+恋 ;; LUYẾN ;; yêu, tình yêu
+紅 ;; HỒNG ;; đỏ thẫm
+郊 ;; GIAO ;; ngoại ô
+腰 ;; YÊU ;; eo, hông
+炭 ;; THÁN ;; than
+踊 ;; DŨNG ;; nhảy múa
+冊 ;; SÁCH ;; quyển (đếm sách)
+勇 ;; DŨNG ;; dũng cảm
+械 ;; GIỚI ;; máy móc
+菜 ;; THÁI ;; rau
+珍 ;; TRÂN ;; hiếm, quý lạ
+卵 ;; NOÃN ;; trứng
+湖 ;; HỒ ;; hồ
+喫 ;; KHIẾT ;; ăn, uống, hút
+干 ;; CAN ;; phơi khô; can thiệp
+虫 ;; TRÙNG ;; côn trùng, sâu bọ
+刷 ;; LOÁT ;; in ấn
+湯 ;; THANG ;; nước nóng
+溶 ;; DUNG ;; tan chảy, hòa tan
+鉱 ;; KHOÁNG ;; khoáng sản, quặng
+涙 ;; LỆ ;; nước mắt
+匹 ;; THẤT ;; con (đếm thú nhỏ)
+孫 ;; TÔN ;; cháu
+鋭 ;; DUỆ ;; sắc bén, nhạy bén
+枝 ;; CHI ;; cành cây
+塗 ;; ĐỒ ;; sơn, quét, bôi
+軒 ;; HIÊN ;; mái hiên; căn (đếm nhà)
+毒 ;; ĐỘC ;; chất độc
+叫 ;; KHIẾU ;; kêu gào, la hét
+拝 ;; BÁI ;; vái lạy; (khiêm nhường) xem, nhận
+氷 ;; BĂNG ;; băng, đá
+乾 ;; CAN,KIỀN ;; khô
+棒 ;; BỔNG ;; cái gậy
+祈 ;; KỲ ;; cầu nguyện
+拾 ;; THẬP ;; nhặt
+粉 ;; PHẤN ;; bột
+糸 ;; MỊCH ;; sợi chỉ
+綿 ;; MIÊN ;; bông
+汗 ;; HÃN ;; mồ hôi
+銅 ;; ĐỒNG ;; đồng (kim loại)
+湿 ;; THẤP ;; ẩm ướt
+瓶 ;; BÌNH ;; bình, chai
+咲 ;; TIẾU ;; nở (hoa)
+召 ;; TRIỆU ;; triệu tập; (kính ngữ) ăn, mặc
+缶 ;; PHẪU ;; lon, hộp
+隻 ;; CHÍCH ;; chiếc (đếm tàu thuyền)
+脂 ;; CHI ;; mỡ
+蒸 ;; CHƯNG ;; hấp; bốc hơi
+肌 ;; CƠ ;; da
+耕 ;; CANH ;; cày, canh tác
+鈍 ;; ĐỘN ;; cùn; chậm chạp
+泥 ;; NÊ ;; bùn
+隅 ;; NGUNG ;; góc
+灯 ;; ĐĂNG ;; đèn
+辛 ;; TÂN ;; cay; vất vả
+磨 ;; MA ;; mài, đánh bóng
+麦 ;; MẠCH ;; lúa mì, lúa mạch
+姓 ;; TÍNH ;; họ
+筒 ;; ĐỒNG ;; ống
+鼻 ;; TỴ ;; mũi
+粒 ;; LẠP ;; hạt
+詞 ;; TỪ ;; từ, lời
+胃 ;; VỊ ;; dạ dày
+畳 ;; ĐIỆP ;; chiếu tatami; gấp
+机 ;; KỶ ;; bàn
+膚 ;; PHU ;; da
+濯 ;; TRẠC ;; giặt
+塔 ;; THÁP ;; tháp
+沸 ;; PHÍ ;; sôi
+灰 ;; HÔI ;; tro
+菓 ;; QUẢ ;; bánh kẹo
+帽 ;; MẠO ;; mũ
+枯 ;; KHÔ ;; khô héo
+涼 ;; LƯƠNG ;; mát mẻ
+舟 ;; CHU ;; thuyền
+貝 ;; BỐI ;; con sò, vỏ ốc
+符 ;; PHÙ ;; ký hiệu; vé
+憎 ;; TĂNG ;; ghét
+皿 ;; MÃNH ;; đĩa
+肯 ;; KHẲNG ;; đồng ý, khẳng định
+燥 ;; TÁO ;; khô ráo
+畜 ;; SÚC ;; gia súc
+挟 ;; HIỆP ;; kẹp, chèn vào giữa
+曇 ;; ĐÀM ;; trời âm u, nhiều mây
+滴 ;; TÍCH ;; giọt
+伺 ;; TỨ ;; thăm, hỏi (khiêm nhường)

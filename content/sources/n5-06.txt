@@ -1,0 +1,78 @@
+# Tính từ, phó từ
+大きい ;; おおきい ;; i-adj ;; to, lớn ;; ĐẠI ;; {大|おお}きい{家|いえ}に{住|す}みたいです。 ;; Tôi muốn sống trong một ngôi nhà lớn. ;; adjectives
+小さい ;; ちいさい ;; i-adj ;; nhỏ, bé ;; TIỂU ;; この{靴|くつ}は{少|すこ}し{小|ちい}さいです。 ;; Đôi giày này hơi nhỏ. ;; adjectives
+新しい ;; あたらしい ;; i-adj ;; mới ;; TÂN ;; {新|あたら}しいスマホを{買|か}いました。 ;; Tôi đã mua điện thoại mới. ;; adjectives
+古い ;; ふるい ;; i-adj ;; cũ ;; CỔ ;; このお{寺|てら}はとても{古|ふる}いです。 ;; Ngôi chùa này rất cổ. ;; adjectives
+高い ;; たかい ;; i-adj ;; cao; đắt ;; CAO ;; {東京|とうきょう}は{物価|ぶっか}が{高|たか}いです。 ;; Vật giá ở Tokyo đắt. ;; adjectives,shopping
+安い ;; やすい ;; i-adj ;; rẻ ;; AN ;; この{店|みせ}は{安|やす}くておいしいです。 ;; Quán này rẻ mà ngon. ;; adjectives,shopping
+低い ;; ひくい ;; i-adj ;; thấp ;; ĐÊ ;; {弟|おとうと}は{背|せ}が{低|ひく}いです。 ;; Em trai tôi thấp. ;; adjectives
+長い ;; ながい ;; i-adj ;; dài ;; TRƯỜNG ;; {彼女|かのじょ}は{髪|かみ}が{長|なが}いです。 ;; Cô ấy tóc dài. ;; adjectives
+短い ;; みじかい ;; i-adj ;; ngắn ;; ĐOẢN ;; {冬|ふゆ}は{日|ひ}が{短|みじか}いです。 ;; Mùa đông ngày ngắn. ;; adjectives
+暑い ;; あつい ;; i-adj ;; nóng (thời tiết) ;; THỬ ;; {今日|きょう}はとても{暑|あつ}いですね。 ;; Hôm nay nóng quá nhỉ. ;; adjectives,weather
+寒い ;; さむい ;; i-adj ;; lạnh (thời tiết) ;; HÀN ;; {北海道|ほっかいどう}の{冬|ふゆ}は{寒|さむ}いです。 ;; Mùa đông ở Hokkaido lạnh. ;; adjectives,weather
+熱い ;; あつい ;; i-adj ;; nóng (đồ vật) ;; NHIỆT ;; {熱|あつ}いお{茶|ちゃ}を{飲|の}みたいです。 ;; Tôi muốn uống trà nóng. ;; adjectives
+冷たい ;; つめたい ;; i-adj ;; lạnh, mát (đồ vật); lạnh lùng ;; LÃNH ;; {冷|つめ}たいジュースをください。 ;; Cho tôi nước ép lạnh. ;; adjectives
+暖かい ;; あたたかい ;; i-adj ;; ấm áp ;; NOÃN ;; {今日|きょう}は{暖|あたた}かいですね。 ;; Hôm nay trời ấm nhỉ. ;; adjectives,weather
+涼しい ;; すずしい ;; i-adj ;; mát mẻ ;; LƯƠNG ;; {秋|あき}は{涼|すず}しいです。 ;; Mùa thu mát mẻ. ;; adjectives,weather
+いい ;; いい ;; i-adj ;; tốt, được ;;  ;; {今日|きょう}はいい{天気|てんき}ですね。 ;; Hôm nay thời tiết đẹp nhỉ. ;; adjectives
+悪い ;; わるい ;; i-adj ;; xấu, tệ ;; ÁC ;; {天気|てんき}が{悪|わる}いから、{出|で}かけません。 ;; Thời tiết xấu nên tôi không ra ngoài. ;; adjectives
+おいしい ;; おいしい ;; i-adj ;; ngon ;;  ;; このケーキはおいしいです。 ;; Bánh này ngon. ;; adjectives,food
+まずい ;; まずい ;; i-adj ;; dở (đồ ăn) ;;  ;; この{料理|りょうり}は{少|すこ}しまずいです。 ;; Món này hơi dở. ;; adjectives,food
+甘い ;; あまい ;; i-adj ;; ngọt ;; CAM ;; {甘|あま}いものが{大好|だいす}きです。 ;; Tôi rất thích đồ ngọt. ;; adjectives,food
+辛い ;; からい ;; i-adj ;; cay ;; TÂN ;; タイ{料理|りょうり}は{辛|から}いです。 ;; Món Thái cay. ;; adjectives,food
+多い ;; おおい ;; i-adj ;; nhiều ;; ĐA ;; {東京|とうきょう}は{人|ひと}が{多|おお}いです。 ;; Tokyo đông người. ;; adjectives
+少ない ;; すくない ;; i-adj ;; ít ;; THIỂU ;; この{町|まち}は{車|くるま}が{少|すく}ないです。 ;; Thị trấn này ít xe. ;; adjectives
+近い ;; ちかい ;; i-adj ;; gần ;; CẬN ;; {学校|がっこう}は{家|いえ}から{近|ちか}いです。 ;; Trường học gần nhà. ;; adjectives
+遠い ;; とおい ;; i-adj ;; xa ;; VIỄN ;; {空港|くうこう}は{遠|とお}いです。 ;; Sân bay ở xa. ;; adjectives
+早い ;; はやい ;; i-adj ;; sớm ;; TẢO ;; {明日|あした}は{早|はや}く{起|お}きます。 ;; Ngày mai tôi dậy sớm. ;; adjectives,time
+速い ;; はやい ;; i-adj ;; nhanh ;; TỐC ;; {新幹線|しんかんせん}はとても{速|はや}いです。 ;; Tàu Shinkansen rất nhanh. ;; adjectives,transport
+遅い ;; おそい ;; i-adj ;; muộn; chậm ;; TRÌ ;; もう{遅|おそ}いから、{帰|かえ}りましょう。 ;; Muộn rồi, về thôi. ;; adjectives,time
+忙しい ;; いそがしい ;; i-adj ;; bận rộn ;; MANG ;; {今週|こんしゅう}は{仕事|しごと}が{忙|いそが}しいです。 ;; Tuần này công việc bận. ;; adjectives
+楽しい ;; たのしい ;; i-adj ;; vui vẻ ;; LẠC ;; {旅行|りょこう}はとても{楽|たの}しかったです。 ;; Chuyến du lịch rất vui. ;; adjectives
+面白い ;; おもしろい ;; i-adj ;; thú vị, hay ;; DIỆN BẠCH ;; この{漫画|まんが}は{面白|おもしろ}いです。 ;; Bộ truyện tranh này hay. ;; adjectives
+つまらない ;; つまらない ;; i-adj ;; chán, nhạt nhẽo ;;  ;; その{映画|えいが}はつまらなかったです。 ;; Bộ phim đó chán. ;; adjectives
+難しい ;; むずかしい ;; i-adj ;; khó ;; NAN ;; {漢字|かんじ}は{難|むずか}しいです。 ;; Kanji khó. ;; adjectives,school
+易しい ;; やさしい ;; i-adj ;; dễ ;; DỊ ;; この{問題|もんだい}は{易|やさ}しいです。 ;; Câu hỏi này dễ. ;; adjectives,school
+優しい ;; やさしい ;; i-adj ;; hiền, tốt bụng ;; ƯU ;; {祖母|そぼ}はとても{優|やさ}しいです。 ;; Bà tôi rất hiền. ;; adjectives,people
+痛い ;; いたい ;; i-adj ;; đau ;; THỐNG ;; お{腹|なか}が{痛|いた}いです。 ;; Tôi bị đau bụng. ;; adjectives,health
+明るい ;; あかるい ;; i-adj ;; sáng sủa; vui tươi ;; MINH ;; この{部屋|へや}は{明|あか}るいです。 ;; Căn phòng này sáng sủa. ;; adjectives
+暗い ;; くらい ;; i-adj ;; tối ;; ÁM ;; {外|そと}はもう{暗|くら}いです。 ;; Bên ngoài trời đã tối. ;; adjectives
+広い ;; ひろい ;; i-adj ;; rộng ;; QUẢNG ;; この{公園|こうえん}は{広|ひろ}いです。 ;; Công viên này rộng. ;; adjectives
+狭い ;; せまい ;; i-adj ;; hẹp, chật ;; HIỆP ;; {私|わたし}の{部屋|へや}は{狭|せま}いです。 ;; Phòng tôi chật. ;; adjectives
+白い ;; しろい ;; i-adj ;; trắng ;; BẠCH ;; {白|しろ}いシャツを{着|き}ています。 ;; Tôi đang mặc áo sơ mi trắng. ;; adjectives,colors
+黒い ;; くろい ;; i-adj ;; đen ;; HẮC ;; {黒|くろ}い{猫|ねこ}がいます。 ;; Có một con mèo đen. ;; adjectives,colors
+赤い ;; あかい ;; i-adj ;; đỏ ;; XÍCH ;; {赤|あか}いりんごを{買|か}いました。 ;; Tôi đã mua táo đỏ. ;; adjectives,colors
+青い ;; あおい ;; i-adj ;; xanh dương ;; THANH ;; {海|うみ}が{青|あお}くてきれいです。 ;; Biển xanh và đẹp. ;; adjectives,colors
+好き ;; すき ;; na-adj ;; thích ;; HẢO ;; {私|わたし}はコーヒーが{好|す}きです。 ;; Tôi thích cà phê. ;; adjectives
+嫌い ;; きらい ;; na-adj ;; ghét, không thích ;; HIỀM ;; {弟|おとうと}は{野菜|やさい}が{嫌|きら}いです。 ;; Em trai tôi ghét rau. ;; adjectives
+上手 ;; じょうず ;; na-adj ;; giỏi ;; THƯỢNG THỦ ;; リンさんは{日本語|にほんご}が{上手|じょうず}です。 ;; Linh giỏi tiếng Nhật. ;; adjectives
+下手 ;; へた ;; na-adj ;; kém, dở ;; HẠ THỦ ;; {私|わたし}は{歌|うた}が{下手|へた}です。 ;; Tôi hát dở. ;; adjectives
+静か ;; しずか ;; na-adj ;; yên tĩnh ;; TĨNH ;; {図書館|としょかん}では{静|しず}かにしてください。 ;; Hãy giữ yên lặng trong thư viện. ;; adjectives
+にぎやか ;; にぎやか ;; na-adj ;; náo nhiệt, nhộn nhịp ;;  ;; {夜|よる}の{渋谷|しぶや}はにぎやかです。 ;; Shibuya về đêm rất nhộn nhịp. ;; adjectives
+きれい ;; きれい ;; na-adj ;; đẹp; sạch sẽ ;;  ;; {桜|さくら}がとてもきれいです。 ;; Hoa anh đào rất đẹp. ;; adjectives
+有名 ;; ゆうめい ;; na-adj ;; nổi tiếng ;; HỮU DANH ;; {京都|きょうと}はお{寺|てら}で{有名|ゆうめい}です。 ;; Kyoto nổi tiếng với các ngôi chùa. ;; adjectives
+親切 ;; しんせつ ;; na-adj ;; tốt bụng, tử tế ;; THÂN THIẾT ;; ホテルの{人|ひと}はみんな{親切|しんせつ}でした。 ;; Nhân viên khách sạn ai cũng tử tế. ;; adjectives,people
+便利 ;; べんり ;; na-adj ;; tiện lợi ;; TIỆN LỢI ;; コンビニは{便利|べんり}です。 ;; Cửa hàng tiện lợi rất tiện. ;; adjectives
+大丈夫 ;; だいじょうぶ ;; na-adj ;; không sao, ổn ;; ĐẠI TRƯỢNG PHU ;; {大丈夫|だいじょうぶ}ですか。 ;; Bạn có sao không? ;; adjectives
+大切 ;; たいせつ ;; na-adj ;; quan trọng, quý giá ;; ĐẠI THIẾT ;; {家族|かぞく}は{大切|たいせつ}です。 ;; Gia đình rất quan trọng. ;; adjectives
+暇 ;; ひま ;; na-adj ;; rảnh rỗi ;; HẠ ;; {今晩|こんばん}、{暇|ひま}ですか。 ;; Tối nay bạn rảnh không? ;; adjectives
+いろいろ ;; いろいろ ;; na-adj,adverb ;; nhiều loại, đa dạng ;;  ;; {日本|にほん}でいろいろな{所|ところ}へ{行|い}きました。 ;; Ở Nhật tôi đã đi nhiều nơi. ;; adjectives
+とても ;; とても ;; adverb ;; rất ;;  ;; この{本|ほん}はとても{面白|おもしろ}いです。 ;; Cuốn sách này rất hay. ;; adverbs
+少し ;; すこし ;; adverb ;; một chút, một ít ;; THIỂU ;; {日本語|にほんご}が{少|すこ}し{話|はな}せます。 ;; Tôi nói được một chút tiếng Nhật. ;; adverbs
+たくさん ;; たくさん ;; adverb ;; nhiều ;;  ;; {宿題|しゅくだい}がたくさんあります。 ;; Có nhiều bài tập về nhà. ;; adverbs
+よく ;; よく ;; adverb ;; thường, hay; kỹ, giỏi ;;  ;; {週末|しゅうまつ}はよく{映画|えいが}を{見|み}ます。 ;; Cuối tuần tôi hay xem phim. ;; adverbs
+いつも ;; いつも ;; adverb ;; luôn luôn ;;  ;; {父|ちち}はいつも{七時|しちじ}に{帰|かえ}ります。 ;; Bố tôi luôn về lúc bảy giờ. ;; adverbs
+時々 ;; ときどき ;; adverb ;; thỉnh thoảng ;; THỜI THỜI ;; {時々|ときどき}{公園|こうえん}を{散歩|さんぽ}します。 ;; Thỉnh thoảng tôi đi dạo công viên. ;; adverbs
+もう ;; もう ;; adverb ;; đã, rồi; thêm nữa ;;  ;; もう{昼|ひる}ご{飯|はん}を{食|た}べましたか。 ;; Bạn đã ăn trưa chưa? ;; adverbs
+まだ ;; まだ ;; adverb ;; vẫn còn; vẫn chưa ;;  ;; まだ{宿題|しゅくだい}が{終|お}わっていません。 ;; Tôi vẫn chưa làm xong bài tập. ;; adverbs
+すぐ ;; すぐ ;; adverb ;; ngay lập tức ;;  ;; すぐ{行|い}きます。 ;; Tôi đi ngay. ;; adverbs
+ゆっくり ;; ゆっくり ;; adverb ;; chậm rãi, thong thả ;;  ;; もう{少|すこ}しゆっくり{話|はな}してください。 ;; Xin nói chậm hơn một chút. ;; adverbs
+一緒に ;; いっしょに ;; adverb ;; cùng nhau ;; NHẤT TỰ ;; {一緒|いっしょ}に{帰|かえ}りましょう。 ;; Cùng về nhé. ;; adverbs
+全部 ;; ぜんぶ ;; noun,adverb ;; toàn bộ, tất cả ;; TOÀN BỘ ;; ケーキを{全部|ぜんぶ}{食|た}べました。 ;; Tôi đã ăn hết bánh. ;; adverbs
+ちょっと ;; ちょっと ;; adverb ;; một chút ;;  ;; ちょっと{待|ま}ってください。 ;; Đợi tôi một chút. ;; adverbs
+もっと ;; もっと ;; adverb ;; hơn nữa ;;  ;; もっと{勉強|べんきょう}したいです。 ;; Tôi muốn học nhiều hơn nữa. ;; adverbs
+だんだん ;; だんだん ;; adverb ;; dần dần ;;  ;; だんだん{寒|さむ}くなりました。 ;; Trời dần lạnh hơn. ;; adverbs
+また ;; また ;; adverb ;; lại, nữa ;;  ;; また{明日|あした}。 ;; Hẹn gặp lại ngày mai. ;; adverbs
+でも ;; でも ;; conjunction ;; nhưng ;;  ;; {疲|つか}れました。でも、{楽|たの}しかったです。 ;; Mệt thật. Nhưng vui lắm. ;; conjunctions
+そして ;; そして ;; conjunction ;; và, sau đó ;;  ;; {朝|あさ}ご{飯|はん}を{食|た}べました。そして、{学校|がっこう}へ{行|い}きました。 ;; Tôi ăn sáng. Sau đó tôi đến trường. ;; conjunctions
+それから ;; それから ;; conjunction ;; sau đó, rồi thì ;;  ;; {宿題|しゅくだい}をしました。それから、{寝|ね}ました。 ;; Tôi làm bài tập. Rồi thì đi ngủ. ;; conjunctions

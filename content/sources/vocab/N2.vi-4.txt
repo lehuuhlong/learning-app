@@ -1,0 +1,364 @@
+# N2 – phần 4
+下駄 ;; guốc gỗ (geta)
+ご苦労様 ;; cảm ơn anh chị đã vất vả
+時間割 ;; thời khóa biểu
+信ずる ;; tin
+水滴 ;; giọt nước
+正方形 ;; hình vuông
+鈍い/にぶい ;; cùn; chậm hiểu
+不潔 ;; bẩn thỉu
+蓋 ;; nắp
+平気 ;; bình thản, không sao
+目次 ;; mục lục
+飢饉 ;; nạn đói
+崩す ;; phá hủy; đổi (tiền lẻ)
+険しい ;; dốc đứng; nghiêm khắc
+交差 ;; giao nhau
+水平線 ;; đường chân trời (trên biển)
+縮む ;; co lại
+突っ込む ;; lao vào; nhét vào
+照らす ;; chiếu sáng
+照る ;; chiếu, tỏa sáng
+同格 ;; ngang hàng; (ngữ pháp) đồng vị
+牧畜 ;; chăn nuôi
+和英 ;; Nhật – Anh (từ điển)
+若々しい ;; trẻ trung
+縞 ;; sọc, vằn
+台詞 ;; lời thoại
+通用 ;; thông dụng, có giá trị sử dụng
+同〜 ;; cùng ...
+所々 ;; chỗ này chỗ kia
+長引く ;; kéo dài
+独り言 ;; nói một mình
+幼稚 ;; ấu trĩ, trẻ con
+領収 ;; nhận tiền (biên lai)
+怪しい ;; khả nghi
+偶数 ;; số chẵn
+下品 ;; thô tục
+催促 ;; thúc giục
+耕す ;; cày cấy
+等分 ;; chia đều
+中指 ;; ngón giữa
+逃がす ;; thả ra; để vuột mất
+糊 ;; hồ dán
+肌着 ;; áo lót
+坊っちゃん ;; cậu bé, cậu ấm (con nhà người khác)
+毎度 ;; mỗi lần; luôn luôn
+元々 ;; vốn dĩ
+火傷 ;; bỏng
+湯気 ;; hơi nước
+薄める ;; pha loãng
+片寄る ;; lệch về một phía
+着せる ;; mặc cho (ai)
+裁縫 ;; may vá
+純情 ;; ngây thơ, trong sáng
+脱線 ;; trật đường ray; lạc đề
+誓う ;; thề
+直角 ;; góc vuông
+手拭い ;; khăn tay
+話し掛ける ;; bắt chuyện
+引っ掛かる ;; bị mắc vào; bị lừa
+実る ;; ra quả, chín
+命ずる ;; ra lệnh
+あいまい ;; mơ hồ
+雨戸 ;; cửa chắn mưa
+承る ;; nghe, nhận (khiêm nhường)
+腰掛ける ;; ngồi xuống
+差し支え ;; trở ngại
+静まる ;; lắng xuống
+失恋 ;; thất tình
+人造 ;; nhân tạo
+楕円 ;; hình elip
+〜兆 ;; nghìn tỷ
+伝染 ;; lây nhiễm
+符号 ;; ký hiệu
+船便 ;; gửi đường biển
+彫る ;; khắc, chạm
+曲げる ;; uốn cong
+回り道 ;; đường vòng
+三日月 ;; trăng lưỡi liềm
+みじめ ;; thảm hại
+荒い ;; thô bạo, dữ dội
+裏返す ;; lộn trái
+偉い ;; vĩ đại, giỏi giang
+落着く ;; bình tĩnh lại, ổn định
+お参り ;; đi lễ (chùa, đền)
+釘 ;; đinh
+恋しい ;; nhớ nhung
+早速 ;; ngay lập tức
+定規 ;; thước kẻ
+蓄える ;; tích trữ
+取り出す ;; lấy ra
+憎い ;; đáng ghét
+〜泊 ;; đêm (đếm đêm lưu trú)
+挟まる ;; bị kẹp
+見上げる ;; ngước nhìn; khâm phục
+養分 ;; chất dinh dưỡng
+酔っ払い ;; người say rượu
+いきなり ;; đột ngột
+引力 ;; lực hấp dẫn
+各々 ;; mỗi người
+腰掛け ;; ghế
+自習 ;; tự học
+下書き ;; bản nháp
+水筒 ;; bình nước
+透き通る ;; trong suốt
+〜済 ;; đã xong ...
+背負う ;; cõng, gánh vác
+速達 ;; chuyển phát nhanh
+採る ;; áp dụng; tuyển dụng; hái
+襖 ;; cửa kéo bằng giấy dày (fusuma)
+迷信 ;; mê tín
+申し訳ない ;; thật có lỗi
+薬指 ;; ngón áp út
+塩辛 ;; mắm (mực, cá)
+騒々しい ;; ồn ào
+立ち止まる ;; dừng lại
+近寄る ;; lại gần
+倣う ;; noi theo
+比較的 ;; tương đối
+引受る ;; đảm nhận
+目覚し ;; đồng hồ báo thức
+目立つ ;; nổi bật
+緩い ;; lỏng; dễ dãi; thoai thoải
+惜しい ;; đáng tiếc
+概論 ;; khái luận
+担ぐ ;; vác trên vai
+探る ;; dò tìm, thăm dò
+妨げる ;; cản trở
+主語 ;; chủ ngữ
+〜丁目 ;; khu phố số ...
+突き当たる ;; đâm vào; đi đến cuối đường
+定休日 ;; ngày nghỉ định kỳ
+戸棚 ;; tủ
+飛び込む ;; nhảy vào
+一通り ;; đại khái, sơ qua
+姪 ;; cháu gái
+矢印 ;; mũi tên (ký hiệu)
+落第 ;; thi trượt, lưu ban
+青白い ;; xanh xao
+有難い ;; biết ơn
+一昨日 ;; hôm kia
+受け持つ ;; phụ trách
+落し物 ;; đồ đánh rơi
+固まる ;; đông cứng; tụ lại
+構いません ;; không sao, không phiền
+休講 ;; nghỉ học (giờ giảng bị hủy)
+妥当 ;; thỏa đáng
+近付ける ;; đưa lại gần
+直流 ;; dòng điện một chiều
+何分 ;; dù sao; xin vui lòng
+のこぎり ;; cái cưa
+跳ねる ;; nhảy, bắn tung tóe
+張り切る ;; hăng hái
+目指す ;; nhắm tới
+夕立 ;; mưa rào buổi chiều
+編む ;; đan
+入れ物 ;; đồ đựng
+仕方がない ;; đành chịu
+茂る ;; um tùm
+草履 ;; dép rơm (zori)
+出来上がる ;; hoàn thành
+払い込む ;; nộp tiền
+番地 ;; số nhà
+瓶詰 ;; đóng chai
+欲張り ;; tham lam
+粗い ;; thô, ráp
+嫌がる ;; không thích, tỏ ra ghét
+追い越す ;; vượt qua
+拝む ;; vái lạy, cầu nguyện
+寝間着 ;; đồ ngủ
+引き返す ;; quay lại
+待ち合わせる ;; hẹn gặp
+見下ろす ;; nhìn xuống; coi thường
+補う ;; bù đắp
+清い ;; trong sạch
+組み立てる ;; lắp ráp
+匙 ;; cái thìa
+始終 ;; lúc nào cũng; từ đầu đến cuối
+洒落 ;; câu chơi chữ, câu đùa
+小便 ;; nước tiểu
+隙 ;; sơ hở; khe hở
+頼もしい ;; đáng tin cậy
+着々 ;; đều đặn, vững chắc
+憎む ;; căm ghét
+祭る ;; thờ cúng
+道順 ;; lộ trình
+甘やかす ;; nuông chiều
+斬る ;; chém
+句読点 ;; dấu chấm câu
+桁 ;; chữ số; xà (nhà)
+凸凹 ;; lồi lõm, gồ ghề
+話中 ;; máy bận
+引っ込む ;; rút lui; lõm vào
+部首 ;; bộ thủ
+振舞う ;; cư xử
+まぶた ;; mí mắt
+蘇る ;; hồi sinh
+勇ましい ;; dũng cảm
+威張る ;; kiêu ngạo, vênh váo
+区切る ;; chia đoạn, ngắt
+最〜 ;; nhất, tối ...
+四捨五入 ;; làm tròn số
+隙間 ;; khe hở
+速力 ;; tốc lực
+たんす ;; tủ quần áo
+生意気 ;; xấc xược
+甚だしい ;; quá mức
+粗筋 ;; tóm tắt nội dung
+煎る ;; rang
+思い掛けない ;; không ngờ
+経度 ;; kinh độ
+焦がす ;; làm cháy khét
+錆 ;; gỉ sét
+仕上がる ;; hoàn tất
+上品 ;; thanh lịch
+散らかる ;; bừa bộn
+何々 ;; cái gì đó; cái gì vậy
+卑怯 ;; hèn nhát
+便箋 ;; giấy viết thư
+零点 ;; điểm không
+朝寝坊 ;; ngủ dậy muộn ;; TRIÊU TẨM PHƯỜNG
+言い出す ;; nói ra, đề xuất
+恨む ;; oán hận
+思い込む ;; đinh ninh, tin chắc
+騒がしい ;; ồn ào
+塩辛い ;; mặn
+しわ ;; nếp nhăn
+溶け込む ;; hòa tan vào; hòa nhập
+払い戻す ;; hoàn tiền
+更ける ;; về khuya
+飽くまで ;; đến cùng
+言い付ける ;; dặn bảo; mách
+言付ける ;; nhắn lại
+逆様 ;; lộn ngược
+通り掛かる ;; tình cờ đi ngang qua
+捩る ;; vặn, xoắn
+やっつける ;; đánh bại
+あぶる ;; nướng, hơ
+一段と ;; hơn hẳn
+行っていらっしゃい ;; đi nhé (lời tiễn, lịch sự)
+いってまいります ;; tôi đi đây (lịch sự)
+ウエートレス ;; nữ phục vụ
+羨む ;; ghen tị
+うんと ;; rất nhiều
+ええと ;; ừm, để xem nào
+大凡 ;; khoảng, đại khái
+おかけください ;; mời ngồi
+おかまいなく ;; xin đừng bận tâm
+お気の毒に ;; thật đáng tiếc (chia buồn)
+お元気で ;; giữ gìn sức khỏe
+お世話になりました ;; cảm ơn đã giúp đỡ
+小母さん ;; cô, bác (người phụ nữ trung niên)
+お待ちください ;; xin vui lòng chờ
+おまちどおさま ;; xin lỗi đã để chờ
+おめでたい ;; đáng mừng
+〜日/か ;; ngày (đếm ngày)
+〜下 ;; dưới ...
+〜化 ;; ...hóa
+〜歌 ;; bài ca ...
+火口 ;; miệng núi lửa
+かじる ;; gặm
+下線 ;; gạch chân
+〜難い ;; khó mà ...
+〜がち ;; hay ..., có xu hướng ...
+勝手に ;; tự tiện
+〜刊 ;; ấn bản (phát hành)
+〜巻 ;; tập, quyển
+〜館 ;; hội trường, tòa nhà ...
+寒帯 ;; hàn đới
+〜器 ;; dụng cụ, thiết bị
+〜教 ;; đạo, tôn giáo
+琴 ;; đàn tranh 13 dây
+空〜 ;; trống, rỗng ...
+〜形 ;; hình ...
+形容動詞 ;; tính từ đuôi na
+〜圏 ;; vùng, khu vực ...
+現〜 ;; hiện ...
+〜校 ;; trường (đếm trường)
+〜港 ;; cảng ...
+高〜 ;; cao ...
+こうして ;; như thế này
+〜国 ;; nước ...
+こちらこそ ;; chính tôi mới phải
+コック ;; đầu bếp; vòi nước
+こないだ ;; hôm trước
+堪える ;; chịu đựng, kìm nén
+今〜 ;; ... này, hiện tại
+一昨昨日 ;; ba hôm trước
+〜山 ;; núi ...
+〜産 ;; sản xuất tại ...
+〜紙 ;; báo ...; loại giấy
+〜寺 ;; chùa ...
+しいんと ;; im phăng phắc
+〜時間目 ;; tiết thứ ...
+〜日/じつ ;; ngày
+しめた ;; được rồi! (reo mừng)
+〜車 ;; xe ...
+〜者 ;; người ...
+〜社 ;; công ty (đếm)
+しゃぶる ;; mút
+〜手 ;; người làm ..., tay ...
+〜酒 ;; loại rượu ...
+重〜 ;; nặng ...
+述語 ;; vị ngữ
+順々 ;; lần lượt
+〜所/しょ ;; nơi, sở ...
+初〜 ;; đầu tiên ...
+〜所/じょ ;; nơi, sở ... (đọc là jo)
+〜女 ;; con gái thứ ...
+〜省 ;; bộ ...
+〜勝 ;; trận thắng (đếm)
+〜条 ;; điều (khoản)
+〜場 ;; sân, bãi ...
+〜色 ;; màu ...
+ずうっと ;; suốt, mãi
+〜船 ;; tàu ...
+〜戦 ;; trận (đấu)
+先々月 ;; hai tháng trước
+先々週 ;; hai tuần trước
+〜沿い ;; dọc theo ...
+〜艘 ;; chiếc (đếm thuyền)
+〜足 ;; đôi (đếm giày, tất)
+そのころ ;; hồi đó
+そのため ;; vì thế
+それはいけませんね ;; thế thì không ổn rồi
+存ずる ;; biết, nghĩ (khiêm nhường)
+短〜 ;; ngắn ...
+〜団 ;; đoàn ...
+茶色い ;; màu nâu
+〜帳 ;; sổ ...
+通ずる ;; thông tới; hiểu
+〜遣い ;; cách dùng ...
+〜辛い ;; khó (làm) ...
+低〜 ;; thấp ...
+〜滴 ;; giọt
+点々 ;; lác đác, chấm chấm
+〜等/とう ;; hạng ...
+〜島 ;; đảo ...
+〜道 ;; đường, đạo ...
+〜ところ ;; sắp ..., vừa ...
+長〜 ;; dài ...
+なだらか ;; thoai thoải
+バイバイ ;; tạm biệt
+はきはき ;; rõ ràng, nhanh nhẹn
+斜 ;; xiên, chéo
+ばつ ;; dấu X (sai)
+引っ繰り返す ;; lật ngược
+〜病 ;; bệnh ...
+無沙汰 ;; lâu không liên lạc
+古〜 ;; cũ ...
+〜遍 ;; lần
+防〜 ;; phòng ...
+ぼろ ;; giẻ rách, đồ cũ nát
+店屋 ;; cửa hàng
+〜名 ;; người (đếm người)
+潜る ;; lặn; chui qua
+〜もち ;; người có ...
+〜夜 ;; đêm (đếm đêm)
+やたらに ;; bừa bãi, quá mức
+破く ;; xé
+洋品店 ;; cửa hàng quần áo Âu
+翌〜 ;; ... tiếp theo
+〜領 ;; lãnh thổ ...
+〜論 ;; thuyết ..., luận ...

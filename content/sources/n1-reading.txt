@@ -1,0 +1,17 @@
+# Bài đọc N1 cần soạn. Mỗi dòng: dạng (short | medium | long | integrated | opinion | info) ;; chủ đề, ý tưởng
+# npm run content:generate -- reading --level N1 --from content/sources/n1-reading.txt
+short ;; Đoạn văn bàn về khác biệt giữa "biết" và "hiểu"
+short ;; Thông báo của công ty về thay đổi quy định chi phí công tác
+short ;; Đoạn văn về ý nghĩa của khoảng trống trong nghệ thuật truyền thống
+medium ;; Bài luận về mối quan hệ giữa ngôn ngữ và cách tư duy
+medium ;; Bài viết về tính tò mò và sáng tạo trong nghiên cứu khoa học
+medium ;; Bài viết về việc thành phố giữ gìn kiến trúc cũ hay xây mới
+medium ;; Bài luận về sự cô đơn trong xã hội đô thị hiện đại
+long ;; Bài luận dài về ý nghĩa của việc "chờ đợi" trong đời sống nhanh ngày nay
+long ;; Hồi ức của một dịch giả về khó khăn khi dịch văn học
+integrated ;; Hai ý kiến A và B về việc dùng AI để chấm bài luận ở trường
+integrated ;; Hai ý kiến A và B về giờ làm việc linh hoạt
+opinion ;; Bài xã luận về giáo dục đề cao sự khác biệt cá nhân
+opinion ;; Bài luận về trách nhiệm của người tiêu dùng với môi trường
+info ;; Hướng dẫn xin trợ cấp nghiên cứu của một quỹ, có điều kiện và mức hỗ trợ
+info ;; Quy định thuê hội trường của trung tâm hội nghị, có bảng phí theo khung giờ

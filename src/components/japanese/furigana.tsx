@@ -1,0 +1,59 @@
+import { Fragment } from "react";
+
+import { parseFurigana } from "@/lib/japanese/furigana";
+import { cn } from "@/lib/utils";
+
+/** Renders furigana markup `{漢字|かんじ}` as <ruby>. `__x__` is underlined (JLPT target word). */
+export function Furigana({
+  text,
+  className,
+  as: Tag = "span",
+}: {
+  text: string;
+  className?: string;
+  as?: "span" | "p" | "div";
+}) {
+  const pieces = text.split(/(__[^_]+__)/g).filter(Boolean);
+  return (
+    <Tag lang="ja" className={cn("jp", className)}>
+      {pieces.map((piece, i) => {
+        const underlined = piece.startsWith("__") && piece.endsWith("__");
+        const inner = underlined ? piece.slice(2, -2) : piece;
+        const content = parseFurigana(inner).map((seg, j) =>
+          seg.ruby ? (
+            <ruby key={j}>
+              {seg.text}
+              <rt>{seg.ruby}</rt>
+            </ruby>
+          ) : (
+            <Fragment key={j}>{seg.text}</Fragment>
+          ),
+        );
+        return underlined ? (
+          <u key={i} className="decoration-2 underline-offset-4">
+            {content}
+          </u>
+        ) : (
+          <Fragment key={i}>{content}</Fragment>
+        );
+      })}
+    </Tag>
+  );
+}
+
+/** A headword with its reading above when the two differ. */
+export function WordRuby({ headword, reading, className }: { headword: string; reading: string; className?: string }) {
+  const same = headword === reading;
+  return (
+    <span lang="ja" className={cn("jp", className)}>
+      {same ? (
+        headword
+      ) : (
+        <ruby>
+          {headword}
+          <rt>{reading}</rt>
+        </ruby>
+      )}
+    </span>
+  );
+}

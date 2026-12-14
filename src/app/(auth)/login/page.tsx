@@ -1,23 +1,41 @@
 import type { Metadata } from "next";
-import LoginForm from "@/components/auth/LoginForm";
+import Link from "next/link";
+import { Suspense } from "react";
 
-export const metadata: Metadata = {
-  title: "Sign In — JLPT Master",
-  description: "Sign in to your JLPT Master account to continue learning",
-};
+import { AuthCard, FormSkeleton } from "@/components/auth/auth-card";
+import { LoginForm } from "@/components/auth/auth-forms";
+import { GoogleButton } from "@/components/auth/google-button";
+import { t } from "@/i18n";
+import { safeNextPath } from "@/lib/routes";
 
-export default function LoginPage() {
+export const metadata: Metadata = { title: t.common.signIn, robots: { index: false } };
+
+async function GoogleWithNext({ searchParams }: { searchParams: PageProps<"/login">["searchParams"] }) {
+  const sp = await searchParams;
+  const next = safeNextPath(typeof sp.next === "string" ? sp.next : undefined);
+  return <GoogleButton next={next} />;
+}
+
+export default function LoginPage({ searchParams }: PageProps<"/login">) {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-background via-background to-accent/20 p-4">
-      {/* Decorative background elements */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
-      </div>
-
-      <div className="relative z-10 w-full max-w-md">
+    <AuthCard
+      title="Chào mừng trở lại"
+      description="Đăng nhập để tiếp tục lộ trình học của bạn."
+      footer={
+        <>
+          {t.auth.noAccount}{" "}
+          <Link href="/register" className="font-medium text-primary hover:underline">
+            {t.common.signUp}
+          </Link>
+        </>
+      }
+    >
+      <Suspense fallback={null}>
+        <GoogleWithNext searchParams={searchParams} />
+      </Suspense>
+      <Suspense fallback={<FormSkeleton />}>
         <LoginForm />
-      </div>
-    </div>
+      </Suspense>
+    </AuthCard>
   );
 }

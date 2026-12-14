@@ -1,0 +1,17 @@
+# Bài đọc N4 cần soạn. Mỗi dòng: dạng (short | medium | info) ;; chủ đề, ý tưởng
+# npm run content:generate -- reading --level N4 --from content/sources/n4-reading.txt
+short ;; Lời nhắn của đồng nghiệp để lại trên bàn về cuộc họp bị dời ngày
+short ;; Email của giáo viên báo lớp học thêm cuối tuần
+short ;; Mẩu nhật ký về ngày đầu đi làm thêm ở cửa hàng tiện lợi
+short ;; Thông báo của chung cư về ngày đổ rác tái chế
+medium ;; Bài viết của du học sinh Việt Nam về món ăn Nhật mình thích và lý do
+medium ;; Thư cảm ơn gia đình Nhật đã cho ở homestay
+medium ;; Bài viết về thói quen đọc sách trên tàu điện của người Nhật
+info ;; Bảng giá và giờ mở cửa của hồ bơi thành phố, có giá ưu đãi cho học sinh
+info ;; Lịch các lớp học nấu ăn ở trung tâm cộng đồng, có điều kiện đăng ký
+info ;; Thông báo tuyển người làm thêm ở nhà hàng, có giờ làm và mức lương
+short ;; Tin nhắn của bạn cùng lớp hỏi mượn vở ghi và hẹn chỗ trả
+medium ;; Bài văn của học sinh về ông bà ở quê và kỳ nghỉ hè
+medium ;; Bài viết giới thiệu thư viện thành phố cho người mới chuyển đến
+info ;; Thời gian biểu xe buýt đến sân bay, có giá vé người lớn và trẻ em
+info ;; Tờ rơi lớp học tiếng Nhật miễn phí cho người nước ngoài, có ngày giờ và cách đăng ký

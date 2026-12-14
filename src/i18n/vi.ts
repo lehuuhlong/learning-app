@@ -1,0 +1,78 @@
+/**
+ * Vietnamese UI strings shared across the app (navigation, common actions, auth errors).
+ * Page-specific copy lives with its page. Another locale must satisfy `Messages`.
+ */
+export const vi = {
+  nav: {
+    today: "Hôm nay",
+    review: "Ôn tập",
+    vocab: "Từ vựng",
+    kanji: "Kanji",
+    grammar: "Ngữ pháp",
+    reading: "Đọc hiểu",
+    listening: "Nghe hiểu",
+    mockTest: "Thi thử",
+    profile: "Hồ sơ",
+    settings: "Cài đặt",
+    admin: "Quản trị",
+    more: "Thêm",
+    learn: "Học",
+    menu: "Mở menu",
+  },
+  common: {
+    signIn: "Đăng nhập",
+    signUp: "Đăng ký",
+    signOut: "Đăng xuất",
+    startFree: "Bắt đầu miễn phí",
+    save: "Lưu",
+    saved: "Đã lưu",
+    cancel: "Huỷ",
+    back: "Quay lại",
+    next: "Tiếp",
+    previous: "Trước",
+    continue: "Tiếp tục",
+    loading: "Đang tải…",
+    search: "Tìm kiếm",
+    all: "Tất cả",
+    level: "Cấp độ",
+    close: "Đóng",
+    retry: "Thử lại",
+    listen: "Nghe phát âm",
+    showFurigana: "Hiện furigana",
+    report: "Báo lỗi nội dung",
+    empty: "Chưa có nội dung.",
+    theme: { light: "Sáng", dark: "Tối", system: "Theo hệ thống", toggle: "Đổi giao diện" },
+  },
+  auth: {
+    email: "Email",
+    password: "Mật khẩu",
+    newPassword: "Mật khẩu mới",
+    displayName: "Tên hiển thị",
+    forgotPassword: "Quên mật khẩu?",
+    withGoogle: "Tiếp tục với Google",
+    or: "hoặc",
+    noAccount: "Chưa có tài khoản?",
+    haveAccount: "Đã có tài khoản?",
+    errors: {
+      invalidCredentials: "Email hoặc mật khẩu không đúng.",
+      emailNotConfirmed: "Bạn cần xác nhận email trước. Hãy kiểm tra hộp thư.",
+      userExists: "Email này đã được đăng ký. Hãy đăng nhập.",
+      weakPassword: "Mật khẩu cần ít nhất 8 ký tự.",
+      invalidEmail: "Email không hợp lệ.",
+      rateLimited: "Bạn thao tác quá nhanh. Vui lòng thử lại sau ít phút.",
+      oauthFailed: "Không đăng nhập được bằng Google. Vui lòng thử lại.",
+      linkExpired: "Liên kết đã hết hạn hoặc không hợp lệ. Hãy yêu cầu lại.",
+      generic: "Đã có lỗi xảy ra. Vui lòng thử lại.",
+    },
+  },
+  errors: {
+    notFoundTitle: "Không tìm thấy trang",
+    notFoundBody: "Trang bạn tìm không tồn tại hoặc đã được chuyển đi.",
+    errorTitle: "Có lỗi xảy ra",
+    errorBody: "Đã có sự cố ngoài ý muốn. Bạn thử tải lại nhé.",
+    goHome: "Về trang chủ",
+  },
+} as const;
+
+type Widen<T> = T extends string ? string : { readonly [K in keyof T]: Widen<T[K]> };
+export type Messages = Widen<typeof vi>;

@@ -1,0 +1,17 @@
+# Bài đọc N3 cần soạn. Mỗi dòng: dạng (short | medium | long | info) ;; chủ đề, ý tưởng
+# npm run content:generate -- reading --level N3 --from content/sources/n3-reading.txt
+short ;; Email của trưởng phòng báo thay đổi địa điểm họp và việc cần chuẩn bị
+short ;; Thông báo của trường về việc đóng cửa thư viện để sửa chữa
+short ;; Lời nhắn để lại cho chủ nhà khi đi du lịch, nhờ tưới cây và cho mèo ăn
+short ;; Bài đăng trên trang web cửa hàng về chính sách đổi trả hàng
+medium ;; Bài luận ngắn về lợi ích của việc đi bộ đến chỗ làm
+medium ;; Bài viết của người nước ngoài về lần đầu đi tắm suối nước nóng ở Nhật
+medium ;; Bài báo về xu hướng người trẻ thuê đồ thay vì mua
+medium ;; Kinh nghiệm học ngoại ngữ bằng cách viết nhật ký mỗi ngày
+medium ;; Bài viết về văn hóa xếp hàng và giữ trật tự ở nhà ga
+long ;; Câu chuyện về một người thợ làm bánh ở thị trấn nhỏ và khách hàng quen
+long ;; Bài viết về việc giảm rác thải nhựa trong gia đình, nêu khó khăn và cách làm
+long ;; Hồi ký ngắn của một giáo viên về học sinh từng không thích đến trường
+info ;; Bảng thông tin các khóa học buổi tối của trung tâm văn hóa, có học phí và điều kiện
+info ;; Hướng dẫn sử dụng phòng tập thể dục của công ty, có giờ mở cửa và quy định
+info ;; Thông báo tuyển tình nguyện viên lễ hội mùa hè, có các vị trí và thời gian

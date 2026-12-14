@@ -1,0 +1,105 @@
+"use client";
+
+import { Loader2 } from "lucide-react";
+import { useState, useTransition } from "react";
+
+import { Button } from "@/components/ui/button";
+import type { ReviewCard } from "@/lib/dal/srs";
+import { LEVELS, type JlptLevel } from "@/lib/levels";
+import { startNewCards } from "@/lib/srs/actions";
+import { cn } from "@/lib/utils";
+
+import { ReviewSession } from "./review-session";
+
+export function LearnNew({
+  type,
+  initialLevel,
+  remaining,
+  speechRate,
+}: {
+  type: "word" | "kanji";
+  initialLevel: JlptLevel;
+  remaining: number;
+  speechRate: number;
+}) {
+  const [level, setLevel] = useState<JlptLevel>(initialLevel);
+  const [count, setCount] = useState(Math.min(10, Math.max(remaining, 1)));
+  const [cards, setCards] = useState<ReviewCard[] | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [pending, startTransition] = useTransition();
+
+  if (cards) return <ReviewSession initialCards={cards} speechRate={speechRate} />;
+
+  const noun = type === "word" ? "từ" : "chữ kanji";
+
+  return (
+    <div className="grid gap-6 rounded-3xl border bg-card p-6 sm:p-8">
+      <div className="grid gap-2">
+        <h2 className="text-xl font-semibold">Học {noun} mới</h2>
+        <p className="text-sm text-muted-foreground">
+          Hôm nay bạn còn có thể học <strong className="text-foreground">{remaining}</strong> {noun} mới (giới hạn
+          chỉnh trong Cài đặt). Thẻ mới sẽ được nhắc lại theo lịch ôn tập.
+        </p>
+      </div>
+      <fieldset className="grid gap-2">
+        <legend className="mb-2 text-sm font-medium">Cấp độ</legend>
+        <div className="flex flex-wrap gap-2">
+          {LEVELS.map((l) => (
+            <button
+              key={l}
+              type="button"
+              onClick={() => setLevel(l)}
+              aria-pressed={level === l}
+              className={cn(
+                "rounded-full border px-4 py-1.5 text-sm font-medium",
+                level === l && "border-primary bg-primary text-primary-foreground",
+              )}
+            >
+              {l}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset className="grid gap-2">
+        <legend className="mb-2 text-sm font-medium">Số lượng</legend>
+        <div className="flex flex-wrap gap-2">
+          {[5, 10, 15, 20].map((n) => (
+            <button
+              key={n}
+              type="button"
+              disabled={n > remaining && n !== 5}
+              onClick={() => setCount(n)}
+              aria-pressed={count === n}
+              className={cn(
+                "rounded-full border px-4 py-1.5 text-sm font-medium disabled:opacity-40",
+                count === n && "border-primary bg-primary text-primary-foreground",
+              )}
+            >
+              {n}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      {error && (
+        <p role="alert" className="rounded-lg bg-destructive/10 px-3 py-2 text-sm text-destructive">
+          {error}
+        </p>
+      )}
+      <Button
+        size="xl"
+        disabled={pending || remaining <= 0}
+        onClick={() =>
+          startTransition(async () => {
+            setError(null);
+            const result = await startNewCards(type, level, count);
+            if (result.ok) setCards(result.cards);
+            else setError(result.error);
+          })
+        }
+      >
+        {pending && <Loader2 className="animate-spin" aria-hidden />}
+        Bắt đầu học {count} {noun}
+      </Button>
+    </div>
+  );
+}

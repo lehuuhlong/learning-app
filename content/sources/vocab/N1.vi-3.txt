@@ -1,0 +1,451 @@
+# N1 – phần 3
+助言 ;; lời khuyên
+所定 ;; quy định sẵn
+迅速 ;; nhanh chóng
+精密 ;; tinh vi, chính xác
+切実 ;; thiết tha, cấp bách
+先着 ;; đến trước
+壮大 ;; tráng lệ, hoành tráng
+対談 ;; đối thoại, trò chuyện
+助け ;; sự giúp đỡ
+探検 ;; thám hiểm
+蓄積 ;; tích lũy
+着目 ;; chú ý, để mắt tới ;; TRƯỚC MỤC
+徴収 ;; thu (thuế, phí)
+追跡 ;; truy đuổi, theo dõi
+訂正 ;; đính chính
+手掛かり ;; manh mối
+適応 ;; thích ứng
+天下 ;; thiên hạ
+転じる ;; chuyển hướng
+同居 ;; sống chung
+内陸 ;; nội địa
+悩ます ;; làm phiền não
+入手 ;; có được, thu được
+入浴 ;; tắm
+納入 ;; nộp, giao hàng
+配布 ;; phân phát
+恥 ;; nỗi xấu hổ
+晩年 ;; những năm cuối đời
+一筋 ;; một sợi; một lòng một dạ
+膨れる ;; phồng lên; phụng phịu
+負傷 ;; bị thương
+膨張 ;; giãn nở, phình to
+捕獲 ;; bắt giữ
+本場 ;; nơi gốc, chính gốc
+招き ;; lời mời
+猛烈 ;; mãnh liệt
+模索 ;; mò mẫm tìm tòi
+役職 ;; chức vụ
+有望 ;; có triển vọng
+利点 ;; lợi thế
+林業 ;; lâm nghiệp
+連中 ;; bọn, nhóm người
+朗読 ;; đọc to, ngâm
+一様 ;; đồng đều, giống nhau
+街道 ;; đường cái
+家畜 ;; gia súc
+幹線 ;; tuyến chính
+勧誘 ;; mời gọi, chiêu dụ
+強行 ;; cưỡng hành, làm bằng được
+凶作 ;; mất mùa
+郷里 ;; quê nhà
+結晶 ;; tinh thể; kết tinh
+原子 ;; nguyên tử
+厳密 ;; nghiêm ngặt, chặt chẽ
+護衛 ;; hộ vệ
+暦 ;; lịch
+財 ;; tài sản
+産婦人科 ;; khoa sản
+産物 ;; sản phẩm
+出費 ;; chi phí
+素早い ;; nhanh nhẹn
+静止 ;; tĩnh, đứng yên
+成熟 ;; trưởng thành, chín
+制する ;; kiểm soát, chế ngự
+全盛 ;; thời hoàng kim
+育ち ;; sự lớn lên, giáo dưỡng
+待望 ;; mong đợi
+出直し ;; làm lại từ đầu
+手本 ;; mẫu, gương mẫu
+伝達 ;; truyền đạt
+転落 ;; rơi xuống; sa sút
+特産 ;; đặc sản
+共働き ;; vợ chồng cùng đi làm
+内蔵 ;; nội tạng; tích hợp sẵn
+鉛 ;; chì
+荷 ;; hành lý, hàng hóa
+尿 ;; nước tiểu
+値引き ;; giảm giá
+燃焼 ;; đốt cháy
+把握 ;; nắm bắt
+阻む ;; ngăn cản
+控室 ;; phòng chờ
+否決 ;; bác bỏ
+描写 ;; miêu tả
+不景気 ;; suy thoái kinh tế
+振り返る ;; ngoảnh lại; nhìn lại
+放出 ;; phóng ra, xả
+牧師 ;; mục sư
+母校 ;; trường cũ
+前売 ;; bán trước
+任す ;; giao phó
+未婚 ;; chưa kết hôn
+未知 ;; chưa biết
+密度 ;; mật độ
+峰 ;; đỉnh núi
+無用 ;; vô dụng; không cần
+免除 ;; miễn
+闇 ;; bóng tối; chợ đen
+領海 ;; lãnh hải
+旅券 ;; hộ chiếu
+露骨 ;; lộ liễu
+惑星 ;; hành tinh
+圧倒 ;; áp đảo
+過ち ;; lỗi lầm
+受身 ;; bị động
+英字 ;; chữ cái tiếng Anh
+落ち着き ;; sự điềm tĩnh
+海運 ;; vận tải biển
+外観 ;; ngoại quan, vẻ ngoài
+解剖 ;; giải phẫu
+傍ら ;; bên cạnh; đồng thời
+花粉 ;; phấn hoa
+交わす ;; trao đổi
+規範 ;; quy phạm
+驚異 ;; kỳ diệu
+許容 ;; cho phép, dung thứ
+義理 ;; nghĩa vụ, ân nghĩa
+茎 ;; thân cây (cỏ)
+群衆 ;; đám đông
+警部 ;; thanh tra cảnh sát
+獣/けだもの ;; súc vật, kẻ thú vật
+獣/けもの ;; thú vật
+見地 ;; quan điểm
+賢明 ;; sáng suốt
+交互 ;; luân phiên
+小売 ;; bán lẻ
+心地 ;; cảm giác
+再会 ;; gặp lại
+細工 ;; thủ công tinh xảo; mánh khóe
+残酷 ;; tàn khốc
+仕上がり ;; thành phẩm, sự hoàn thành
+時差 ;; chênh lệch múi giờ
+地主 ;; địa chủ
+三味線 ;; đàn shamisen
+私有 ;; tư hữu
+従事 ;; làm (nghề), tham gia
+宿命 ;; định mệnh
+主食 ;; lương thực chính
+出世 ;; thăng tiến, thành đạt
+情緒/じょうしょ ;; cảm xúc, tình cảm
+情緒/じょうちょ ;; cảm xúc, không khí (cách đọc khác)
+処罰 ;; xử phạt
+進化 ;; tiến hóa
+新婚 ;; tân hôn
+水源 ;; nguồn nước
+救い ;; sự cứu giúp
+聖書 ;; Kinh Thánh
+専修 ;; chuyên tu
+大金 ;; khoản tiền lớn
+対面 ;; gặp mặt trực tiếp
+地形 ;; địa hình
+天体 ;; thiên thể
+到達 ;; đạt tới
+同調 ;; đồng tình, hòa theo
+問屋 ;; nhà bán buôn
+流し ;; bồn rửa
+迫害 ;; bức hại
+普遍 ;; phổ biến
+保養 ;; an dưỡng
+本館 ;; tòa nhà chính
+埋蔵 ;; chôn giấu; trữ lượng
+〜増し ;; tăng thêm ...
+身の回り ;; xung quanh mình, đồ dùng cá nhân
+野心 ;; dã tâm, tham vọng
+弓 ;; cây cung
+抑圧 ;; áp bức
+欲望 ;; dục vọng
+酪農 ;; chăn nuôi bò sữa
+良識 ;; lương tri
+良質 ;; chất lượng tốt
+良心 ;; lương tâm
+類似 ;; tương tự
+割当 ;; phân bổ
+我/われ ;; ta, bản thân
+圧迫 ;; áp bức, chèn ép
+当て ;; mục đích; sự trông cậy
+危ぶむ ;; lo ngại
+言い訳 ;; lời bào chữa
+印鑑 ;; con dấu
+応急 ;; cấp cứu, khẩn cấp
+行い ;; hành vi
+趣 ;; ý vị, phong thái
+階層 ;; tầng lớp
+火星 ;; sao Hỏa
+勝手 ;; tự tiện; nhà bếp
+頑固 ;; ngoan cố, cứng đầu
+慣習 ;; tập quán
+下痢 ;; tiêu chảy
+興業 ;; khởi nghiệp
+耕作 ;; canh tác
+巧妙 ;; khéo léo
+事柄 ;; sự việc
+定める ;; quy định
+座談会 ;; tọa đàm
+始末 ;; xử lý; kết cục
+社宅 ;; nhà công ty
+周期 ;; chu kỳ
+小児科 ;; khoa nhi
+除外 ;; loại trừ
+心中 ;; cùng tự sát
+税務署 ;; cục thuế
+増進 ;; tăng tiến
+遭難 ;; gặp nạn
+即する ;; phù hợp với
+単調 ;; đơn điệu
+畜産 ;; chăn nuôi
+腸 ;; ruột
+長編 ;; truyện dài ;; TRƯỜNG BIÊN
+堤防 ;; đê
+同級 ;; cùng lớp
+道場 ;; võ đường
+逃走 ;; đào tẩu
+逃亡 ;; trốn chạy
+途上 ;; đang trên đường
+内心 ;; trong lòng
+並びに ;; và
+成り立つ ;; được hình thành
+音色 ;; âm sắc
+発病 ;; phát bệnh
+果て ;; tận cùng
+万能 ;; vạn năng
+引き上げる ;; kéo lên; rút về
+引き下げる ;; hạ xuống
+封 ;; niêm phong
+物体 ;; vật thể
+無難 ;; an toàn, không có gì sai
+平常 ;; bình thường
+弁論 ;; biện luận
+補充 ;; bổ sung
+雌 ;; con cái
+予感 ;; linh cảm
+浴室 ;; phòng tắm
+異性 ;; người khác giới
+売り出す ;; bán ra
+沿線 ;; dọc tuyến đường sắt
+円満 ;; viên mãn
+覚え ;; trí nhớ; kinh nghiệm
+楽譜 ;; bản nhạc ;; NHẠC PHỔ
+過密 ;; quá đông
+寛容 ;; khoan dung
+議案 ;; dự thảo
+既婚 ;; đã kết hôn
+気質 ;; khí chất
+起点 ;; điểm xuất phát
+教習 ;; dạy lái xe, huấn luyện
+覆す ;; lật đổ
+原型 ;; nguyên mẫu
+好況 ;; kinh tế thịnh vượng
+鉱業 ;; khai khoáng
+公用 ;; việc công
+諸君 ;; các bạn, các vị
+真珠 ;; ngọc trai
+正解 ;; đáp án đúng
+製鉄 ;; luyện thép
+損う ;; làm hỏng
+体格 ;; thể chất, vóc người
+保つ ;; giữ gìn
+つくづく ;; thấm thía, hoàn toàn
+徹する ;; dốc lòng
+掌 ;; lòng bàn tay
+問い合わせる ;; hỏi thông tin
+陶器 ;; đồ gốm
+橋渡し ;; làm cầu nối
+半端 ;; dở dang, lỡ cỡ
+扶養 ;; nuôi dưỡng
+振り出し ;; điểm xuất phát
+変遷 ;; biến thiên
+豊作 ;; được mùa
+放射 ;; phóng xạ, bức xạ
+舞う ;; múa; bay lượn
+交える ;; trộn lẫn; trao đổi
+麻酔 ;; gây mê
+味覚 ;; vị giác
+無念 ;; tiếc nuối
+明朗 ;; tươi sáng, minh bạch
+面目/めんぼく ;; thể diện
+面目/めんもく ;; thể diện (cách đọc khác)
+役場 ;; trụ sở hành chính (thị trấn)
+有益 ;; hữu ích
+幽霊 ;; hồn ma
+略奪 ;; cướp bóc
+両立 ;; cân bằng cả hai
+油絵 ;; tranh sơn dầu
+意気込む ;; hăng hái
+打ち切る ;; chấm dứt
+売り出し ;; đợt bán (giảm giá)
+閲覧 ;; đọc, duyệt
+襟 ;; cổ áo
+侵す ;; xâm phạm
+かろうじて ;; vừa đủ, suýt soát
+還暦 ;; tuổi 60
+軽快 ;; nhẹ nhàng, nhanh nhẹn
+決 ;; quyết định, biểu quyết
+結合 ;; kết hợp
+健在 ;; khỏe mạnh
+公然 ;; công khai
+購読 ;; đặt mua (báo)
+購買 ;; mua sắm
+叫び ;; tiếng kêu
+山脈 ;; dãy núi
+下地 ;; nền tảng
+失格 ;; mất tư cách
+失脚 ;; thất thế
+種々 ;; nhiều loại
+生育 ;; sinh trưởng
+生死 ;; sống chết
+聴覚 ;; thính giác
+手配 ;; sắp xếp; truy nã
+天地 ;; trời đất
+同感 ;; đồng cảm
+同等 ;; ngang bằng
+唱える ;; đọc tụng; đề xướng
+花びら ;; cánh hoa
+反感 ;; ác cảm
+反射 ;; phản xạ
+火花 ;; tia lửa
+布告 ;; bố cáo
+仏像 ;; tượng Phật
+噴出 ;; phun ra
+防火 ;; phòng cháy
+暴風 ;; bão
+本能 ;; bản năng
+密集 ;; dày đặc
+見積もり ;; báo giá, ước tính
+目録 ;; mục lục, danh mục
+催す ;; tổ chức; cảm thấy
+落下 ;; rơi xuống
+理性 ;; lý trí
+渡り鳥 ;; chim di cư
+織物 ;; hàng dệt
+改訂 ;; sửa đổi (bản)
+該当 ;; tương ứng
+元来 ;; vốn dĩ
+禁じる ;; cấm
+君主 ;; quân chủ
+形勢 ;; tình thế
+侍 ;; samurai
+強いる ;; ép buộc
+始発 ;; chuyến đầu tiên
+重複/じゅうふく ;; trùng lặp ;; TRÙNG PHỨC
+初版 ;; bản in đầu tiên
+推理 ;; suy luận
+生計 ;; sinh kế
+先代 ;; đời trước
+相応 ;; tương xứng
+滞納 ;; nợ đọng
+多数決 ;; biểu quyết theo đa số
+漂う ;; trôi nổi
+断面 ;; mặt cắt
+知性 ;; trí tuệ
+窒息 ;; ngạt thở
+着手 ;; bắt tay vào ;; TRƯỚC THỦ
+茶の間 ;; phòng sinh hoạt chung
+蝶 ;; con bướm
+重複/ちょうふく ;; trùng lặp (cách đọc khác) ;; TRÙNG PHỨC
+筒 ;; ống
+励ます ;; khích lệ
+破裂 ;; nổ, vỡ
+引きずる ;; kéo lê
+人目 ;; con mắt người đời
+貧乏 ;; nghèo
+沸騰 ;; sôi
+分業 ;; phân công lao động
+粉末 ;; bột
+見合い ;; xem mắt
+未熟 ;; non nớt
+乱れる ;; rối loạn
+結び付き ;; mối liên kết
+模範 ;; mô phạm, gương mẫu
+融通 ;; linh hoạt; cho vay
+一見 ;; thoạt nhìn
+一心 ;; một lòng
+裏返し ;; lộn trái
+液 ;; chất lỏng
+大空 ;; bầu trời
+怪獣 ;; quái vật
+学士 ;; cử nhân
+賭 ;; cá cược
+貨幣 ;; tiền tệ
+願書 ;; đơn xin
+切れ目 ;; khe hở; điểm ngắt
+軍艦 ;; tàu chiến
+軽率 ;; khinh suất ;; KHINH SUẤT
+原形 ;; nguyên hình
+光沢 ;; độ bóng
+告白 ;; thú nhận, tỏ tình
+採掘 ;; khai thác
+寒気 ;; ớn lạnh
+式場 ;; nơi tổ chức lễ
+子息 ;; con trai (người khác)
+砂利 ;; sỏi
+出題 ;; ra đề
+推測 ;; suy đoán
+据える ;; đặt, lắp
+盛大 ;; long trọng
+潜水 ;; lặn
+大家 ;; danh gia, bậc thầy
+対比 ;; đối chiếu
+断然 ;; dứt khoát
+中傷 ;; vu khống
+使い道 ;; cách dùng
+手際 ;; tay nghề
+胴 ;; thân mình
+名残 ;; dấu tích
+何だか ;; không hiểu sao
+憎しみ ;; lòng căm ghét
+望ましい ;; đáng mong muốn
+配列 ;; sắp xếp; mảng
+引き取る ;; nhận về
+必然 ;; tất nhiên
+日向 ;; chỗ nắng
+放置 ;; bỏ mặc
+誇る ;; tự hào
+恵み ;; ân huệ
+遊牧 ;; du mục
+営む ;; kinh doanh, tiến hành
+受け継ぐ ;; kế thừa
+おおげさ ;; khoa trương
+学説 ;; học thuyết
+議事堂 ;; tòa nhà quốc hội
+起伏 ;; nhấp nhô
+勤勉 ;; cần cù
+刑罰 ;; hình phạt
+懸賞 ;; giải thưởng
+原文 ;; nguyên văn
+雑談 ;; tán gẫu
+準じる ;; tuân theo, dựa theo
+神秘 ;; thần bí
+戦災 ;; tổn thất chiến tranh
+退治 ;; tiêu diệt
+代用 ;; thay thế
+告げる ;; thông báo
+壷 ;; bình, lọ
+当人 ;; đương sự
+動力 ;; động lực
+鳥居 ;; cổng đền Thần đạo (torii)
+内乱 ;; nội loạn
+雪崩 ;; tuyết lở
+滑らか ;; trơn tru
+慣れ ;; sự quen
+抜け出す ;; thoát ra
+刃 ;; lưỡi dao
+破損 ;; hư hỏng
+張り紙 ;; tờ dán thông báo
+微笑 ;; mỉm cười
+標語 ;; khẩu hiệu
+富豪 ;; phú hào
+物議 ;; dư luận phản đối
+返答 ;; trả lời
+脈 ;; mạch

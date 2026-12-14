@@ -1,0 +1,113 @@
+# Mẫu ngữ pháp N1 cần soạn. Mỗi dòng: mẫu ;; ghi chú để phân biệt nghĩa (không bắt buộc)
+# npm run content:generate -- grammar --level N1 --from content/sources/n1-grammar.txt
+〜あっての ;; có … thì mới có
+〜いかんで / 〜いかんによっては ;; tùy theo
+〜いかんにかかわらず / 〜いかんによらず ;; bất kể
+〜がてら ;; nhân tiện
+〜かたがた ;; nhân tiện (trang trọng)
+〜かたわら ;; bên cạnh việc chính
+〜が早いか ;; vừa mới … thì
+〜からある / 〜からする ;; đến hơn (nhấn mạnh số lượng lớn)
+〜きらいがある ;; có khuynh hướng (không tốt)
+〜極まる / 〜極まりない ;; vô cùng
+〜ごとき / 〜ごとく ;; như là
+〜こととて ;; vì (xin lỗi, lý do)
+〜ことなしに ;; mà không
+〜始末だ ;; rốt cuộc đến mức
+〜ずくめ ;; toàn là
+〜ずじまい ;; rốt cuộc không làm được
+〜ずにはおかない ;; nhất định sẽ; không thể không gây ra
+〜ずにはすまない ;; không thể không làm
+〜そばから ;; vừa … thì lại
+ただ〜のみ / ただ〜のみならず ;; chỉ; không chỉ
+〜たりとも ;; dù chỉ một … cũng không
+〜たる ;; là, với tư cách là
+〜つ〜つ ;; lúc … lúc
+〜であれ / 〜であろうと ;; dù là
+〜てからというもの ;; từ khi … thì
+〜でなくてなんだろう ;; không phải … thì là gì
+〜てはばからない ;; không ngần ngại
+〜てやまない ;; luôn luôn (mong, cầu)
+〜と相まって ;; cùng với, kết hợp
+〜とあって ;; vì là (tình huống đặc biệt)
+〜とあれば ;; nếu là
+〜といい〜といい ;; cả … lẫn
+〜といったところだ ;; cỡ chừng
+〜といえども ;; dù là
+〜といったらない ;; … không tả nổi
+〜と思いきや ;; tưởng là … thế mà
+〜ときたら ;; nói đến … thì (phàn nàn)
+〜ところを ;; trong lúc (xin lỗi, cảm ơn)
+〜としたところで / 〜としたって ;; dù có
+〜とは ;; không ngờ (ngạc nhiên); là (định nghĩa)
+〜とばかりに ;; như thể muốn nói
+〜ともなく / 〜ともなしに ;; vô tình, bâng quơ
+〜ともなると / 〜ともなれば ;; hễ trở thành
+〜ないまでも ;; dù không đến mức
+〜ないものでもない ;; không phải là không thể
+〜ないとも限らない ;; không phải không có khả năng
+〜ながらに ;; trong khi, nguyên vẹn (生まれながらに)
+〜なくして(は) ;; nếu không có
+〜なしに(は) ;; mà không
+〜ならでは ;; chỉ có ở
+〜なり ;; vừa mới … thì
+〜なり〜なり ;; hoặc … hoặc
+〜なりに / 〜なりの ;; theo cách của
+〜にあって ;; ở trong (hoàn cảnh)
+〜に至って / 〜に至っては / 〜に至る ;; đến mức
+〜にかかっている ;; phụ thuộc vào
+〜にかこつけて ;; viện cớ
+〜にかたくない ;; không khó để
+〜にかまけて ;; mải mê
+〜に即して ;; theo đúng
+〜にたえる / 〜にたえない ;; đáng; không đáng, không chịu nổi
+〜に足る ;; đáng để
+〜にとどまらず ;; không chỉ dừng lại ở
+〜にひきかえ ;; trái ngược với
+〜にもまして ;; hơn cả
+〜にして ;; phải đến … mới; vừa … vừa
+〜にあたらない ;; không đáng
+〜の至り ;; vô cùng
+〜の極み ;; cực điểm
+〜はおろか ;; đến … còn chưa, huống chi
+〜ばこそ ;; chính vì
+〜ばそれまでだ ;; nếu … thì coi như hết
+〜べからず / 〜べからざる ;; không được
+〜べく ;; để
+〜まじき ;; không được phép (đạo lý)
+〜までだ / 〜までのことだ ;; chỉ cần … là được; chỉ là
+〜めく ;; có vẻ, mang dáng
+〜もさることながら ;; không chỉ … mà
+〜ものを ;; vậy mà, giá mà
+〜や否や ;; vừa … thì
+〜ゆえ(に) ;; vì
+〜を受けて ;; tiếp nhận, trước (sự việc)
+〜を押して ;; bất chấp
+〜を限りに ;; đến hết
+〜を皮切りに ;; mở đầu bằng
+〜を禁じ得ない ;; không kìm được
+〜をもって ;; bằng; vào lúc
+〜をものともせず ;; bất chấp
+〜を余儀なくされる ;; buộc phải
+〜をよそに ;; mặc kệ
+〜をおいて ;; ngoài … ra không
+〜んがため(に) ;; để
+〜んばかりに ;; như thể sắp
+〜こそあれ ;; chỉ có … chứ không
+〜ずとも ;; dù không
+〜とて ;; dù là; vì là
+〜かいもなく / 〜がいがある ;; uổng công; đáng công
+〜かぎりだ ;; vô cùng
+〜きっての ;; nhất trong
+〜くらいなら ;; nếu đến mức … thì thà
+〜こと請け合いだ ;; chắc chắn
+〜てしかるべきだ ;; đương nhiên nên
+〜に先駆けて ;; đi trước
+〜にもほどがある ;; … cũng có giới hạn
+〜もなんでもない ;; chẳng phải … gì cả
+〜ようによっては ;; tùy cách
+〜たが最後 / 〜たら最後 ;; một khi đã … thì
+〜ようにも〜ない ;; muốn … cũng không được
+〜なりとも ;; dù chỉ
+〜にしたって ;; dù là
+〜んじゃなかった ;; lẽ ra không nên
