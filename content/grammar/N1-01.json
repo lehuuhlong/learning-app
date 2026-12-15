@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n1-atte-no",
+    "pattern": "〜あっての",
+    "meaning_vi": "Có … thì mới có …; nhờ có … mới tồn tại",
+    "formation": "N1 + あっての + N2",
+    "explanation_md": "Nói rằng **N2 chỉ tồn tại được là nhờ có N1**; thiếu N1 thì không có N2: お{客様|きゃくさま}**あっての** {商売|しょうばい}だ (Có khách hàng thì mới có việc buôn bán).\n\nHay đi với những thứ nền tảng: {健康|けんこう}, {家族|かぞく}, {読者|どくしゃ}, {努力|どりょく}…",
+    "nuance_md": "Văn trang trọng, hay dùng trong lời cảm ơn, phát biểu. Cấu trúc gần nghĩa: N1 が あってこその N2, N1 なくして N2 は ない.",
+    "examples": [
+      {
+        "ja": "{皆様|みなさま}の ご{支援|しえん} あっての {今日|きょう}の {成功|せいこう}です。",
+        "vi": "Thành công hôm nay có được là nhờ sự ủng hộ của quý vị."
+      },
+      {
+        "ja": "{健康|けんこう} あっての {人生|じんせい}だから、{無理|むり}を しては いけない。",
+        "vi": "Có sức khỏe mới có cuộc sống, nên đừng làm quá sức."
+      },
+      {
+        "ja": "{読者|どくしゃ} あっての {雑誌|ざっし}だと いう ことを {忘|わす}れては ならない。",
+        "vi": "Không được quên rằng có độc giả thì mới có tạp chí."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-nakushite",
+        "pattern": "〜なくして(は)",
+        "note_vi": "なくして nói theo chiều phủ định (không có N1 thì không thể); あっての nói theo chiều khẳng định (nhờ N1 mới có N2)."
+      },
+      {
+        "slug": "n2-kara-koso",
+        "pattern": "〜からこそ",
+        "note_vi": "からこそ nhấn mạnh lý do của một câu; あっての nối hai danh từ: N1 là nền tảng của N2."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{選手|せんしゅ}が {頑張|がんば}れるのは、ファン（　）{試合|しあい}だと {知|し}って いるからだ。",
+        "options": [
+          "ながらの",
+          "あっての",
+          "ならではの",
+          "ばかりの"
+        ],
+        "answer": 1,
+        "explanation_vi": "Có người hâm mộ mới có trận đấu: ファンあっての試合. ならでは là “chỉ có ở”, không hợp nghĩa."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{社員|しゃいん}（　）{会社|かいしゃ}なのだから、{社員|しゃいん}を {大切|たいせつ}に すべきだ。",
+        "options": [
+          "なりの",
+          "ごときの",
+          "きっての",
+          "あっての"
+        ],
+        "answer": 3,
+        "explanation_vi": "Có nhân viên mới có công ty: 社員あっての会社."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {賞|しょう}は {仲間|なかま}の {協力|きょうりょく}（　）ものです。{一人|ひとり}では {取|と}れませんでした。",
+        "options": [
+          "あっての",
+          "なしの",
+          "ずくめの",
+          "めいた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Giải thưởng có được là nhờ sự hợp tác của đồng đội. なしの (không có) trái nghĩa với vế sau."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{地域|ちいき}の {人々|ひとびと}の ＿＿＿ ＿＿＿ ★ ＿＿＿ と {思|おも}って います。",
+        "options": [
+          "あっての",
+          "{理解|りかい}",
+          "{祭|まつ}りだ",
+          "{今年|ことし}の"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 地域の人々の 理解 あっての 今年の 祭りだ と思っています (Tôi nghĩ lễ hội năm nay có được là nhờ sự thông cảm của người dân địa phương). Ô ★ là 今年の.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ikan-de",
+    "pattern": "〜いかんで / 〜いかんによっては",
+    "meaning_vi": "Tùy theo …; tùy vào … mà có khi",
+    "formation": "N (の) + いかんで / いかんによって(は) / いかんだ",
+    "explanation_md": "Nói rằng **kết quả thay đổi tùy theo nội dung, mức độ của N**: {結果|けっか}の いかん**で** {計画|けいかく}を {変|か}える (Tùy kết quả mà thay đổi kế hoạch).\n\n**いかんによっては** = tùy theo đó mà **cũng có khả năng** (thường là điều đặc biệt, bất lợi): {成績|せいせき}いかん**によっては**、{進級|しんきゅう}できない ことも ある.",
+    "nuance_md": "Văn viết trang trọng, nghĩa như 〜次第で nhưng cứng hơn. いかん viết kanji là 如何.",
+    "examples": [
+      {
+        "ja": "{今後|こんご}の {努力|どりょく}の いかんで、{結果|けっか}は {大|おお}きく {変|か}わる だろう。",
+        "vi": "Tùy vào nỗ lực từ nay mà kết quả sẽ thay đổi nhiều."
+      },
+      {
+        "ja": "{天候|てんこう}いかんによっては、{試合|しあい}を {中止|ちゅうし}する ことも あります。",
+        "vi": "Tùy thời tiết mà cũng có khi hủy trận đấu."
+      },
+      {
+        "ja": "{会社|かいしゃ}が {生|い}き{残|のこ}れるか どうかは、{新製品|しんせいひん}の {売|う}れ{行|ゆ}き いかんだ。",
+        "vi": "Công ty có trụ được hay không là tùy vào doanh số sản phẩm mới."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-shidai-depends",
+        "pattern": "〜次第だ / 〜次第で",
+        "note_vi": "Cùng nghĩa “tùy theo”; いかんで cứng, dùng trong văn bản, thông báo."
+      },
+      {
+        "slug": "n1-ikan-ni-kakawarazu",
+        "pattern": "〜いかんにかかわらず",
+        "note_vi": "いかんで là “tùy theo”; いかんにかかわらず ngược lại: “bất kể”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{面接|めんせつ}の {結果|けっか}（　）、{採用|さいよう}を {決定|けってい}いたします。",
+        "options": [
+          "をよそに",
+          "はおろか",
+          "いかんで",
+          "にひきかえ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Quyết định tuyển dụng tùy theo kết quả phỏng vấn: いかんで."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{症状|しょうじょう}の いかん（　）、{入院|にゅういん}して いただく {場合|ばあい}も あります。",
+        "options": [
+          "によっては",
+          "にかかわらず",
+          "を問わず",
+          "もさることながら"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tùy triệu chứng mà cũng có trường hợp phải nhập viện: いかんによっては + も ある."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{法案|ほうあん}が {通|とお}るか どうかは、{世論|よろん}の {動向|どうこう}（　）だ。",
+        "options": [
+          "ずくめ",
+          "きって",
+          "あって",
+          "いかん"
+        ],
+        "answer": 3,
+        "explanation_vi": "Dự luật có thông qua không là tùy vào chiều hướng dư luận: N いかんだ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{参加者|さんかしゃ}の ＿＿＿ ★ ＿＿＿ ＿＿＿ {可能性|かのうせい}も ある。",
+        "options": [
+          "{会場|かいじょう}を",
+          "いかんによっては",
+          "{変更|へんこう}する",
+          "{人数|にんずう}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 参加者の 人数 いかんによっては 会場を 変更する 可能性もある (Tùy số người tham gia mà có khả năng đổi địa điểm). Ô ★ là いかんによっては.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ikan-ni-kakawarazu",
+    "pattern": "〜いかんにかかわらず / 〜いかんによらず",
+    "meaning_vi": "Bất kể …, dù … thế nào đi nữa",
+    "formation": "N の + いかんにかかわらず / いかんによらず / いかんを問わず",
+    "explanation_md": "Nói rằng **dù N ra sao thì sự việc ở vế sau cũng không đổi**: {理由|りゆう}の **いかんにかかわらず**、{一度|いちど} {払|はら}った {料金|りょうきん}は {返金|へんきん}しません (Bất kể lý do gì, phí đã trả sẽ không hoàn lại).\n\nHay gặp trong thông báo, quy định, hợp đồng.",
+    "nuance_md": "Rất trang trọng. Gần nghĩa 〜にかかわらず, 〜を問わず nhưng いかん nhấn mạnh “nội dung, tình trạng” của N.",
+    "examples": [
+      {
+        "ja": "{国籍|こくせき}の いかんにかかわらず、{誰|だれ}でも {応募|おうぼ}できます。",
+        "vi": "Bất kể quốc tịch, ai cũng có thể ứng tuyển."
+      },
+      {
+        "ja": "{結果|けっか}の いかんによらず、{挑戦|ちょうせん}した ことに {意味|いみ}が ある。",
+        "vi": "Bất kể kết quả thế nào, việc đã thử thách là có ý nghĩa."
+      },
+      {
+        "ja": "{事情|じじょう}の いかんを {問|と}わず、{無断欠勤|むだんけっきん}は {認|みと}めない。",
+        "vi": "Bất kể hoàn cảnh ra sao, không chấp nhận nghỉ làm không báo."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-kakawarazu",
+        "pattern": "〜にかかわらず",
+        "note_vi": "にかかわらず hay đi với cặp đối lập (晴雨, 有無…); いかんにかかわらず nhấn mạnh nội dung, mức độ."
+      },
+      {
+        "slug": "n1-ikan-de",
+        "pattern": "〜いかんで",
+        "note_vi": "いかんで là “tùy theo” (kết quả thay đổi); いかんにかかわらず là “bất kể” (không đổi)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}の {結果|けっか}の（　）、{合否|ごうひ}は {全員|ぜんいん}に {郵送|ゆうそう}で お{知|し}らせします。",
+        "options": [
+          "いかんにかかわらず",
+          "いかんによっては",
+          "いかんで",
+          "いかんだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bất kể kết quả thế nào, đều gửi thông báo cho tất cả: いかんにかかわらず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{理由|りゆう}の いかん（　）、{締|し}め{切|き}り{後|ご}の {提出|ていしゅつ}は {受|う}け{付|つ}けません。",
+        "options": [
+          "で",
+          "あっての",
+          "によらず",
+          "によって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Bất kể lý do, không nhận bài nộp sau hạn: いかんによらず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{年齢|ねんれい}・{経験|けいけん}の いかんを（　）、{意欲|いよく}の ある {方|かた}を {歓迎|かんげい}します。",
+        "options": [
+          "{受|う}けて",
+          "{問|と}わず",
+          "{限|かぎ}らず",
+          "{込|こ}めて"
+        ],
+        "answer": 1,
+        "explanation_vi": "いかんを問わず = bất kể: không kể tuổi tác, kinh nghiệm."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会員|かいいん}の {方|かた}は ＿＿＿ ＿＿＿ ★ ＿＿＿ ご{利用|りよう}いただけます。",
+        "options": [
+          "いかんにかかわらず",
+          "{千円|せんえん}で",
+          "{利用|りよう}{時間|じかん}の",
+          "{一律|いちりつ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 会員の方は 利用時間の いかんにかかわらず 一律 千円で ご利用いただけます (Hội viên dù dùng bao lâu cũng đồng giá 1.000 yên). Ô ★ là 一律.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-gatera",
+    "pattern": "〜がてら",
+    "meaning_vi": "Nhân tiện …, tiện thể … (làm luôn việc khác)",
+    "formation": "V ます (bỏ ます) / N (hành động) + がてら",
+    "explanation_md": "Làm **việc chính ở vế trước, đồng thời tiện thể làm thêm việc ở vế sau**: {散歩|さんぽ}**がてら**、パンを {買|か}いに {行|い}った (Nhân tiện đi dạo, tôi đi mua bánh mì).\n\nVế sau thường là động từ di chuyển: {行|い}く, {来|く}る, {歩|ある}く, {寄|よ}る…",
+    "nuance_md": "Dùng trong hội thoại lẫn văn viết, nhẹ nhàng hơn かたがた. Hay đi với 散歩, 買い物, 見物, 運動.",
+    "examples": [
+      {
+        "ja": "{駅|えき}まで {散歩|さんぽ}がてら、{手紙|てがみ}を {出|だ}して きた。",
+        "vi": "Nhân tiện đi dạo ra ga, tôi gửi luôn lá thư."
+      },
+      {
+        "ja": "{花見|はなみ}がてら、{久|ひさ}しぶりに {実家|じっか}に {寄|よ}った。",
+        "vi": "Tiện đi ngắm hoa, lâu lắm rồi tôi mới ghé nhà bố mẹ."
+      },
+      {
+        "ja": "{本|ほん}を {返|かえ}しがてら、{図書館|としょかん}の {周|まわ}りを {歩|ある}いた。",
+        "vi": "Nhân tiện trả sách, tôi đi bộ quanh thư viện."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-katagata",
+        "pattern": "〜かたがた",
+        "note_vi": "Cùng nghĩa “nhân tiện”; かたがた trang trọng, dùng trong thư từ, chào hỏi (お礼かたがた)."
+      },
+      {
+        "slug": "n3-tsuide-ni",
+        "pattern": "〜ついでに",
+        "note_vi": "ついでに dùng rộng, thân mật; がてら gắn với hành động như đi dạo, đi chơi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{運動|うんどう}（　）、{駅|えき}まで {歩|ある}いて {行|い}く ことに した。",
+        "options": [
+          "なり",
+          "がてら",
+          "かたわら",
+          "そばから"
+        ],
+        "answer": 1,
+        "explanation_vi": "Tiện thể vận động, quyết định đi bộ đến ga: 運動がてら."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{買|か}い{物|もの}に {出|で}（　）、{郵便局|ゆうびんきょく}に {寄|よ}って くれない？",
+        "options": [
+          "がはやいか",
+          "や{否|いな}や",
+          "たが{最後|さいご}",
+          "がてら"
+        ],
+        "answer": 3,
+        "explanation_vi": "V ます + がてら: tiện đi mua sắm thì ghé bưu điện giúp."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{京都|きょうと}{見物|けんぶつ}（　）、{大学|だいがく}{時代|じだい}の {友人|ゆうじん}に {会|あ}いに {行|い}った。",
+        "options": [
+          "がてら",
+          "とあって",
+          "ゆえに",
+          "をもって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nhân tiện đi tham quan Kyoto, đi gặp bạn thời đại học."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{昨日|きのう}、＿＿＿ ★ ＿＿＿ ＿＿＿ {見|み}つけた。",
+        "options": [
+          "{新|あたら}しい",
+          "カフェを",
+          "{近所|きんじょ}を {歩|ある}いて いたら",
+          "{散歩|さんぽ}がてら"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 昨日、散歩がてら 近所を歩いていたら 新しい カフェを 見つけた (Hôm qua nhân tiện đi dạo quanh khu nhà, tôi phát hiện một quán cà phê mới). Ô ★ là 近所を歩いていたら.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-katagata",
+    "pattern": "〜かたがた",
+    "meaning_vi": "Nhân tiện …, đồng thời (với mục đích) … (trang trọng)",
+    "formation": "N + かたがた",
+    "explanation_md": "Một hành động **mang hai mục đích**: お{礼|れい}**かたがた**、ご{挨拶|あいさつ}に {伺|うかが}いました (Tôi đến để chào hỏi, đồng thời để cảm ơn).\n\nN thường là: お{礼|れい}, ご{報告|ほうこく}, お{見舞|みま}い, ご{挨拶|あいさつ}, {散歩|さんぽ}…",
+    "nuance_md": "Rất trang trọng, hay dùng trong thư, email công việc. Vế sau thường là 伺う, 訪ねる, 参る, お知らせする.",
+    "examples": [
+      {
+        "ja": "{先日|せんじつ}の お{礼|れい}かたがた、ご{報告|ほうこく}に {参|まい}りました。",
+        "vi": "Tôi đến để báo cáo, đồng thời cảm ơn về hôm trước."
+      },
+      {
+        "ja": "{近況|きんきょう}{報告|ほうこく}かたがた、お{手紙|てがみ}を {差|さ}し{上|あ}げます。",
+        "vi": "Tôi gửi thư này để báo tin tình hình gần đây và cũng là để hỏi thăm."
+      },
+      {
+        "ja": "{入院|にゅういん}{中|ちゅう}の {恩師|おんし}を、お{見舞|みま}いかたがた {訪|たず}ねた。",
+        "vi": "Tôi đến thăm thầy cũ đang nằm viện, cũng là để hỏi thăm sức khỏe."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-gatera",
+        "pattern": "〜がてら",
+        "note_vi": "がてら dùng cả hội thoại thường ngày; かたがた trang trọng, chủ yếu trong thư và lời chào hỏi."
+      },
+      {
+        "slug": "n1-katawara",
+        "pattern": "〜かたわら",
+        "note_vi": "かたわら là làm hai việc song song trong thời gian dài (vừa làm … vừa …)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{転勤|てんきん}の ご{挨拶|あいさつ}（　）、{一言|ひとこと} お{礼|れい}を {申|もう}し{上|あ}げます。",
+        "options": [
+          "そばから",
+          "ずくめ",
+          "かたがた",
+          "かたわら"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chào hỏi việc chuyển công tác, đồng thời gửi lời cảm ơn: ご挨拶かたがた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{合格|ごうかく}の ご{報告|ほうこく}（　）、{先生|せんせい}の お{宅|たく}に {伺|うかが}った。",
+        "options": [
+          "かたがた",
+          "ながらに",
+          "ともなく",
+          "をよそに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đến nhà thầy để báo tin đỗ: ご報告かたがた伺った."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "まずは {書中|しょちゅう}にて お{詫|わ}び（　）お{願|ねが}い {申|もう}し{上|あ}げます。",
+        "options": [
+          "きっての",
+          "ならでは",
+          "たりとも",
+          "かたがた"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu thư từ: お詫びかたがたお願い申し上げます (xin lỗi đồng thời xin nhờ)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{近|ちか}くまで {参|まい}りましたので、＿＿＿ ＿＿＿ ★ ＿＿＿ いただきました。",
+        "options": [
+          "{先日|せんじつ}の",
+          "ご{挨拶|あいさつ}に",
+          "お{礼|れい}かたがた",
+          "{寄|よ}らせて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 先日の お礼かたがた ご挨拶に 寄らせて いただきました (Tôi xin phép ghé chào, đồng thời cảm ơn về hôm trước). Ô ★ là ご挨拶に.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-katawara",
+    "pattern": "〜かたわら",
+    "meaning_vi": "Bên cạnh (việc chính) … còn …; vừa … vừa …",
+    "formation": "V từ điển / N の + かたわら",
+    "explanation_md": "Bên cạnh **công việc, hoạt động chính kéo dài**, người đó **còn làm thêm một việc khác**: {彼|かれ}は {会社|かいしゃ}に {勤|つと}める**かたわら**、{小説|しょうせつ}を {書|か}いて いる (Anh ấy vừa đi làm công ty, vừa viết tiểu thuyết).",
+    "nuance_md": "Nói về hoạt động lâu dài (nghề nghiệp, việc học), không dùng cho hành động tức thời. Khác ながら (hai hành động cùng lúc).",
+    "examples": [
+      {
+        "ja": "{母|はは}は {子育|こそだ}ての かたわら、{大学|だいがく}で {勉強|べんきょう}を {続|つづ}けた。",
+        "vi": "Mẹ tôi vừa nuôi con vừa tiếp tục học đại học."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {医師|いし}として {働|はたら}く かたわら、ボランティア{活動|かつどう}も して いる。",
+        "vi": "Cô ấy vừa làm bác sĩ vừa hoạt động tình nguyện."
+      },
+      {
+        "ja": "{父|ちち}は {農業|のうぎょう}の かたわら、{村|むら}の {歴史|れきし}を {研究|けんきゅう}して いる。",
+        "vi": "Bố tôi bên cạnh việc làm nông còn nghiên cứu lịch sử làng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-tsutsu",
+        "pattern": "〜つつ",
+        "note_vi": "つつ là hai hành động diễn ra cùng lúc; かたわら là hai hoạt động song song trong một thời gian dài."
+      },
+      {
+        "slug": "n1-gatera",
+        "pattern": "〜がてら",
+        "note_vi": "がてら là “tiện thể” trong một lần đi; かたわら là hoạt động thường xuyên bên cạnh nghề chính."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{田中|たなか}さんは {銀行|ぎんこう}に {勤|つと}める（　）、{週末|しゅうまつ}は {絵|え}を {教|おし}えて いる。",
+        "options": [
+          "かたわら",
+          "がてら",
+          "かたがた",
+          "が{早|はや}いか"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vừa làm ngân hàng, cuối tuần còn dạy vẽ: hoạt động song song lâu dài → かたわら."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {研究|けんきゅう}の（　）、{後輩|こうはい}の {指導|しどう}にも {力|ちから}を {入|い}れて いる。",
+        "options": [
+          "{末|すえ}に",
+          "あげく",
+          "かたわら",
+          "あまり"
+        ],
+        "answer": 2,
+        "explanation_vi": "N の + かたわら: bên cạnh nghiên cứu còn chú tâm hướng dẫn đàn em."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家業|かぎょう}を {手伝|てつだ}う かたわら、（　）。",
+        "options": [
+          "{今|いま} {電話|でんわ}を かけた",
+          "{資格|しかく}の {勉強|べんきょう}を して いる",
+          "{一度|いちど} {店|みせ}に {寄|よ}った",
+          "{急|きゅう}に {雨|あめ}が {降|ふ}り{出|だ}した"
+        ],
+        "answer": 1,
+        "explanation_vi": "Vế sau phải là hoạt động kéo dài, thường xuyên: 資格の勉強をしている."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {出|だ}した。",
+        "options": [
+          "{詩集|ししゅう}を {何冊|なんさつ}も",
+          "{高校|こうこう}で",
+          "かたわら",
+          "{教師|きょうし}を {務|つと}める"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 彼は 高校で 教師を務める かたわら 詩集を何冊も 出した (Anh ấy vừa dạy ở trường cấp ba vừa ra nhiều tập thơ). Ô ★ là 教師を務める.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ga-hayai-ka",
+    "pattern": "〜が早いか",
+    "meaning_vi": "Vừa mới … thì ngay lập tức …",
+    "formation": "V từ điển / V た + が早いか",
+    "explanation_md": "Hành động ở vế sau **xảy ra gần như ngay lập tức** sau vế trước: {子|こ}どもは {家|いえ}に {帰|かえ}る**が早いか**、{外|そと}へ {遊|あそ}びに {行|い}った (Thằng bé vừa về đến nhà là chạy ngay ra ngoài chơi).\n\nVế sau là **sự việc thực tế đã xảy ra**, thường là thể た.",
+    "nuance_md": "Văn viết, mang tính miêu tả. Vế sau không dùng ý chí, mệnh lệnh của người nói. Gần nghĩa や否や, なり.",
+    "examples": [
+      {
+        "ja": "ベルが {鳴|な}るが {早|はや}いか、{学生|がくせい}たちは {教室|きょうしつ}を {飛|と}び{出|だ}した。",
+        "vi": "Chuông vừa reo là học sinh lao ra khỏi lớp."
+      },
+      {
+        "ja": "{店|みせ}が {開|ひら}くが {早|はや}いか、{客|きゃく}が {一斉|いっせい}に {売|う}り{場|ば}へ {走|はし}った。",
+        "vi": "Cửa hàng vừa mở là khách đồng loạt chạy vào quầy."
+      },
+      {
+        "ja": "{彼|かれ}は {席|せき}に {着|つ}くが {早|はや}いか、{料理|りょうり}を {食|た}べ{始|はじ}めた。",
+        "vi": "Anh ấy vừa ngồi vào chỗ là bắt đầu ăn ngay."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-ya-ina-ya",
+        "pattern": "〜や否や",
+        "note_vi": "Cùng nghĩa “vừa … thì”; や否や cũng là văn viết, sắc thái gần như nhau."
+      },
+      {
+        "slug": "n3-ta-totan",
+        "pattern": "〜たとたん(に)",
+        "note_vi": "たとたん thường kèm sự bất ngờ; が早いか nhấn mạnh tốc độ của hành động kế tiếp."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{弟|おとうと}は {玄関|げんかん}の ドアを {開|あ}ける（　）、「ただいま」も {言|い}わずに {部屋|へや}に {入|はい}った。",
+        "options": [
+          "あっての",
+          "が{早|はや}いか",
+          "かたわら",
+          "がてら"
+        ],
+        "answer": 1,
+        "explanation_vi": "Vừa mở cửa là vào thẳng phòng, không nói “con về rồi”: が早いか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{信号|しんごう}が {青|あお}に {変|か}わるが {早|はや}いか、（　）。",
+        "options": [
+          "{気|き}を {付|つ}けて {渡|わた}りなさい",
+          "{渡|わた}ろうと {思|おも}う",
+          "{少|すこ}し {待|ま}って ください",
+          "{車|くるま}は {一斉|いっせい}に {走|はし}り{出|だ}した"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là sự việc thực tế đã xảy ra, không dùng mệnh lệnh hay ý chí."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{娘|むすめ}は {料理|りょうり}が テーブルに {並|なら}ぶ（　）、{手|て}を {伸|の}ばした。",
+        "options": [
+          "が{早|はや}いか",
+          "ともなると",
+          "ときたら",
+          "にひきかえ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Món ăn vừa bày lên bàn là con gái đưa tay lấy ngay."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "その {記者|きしゃ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ に {電話|でんわ}を かけた。",
+        "options": [
+          "{終|お}わるが {早|はや}いか",
+          "{会見|かいけん}が",
+          "{会場|かいじょう}を {出|で}て",
+          "{本社|ほんしゃ}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: その記者は 会見が 終わるが早いか 会場を出て 本社 に電話をかけた (Buổi họp báo vừa xong, phóng viên đó ra khỏi hội trường và gọi ngay về tòa soạn). Ô ★ là 会場を出て.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-kara-aru",
+    "pattern": "〜からある / 〜からする",
+    "meaning_vi": "Đến hơn …, có tới … (nhấn mạnh số lượng lớn)",
+    "formation": "Số lượng + からある (kích thước, trọng lượng) / からする (giá tiền) / からの (số người…)",
+    "explanation_md": "Nhấn mạnh **con số rất lớn**, “ít nhất cũng chừng ấy”: {十|じゅっ}キロ**からある** {荷物|にもつ}を {一人|ひとり}で {運|はこ}んだ (Một mình vác kiện hàng nặng đến hơn 10 kg).\n\n- {長|なが}さ, {重|おも}さ, {距離|きょり} → **からある**\n- {値段|ねだん} → **からする**: {百万円|ひゃくまんえん}**からする** {時計|とけい}\n- {人数|にんずう} → **からの**: {千人|せんにん}**からの** {観客|かんきゃく}",
+    "nuance_md": "Người nói thấy con số lớn, đáng ngạc nhiên. Không dùng với con số nhỏ.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {三十|さんじゅっ}キロからある {米袋|こめぶくろ}を {軽々|かるがる}と {持|も}ち{上|あ}げた。",
+        "vi": "Anh ấy nhấc nhẹ bẫng bao gạo nặng đến hơn 30 kg."
+      },
+      {
+        "ja": "{一本|いっぽん} {十万円|じゅうまんえん}からする ワインを プレゼントされた。",
+        "vi": "Tôi được tặng chai rượu vang giá tới hơn 100.000 yên."
+      },
+      {
+        "ja": "{広場|ひろば}には {五万人|ごまんにん}からの {人|ひと}が {集|あつ}まった。",
+        "vi": "Có tới hơn 50.000 người tập trung ở quảng trường."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-dake-no",
+        "pattern": "〜だけの",
+        "note_vi": "だけの là “đủ để …” (lượng tương xứng); からある nhấn mạnh con số lớn đáng ngạc nhiên."
+      },
+      {
+        "slug": "n3-hodo-kurai",
+        "pattern": "〜ほど / 〜くらい",
+        "note_vi": "ほど / くらい là “khoảng”; からある là “đến hơn, có tới”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{二|に}メートル（　）{大男|おおおとこ}が {入|はい}って きた。",
+        "options": [
+          "からして",
+          "からには",
+          "からある",
+          "からする"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chiều cao dùng からある: người đàn ông cao tới hơn 2 mét. からする dùng với giá tiền."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {店|みせ}では {一着|いっちゃく} {五十万円|ごじゅうまんえん}（　）スーツが {売|う}られて いる。",
+        "options": [
+          "からする",
+          "からある",
+          "からこそ",
+          "からといって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Giá tiền dùng からする: bộ vest giá tới hơn 500.000 yên."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}から {十|じゅっ}キロ（　）{道|みち}を、{彼|かれ}は {毎日|まいにち} {歩|ある}いて {通|かよ}って いる。",
+        "options": [
+          "からする",
+          "からの",
+          "からして",
+          "からある"
+        ],
+        "answer": 3,
+        "explanation_vi": "Quãng đường dài tới hơn 10 km: からある. からの đi với số người."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会場|かいじょう}には ＿＿＿ ＿＿＿ ★ ＿＿＿ {入|はい}りきれなかった。",
+        "options": [
+          "{三千人|さんぜんにん}",
+          "{客|きゃく}が {集|あつ}まり",
+          "からの",
+          "{全員|ぜんいん}は"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 会場には 三千人 からの 客が集まり 全員は 入りきれなかった (Có tới hơn 3.000 khách nên không vào hết được). Ô ★ là 客が集まり.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-kirai-ga-aru",
+    "pattern": "〜きらいがある",
+    "meaning_vi": "Có khuynh hướng (xấu) …, hay có tật …",
+    "formation": "V từ điển / V ない / N の + きらいがある",
+    "explanation_md": "Chỉ **khuynh hướng, tính chất không tốt** của người hay sự vật: {彼|かれ}は {物事|ものごと}を {悲観的|ひかんてき}に {考|かんが}える**きらいがある** (Anh ấy hay có tật nhìn mọi việc một cách bi quan).",
+    "nuance_md": "Chỉ dùng cho điều tiêu cực, mang ý phê phán nhẹ. Văn viết. Gần nghĩa 〜傾向がある, 〜がちだ nhưng trang trọng hơn.",
+    "examples": [
+      {
+        "ja": "{最近|さいきん}の {若者|わかもの}は、{何|なん}でも ネットで {済|す}ませる きらいが ある。",
+        "vi": "Giới trẻ gần đây có khuynh hướng việc gì cũng giải quyết trên mạng."
+      },
+      {
+        "ja": "{彼|かれ}は {人|ひと}の {話|はなし}を {最後|さいご}まで {聞|き}かない きらいが ある。",
+        "vi": "Anh ấy có tật không nghe người khác nói hết câu."
+      },
+      {
+        "ja": "この {国|くに}の {政治|せいじ}は、{目先|めさき}の {利益|りえき}を {優先|ゆうせん}する きらいが ある。",
+        "vi": "Chính trị nước này có khuynh hướng ưu tiên lợi ích trước mắt."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-gachi",
+        "pattern": "〜がち",
+        "note_vi": "がち dùng được trong hội thoại thường ngày; きらいがある trang trọng, mang ý phê phán."
+      },
+      {
+        "slug": "n3-ppoi",
+        "pattern": "〜っぽい",
+        "note_vi": "っぽい là “có vẻ, dễ …” (thân mật); きらいがある nói về tính cách, khuynh hướng xấu."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {自分|じぶん}の {失敗|しっぱい}を {他人|たにん}の せいに する（　）。",
+        "options": [
+          "きらいが ある",
+          "かいが ある",
+          "までも ない",
+          "に{足|た}る"
+        ],
+        "answer": 0,
+        "explanation_vi": "Có tật đổ lỗi cho người khác: khuynh hướng xấu → きらいがある."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本人|にほんじん}は {自分|じぶん}の {意見|いけん}を はっきり {言|い}わない きらいが ある と（　）。",
+        "options": [
+          "{感謝|かんしゃ}される",
+          "{喜|よろこ}ばれる",
+          "{言|い}われる",
+          "{褒|ほ}められる"
+        ],
+        "answer": 2,
+        "explanation_vi": "きらいがある mang nghĩa phê phán, nên đi với 言われる (người ta nói rằng)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{部長|ぶちょう}は {新|あたら}しい {意見|いけん}を {頭|あたま}から {否定|ひてい}する（　）。",
+        "options": [
+          "ばこそだ",
+          "きらいが ある",
+          "に{越|こ}した ことは ない",
+          "べからず"
+        ],
+        "answer": 1,
+        "explanation_vi": "Có khuynh hướng gạt bỏ ngay ý kiến mới: きらいがある."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は {優秀|ゆうしゅう}だが、＿＿＿ ＿＿＿ ★ ＿＿＿ ある。",
+        "options": [
+          "{一人|ひとり}で {抱|かか}え{込|こ}む",
+          "が",
+          "{仕事|しごと}を",
+          "きらい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 彼は優秀だが、仕事を 一人で抱え込む きらい が ある (Anh ấy giỏi nhưng có tật ôm hết việc một mình). Ô ★ là きらい.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-kiwamaru",
+    "pattern": "〜極まる / 〜極まりない",
+    "meaning_vi": "Vô cùng …, cực kỳ …",
+    "formation": "A な (bỏ な) + 極まる / 極まりない; (N) の + 極まり",
+    "explanation_md": "Nhấn mạnh **mức độ cao nhất**, thường là đánh giá tiêu cực: {失礼|しつれい}**極まりない** {態度|たいど} (Thái độ vô cùng vô lễ).\n\n**極まる** và **極まりない** cùng nghĩa (“cực kỳ”), không phải nghĩa trái ngược. Hay đi với: {危険|きけん}, {失礼|しつれい}, {不愉快|ふゆかい}, {迷惑|めいわく}, {退屈|たいくつ}, {残念|ざんねん}.",
+    "nuance_md": "Rất trang trọng, cảm xúc mạnh. Không gắn với tính từ い (×高い極まる).",
+    "examples": [
+      {
+        "ja": "{夜中|よなか}に {大声|おおごえ}で {騒|さわ}ぐのは、{近所|きんじょ}{迷惑|めいわく}{極|きわ}まりない。",
+        "vi": "Làm ồn ầm ĩ giữa đêm là vô cùng phiền hàng xóm."
+      },
+      {
+        "ja": "{雪道|ゆきみち}を {猛|もう}スピードで {走|はし}るなんて、{危険|きけん}{極|きわ}まる {行為|こうい}だ。",
+        "vi": "Lái xe tốc độ cao trên đường tuyết là hành vi cực kỳ nguy hiểm."
+      },
+      {
+        "ja": "{彼|かれ}の {失礼|しつれい}{極|きわ}まりない {態度|たいど}に、{誰|だれ}もが {驚|おどろ}いた。",
+        "vi": "Ai cũng kinh ngạc trước thái độ vô cùng vô lễ của anh ta."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-no-kiwami",
+        "pattern": "〜の極み",
+        "note_vi": "の極み gắn với danh từ, thường là cảm xúc (感激の極み); 極まる / 極まりない gắn với tính từ な."
+      },
+      {
+        "slug": "n1-no-itari",
+        "pattern": "〜の至り",
+        "note_vi": "の至り là cách nói khiêm tốn, lịch sự (光栄の至り); 極まりない hay mang ý phê phán."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{連絡|れんらく}も なく {約束|やくそく}を {破|やぶ}るとは、{失礼|しつれい}（　）。",
+        "options": [
+          "めいて いる",
+          "{極|きわ}まりない",
+          "の{至|いた}りだ",
+          "に{足|た}る"
+        ],
+        "answer": 1,
+        "explanation_vi": "Thất hứa mà không báo là vô cùng vô lễ: 失礼極まりない. の至り không đi với 失礼 trong nghĩa phê phán."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {手続|てつづ}きは {書類|しょるい}が {多|おお}すぎて、{面倒|めんどう}（　）。",
+        "options": [
+          "きっての",
+          "{極|きわ}みだ",
+          "たる",
+          "{極|きわ}まる"
+        ],
+        "answer": 3,
+        "explanation_vi": "A な (bỏ な) + 極まる: 面倒極まる (cực kỳ phiền phức). の極み cần の: 面倒の極み không tự nhiên."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{危険|きけん}（　）{場所|ばしょ}に、{子|こ}どもを {近|ちか}づけては いけない。",
+        "options": [
+          "{極|きわ}まりない",
+          "{極|きわ}みの",
+          "{至|いた}りの",
+          "ずくめの"
+        ],
+        "answer": 0,
+        "explanation_vi": "危険極まりない場所: nơi vô cùng nguy hiểm."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{電車|でんしゃ}の {中|なか}で ＿＿＿ ＿＿＿ ★ ＿＿＿ だ。",
+        "options": [
+          "{電話|でんわ}するのは",
+          "{大声|おおごえ}で",
+          "{迷惑|めいわく}",
+          "{極|きわ}まりない {行為|こうい}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 電車の中で 大声で 電話するのは 迷惑 極まりない行為 だ (Gọi điện to tiếng trên tàu là hành vi vô cùng phiền người khác). Ô ★ là 迷惑.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
