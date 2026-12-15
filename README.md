@@ -91,6 +91,10 @@ tests/e2e/             Playwright
 
 ## Nguồn dữ liệu và giấy phép
 
-Mã nguồn chưa gắn giấy phép (chưa có tệp `LICENSE`). Dữ liệu mở (JMdict, KANJIDIC2, KanjiVG, danh sách JLPT của Jonathan Waller)
-giữ giấy phép gốc; nội dung tiếng Việt phái sinh từ chúng theo CC BY-SA 4.0. Chi tiết ở trang
-`/sources`. Phông Be Vietnam Pro trong `assets/fonts` theo SIL Open Font License.
+- **Mã nguồn**: giấy phép MIT, xem [`LICENSE`](LICENSE).
+- **Nội dung** trong `content/` (từ vựng, kanji, ngữ pháp, bài đọc, bài nghe, đề thi thử): CC BY-SA 4.0,
+  xem [`content/LICENSE.md`](content/LICENSE.md). Phần này phái sinh từ JMdict và KANJIDIC2 nên phải
+  giữ cùng giấy phép.
+- **Dữ liệu mở** (JMdict, KANJIDIC2, KanjiVG, danh sách JLPT của Jonathan Waller) giữ giấy phép gốc;
+  chi tiết ở trang `/sources`.
+- Phông Be Vietnam Pro trong `assets/fonts` theo SIL Open Font License.
