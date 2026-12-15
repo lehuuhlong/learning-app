@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n1-ni-taeru",
+    "pattern": "〜にたえる / 〜にたえない",
+    "meaning_vi": "Đáng để …; không đáng (không nỡ) …; vô cùng (cảm xúc)",
+    "formation": "V từ điển / N + にたえる / にたえない",
+    "explanation_md": "Ba cách dùng:\n\n1. **にたえる**: đủ giá trị để …: {鑑賞|かんしょう}**にたえる** {作品|さくひん} (tác phẩm đáng để thưởng thức).\n2. **V にたえない**: tệ đến mức **không nỡ, không chịu nổi** khi xem, nghe: {見|み}る**にたえない**, {聞|き}く**にたえない**.\n3. **N にたえない**: cảm xúc **vô cùng, không kìm được** (trang trọng): {感謝|かんしゃ}**にたえない**, {同情|どうじょう}**にたえない**.",
+    "nuance_md": "Cách 2 chỉ đi với 見る, 聞く, 読む. Cách 3 hay gặp trong lời phát biểu: 感謝にたえません.",
+    "examples": [
+      {
+        "ja": "この {小説|しょうせつ}は {大人|おとな}の {読書|どくしょ}にも たえる {内容|ないよう}だ。",
+        "vi": "Cuốn tiểu thuyết này có nội dung đáng đọc kể cả với người lớn."
+      },
+      {
+        "ja": "{政治家|せいじか}{同士|どうし}の {悪口|わるくち}の {言|い}い{合|あ}いは、{聞|き}くに たえない。",
+        "vi": "Màn chửi bới qua lại giữa các chính trị gia thì không chịu nổi khi nghe."
+      },
+      {
+        "ja": "{皆様|みなさま}の {温|あたた}かい ご{支援|しえん}に、{感謝|かんしゃ}の {念|ねん}に たえません。",
+        "vi": "Tôi vô cùng biết ơn sự ủng hộ ấm áp của quý vị."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-ni-taru",
+        "pattern": "〜に足る",
+        "note_vi": "に足る là “đủ để, đáng để” (信頼に足る); にたえる nhấn mạnh chất lượng đủ để chịu được sự đánh giá."
+      },
+      {
+        "slug": "n2-gatai",
+        "pattern": "〜がたい",
+        "note_vi": "がたい là “khó mà (làm)”; にたえない là “không nỡ (xem, nghe)” hoặc “vô cùng (cảm xúc)”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{事故|じこ}{現場|げんば}は あまりに {悲惨|ひさん}で、{見|み}る（　）{光景|こうけい}だった。",
+        "options": [
+          "に かたくない",
+          "に たえない",
+          "に たえる",
+          "に {足|た}る"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cảnh quá thảm khốc, không nỡ nhìn: 見るにたえない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{素人|しろうと}の {作品|さくひん}だが、{十分|じゅうぶん} {鑑賞|かんしょう}に（　）{出来|でき}だ。",
+        "options": [
+          "たえない",
+          "あたらない",
+          "かたくない",
+          "たえる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Tác phẩm nghiệp dư nhưng đủ để thưởng thức: 鑑賞にたえる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{被災|ひさい}された {方々|かたがた}の ご{苦労|くろう}を {思|おも}うと、{同情|どうじょう}に（　）。",
+        "options": [
+          "たえません",
+          "たります",
+          "あたりません",
+          "かかって います"
+        ],
+        "answer": 0,
+        "explanation_vi": "N にたえない (cảm xúc vô cùng): 同情にたえません."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{最近|さいきん}の ＿＿＿ ＿＿＿ ★ ＿＿＿ たえない。",
+        "options": [
+          "{内容|ないよう}が {低俗|ていぞく}で",
+          "{一部|いちぶ}の {番組|ばんぐみ}は",
+          "{子|こ}どもに",
+          "{見|み}せるに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 最近の 一部の番組は 内容が低俗で 子どもに 見せるに たえない (Một số chương trình gần đây nội dung tầm thường, không thể cho trẻ con xem). Ô ★ là 子どもに.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-taru",
+    "pattern": "〜に足る / 〜に足りない",
+    "meaning_vi": "Đủ để …, đáng để …; không đáng …",
+    "formation": "V từ điển / N (する) + に足る + N; 取るに足りない",
+    "explanation_md": "**Đủ giá trị, đủ điều kiện để làm V**: {彼|かれ}は {信頼|しんらい}する**に足る** {人物|じんぶつ}だ (Anh ấy là người đáng tin cậy).\n\nDạng phủ định cố định: **{取|と}るに{足|た}りない** = không đáng kể, vặt vãnh.",
+    "nuance_md": "Văn viết. Hay đi: 信頼に足る, 尊敬に足る, 満足するに足る, 証明するに足る (証拠).",
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {説明|せつめい}は {納得|なっとく}するに {足|た}る ものだった。",
+        "vi": "Lời giải thích của anh ấy đủ sức thuyết phục."
+      },
+      {
+        "ja": "{有罪|ゆうざい}を {証明|しょうめい}するに {足|た}る {証拠|しょうこ}は {見|み}つからなかった。",
+        "vi": "Không tìm thấy chứng cứ đủ để chứng minh có tội."
+      },
+      {
+        "ja": "そんな {取|と}るに {足|た}りない ことで {悩|なや}む {必要|ひつよう}は ない。",
+        "vi": "Không cần phải phiền não vì chuyện vặt vãnh như thế."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-ni-taeru",
+        "pattern": "〜にたえる",
+        "note_vi": "にたえる là chất lượng chịu được sự đánh giá (鑑賞にたえる); に足る là đủ điều kiện để (信頼に足る)."
+      },
+      {
+        "slug": "n2-dake-no",
+        "pattern": "〜だけの",
+        "note_vi": "だけの là “đủ để” (lượng tương xứng), văn nói được; に足る trang trọng, đánh giá giá trị."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {部下|ぶか}から {尊敬|そんけい}される（　）{上司|じょうし}だ。",
+        "options": [
+          "に あたらない",
+          "に かまけた",
+          "に {足|た}る",
+          "に たえない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cấp trên đáng được cấp dưới kính trọng: 尊敬されるに足る."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会議|かいぎ}で {話|はな}し{合|あ}われたのは、{取|と}るに（　）{問題|もんだい}ばかりだった。",
+        "options": [
+          "{足|た}りない",
+          "{足|た}る",
+          "たえる",
+          "かたくない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cụm cố định 取るに足りない: toàn vấn đề vặt vãnh."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {研究|けんきゅう}{結果|けっか}は、{新説|しんせつ}を {裏付|うらづ}けるに {足|た}る（　）。",
+        "options": [
+          "ものなら",
+          "ものの",
+          "ものを",
+          "ものでは ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "に足るものではない: kết quả này chưa đủ để chứng minh thuyết mới."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{面接|めんせつ}では、＿＿＿ ＿＿＿ ★ ＿＿＿ {見極|みきわ}める。",
+        "options": [
+          "{応募者|おうぼしゃ}が",
+          "に {足|た}る {人物|じんぶつ}",
+          "{仕事|しごと}を {任|まか}せる",
+          "かどうかを"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 面接では、応募者が 仕事を任せる に足る人物 かどうかを 見極める (Trong phỏng vấn, đánh giá xem ứng viên có phải người đáng giao việc không). Ô ★ là に足る人物.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-todomarazu",
+    "pattern": "〜にとどまらず",
+    "meaning_vi": "Không chỉ dừng lại ở …, vượt ra ngoài …",
+    "formation": "N / V thể thường + にとどまらず",
+    "explanation_md": "**Không chỉ trong phạm vi N mà còn lan rộng ra phạm vi lớn hơn**: その {影響|えいきょう}は {国内|こくない}**にとどまらず**、{海外|かいがい}にも {及|およ}んだ (Ảnh hưởng đó không chỉ trong nước mà lan ra cả nước ngoài).",
+    "nuance_md": "Nhấn mạnh sự mở rộng phạm vi. Gần nghĩa のみならず, だけでなく nhưng gắn với hình ảnh “vượt khỏi giới hạn”.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {活動|かつどう}は {音楽|おんがく}に とどまらず、{映画|えいが}や {絵画|かいが}にも {広|ひろ}がって いる。",
+        "vi": "Hoạt động của anh ấy không dừng ở âm nhạc mà lan sang điện ảnh, hội họa."
+      },
+      {
+        "ja": "{少子化|しょうしか}は {地方|ちほう}に とどまらず、{都市部|としぶ}でも {深刻|しんこく}だ。",
+        "vi": "Tỷ lệ sinh giảm không chỉ ở địa phương mà cả ở đô thị cũng nghiêm trọng."
+      },
+      {
+        "ja": "この {祭|まつ}りは {町|まち}の {人|ひと}に とどまらず、{全国|ぜんこく}から {観光客|かんこうきゃく}を {集|あつ}めて いる。",
+        "vi": "Lễ hội này không chỉ thu hút người trong thị trấn mà cả khách du lịch khắp cả nước."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-nomi-narazu",
+        "pattern": "〜のみならず",
+        "note_vi": "のみならず là “không chỉ … mà còn” chung; にとどまらず nhấn mạnh vượt khỏi phạm vi."
+      },
+      {
+        "slug": "n2-ni-kagirazu",
+        "pattern": "〜に限らず",
+        "note_vi": "に限らず là “không giới hạn ở” (cả những cái khác cùng loại); にとどまらず là phạm vi lan rộng ra."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{環境|かんきょう}{汚染|おせん}の {被害|ひがい}は {工場|こうじょう}の {周辺|しゅうへん}（　）、{川|かわ}の {下流|かりゅう}にまで {広|ひろ}がった。",
+        "options": [
+          "に とどまらず",
+          "に {即|そく}して",
+          "に {足|た}る",
+          "に かこつけて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thiệt hại không dừng ở quanh nhà máy mà lan xuống hạ lưu sông."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "その {作家|さっか}の {人気|にんき}は {日本|にほん}に とどまらず、（　）。",
+        "options": [
+          "{全然|ぜんぜん} ない",
+          "{少|すこ}しずつ {下|さ}がって いる",
+          "{世界各国|せかいかっこく}に {広|ひろ}がって いる",
+          "{日本|にほん}{国内|こくない}だけだ"
+        ],
+        "answer": 2,
+        "explanation_vi": "にとどまらず → vế sau là phạm vi rộng hơn."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {注意|ちゅうい}を {受|う}けた に（　）、{上司|じょうし}に {反論|はんろん}まで した。",
+        "options": [
+          "あたらず",
+          "とどまらず",
+          "たえず",
+          "たらず"
+        ],
+        "answer": 1,
+        "explanation_vi": "Không chỉ bị nhắc nhở mà còn cãi lại cấp trên."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {問題|もんだい}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {関|かか}わって いる。",
+        "options": [
+          "{問題|もんだい}に とどまらず",
+          "{信頼|しんらい}に",
+          "{一企業|いちきぎょう}の",
+          "{業界|ぎょうかい}{全体|ぜんたい}の"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この問題は 一企業の 問題にとどまらず 業界全体の 信頼に 関わっている (Vấn đề này không chỉ của một doanh nghiệp mà liên quan đến lòng tin của cả ngành). Ô ★ là 業界全体の.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-hikikae",
+    "pattern": "〜にひきかえ",
+    "meaning_vi": "Trái ngược với …, ngược hẳn với …",
+    "formation": "N / V・A thể thường + の + にひきかえ",
+    "explanation_md": "**So sánh hai đối tượng trái ngược hẳn nhau**, thường kèm đánh giá chủ quan (khen một bên, chê bên kia): {兄|あに}**にひきかえ**、{弟|おとうと}は {勉強|べんきょう}が {嫌|きら}いだ (Trái ngược với anh, em trai ghét học).",
+    "nuance_md": "Mang cảm xúc, đánh giá của người nói. Khác に対して (so sánh khách quan).",
+    "examples": [
+      {
+        "ja": "{去年|きょねん}の {猛暑|もうしょ}に ひきかえ、{今年|ことし}の {夏|なつ}は {過|す}ごしやすい。",
+        "vi": "Trái ngược với cái nóng gay gắt năm ngoái, mùa hè năm nay dễ chịu."
+      },
+      {
+        "ja": "{姉|あね}が {社交的|しゃこうてき}なのに ひきかえ、{妹|いもうと}は {人見知|ひとみし}りだ。",
+        "vi": "Trái với chị gái hòa đồng, em gái lại nhút nhát với người lạ."
+      },
+      {
+        "ja": "{以前|いぜん}の {丁寧|ていねい}な {対応|たいおう}に ひきかえ、{最近|さいきん}の この {店|みせ}の サービスは ひどい。",
+        "vi": "Trái ngược với cách phục vụ chu đáo trước đây, dịch vụ của quán này gần đây tệ quá."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-taishite",
+        "pattern": "〜に対して",
+        "note_vi": "に対して là so sánh khách quan; にひきかえ mang đánh giá chủ quan, cảm xúc."
+      },
+      {
+        "slug": "n2-hanmen",
+        "pattern": "〜反面",
+        "note_vi": "反面 là hai mặt của cùng một sự vật; にひきかえ là hai đối tượng khác nhau trái ngược."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{真面目|まじめ}な {兄|あに}（　）、{弟|おとうと}は {遊|あそ}んで ばかり いる。",
+        "options": [
+          "に {足|た}る",
+          "に ひきかえ",
+          "に {至|いた}って",
+          "に とどまらず"
+        ],
+        "answer": 1,
+        "explanation_vi": "So sánh trái ngược kèm đánh giá: にひきかえ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昨年|さくねん}の {好成績|こうせいせき}に ひきかえ、（　）。",
+        "options": [
+          "{今年|ことし}も よく {勝|か}って いる",
+          "{昨年|さくねん}は {強|つよ}かった",
+          "{今年|ことし}は もっと {強|つよ}い",
+          "{今年|ことし}は {一勝|いっしょう}も できて いない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau trái ngược với vế trước: năm nay chưa thắng trận nào."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{都会|とかい}の {忙|いそが}しい {生活|せいかつ}な（　）にひきかえ、{田舎|いなか}の {暮|く}らしは のんびりして いる。",
+        "options": [
+          "の",
+          "こと",
+          "もの",
+          "わけ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Danh từ hoặc tính từ な đứng trước にひきかえ cần thêm な + の: 生活なのにひきかえ (trái với cuộc sống bận rộn ở đô thị, đời sống nông thôn thong thả)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{前回|ぜんかい}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {多|おお}かった。",
+        "options": [
+          "ひきかえ、",
+          "{会議|かいぎ}に",
+          "{今回|こんかい}は",
+          "{積極的|せっきょくてき}な {発言|はつげん}が"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 前回の 会議に ひきかえ、今回は 積極的な発言が 多かった (Trái ngược với cuộc họp lần trước, lần này có nhiều ý kiến tích cực). Ô ★ là 今回は.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-mo-mashite",
+    "pattern": "〜にもまして",
+    "meaning_vi": "Hơn cả …, còn hơn …",
+    "formation": "N + にもまして; 何 / 誰 / いつ + にもまして",
+    "explanation_md": "**Mức độ còn cao hơn cả N** (N vốn đã cao): {今年|ことし}の {夏|なつ}は {去年|きょねん}**にもまして** {暑|あつ}い (Mùa hè năm nay còn nóng hơn năm ngoái).\n\n**{何|なに}にもまして** = hơn hết thảy; **{以前|いぜん}にもまして** = hơn trước kia; **いつにもまして** = hơn mọi khi.",
+    "nuance_md": "Văn viết. Ngụ ý N cũng đã ở mức cao. Gần nghĩa よりもっと.",
+    "examples": [
+      {
+        "ja": "{何|なに}にも まして {大切|たいせつ}なのは、{家族|かぞく}の {健康|けんこう}だ。",
+        "vi": "Điều quan trọng hơn hết thảy là sức khỏe của gia đình."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {以前|いぜん}にも まして {仕事|しごと}に {熱心|ねっしん}に なった。",
+        "vi": "Cô ấy còn nhiệt tình với công việc hơn trước."
+      },
+      {
+        "ja": "{今日|きょう}の {駅|えき}は いつにも まして {混|こ}んで いる。",
+        "vi": "Ga hôm nay đông hơn mọi khi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-kurabete",
+        "pattern": "〜に比べて",
+        "note_vi": "に比べて là so sánh trung tính; にもまして nhấn mạnh vốn đã cao, giờ còn cao hơn."
+      },
+      {
+        "slug": "n3-ue-ni",
+        "pattern": "〜うえに",
+        "note_vi": "うえに là “thêm vào đó” (cộng thêm tính chất); にもまして là so sánh mức độ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{何|なに}（　）{悔|くや}しいのは、{全力|ぜんりょく}を {出|だ}せなかった ことだ。",
+        "options": [
+          "に とどまらず",
+          "に {至|いた}って",
+          "にも まして",
+          "に ひきかえ"
+        ],
+        "answer": 2,
+        "explanation_vi": "何にもまして: cay đắng hơn hết thảy là đã không dốc hết sức."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{景気|けいき}が {悪|わる}く なり、{国民|こくみん}の {不安|ふあん}は {以前|いぜん}にも まして（　）。",
+        "options": [
+          "{強|つよ}く なって いる",
+          "{消|き}えて しまった",
+          "{少|すこ}しも ない",
+          "{弱|よわ}く なった"
+        ],
+        "answer": 0,
+        "explanation_vi": "にもまして → mức độ còn cao hơn: nỗi lo càng mạnh hơn trước."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今年|ことし}の {新入生|しんにゅうせい}は {例年|れいねん}（　）{優秀|ゆうしゅう}だ。",
+        "options": [
+          "に {足|た}る",
+          "に かまけて",
+          "に {即|そく}して",
+          "にも まして"
+        ],
+        "answer": 3,
+        "explanation_vi": "Tân sinh viên năm nay còn giỏi hơn mọi năm."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{試験|しけん}{前|まえ}の {兄|あに}は ＿＿＿ ＿＿＿ ★ ＿＿＿ いる。",
+        "options": [
+          "いつにも",
+          "{熱心|ねっしん}に",
+          "まして",
+          "{勉強|べんきょう}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 試験前の兄は いつにも まして 熱心に 勉強して いる (Trước kỳ thi, anh tôi học chăm hơn mọi khi). Ô ★ là 熱心に.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-shite",
+    "pattern": "〜にして",
+    "meaning_vi": "Phải đến … mới; ngay cả …; vừa là … vừa là …",
+    "formation": "N + にして",
+    "explanation_md": "Ba cách dùng chính:\n\n1. **Phải đến mức N mới …** (thời điểm, trình độ): {四十歳|よんじゅっさい}**にして** {初|はじ}めて {親|おや}の {苦労|くろう}が わかった.\n2. **Ngay cả N (giỏi) cũng …**: {名人|めいじん}**にして** この {失敗|しっぱい}.\n3. **Vừa là … vừa là**: {彼|かれ}は {医師|いし}**にして** {小説家|しょうせつか}だ.",
+    "nuance_md": "Văn viết. Cách 1 hay đi với 初めて, ようやく; cách 2 hay có も, なお. Cố định: 一瞬にして (trong chớp mắt), 生まれながらにして.",
+    "examples": [
+      {
+        "ja": "{五回目|ごかいめ}の {挑戦|ちょうせん}にして、ようやく {合格|ごうかく}できた。",
+        "vi": "Đến lần thử thứ năm mới đỗ được."
+      },
+      {
+        "ja": "この {問題|もんだい}は {専門家|せんもんか}にして {解|と}けなかった。",
+        "vi": "Bài này đến chuyên gia cũng không giải được."
+      },
+      {
+        "ja": "{家|いえ}は {一瞬|いっしゅん}にして {炎|ほのお}に {包|つつ}まれた。",
+        "vi": "Ngôi nhà chìm trong lửa chỉ trong chớp mắt."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-te-hajimete",
+        "pattern": "〜てはじめて",
+        "note_vi": "てはじめて gắn sau động từ; にして初めて gắn sau danh từ (thời điểm, trình độ)."
+      },
+      {
+        "slug": "n3-ni-shite-wa",
+        "pattern": "〜にしては",
+        "note_vi": "にしては là “so với … thì (lại khác)”; にして là “phải đến … mới”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{七十歳|ななじゅっさい}（　）{初|はじ}めて、{彼女|かのじょ}は {絵|え}の {個展|こてん}を {開|ひら}いた。",
+        "options": [
+          "にして",
+          "にしては",
+          "に とって",
+          "に ついて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phải đến 70 tuổi mới mở triển lãm tranh lần đầu: にして初めて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{地震|じしん}で、{古|ふる}い {建物|たてもの}は {一瞬|いっしゅん}（　）{崩|くず}れ{落|お}ちた。",
+        "options": [
+          "にとって",
+          "にかけて",
+          "にして",
+          "にしても"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cụm cố định 一瞬にして: trong chớp mắt."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {技|わざ}は、{長年|ながねん}{修業|しゅぎょう}を {積|つ}んだ {職人|しょくにん}（　）できる ものだ。",
+        "options": [
+          "に かこつけて",
+          "にして {初|はじ}めて",
+          "に ひきかえ",
+          "に {至|いた}っては"
+        ],
+        "answer": 1,
+        "explanation_vi": "Phải là người thợ khổ luyện nhiều năm mới làm được."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {才能|さいのう}を {持|も}って いる。",
+        "options": [
+          "{科学者|かがくしゃ}にして、",
+          "{音楽家|おんがくか}としての",
+          "{優|すぐ}れた",
+          "{一流|いちりゅう}の"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 彼は 優れた 科学者にして、一流の 音楽家としての 才能を持っている (Ông ấy vừa là nhà khoa học xuất sắc vừa có tài năng của nhạc sĩ hạng nhất). Ô ★ là 一流の.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-ataranai",
+    "pattern": "〜にあたらない / 〜にはあたらない",
+    "meaning_vi": "Không đáng để …, không cần phải …",
+    "formation": "V từ điển + に(は)あたらない",
+    "explanation_md": "**Việc đó không đến mức phải (ngạc nhiên, khen, trách…)**: {彼|かれ}が {合格|ごうかく}したのは {驚|おどろ}く**にはあたらない**。{毎日|まいにち} {努力|どりょく}して いたのだから (Việc anh ấy đỗ chẳng có gì đáng ngạc nhiên. Vì ngày nào anh ấy cũng cố gắng).",
+    "nuance_md": "Động từ hay đi: 驚く, 非難する, 責める, 心配する, 悲観する, 感心する.",
+    "examples": [
+      {
+        "ja": "{子|こ}どもの いたずらだから、そんなに {責|せ}めるには あたらない。",
+        "vi": "Trò nghịch của trẻ con thôi, không đáng trách đến thế."
+      },
+      {
+        "ja": "{一度|いちど} {失敗|しっぱい}した ぐらいで {悲観|ひかん}するには あたらない。",
+        "vi": "Thất bại có một lần thì không đáng phải bi quan."
+      },
+      {
+        "ja": "{彼|かれ}の {成功|せいこう}は {偶然|ぐうぜん}ではなく、{驚|おどろ}くに あたらない。",
+        "vi": "Thành công của anh ấy không phải ngẫu nhiên, chẳng có gì đáng ngạc nhiên."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-made-mo-nai",
+        "pattern": "〜までもない",
+        "note_vi": "までもない là “không cần làm (vì quá rõ)”; にあたらない là “không đáng (phản ứng như vậy)”."
+      },
+      {
+        "slug": "n3-koto-wa-nai",
+        "pattern": "〜ことはない",
+        "note_vi": "ことはない là lời khuyên “không cần phải” (văn nói); にあたらない là đánh giá, văn viết."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {十年|じゅうねん}も {日本|にほん}に いるのだから、{日本語|にほんご}が {上手|じょうず}なのは {感心|かんしん}する（　）。",
+        "options": [
+          "に かかって いる",
+          "には あたらない",
+          "に たえない",
+          "に {足|た}る"
+        ],
+        "answer": 1,
+        "explanation_vi": "Sống ở Nhật mười năm thì giỏi tiếng Nhật chẳng có gì đáng khâm phục."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今回|こんかい}の ミスは {小|ちい}さな もので、（　）。",
+        "options": [
+          "{彼|かれ}を {非難|ひなん}せずには おかない",
+          "{彼|かれ}は {非難|ひなん}された",
+          "{彼|かれ}を {非難|ひなん}しよう",
+          "{彼|かれ}を {非難|ひなん}するには あたらない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Lỗi nhỏ nên không đáng trách móc anh ấy."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{専門家|せんもんか}が {予測|よそく}を {外|はず}す ことも あるのだから、{気象|きしょう}{予報|よほう}が {外|はず}れても {驚|おどろ}くには（　）。",
+        "options": [
+          "あたらない",
+          "かたくない",
+          "たえない",
+          "かまけない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Dự báo thời tiết sai cũng chẳng đáng ngạc nhiên."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{新人|しんじん}が ＿＿＿ ＿＿＿ ★ ＿＿＿ あたらない。",
+        "options": [
+          "うまく できなくても",
+          "{最初|さいしょ}から",
+          "{責|せ}める",
+          "には"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 新人が 最初から うまくできなくても 責める には あたらない (Người mới ngay từ đầu chưa làm tốt cũng không đáng trách). Ô ★ là 責める.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-no-itari",
+    "pattern": "〜の至り",
+    "meaning_vi": "Vô cùng …, hết sức … (lịch sự); do … (tuổi trẻ bồng bột)",
+    "formation": "N + の至り (です)",
+    "explanation_md": "1. **Cảm xúc ở mức cao nhất**, dùng trong lời phát biểu lịch sự, khiêm tốn: このような {賞|しょう}を いただき、{光栄|こうえい}**の至り**です (Được nhận giải thưởng này, tôi vô cùng vinh dự).\n2. Cụm cố định **{若気|わかげ}の{至|いた}り**: (lỗi lầm) do tuổi trẻ bồng bột.",
+    "nuance_md": "Hay gặp: 光栄の至り, 感激の至り, 恐縮の至り, 赤面の至り. Rất trang trọng.",
+    "examples": [
+      {
+        "ja": "{憧|あこが}れの {先生|せんせい}に お{会|あ}いでき、{感激|かんげき}の {至|いた}りです。",
+        "vi": "Được gặp người thầy mình ngưỡng mộ, tôi vô cùng xúc động."
+      },
+      {
+        "ja": "{皆様|みなさま}に ご{迷惑|めいわく}を おかけし、{恐縮|きょうしゅく}の {至|いた}りです。",
+        "vi": "Đã làm phiền quý vị, tôi thật vô cùng áy náy."
+      },
+      {
+        "ja": "{学生|がくせい}{時代|じだい}の {失敗|しっぱい}は {若気|わかげ}の {至|いた}りだった。",
+        "vi": "Sai lầm thời sinh viên là do tuổi trẻ bồng bột."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-no-kiwami",
+        "pattern": "〜の極み",
+        "note_vi": "の極み là “cực điểm” (贅沢の極み, 疲労の極み); の至り hay dùng trong lời khiêm tốn, lịch sự."
+      },
+      {
+        "slug": "n1-kiwamaru",
+        "pattern": "〜極まりない",
+        "note_vi": "極まりない hay mang ý phê phán (失礼極まりない); の至り là cảm xúc của chính người nói, lịch sự."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "このような {名誉|めいよ}ある {賞|しょう}を {頂戴|ちょうだい}し、{光栄|こうえい}の（　）です。",
+        "options": [
+          "{始末|しまつ}",
+          "{次第|しだい}",
+          "{至|いた}り",
+          "{極|きわ}まり"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lời phát biểu lịch sự: 光栄の至りです (vô cùng vinh dự)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{若|わか}い {頃|ころ}に {親|おや}に {反抗|はんこう}したのは、{若気|わかげ}の（　）だった。",
+        "options": [
+          "{至|いた}り",
+          "{極|きわ}み",
+          "かぎり",
+          "あまり"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cụm cố định 若気の至り: do tuổi trẻ bồng bột."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大勢|おおぜい}の {前|まえ}で {名前|なまえ}を {間違|まちが}えて しまい、{赤面|せきめん}の {至|いた}り（　）。",
+        "options": [
+          "でしょう",
+          "らしい",
+          "そうです",
+          "です"
+        ],
+        "answer": 3,
+        "explanation_vi": "赤面の至りです: ngượng vô cùng (dùng cho bản thân người nói)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{本日|ほんじつ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {至|いた}りに {存|ぞん}じます。",
+        "options": [
+          "{多|おお}くの {方々|かたがた}に",
+          "{誠|まこと}に",
+          "お{集|あつ}まり いただき、",
+          "{感激|かんげき}の"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 本日は 多くの方々に お集まりいただき、誠に 感激の 至りに存じます (Hôm nay được đông đảo quý vị đến dự, tôi thật vô cùng xúc động). Ô ★ là 誠に.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-no-kiwami",
+    "pattern": "〜の極み",
+    "meaning_vi": "Cực điểm của …, … tột độ",
+    "formation": "N + の極み (だ)",
+    "explanation_md": "**Đạt đến mức cao nhất, tột cùng**: {一流|いちりゅう}ホテルで {一か月|いっかげつ} {過|す}ごすなんて、{贅沢|ぜいたく}**の極み**だ (Ở khách sạn hạng nhất cả tháng thì thật là xa xỉ tột độ).\n\nHay gặp: {贅沢|ぜいたく}の{極|きわ}み, {疲労|ひろう}の{極|きわ}み, {感激|かんげき}の{極|きわ}み, {悲|かな}しみの{極|きわ}み, {無責任|むせきにん}の{極|きわ}み.",
+    "nuance_md": "Dùng cho cả tốt lẫn xấu. Khác 極まりない (gắn sau tính từ な, không có の).",
+    "examples": [
+      {
+        "ja": "{徹夜|てつや}{続|つづ}きで、{疲労|ひろう}の {極|きわ}みに {達|たっ}した。",
+        "vi": "Thức trắng liên tục, mệt mỏi đã lên đến tột độ."
+      },
+      {
+        "ja": "{全|すべ}てを {部下|ぶか}の せいに するとは、{無責任|むせきにん}の {極|きわ}みだ。",
+        "vi": "Đổ hết lỗi cho cấp dưới thì đúng là vô trách nhiệm tột cùng."
+      },
+      {
+        "ja": "{優勝|ゆうしょう}の {瞬間|しゅんかん}、{選手|せんしゅ}たちは {喜|よろこ}びの {極|きわ}みに あった。",
+        "vi": "Khoảnh khắc vô địch, các cầu thủ vui sướng tột độ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-kiwamaru",
+        "pattern": "〜極まる / 〜極まりない",
+        "note_vi": "極まる gắn trực tiếp sau tính từ な (危険極まる); の極み gắn sau danh từ có の."
+      },
+      {
+        "slug": "n1-no-itari",
+        "pattern": "〜の至り",
+        "note_vi": "の至り hay dùng trong lời lịch sự, khiêm tốn; の極み mô tả trạng thái tột độ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎晩|まいばん} {高級|こうきゅう}{料理|りょうり}を {食|た}べるなんて、{贅沢|ぜいたく}の（　）だ。",
+        "options": [
+          "{極|きわ}み",
+          "{極|きわ}まりない",
+          "{至|いた}って",
+          "{始末|しまつ}"
+        ],
+        "answer": 0,
+        "explanation_vi": "Danh từ + の極み: xa xỉ tột độ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{連日|れんじつ}の {残業|ざんぎょう}で、{社員|しゃいん}たちは {疲労|ひろう}の {極|きわ}みに（　）。",
+        "options": [
+          "{足|た}りなかった",
+          "たえなかった",
+          "{達|たっ}して いた",
+          "{至|いた}らなかった"
+        ],
+        "answer": 2,
+        "explanation_vi": "疲労の極みに達する: mệt mỏi lên đến tột độ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{約束|やくそく}を {破|やぶ}った {上|うえ}に {嘘|うそ}を つくとは、{不誠実|ふせいじつ}（　）だ。",
+        "options": [
+          "の きらい",
+          "の {極|きわ}み",
+          "{極|きわ}まり",
+          "の {至|いた}って"
+        ],
+        "answer": 1,
+        "explanation_vi": "不誠実の極み: thiếu thành thật tột cùng."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{長年|ながねん}の {研究|けんきゅう}が ＿＿＿ ＿＿＿ ★ ＿＿＿ だった。",
+        "options": [
+          "その {日|ひ}は、",
+          "{極|きわ}み",
+          "{認|みと}められた",
+          "{彼|かれ}にとって {喜|よろこ}びの"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 長年の研究が 認められた その日は、彼にとって喜びの 極み だった (Ngày công trình nghiên cứu nhiều năm được công nhận là niềm vui tột độ với ông ấy). Ô ★ là 彼にとって喜びの.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wa-oroka",
+    "pattern": "〜はおろか",
+    "meaning_vi": "Đến … còn chưa (huống chi); chưa nói đến …",
+    "formation": "N + はおろか + N も / さえ / まで",
+    "explanation_md": "**Đừng nói đến N1 (mức cao), ngay cả N2 (mức thấp hơn) cũng …**: {彼|かれ}は {漢字|かんじ}**はおろか**、ひらがな**も** {書|か}けない (Đừng nói đến chữ Hán, ngay cả hiragana anh ấy cũng không viết được).",
+    "nuance_md": "Thường đi với vế sau phủ định hoặc ý tiêu cực, mang cảm xúc bất mãn, ngạc nhiên. Không dùng cho mệnh lệnh, ý chí.",
+    "examples": [
+      {
+        "ja": "{忙|いそが}しくて、{旅行|りょこう}は おろか {週末|しゅうまつ}の {休|やす}みも ない。",
+        "vi": "Bận đến mức chưa nói đến đi du lịch, ngay cả nghỉ cuối tuần cũng không có."
+      },
+      {
+        "ja": "{怪我|けが}で、{走|はし}る ことは おろか {歩|ある}く ことさえ できない。",
+        "vi": "Vì chấn thương, đừng nói chạy, ngay cả đi bộ cũng không được."
+      },
+      {
+        "ja": "その {村|むら}には {病院|びょういん}は おろか、コンビニ まで ない。",
+        "vi": "Ngôi làng đó chưa nói đến bệnh viện, đến cửa hàng tiện lợi cũng không có."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-dokoro-ka",
+        "pattern": "〜どころか",
+        "note_vi": "どころか có thể dùng cho kết quả trái ngược (không những không … mà còn); はおろか chủ yếu là “cái cao còn chưa, cái thấp cũng không”."
+      },
+      {
+        "slug": "n2-wa-motoyori",
+        "pattern": "〜はもとより",
+        "note_vi": "はもとより dùng cho ý tích cực (là đương nhiên, còn cả); はおろか thường đi với ý tiêu cực."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {英語|えいご}（　）、{日本語|にほんご}も {満足|まんぞく}に {話|はな}せない。",
+        "options": [
+          "に ひきかえ",
+          "は おろか",
+          "は もとより",
+          "に とどまらず"
+        ],
+        "answer": 1,
+        "explanation_vi": "Ý tiêu cực: chưa nói tiếng Anh, tiếng Nhật cũng không nói nổi → はおろか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{給料|きゅうりょう}が {安|やす}くて、{貯金|ちょきん}は おろか（　）。",
+        "options": [
+          "{毎月|まいつき} {十万円|じゅうまんえん} {貯金|ちょきん}して いる",
+          "{旅行|りょこう}にも {行|い}ける",
+          "{貯金|ちょきん}を {始|はじ}めよう",
+          "{毎月|まいつき}の {生活費|せいかつひ}さえ {足|た}りない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là mức thấp hơn, mang ý tiêu cực: đến tiền sinh hoạt cũng không đủ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{事故|じこ}の あと、{彼|かれ}は {仕事|しごと}は おろか、{日常|にちじょう}{生活|せいかつ}（　）{困難|こんなん}に なった。",
+        "options": [
+          "さえ",
+          "だけ",
+          "しか",
+          "ばかり"
+        ],
+        "answer": 0,
+        "explanation_vi": "はおろか〜さえ: ngay cả sinh hoạt hằng ngày cũng khó khăn."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{祖母|そぼ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {使|つか}った ことが ない。",
+        "options": [
+          "は おろか",
+          "パソコン",
+          "{携帯電話|けいたいでんわ}",
+          "さえ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 祖母は パソコン はおろか 携帯電話 さえ 使ったことがない (Bà tôi đừng nói máy tính, ngay cả điện thoại di động cũng chưa dùng bao giờ). Ô ★ là 携帯電話.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
