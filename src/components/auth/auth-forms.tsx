@@ -11,6 +11,7 @@ import {
   updatePassword,
   type AuthFormState,
 } from "@/app/(auth)/actions";
+import { Captcha } from "@/components/auth/captcha";
 import { Field } from "@/components/forms/field";
 import { FormAlert } from "@/components/forms/form-alert";
 import { SubmitButton } from "@/components/forms/submit-button";
@@ -57,6 +58,7 @@ export function LoginForm() {
           </Link>
         }
       />
+      <Captcha resetKey={state} />
       <SubmitButton size="xl" className="w-full" pendingText="Đang đăng nhập…">
         {t.common.signIn}
       </SubmitButton>
@@ -101,6 +103,7 @@ export function RegisterForm() {
         required
         hint="Ít nhất 8 ký tự."
       />
+      <Captcha resetKey={state} />
       <SubmitButton size="xl" className="w-full" pendingText="Đang tạo tài khoản…">
         {t.common.signUp}
       </SubmitButton>
@@ -138,6 +141,7 @@ export function ForgotPasswordForm() {
         required
         defaultValue={state.values?.email}
       />
+      <Captcha resetKey={state} />
       <SubmitButton size="xl" className="w-full" pendingText="Đang gửi…">
         Gửi liên kết đặt lại
       </SubmitButton>

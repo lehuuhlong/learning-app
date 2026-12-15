@@ -18,6 +18,8 @@ export function authErrorMessage(code: string | undefined, fallback: string = t.
     case "over_request_rate_limit":
     case "over_email_send_rate_limit":
       return t.auth.errors.rateLimited;
+    case "captcha_failed":
+      return t.auth.errors.captchaFailed;
     case "otp_expired":
     case "flow_state_expired":
     case "bad_code_verifier":
