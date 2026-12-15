@@ -25,8 +25,8 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Chính sách quyền riêng tư"
-      updated="14/12/2026"
-      intro={`${site.name} là trang học tiếng Nhật miễn phí. Chúng tôi chỉ thu thập những gì cần để bạn học và theo dõi tiến độ, không bán dữ liệu, không chạy quảng cáo và không dùng công cụ theo dõi của bên thứ ba.`}
+      updated="15/12/2026"
+      intro={`${site.name} là trang học tiếng Nhật miễn phí. Chúng tôi chỉ thu thập những gì cần để bạn học và theo dõi tiến độ, không bán dữ liệu, không chạy quảng cáo và không dùng công cụ phân tích hay theo dõi hành vi của bên thứ ba.`}
     >
       <h2>1. Dữ liệu chúng tôi lưu</h2>
       <ul>
@@ -54,7 +54,8 @@ export default function PrivacyPage() {
       <h2>2. Cookie và bộ nhớ trình duyệt</h2>
       <p>
         Chúng tôi chỉ dùng cookie cần thiết để giữ bạn đăng nhập. Một vài tùy chọn hiển thị (giao diện sáng hay tối, bật tắt furigana)
-        được lưu trong bộ nhớ của trình duyệt trên máy bạn và không gửi đi đâu. Không có cookie quảng cáo hay phân tích.
+        được lưu trong bộ nhớ của trình duyệt trên máy bạn và không gửi đi đâu. Không có cookie quảng cáo hay phân tích. Bước xác minh
+        chống spam (mục 4) chỉ chạy trên trang đăng ký, đăng nhập và quên mật khẩu.
       </p>
 
       <h2>3. Chúng tôi dùng dữ liệu để làm gì</h2>
@@ -83,6 +84,16 @@ export default function PrivacyPage() {
         <li>
           <strong>Bộ đọc giọng nói</strong> của trình duyệt hay hệ điều hành đọc câu tiếng Nhật; tùy thiết bị, giọng đọc có thể chạy trên
           máy chủ của hãng làm trình duyệt.
+        </li>
+        <li>
+          <strong>Cloudflare Turnstile</strong> kiểm tra trình duyệt khi bạn đăng ký, đăng nhập hay xin đặt lại mật khẩu, để chặn bot tạo
+          tài khoản rác. Việc kiểm tra cần địa chỉ IP và một số thông tin kỹ thuật của trình duyệt và thiết bị; Cloudflare không dùng chúng
+          để quảng cáo.
+        </li>
+        <li>
+          <strong>Sentry</strong> nhận báo cáo lỗi kỹ thuật khi trang gặp sự cố, để chúng tôi tìm và sửa lỗi: thông báo lỗi, đường dẫn
+          trang (bỏ phần tham số), loại trình duyệt và hệ điều hành, các thao tác ngay trước lỗi như trang đã mở hay nút đã bấm. Báo cáo
+          không chứa email, tên, nội dung bạn gõ hay cookie, và chúng tôi tắt việc lưu địa chỉ IP.
         </li>
       </ul>
       <p>Chúng tôi không bán hay cho thuê dữ liệu của bạn, và chỉ cung cấp cho cơ quan nhà nước khi pháp luật bắt buộc.</p>

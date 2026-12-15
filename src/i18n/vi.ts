@@ -75,6 +75,8 @@ export const vi = {
     errorTitle: "Có lỗi xảy ra",
     errorBody: "Đã có sự cố ngoài ý muốn. Bạn thử tải lại nhé.",
     goHome: "Về trang chủ",
+    retry: "Thử lại",
+    errorCode: "Mã lỗi",
   },
 } as const;
 
