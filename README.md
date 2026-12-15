@@ -36,6 +36,8 @@ where user_id = (select id from auth.users where email = 'ban@example.com');
 ```
 
 "Hỏi AI" cần `ANTHROPIC_API_KEY` trong `.env.local`; không có khoá thì khung này báo đang tạm tắt.
+Captcha Turnstile (`NEXT_PUBLIC_TURNSTILE_SITE_KEY`) và Sentry (`NEXT_PUBLIC_SENTRY_DSN`) cũng tắt khi
+bỏ trống biến; xem [`docs/DEPLOY.md`](docs/DEPLOY.md) để bật trên production.
 
 ## Lệnh
 

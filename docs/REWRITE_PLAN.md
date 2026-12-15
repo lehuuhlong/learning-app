@@ -93,7 +93,7 @@ Thời gian, số câu và điểm đỗ nên lưu thành **cấu hình** lấy 
 | TTS | Bản đầu: giọng đọc tiếng Nhật của trình duyệt (Web Speech API), chỉnh được tốc độ | Bài nghe và đề thi đọc lời thoại bằng giọng máy. Cột `audio_path` có sẵn để thay bằng audio tạo trước (Azure, Google Cloud hoặc VOICEVOX) |
 | Đa ngôn ngữ | Từ điển chuỗi có kiểu trong `src/i18n` (không dùng `next-intl`) | Chỉ tiếng Việt ở bản đầu, URL không có tiền tố ngôn ngữ. Thêm tiếng Anh: thêm tệp thoả `Messages`, rồi mới cân nhắc thư viện và tiền tố `/en` |
 | Kiểm thử | Vitest (logic: SRS, chấm điểm, kana), Playwright (luồng chính), test RLS bằng 2 tài khoản | GitHub Actions chạy lint, typecheck, test, build cho mỗi PR |
-| Theo dõi | Bảng chi phí AI trong `/admin` (đã có). Sentry, analytics: chưa cài | |
+| Theo dõi | Bảng chi phí AI trong `/admin`. Sentry cho lỗi máy chủ và trình duyệt, bật bằng `NEXT_PUBLIC_SENTRY_DSN`, đã lược bỏ dữ liệu cá nhân. Analytics: chưa cài | |
 | Hosting | Vercel (vùng `sin1`) + Supabase vùng Singapore | Gần người dùng Việt Nam |
 
 ### 4.2 Cấu trúc thư mục
@@ -269,7 +269,7 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 - [x] RLS trên mọi bảng, có test tự động bằng 2 tài khoản khác nhau (pgTAP, `supabase/tests`).
 - [x] Vai trò ở bảng chỉ server ghi được. Mọi trang và action trong `admin/` đều kiểm tra quyền ở DAL. (Chưa có gói cước.)
 - [x] Endpoint AI bắt buộc đăng nhập, có hạn mức, giới hạn độ dài và trần ngân sách.
-- [ ] Captcha khi đăng ký (Supabase Auth hỗ trợ Turnstile/hCaptcha). Giới hạn tần suất cho các action ghi dữ liệu. *(Chưa làm; Supabase Auth đã có giới hạn tần suất mặc định.)*
+- [x] Captcha Cloudflare Turnstile ở đăng ký, đăng nhập và quên mật khẩu, Supabase Auth kiểm tra token (bật bằng `NEXT_PUBLIC_TURNSTILE_SITE_KEY` + secret trong Supabase). Giới hạn tần suất: dùng mặc định của Supabase Auth; các action ghi dữ liệu khác chưa có giới hạn riêng.
 - [x] Secret chỉ để trong biến môi trường. Có `.env.example`. Service role key không bao giờ xuống trình duyệt.
 
 **Pháp lý:**
@@ -279,7 +279,7 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 **Vận hành:**
 - [ ] Supabase gói trả phí cho môi trường production (khoảng 25 USD/tháng, kiểm tra giá hiện hành). Gói miễn phí tự tạm dừng project khi lâu không có truy cập và không có backup đầy đủ.
 - [ ] Tách hai môi trường dev và prod (hai project Supabase). Preview deploy cho mỗi PR.
-- [ ] Sentry, theo dõi uptime. *(Bảng chi phí AI đã có ở `/admin`.)*
+- [x] Sentry theo dõi lỗi (mã lỗi hiện trên trang lỗi để đối chiếu). *(Theo dõi uptime chưa có; bảng chi phí AI ở `/admin`.)*
 
 ## 8. Lộ trình
 
@@ -378,7 +378,6 @@ thứ hai đọc soát.
 
 **Chưa làm (cố ý để sau hoặc cần chủ dự án quyết):**
 - Câu ví dụ cho 7.468 từ và mẹo nhớ kanji (xem trên); người đọc soát nội dung ngữ pháp, đọc, nghe, đề N4 → N1.
-- Captcha khi đăng ký; Sentry và analytics.
+- Analytics, theo dõi uptime.
 - Audio tạo sẵn thay cho giọng đọc trình duyệt.
-- Giấy phép cho mã nguồn (chưa có tệp `LICENSE`).
 - Gói Premium, bảng xếp hạng, chạy offline hoàn toàn, giao diện tiếng Anh.
