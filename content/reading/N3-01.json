@@ -1,0 +1,701 @@
+[
+  {
+    "slug": "n3-doc-doi-phong-hop",
+    "title": "{会議|かいぎ}の {場所|ばしょ}の {変更|へんこう}",
+    "topic": "work",
+    "format": "short",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "{件名|けんめい}：{明日|あした}の {会議|かいぎ}に ついて",
+      "{営業部|えいぎょうぶ}の みなさん",
+      "お{疲|つか}れさまです。{明日|あした} {十時|じゅうじ}からの {会議|かいぎ}ですが、{三階|さんがい}の {会議室|かいぎしつ}の エアコンが {故障|こしょう}した ため、{場所|ばしょ}を {五階|ごかい}の {大会議室|だいかいぎしつ}に {変更|へんこう}します。{時間|じかん}は {変|か}わりません。",
+      "また、{会議|かいぎ}では {先月|せんげつ}の {売|う}り{上|あ}げに ついて {話|はな}し{合|あ}う ので、{各自|かくじ}、{自分|じぶん}が {担当|たんとう}して いる {店|みせ}の {数字|すうじ}を {確認|かくにん}して おいて ください。{資料|しりょう}は こちらで {用意|ようい}します ので、{印刷|いんさつ}する {必要|ひつよう}は ありません。",
+      "{部長|ぶちょう}　{木村|きむら}"
+    ],
+    "translation_vi": "Tiêu đề: Về cuộc họp ngày mai\n\nGửi các anh chị phòng kinh doanh,\n\nCảm ơn mọi người đã vất vả. Cuộc họp lúc 10 giờ ngày mai, do điều hòa phòng họp tầng 3 bị hỏng nên sẽ chuyển sang phòng họp lớn tầng 5. Giờ họp không đổi.\n\nNgoài ra, cuộc họp sẽ thảo luận về doanh thu tháng trước, nên mỗi người hãy kiểm tra trước số liệu của cửa hàng mình phụ trách. Tài liệu bên tôi sẽ chuẩn bị nên không cần in.\n\nTrưởng phòng Kimura",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "この メールを {読|よ}んだ {人|ひと}は、{会議|かいぎ}の {前|まえ}に {何|なに}を しなければ ならないか。",
+        "options": [
+          "{会議|かいぎ}で {使|つか}う {資料|しりょう}を {印刷|いんさつ}する。",
+          "エアコンの {修理|しゅうり}を {頼|たの}む。",
+          "{自分|じぶん}が {担当|たんとう}して いる {店|みせ}の {売|う}り{上|あ}げを {確|たし}かめる。",
+          "{五階|ごかい}の {大会議室|だいかいぎしつ}を {予約|よやく}する。"
+        ],
+        "answer": 2,
+        "explanation_vi": "「各自、自分が担当している店の数字を確認しておいてください」: mỗi người phải kiểm tra số liệu doanh thu của cửa hàng mình phụ trách. Tài liệu trưởng phòng chuẩn bị nên không cần in; phòng họp đã được trưởng phòng đổi sẵn."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-thu-vien-dong-cua",
+    "title": "{図書館|としょかん}からの お{知|し}らせ",
+    "topic": "school",
+    "format": "short",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "{図書館|としょかん}からの お{知|し}らせ",
+      "{図書館|としょかん}は、{建物|たてもの}の {修理|しゅうり}の ため、{七月|しちがつ}{二十日|はつか}から {八月|はちがつ}{三十一日|さんじゅういちにち}まで {閉館|へいかん}します。この {間|あいだ}、{本|ほん}を {借|か}りる ことは できません。",
+      "{今|いま} {借|か}りて いる {本|ほん}は、{七月|しちがつ}{十九日|じゅうくにち}までに {返|かえ}して ください。{夏休|なつやす}み{中|ちゅう}に {本|ほん}が {必要|ひつよう}な {人|ひと}は、{七月|しちがつ}{十日|とおか}から {十九日|じゅうくにち}までの {間|あいだ}に カウンターで {申|もう}し{込|こ}めば、{特別|とくべつ}に {九月|くがつ}{十日|とおか}まで {借|か}りる ことが できます。"
+    ],
+    "translation_vi": "Thông báo từ thư viện\n\nDo sửa chữa tòa nhà, thư viện sẽ đóng cửa từ ngày 20 tháng 7 đến ngày 31 tháng 8. Trong thời gian này không thể mượn sách.\n\nSách đang mượn xin hãy trả trước ngày 19 tháng 7. Ai cần sách trong kỳ nghỉ hè, nếu đăng ký ở quầy trong khoảng từ ngày 10 đến ngày 19 tháng 7 thì sẽ được mượn đặc biệt đến ngày 10 tháng 9.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{夏休|なつやす}みの {間|あいだ}も {図書館|としょかん}の {本|ほん}を {読|よ}みたい {学生|がくせい}は、どう すれば いいか。",
+        "options": [
+          "{七月|しちがつ}{十九日|じゅうくにち}までに カウンターで {申|もう}し{込|こ}む。",
+          "{八月|はちがつ}に {図書館|としょかん}へ {行|い}って {本|ほん}を {借|か}りる。",
+          "{九月|くがつ}{十日|とおか}までに {返|かえ}すと メールで {約束|やくそく}する。",
+          "{七月|しちがつ}{二十日|はつか}に {図書館|としょかん}の {人|ひと}に {頼|たの}む。"
+        ],
+        "answer": 0,
+        "explanation_vi": "Muốn mượn sách trong kỳ nghỉ thì phải đăng ký ở quầy trong khoảng 10–19 tháng 7 (七月十日から十九日までの間にカウンターで申し込めば). Tháng 8 thư viện đóng cửa, ngày 20 tháng 7 cũng đã bắt đầu đóng."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-loi-nhan-chu-nha",
+    "title": "{大家|おおや}さんへの メモ",
+    "topic": "home",
+    "format": "short",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "{大家|おおや}さんへ",
+      "{明日|あした}から {一週間|いっしゅうかん}、{実家|じっか}に {帰|かえ}ります。お{忙|いそが}しい ところ {申|もう}し{訳|わけ}ありませんが、{留守|るす}の {間|あいだ}、ベランダの {植木|うえき}に {水|みず}を やって いただけないでしょうか。{二日|ふつか}に {一回|いっかい}で {大丈夫|だいじょうぶ}です。",
+      "それから、ねこの ミケの えさを、{一日|いちにち}{二回|にかい}、{朝|あさ}と {夜|よる}に お{願|ねが}いします。えさは {台所|だいどころ}の {棚|たな}の {上|うえ}に {置|お}いて あります。{水|みず}は {機械|きかい}から {自動|じどう}で {出|で}る ので、{何|なに}も しなくて {結構|けっこう}です。",
+      "{部屋|へや}の {鍵|かぎ}は、{今夜|こんや} {大家|おおや}さんの {郵便受|ゆうびんう}けに {入|い}れて おきます。よろしく お{願|ねが}いします。",
+      "203{号室|ごうしつ}　グエン"
+    ],
+    "translation_vi": "Gửi bác chủ nhà,\n\nTừ mai cháu về quê một tuần. Xin lỗi đã làm phiền lúc bác bận, nhưng trong thời gian cháu vắng nhà, bác có thể tưới giúp chậu cây ngoài ban công được không ạ? Hai ngày một lần là được ạ.\n\nNgoài ra, nhờ bác cho mèo Mike ăn mỗi ngày hai lần, sáng và tối. Thức ăn để trên kệ trong bếp. Nước thì máy tự động cấp nên bác không cần làm gì cả.\n\nChìa khóa phòng tối nay cháu sẽ bỏ vào hộp thư của bác. Nhờ bác giúp cháu ạ.\n\nPhòng 203, Nguyễn",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{大家|おおや}さんが {頼|たの}まれた ことは どれか。",
+        "options": [
+          "{毎日|まいにち}、ベランダの {植木|うえき}に {水|みず}を やる。",
+          "{一日|いちにち}{二回|にかい}、ねこの {水|みず}を {替|か}える。",
+          "{今夜|こんや}、{郵便受|ゆうびんう}けに {鍵|かぎ}を {入|い}れる。",
+          "{一日|いちにち}{二回|にかい}、ねこに えさを やる。"
+        ],
+        "answer": 3,
+        "explanation_vi": "Nhờ cho mèo ăn sáng tối (一日二回、朝と夜に). Cây chỉ cần tưới hai ngày một lần (二日に一回), nước cho mèo máy tự cấp, còn người bỏ chìa khóa vào hộp thư là anh Nguyễn."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-doi-tra-hang",
+    "title": "{返品|へんぴん}・{交換|こうかん}に ついて",
+    "topic": "shopping",
+    "format": "short",
+    "estimated_minutes": 3,
+    "paragraphs": [
+      "【{返品|へんぴん}・{交換|こうかん}に ついて】",
+      "{商品|しょうひん}が {届|とど}いてから {八日|ようか}{以内|いない}で あれば、{返品|へんぴん}・{交換|こうかん}が できます。ただし、{一度|いちど} {使|つか}った {商品|しょうひん}や、{値札|ねふだ}を {取|と}った {商品|しょうひん}は お{受|う}けできません。",
+      "サイズが {合|あ}わない など、お{客様|きゃくさま}の ご{都合|つごう}に よる {返品|へんぴん}の {場合|ばあい}、{送料|そうりょう}は お{客様|きゃくさま}の ご{負担|ふたん}と なります。{商品|しょうひん}に {傷|きず}が あった {場合|ばあい}や、ご{注文|ちゅうもん}と {違|ちが}う {商品|しょうひん}が {届|とど}いた {場合|ばあい}は、{当店|とうてん}が {送料|そうりょう}を {負担|ふたん}します。"
+    ],
+    "translation_vi": "Về việc trả hàng, đổi hàng\n\nTrong vòng 8 ngày kể từ khi nhận hàng, quý khách có thể trả hoặc đổi hàng. Tuy nhiên, chúng tôi không nhận sản phẩm đã sử dụng một lần hoặc đã gỡ nhãn giá.\n\nTrường hợp trả hàng vì lý do của khách như không vừa cỡ, phí vận chuyển do quý khách chịu. Trường hợp sản phẩm bị xước hoặc giao nhầm sản phẩm khác với đơn đặt hàng, cửa hàng sẽ chịu phí vận chuyển.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{送料|そうりょう}を {払|はら}わずに {返品|へんぴん}できるのは どれか。",
+        "options": [
+          "{届|とど}いて {十日|とおか} {経|た}ってから、{穴|あな}が ある ことに {気|き}づいた。",
+          "{三日前|みっかまえ}に {届|とど}いた セーターの {色|いろ}が、{注文|ちゅうもん}した {色|いろ}と {違|ちが}って いた。",
+          "{届|とど}いた シャツが {小|ちい}さくて {着|き}られなかった。",
+          "{一度|いちど} {着|き}て みたが、{気|き}に {入|い}らなかった。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Giao nhầm màu trong vòng 8 ngày là lỗi của cửa hàng nên cửa hàng chịu phí ship. Không vừa cỡ là lý do của khách (khách trả phí); đã mặc thử thì không được trả; 10 ngày đã quá hạn 8 ngày."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-di-bo-di-lam",
+    "title": "{歩|ある}いて {通勤|つうきん}する",
+    "topic": "health",
+    "format": "medium",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "{私|わたし}は {去年|きょねん}から、{会社|かいしゃ}まで {歩|ある}いて {通|かよ}って いる。{家|いえ}から {会社|かいしゃ}までは {約|やく}{三|さん}キロで、{歩|ある}くと {四十分|よんじゅっぷん}ぐらい かかる。{以前|いぜん}は バスを {使|つか}って いたが、{健康診断|けんこうしんだん}で {医者|いしゃ}に 「もう {少|すこ}し {運動|うんどう}した ほうが いい」と {言|い}われたのが きっかけだった。",
+      "{始|はじ}めた ころは、{朝|あさ} {早|はや}く {起|お}きるのが つらくて、{何度|なんど}も バスに {戻|もど}ろうと {思|おも}った。しかし、{一|いっ}か{月|げつ}ほど {続|つづ}けると、{体|からだ}が {軽|かる}く なった だけでなく、{夜|よる}も よく {眠|ねむ}れる ように なった。",
+      "{意外|いがい}だったのは、{仕事|しごと}にも いい {影響|えいきょう}が あった ことだ。{歩|ある}きながら その {日|ひ}に する ことを {考|かんが}えて おくと、{会社|かいしゃ}に {着|つ}いて すぐ {仕事|しごと}に {集中|しゅうちゅう}できる。バスの {中|なか}では スマートフォンばかり {見|み}て いたので、こんな {時間|じかん}は なかった。",
+      "もちろん、{雨|あめ}の {日|ひ}や {荷物|にもつ}が {多|おお}い {日|ひ}は バスを {使|つか}う。{無理|むり}を しない ことが、{長|なが}く {続|つづ}ける コツだと {思|おも}う。"
+    ],
+    "translation_vi": "Từ năm ngoái tôi đi bộ đến công ty. Từ nhà đến công ty khoảng 3 km, đi bộ mất chừng 40 phút. Trước đây tôi đi xe buýt, nhưng khi khám sức khỏe, bác sĩ bảo “nên vận động thêm một chút” và đó là lý do bắt đầu.\n\nLúc mới bắt đầu, dậy sớm buổi sáng thật khổ, tôi đã nhiều lần định quay lại đi xe buýt. Nhưng kiên trì khoảng một tháng thì không chỉ người nhẹ nhõm hơn mà buổi tối cũng ngủ ngon hơn.\n\nĐiều bất ngờ là công việc cũng chịu ảnh hưởng tốt. Vừa đi vừa nghĩ trước những việc sẽ làm trong ngày thì đến công ty là tập trung làm việc được ngay. Trên xe buýt tôi toàn xem điện thoại nên không có khoảng thời gian như thế này.\n\nTất nhiên, ngày mưa hay ngày nhiều đồ thì tôi đi xe buýt. Tôi nghĩ không gắng quá sức chính là bí quyết để duy trì lâu dài.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}が {歩|ある}いて {通勤|つうきん}する ように なったのは なぜか。",
+        "options": [
+          "{夜|よる}、よく {眠|ねむ}れなかったから",
+          "{会社|かいしゃ}が {家|いえ}の {近|ちか}くに {移|うつ}ったから",
+          "{医者|いしゃ}に {運動|うんどう}を {勧|すす}められたから",
+          "バスの {料金|りょうきん}が {高|たか}く なったから"
+        ],
+        "answer": 2,
+        "explanation_vi": "「健康診断で医者に『もう少し運動したほうがいい』と言われたのがきっかけだった」: bác sĩ khuyên vận động. Ngủ ngon hơn là kết quả sau khi đi bộ, không phải lý do."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "「こんな {時間|じかん}」とは どんな {時間|じかん}か。",
+        "options": [
+          "その {日|ひ}の {仕事|しごと}に ついて {考|かんが}える {時間|じかん}",
+          "スマートフォンで ニュースを {読|よ}む {時間|じかん}",
+          "{朝|あさ} {早|はや}く {起|お}きて {運動|うんどう}する {時間|じかん}",
+          "{会社|かいしゃ}で {同僚|どうりょう}と {話|はな}す {時間|じかん}"
+        ],
+        "answer": 0,
+        "explanation_vi": "Câu trước đó: 「歩きながらその日にすることを考えておく」. “Khoảng thời gian như thế này” là thời gian nghĩ trước về việc trong ngày, điều không có khi ngồi xe buýt xem điện thoại."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}の {考|かんが}えに {合|あ}う ものは どれか。",
+        "options": [
+          "{天気|てんき}が {悪|わる}くても、{毎日|まいにち} {歩|ある}く べきだ。",
+          "{歩|ある}く ことは {体|からだ}に いいが、{仕事|しごと}には {関係|かんけい}ない。",
+          "バスの {中|なか}で スマートフォンを {見|み}るのは よくない。",
+          "{長|なが}く {続|つづ}ける ためには、{無理|むり}を しない ことが {大切|たいせつ}だ。"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu cuối: 「無理をしないことが、長く続けるコツだと思う」. Người viết vẫn đi xe buýt ngày mưa, và nói đi bộ có ảnh hưởng tốt đến công việc."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-lan-dau-onsen",
+    "title": "{初|はじ}めての {温泉|おんせん}",
+    "topic": "culture",
+    "format": "medium",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "{日本|にほん}に {来|き}て {三年目|さんねんめ}の {冬|ふゆ}、{初|はじ}めて {温泉|おんせん}に {行|い}った。{友人|ゆうじん}に {何度|なんど}も {誘|さそ}われて いたが、ほかの {人|ひと}の {前|まえ}で {服|ふく}を {脱|ぬ}ぐのが {恥|は}ずかしくて、ずっと {断|ことわ}って いたのだ。",
+      "{温泉|おんせん}に {着|つ}くと、{友人|ゆうじん}が {入|はい}り{方|かた}を {教|おし}えて くれた。まず {体|からだ}を {洗|あら}ってから {湯|ゆ}に {入|はい}る こと、タオルを {湯|ゆ}の {中|なか}に {入|い}れない こと。{私|わたし}の {国|くに}には ない ルールばかりで {驚|おどろ}いたが、みんなが {気持|きも}ちよく {使|つか}う ための {決|き}まりだと {聞|き}いて {納得|なっとく}した。",
+      "{実際|じっさい}に {入|はい}って みると、{恥|は}ずかしさは すぐに {消|き}えた。{誰|だれ}も {他人|たにん}の ことなど {見|み}て いないし、{雪|ゆき}を {見|み}ながら {熱|あつ}い {湯|ゆ}に つかるのは {最高|さいこう}だった。",
+      "{今|いま}では {月|つき}に {一度|いちど}は {温泉|おんせん}に {行|い}って いる。{最初|さいしょ}の {一歩|いっぽ}が {難|むずか}しいだけで、やって みれば {意外|いがい}と {平気|へいき}な ことは {多|おお}いのかもしれない。"
+    ],
+    "translation_vi": "Mùa đông năm thứ ba sống ở Nhật, lần đầu tiên tôi đi tắm suối nước nóng. Bạn tôi đã rủ nhiều lần, nhưng vì ngại cởi đồ trước mặt người khác nên tôi cứ từ chối mãi.\n\nĐến nơi, bạn tôi chỉ cho cách tắm: phải tắm rửa sạch người trước rồi mới vào bồn, không được nhúng khăn vào nước. Toàn là quy định đất nước tôi không có nên tôi ngạc nhiên, nhưng nghe giải thích rằng đó là quy tắc để mọi người cùng dùng thoải mái thì tôi thấy hợp lý.\n\nThử vào thật thì cảm giác ngại ngùng biến mất ngay. Chẳng ai nhìn người khác cả, và vừa ngắm tuyết vừa ngâm mình trong nước nóng thì tuyệt vời nhất.\n\nGiờ thì mỗi tháng tôi đi suối nước nóng ít nhất một lần. Có lẽ chỉ có bước đầu tiên là khó, còn thử làm rồi thì nhiều việc hóa ra cũng bình thường.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}が {長|なが}い {間|あいだ} {温泉|おんせん}に {行|い}かなかったのは なぜか。",
+        "options": [
+          "{一緒|いっしょ}に {行|い}く {友人|ゆうじん}が いなかったから",
+          "{人|ひと}の {前|まえ}で {服|ふく}を {脱|ぬ}ぐのが {恥|は}ずかしかったから",
+          "{温泉|おんせん}の ルールが {難|むずか}しそうだったから",
+          "{熱|あつ}い お{湯|ゆ}が {苦手|にがて}だったから"
+        ],
+        "answer": 1,
+        "explanation_vi": "「ほかの人の前で服を脱ぐのが恥ずかしくて、ずっと断っていた」: ngại cởi đồ trước người khác. Người bạn đã rủ nhiều lần nên không phải vì không có bạn đi cùng."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{温泉|おんせん}の ルールに ついて、この {人|ひと}は どう {思|おも}ったか。",
+        "options": [
+          "{多|おお}すぎて {守|まも}れないと {思|おも}った。",
+          "{日本人|にほんじん}も {守|まも}って いないと {思|おも}った。",
+          "{理由|りゆう}を {聞|き}いて よく {分|わ}かった。",
+          "{自分|じぶん}の {国|くに}と {同|おな}じなので {安心|あんしん}した。"
+        ],
+        "answer": 2,
+        "explanation_vi": "「みんなが気持ちよく使うための決まりだと聞いて納得した」: nghe lý do thì thấy hợp lý. Các quy định này đất nước người viết không có (私の国にはないルール)."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {文章|ぶんしょう}で いちばん {言|い}いたい ことは {何|なに}か。",
+        "options": [
+          "{初|はじ}めは {難|むずか}しく {感|かん}じても、やって みると {大丈夫|だいじょうぶ}な ことが {多|おお}い。",
+          "{温泉|おんせん}に {入|はい}る {前|まえ}には {体|からだ}を {洗|あら}う べきだ。",
+          "{冬|ふゆ}の {温泉|おんせん}は {雪|ゆき}が {見|み}られて すばらしい。",
+          "{外国人|がいこくじん}は {日本|にほん}の ルールを よく {勉強|べんきょう}する べきだ。"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đoạn cuối nêu ý chính: 「最初の一歩が難しいだけで、やってみれば意外と平気なことは多い」. Các lựa chọn khác chỉ là chi tiết trong bài."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-thue-thay-mua",
+    "title": "「{買|か}う」から 「{借|か}りる」へ",
+    "topic": "society",
+    "format": "medium",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "{最近|さいきん}、{服|ふく}や {家具|かぐ}、{車|くるま}などを 「{買|か}う」のでは なく 「{借|か}りる」{若者|わかもの}が {増|ふ}えて いる。{毎月|まいつき} {決|き}まった {金額|きんがく}を {払|はら}えば、{好|す}きな {服|ふく}を {何着|なんちゃく}でも {借|か}りられる サービスも {人気|にんき}だ。",
+      "ある {調査|ちょうさ}に よると、{二十代|にじゅうだい}の {約|やく}{四割|よんわり}が 「{物|もの}を あまり {持|も}たない {生活|せいかつ}が したい」と {答|こた}えた。{理由|りゆう}と して {多|おお}かったのは、「{部屋|へや}が {狭|せま}く、{物|もの}を {置|お}く {場所|ばしょ}が ない」「{引|ひ}っ{越|こ}しの とき {楽|らく}だ」と いう ものだった。",
+      "{一方|いっぽう}で、{借|か}りる ほうが {高|たか}く なる {場合|ばあい}も ある。{例|たと}えば、{同|おな}じ {家具|かぐ}を {何年|なんねん}も {使|つか}うなら、{買|か}った ほうが {安|やす}い。また、{借|か}りた {物|もの}を {汚|よご}したり {壊|こわ}したり すると、{修理|しゅうり}の お{金|かね}を {払|はら}わなければ ならない。",
+      "{専門家|せんもんか}は、「{何|なに}を {買|か}って {何|なに}を {借|か}りるか、{使|つか}う {期間|きかん}を {考|かんが}えて {選|えら}ぶ ことが {大切|たいせつ}だ」と {話|はな}して いる。"
+    ],
+    "translation_vi": "Gần đây, ngày càng nhiều người trẻ “thuê” thay vì “mua” quần áo, đồ nội thất, ô tô… Dịch vụ trả một khoản cố định mỗi tháng để thuê bao nhiêu bộ quần áo tùy thích cũng đang được ưa chuộng.\n\nTheo một khảo sát, khoảng 40% người ở độ tuổi 20 trả lời rằng “muốn sống một cuộc sống không sở hữu nhiều đồ”. Lý do được nêu nhiều là “phòng chật, không có chỗ để đồ” và “khi chuyển nhà thì nhẹ nhàng”.\n\nMặt khác, cũng có trường hợp thuê lại đắt hơn. Chẳng hạn, nếu dùng cùng một món đồ nội thất trong nhiều năm thì mua sẽ rẻ hơn. Ngoài ra, nếu làm bẩn hay làm hỏng đồ đi thuê thì phải trả tiền sửa chữa.\n\nCác chuyên gia cho rằng “điều quan trọng là cân nhắc thời gian sử dụng để chọn món nào nên mua, món nào nên thuê”.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{物|もの}を あまり {持|も}たない {生活|せいかつ}が したい {理由|りゆう}と して、{文章|ぶんしょう}に {合|あ}う ものは どれか。",
+        "options": [
+          "{新|あたら}しい {物|もの}を {買|か}う お{金|かね}が ないから",
+          "{借|か}りる ほうが いつも {安|やす}いから",
+          "{友達|ともだち}も {同|おな}じ {生活|せいかつ}を して いるから",
+          "{部屋|へや}に {物|もの}を {置|お}く {場所|ばしょ}が ないから"
+        ],
+        "answer": 3,
+        "explanation_vi": "Lý do được nêu nhiều: 「部屋が狭く、物を置く場所がない」 và 「引っ越しのとき楽だ」. Bài còn nói thuê có khi đắt hơn, nên “thuê luôn rẻ” là sai."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{借|か}りる ほうが {高|たか}く なるのは どんな {場合|ばあい}か。",
+        "options": [
+          "{部屋|へや}が {狭|せま}い {場合|ばあい}",
+          "{同|おな}じ {物|もの}を {長|なが}い {間|あいだ} {使|つか}う {場合|ばあい}",
+          "{引|ひ}っ{越|こ}しを する {場合|ばあい}",
+          "{服|ふく}を {何着|なんちゃく}も {借|か}りる {場合|ばあい}"
+        ],
+        "answer": 1,
+        "explanation_vi": "「同じ家具を何年も使うなら、買ったほうが安い」: dùng một món lâu năm thì mua rẻ hơn, tức là thuê đắt hơn."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{専門家|せんもんか}は どう {考|かんが}えて いるか。",
+        "options": [
+          "{物|もの}は {借|か}りずに {買|か}った ほうが いい。",
+          "{借|か}りた {物|もの}は {丁寧|ていねい}に {使|つか}った ほうが いい。",
+          "どのくらいの {期間|きかん} {使|つか}うかを {考|かんが}えて {決|き}めた ほうが いい。",
+          "{物|もの}は できるだけ {借|か}りた ほうが いい。"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chuyên gia nói: 「使う期間を考えて選ぶことが大切だ」. Không khuyên thuê hết hay mua hết."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-nhat-ky-ngoai-ngu",
+    "title": "{日記|にっき}で {外国語|がいこくご}を {学|まな}ぶ",
+    "topic": "language",
+    "format": "medium",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "{私|わたし}は {日本語|にほんご}を {勉強|べんきょう}する ために、{毎日|まいにち} {日本語|にほんご}で {日記|にっき}を {書|か}いて いる。{始|はじ}めたのは {二年前|にねんまえ}で、{最初|さいしょ}は 「{今日|きょう}は {学校|がっこう}へ {行|い}きました」の ような {短|みじか}い {文|ぶん}しか {書|か}けなかった。",
+      "{日記|にっき}の いい ところは、{自分|じぶん}が {本当|ほんとう}に {言|い}いたい ことを {書|か}く ので、{必要|ひつよう}な {言葉|ことば}が {自然|しぜん}に {覚|おぼ}えられる ことだ。{教科書|きょうかしょ}の {単語|たんご}は なかなか {覚|おぼ}えられないのに、{日記|にっき}の ために {一度|いちど} {調|しら}べた {言葉|ことば}は {不思議|ふしぎ}と {忘|わす}れない。",
+      "ただ、{一人|ひとり}で {書|か}いて いる だけでは、{間違|まちが}いに {気|き}づけない。そこで、{週|しゅう}に {一回|いっかい}、{日本人|にほんじん}の {友達|ともだち}に {読|よ}んで もらう ことに した。{直|なお}して もらった ところは {赤|あか}い ペンで {書|か}き{直|なお}し、{同|おな}じ {間違|まちが}いを しない ように {気|き}を つけて いる。",
+      "{今|いま}では、{一日|いちにち}の {出来事|できごと}だけで なく、{読|よ}んだ {本|ほん}の {感想|かんそう}も {書|か}ける ように なった。{上手|じょうず}に {書|か}こうと {思|おも}わずに、{毎日|まいにち} {続|つづ}ける ことが いちばん {大切|たいせつ}だと {思|おも}う。"
+    ],
+    "translation_vi": "Để học tiếng Nhật, mỗi ngày tôi viết nhật ký bằng tiếng Nhật. Tôi bắt đầu từ hai năm trước, ban đầu chỉ viết được những câu ngắn như “Hôm nay tôi đã đến trường”.\n\nĐiểm hay của nhật ký là vì viết những điều mình thật sự muốn nói nên những từ cần thiết sẽ nhớ được một cách tự nhiên. Từ vựng trong sách giáo khoa mãi không nhớ nổi, vậy mà những từ đã tra một lần để viết nhật ký thì lạ thay lại không quên.\n\nTuy nhiên, nếu chỉ viết một mình thì không nhận ra lỗi sai. Vì vậy tôi quyết định mỗi tuần một lần nhờ một người bạn Nhật đọc giúp. Chỗ nào được sửa, tôi viết lại bằng bút đỏ và chú ý để không mắc lại lỗi đó.\n\nGiờ đây tôi không chỉ viết được chuyện trong ngày mà còn viết được cảm nhận về những cuốn sách đã đọc. Tôi nghĩ điều quan trọng nhất là không cố viết cho hay mà là duy trì viết mỗi ngày.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{日記|にっき}の いい ところと して、この {人|ひと}が {挙|あ}げて いる ことは どれか。",
+        "options": [
+          "{自分|じぶん}に {必要|ひつよう}な {言葉|ことば}が {覚|おぼ}えやすい こと",
+          "{教科書|きょうかしょ}の {単語|たんご}を {全部|ぜんぶ} {使|つか}える こと",
+          "{間違|まちが}いに すぐ {気|き}づける こと",
+          "{短|みじか}い {時間|じかん}で {書|か}ける こと"
+        ],
+        "answer": 0,
+        "explanation_vi": "「必要な言葉が自然に覚えられることだ」. Người viết còn nói viết một mình thì không nhận ra lỗi, nên “nhận ra lỗi ngay” là sai."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}は {間違|まちが}いを {直|なお}す ために {何|なに}を して いるか。",
+        "options": [
+          "{毎日|まいにち}、{先生|せんせい}に {日記|にっき}を {見|み}せて いる。",
+          "{辞書|じしょ}で {全部|ぜんぶ}の {言葉|ことば}を {調|しら}べて いる。",
+          "{同|おな}じ {文|ぶん}を {何回|なんかい}も {書|か}いて いる。",
+          "{週|しゅう}に {一度|いちど}、{友達|ともだち}に {日記|にっき}を {読|よ}んで もらって いる。"
+        ],
+        "answer": 3,
+        "explanation_vi": "「週に一回、日本人の友達に読んでもらうことにした」: mỗi tuần nhờ bạn người Nhật đọc một lần."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {人|ひと}が いちばん {大切|たいせつ}だと {考|かんが}えて いる ことは {何|なに}か。",
+        "options": [
+          "{赤|あか}い ペンを {使|つか}う こと",
+          "{毎日|まいにち} {書|か}き{続|つづ}ける こと",
+          "{上手|じょうず}な {文|ぶん}を {書|か}く こと",
+          "{本|ほん}の {感想|かんそう}を {書|か}く こと"
+        ],
+        "answer": 1,
+        "explanation_vi": "「上手に書こうと思わずに、毎日続けることがいちばん大切だ」: điều quan trọng nhất là viết đều mỗi ngày, không phải viết cho hay."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-xep-hang-nha-ga",
+    "title": "{駅|えき}で {並|なら}ぶ {文化|ぶんか}",
+    "topic": "culture",
+    "format": "medium",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "{日本|にほん}の {駅|えき}で {電車|でんしゃ}を {待|ま}つ とき、{人々|ひとびと}は ホームに {書|か}かれた {線|せん}に {沿|そ}って {並|なら}ぶ。{電車|でんしゃ}が {着|つ}くと、まず {降|お}りる {人|ひと}を {待|ま}ち、それから {順番|じゅんばん}に {乗|の}る。{外国|がいこく}から {来|き}た {人|ひと}の {中|なか}には、この {様子|ようす}を {見|み}て {驚|おどろ}く {人|ひと}も {多|おお}い。",
+      "なぜ {日本人|にほんじん}は きちんと {並|なら}ぶのだろうか。ある {研究者|けんきゅうしゃ}は、「{並|なら}ぶ ことが {結局|けっきょく} いちばん {早|はや}いと、みんなが {知|し}って いるからだ」と {説明|せつめい}する。{都会|とかい}の {駅|えき}は {利用者|りようしゃ}が とても {多|おお}い。{一人|ひとり}が {順番|じゅんばん}を {守|まも}らないと {混乱|こんらん}が {起|お}き、{電車|でんしゃ}が {遅|おく}れて、{結果的|けっかてき}に {全員|ぜんいん}が {困|こま}るのだ。",
+      "ただし、{最近|さいきん}は {新|あたら}しい {問題|もんだい}も ある。スマートフォンを {見|み}ながら {歩|ある}く {人|ひと}が {増|ふ}え、{列|れつ}に {気|き}づかずに {割|わ}り{込|こ}んで しまう {例|れい}が {増|ふ}えて いる。{駅|えき}では {放送|ほうそう}や ポスターで {注意|ちゅうい}を {呼|よ}びかけて いる。"
+    ],
+    "translation_vi": "Ở các nhà ga Nhật Bản, khi chờ tàu, mọi người xếp hàng theo vạch kẻ trên sân ga. Khi tàu đến, họ đợi người xuống trước rồi lần lượt lên tàu. Trong số người nước ngoài đến Nhật, nhiều người ngạc nhiên khi thấy cảnh này.\n\nVì sao người Nhật lại xếp hàng ngay ngắn như vậy? Một nhà nghiên cứu giải thích: “Vì ai cũng biết rằng xếp hàng rốt cuộc là cách nhanh nhất.” Ga ở thành phố lớn có rất nhiều người sử dụng. Chỉ cần một người không giữ trật tự là sẽ hỗn loạn, tàu bị trễ, kết cục là tất cả mọi người đều khổ.\n\nTuy nhiên, gần đây cũng có vấn đề mới. Người vừa đi vừa xem điện thoại tăng lên, và những trường hợp chen ngang vì không để ý hàng người cũng tăng. Nhà ga đang kêu gọi chú ý bằng loa thông báo và áp phích.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{外国人|がいこくじん}が {驚|おどろ}くのは どんな ことか。",
+        "options": [
+          "{電車|でんしゃ}が よく {遅|おく}れる こと",
+          "{駅|えき}の {放送|ほうそう}が {多|おお}い こと",
+          "{人々|ひとびと}が {線|せん}に {沿|そ}って {並|なら}び、{順番|じゅんばん}に {乗|の}る こと",
+          "{駅|えき}の {利用者|りようしゃ}が とても {多|おお}い こと"
+        ],
+        "answer": 2,
+        "explanation_vi": "「この様子を見て驚く」: “cảnh này” là việc xếp hàng theo vạch, chờ người xuống rồi lần lượt lên tàu."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{研究者|けんきゅうしゃ}に よると、{日本人|にほんじん}が {並|なら}ぶ {理由|りゆう}は {何|なに}か。",
+        "options": [
+          "{並|なら}ぶ ことが {結局|けっきょく} いちばん {早|はや}いと {分|わ}かって いるから",
+          "{並|なら}ばないと {駅員|えきいん}に {注意|ちゅうい}されるから",
+          "{子|こ}どもの ころから {学校|がっこう}で {習|なら}うから",
+          "{電車|でんしゃ}の {数|かず}が {少|すく}ないから"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nhà nghiên cứu giải thích: 「並ぶことが結局いちばん早いと、みんなが知っているからだ」 — vì ai cũng biết xếp hàng rốt cuộc là nhanh nhất."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{最近|さいきん}の {問題|もんだい}は {何|なに}か。",
+        "options": [
+          "{並|なら}ぶ {線|せん}が {見|み}えにくく なった こと",
+          "{駅|えき}の {放送|ほうそう}が うるさい こと",
+          "{外国人|がいこくじん}が ルールを {知|し}らない こと",
+          "スマートフォンを {見|み}て いて、{列|れつ}に {割|わ}り{込|こ}む {人|ひと}が いる こと"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vấn đề mới là người vừa đi vừa xem điện thoại chen ngang hàng: 「スマートフォンを見ながら歩く人が増え、列に気づかずに割り込んでしまう例が増えている」."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-tiem-banh-thi-tran",
+    "title": "{町|まち}の パン{屋|や}さん",
+    "topic": "people",
+    "format": "long",
+    "estimated_minutes": 10,
+    "paragraphs": [
+      "{駅前|えきまえ}の {商店街|しょうてんがい}に、{小|ちい}さな パン{屋|や}が ある。{店主|てんしゅ}の {田中|たなか}さんは {七十歳|ななじゅっさい}。{毎朝|まいあさ} {四時|よじ}に {起|お}きて、{一人|ひとり}で パンを {焼|や}いて いる。",
+      "{田中|たなか}さんが この {店|みせ}を {始|はじ}めたのは {四十年前|よんじゅうねんまえ}だ。{当時|とうじ}、{町|まち}には パン{屋|や}が なく、{朝|あさ}ご{飯|はん}に パンを {食|た}べたい {人|ひと}は {隣|となり}の {町|まち}まで {買|か}いに {行|い}かなければ ならなかった。「{焼|や}きたての パンを {町|まち}の {人|ひと}に {食|た}べて もらいたい」。それが {始|はじ}めた {理由|りゆう}だった。",
+      "{店|みせ}には {毎朝|まいあさ} {同|おな}じ {顔|かお}が {並|なら}ぶ。{散歩|さんぽ}の {途中|とちゅう}に {寄|よ}る {老夫婦|ろうふうふ}、{部活|ぶかつ}の {前|まえ}に {来|く}る {高校生|こうこうせい}、{仕事|しごと}に {行|い}く {前|まえ}の {会社員|かいしゃいん}。{田中|たなか}さんは {客|きゃく}の {好|この}みを よく {覚|おぼ}えて いて、{顔|かお}を {見|み}る だけで 「いつもの ですね」と パンを {袋|ふくろ}に {入|い}れて くれる。",
+      "{数年前|すうねんまえ}、{駅|えき}の {近|ちか}くに {大|おお}きな スーパーが できた。{安|やす}い パンが たくさん {売|う}られる ように なり、{店|みせ}の {客|きゃく}は {半分|はんぶん}に {減|へ}った。{田中|たなか}さんは {店|みせ}を やめる ことも {考|かんが}えたと いう。",
+      "そんな とき、{常連|じょうれん}の {高校生|こうこうせい}が {田中|たなか}さんの パンの {写真|しゃしん}を インターネットに {載|の}せた。「この {町|まち}で いちばん おいしい パン。{七十歳|ななじゅっさい}の おじいさんが {一人|ひとり}で {焼|や}いて います」。その {写真|しゃしん}を {見|み}た {人|ひと}たちが、{遠|とお}くからも {来|く}る ように なった。",
+      "{今|いま}では、{昼前|ひるまえ}に パンが {売|う}り{切|き}れる {日|ひ}も ある。それでも {田中|たなか}さんは、{一日|いちにち}に {焼|や}く {量|りょう}を {増|ふ}やさない。「{量|りょう}を {増|ふ}やせば、{一|ひと}つ{一|ひと}つに かける {時間|じかん}が {減|へ}る。{毎朝|まいあさ} {来|き}て くれる お{客|きゃく}さんに、いつもと {同|おな}じ {味|あじ}を {届|とど}けたいんです」。"
+    ],
+    "translation_vi": "Trong khu phố mua sắm trước nhà ga có một tiệm bánh mì nhỏ. Chủ tiệm là ông Tanaka, 70 tuổi. Sáng nào ông cũng dậy lúc 4 giờ và một mình nướng bánh.\n\nÔng Tanaka mở tiệm này từ 40 năm trước. Hồi đó thị trấn không có tiệm bánh mì nào, ai muốn ăn bánh mì buổi sáng phải sang tận thị trấn bên cạnh mua. “Tôi muốn người trong thị trấn được ăn bánh mì vừa nướng.” Đó là lý do ông mở tiệm.\n\nSáng nào tiệm cũng có những gương mặt quen: đôi vợ chồng già ghé vào giữa lúc đi dạo, cậu học sinh cấp ba đến trước giờ sinh hoạt câu lạc bộ, nhân viên công ty trước khi đi làm. Ông Tanaka nhớ rõ sở thích của từng khách, chỉ cần nhìn mặt là nói “Như mọi khi nhỉ” rồi cho bánh vào túi.\n\nVài năm trước, một siêu thị lớn mở gần nhà ga. Bánh mì rẻ được bán rất nhiều, khách của tiệm giảm một nửa. Nghe nói ông Tanaka đã từng nghĩ đến việc đóng cửa tiệm.\n\nĐúng lúc đó, một cậu học sinh cấp ba là khách quen đã đăng ảnh bánh mì của ông lên mạng: “Bánh mì ngon nhất thị trấn này. Một ông cụ 70 tuổi tự tay nướng một mình.” Những người xem ảnh bắt đầu tìm đến, kể cả từ nơi xa.\n\nGiờ đây có những ngày bánh bán hết trước buổi trưa. Dù vậy, ông Tanaka vẫn không tăng lượng bánh nướng mỗi ngày. “Nếu tăng số lượng thì thời gian dành cho từng chiếc bánh sẽ ít đi. Tôi muốn mang đến cho những vị khách sáng nào cũng ghé đúng hương vị như mọi khi.”",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{田中|たなか}さんが パン{屋|や}を {始|はじ}めたのは なぜか。",
+        "options": [
+          "{朝|あさ} {早|はや}く {起|お}きるのが {好|す}きだったから",
+          "{町|まち}の {人|ひと}に {焼|や}きたての パンを {食|た}べて ほしかったから",
+          "{隣|となり}の {町|まち}の パン{屋|や}で {働|はたら}いて いたから",
+          "{町|まち}に スーパーが なかったから"
+        ],
+        "answer": 1,
+        "explanation_vi": "「焼きたてのパンを町の人に食べてもらいたい。それが始めた理由だった」. Thị trấn khi đó không có tiệm bánh mì, không phải không có siêu thị."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "「いつもの ですね」から {分|わ}かる ことは {何|なに}か。",
+        "options": [
+          "{客|きゃく}は {毎朝|まいあさ} {同|おな}じ {時間|じかん}に {来|く}る。",
+          "{田中|たなか}さんは {新|あたら}しい パンを {作|つく}らない。",
+          "{田中|たなか}さんは {客|きゃく}が いつも {買|か}う パンを {覚|おぼ}えて いる。",
+          "{店|みせ}には {一種類|いっしゅるい}の パンしか ない。"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu trước: 「田中さんは客の好みをよく覚えていて」. “Như mọi khi” nghĩa là ông nhớ khách hay mua loại bánh nào."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{店|みせ}の {客|きゃく}が また {増|ふ}えたのは なぜか。",
+        "options": [
+          "{高校生|こうこうせい}が {店|みせ}の ことを インターネットで {紹介|しょうかい}したから",
+          "パンの {値段|ねだん}を {安|やす}く したから",
+          "{駅|えき}の {近|ちか}くに {店|みせ}を {移|うつ}したから",
+          "スーパーで {田中|たなか}さんの パンを {売|う}る ように なったから"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cậu học sinh khách quen đăng ảnh lên mạng (インターネットに載せた), người xem ảnh từ xa tìm đến."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{田中|たなか}さんが パンの {量|りょう}を {増|ふ}やさないのは なぜか。",
+        "options": [
+          "{一人|ひとり}では {早|はや}く {焼|や}けないから",
+          "{売|う}れ{残|のこ}ると もったいないから",
+          "{材料|ざいりょう}が {高|たか}く なったから",
+          "{常連|じょうれん}の {客|きゃく}に いつもと {同|おな}じ {味|あじ}を {届|とど}けたいから"
+        ],
+        "answer": 3,
+        "explanation_vi": "「毎朝来てくれるお客さんに、いつもと同じ味を届けたいんです」: tăng số lượng thì thời gian cho từng chiếc bánh giảm, vị sẽ không như cũ."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-giam-rac-nhua",
+    "title": "{我|わ}が{家|や}の プラスチックごみ",
+    "topic": "nature",
+    "format": "long",
+    "estimated_minutes": 10,
+    "paragraphs": [
+      "{我|わ}が{家|や}では {去年|きょねん}の {春|はる}から、プラスチックごみを {減|へ}らす {取|と}り{組|く}みを {始|はじ}めた。きっかけは、{小学生|しょうがくせい}の {娘|むすめ}が {学校|がっこう}で {海|うみ}の ごみに ついて {学|まな}び、「うちの ごみも {海|うみ}に {行|い}くの？」と {聞|き}いて きた ことだった。",
+      "まず、{一週間|いっしゅうかん}の ごみを {調|しら}べて みた。すると、{驚|おどろ}く ほど {多|おお}くの プラスチックが {出|で}て いた。{特|とく}に {多|おお}かったのは、{野菜|やさい}や {肉|にく}を {包|つつ}む {袋|ふくろ}や トレー、ペットボトルだった。",
+      "そこで、{家族|かぞく}で {三|みっ}つの ルールを {決|き}めた。{一|ひと}つ{目|め}は、{買|か}い{物|もの}には {必|かなら}ず {自分|じぶん}の バッグを {持|も}って {行|い}く こと。{二|ふた}つ{目|め}は、{飲|の}み{物|もの}は {水筒|すいとう}に {入|い}れて {持|も}ち{歩|ある}く こと。{三|みっ}つ{目|め}は、{野菜|やさい}は できるだけ {袋|ふくろ}に {入|はい}って いない ものを {選|えら}ぶ こと。",
+      "{一|ひと}つ{目|め}と {二|ふた}つ{目|め}は すぐに {習慣|しゅうかん}に なった。{難|むずか}しかったのは {三|みっ}つ{目|め}だ。{近所|きんじょ}の スーパーでは、ほとんどの {野菜|やさい}が {袋|ふくろ}に {入|はい}って {売|う}られて いる。{結局|けっきょく}、{週末|しゅうまつ}に {少|すこ}し {遠|とお}い {朝市|あさいち}まで {行|い}って、{一週間分|いっしゅうかんぶん}の {野菜|やさい}を まとめて {買|か}う ことに した。",
+      "{半年|はんとし}が {経|た}ち、プラスチックごみは {以前|いぜん}の {半分|はんぶん}ほどに なった。もちろん、{全部|ぜんぶ}を なくす ことは できない。しかし、{完璧|かんぺき}を {目指|めざ}すと {疲|つか}れて やめて しまう。「できる ことから {少|すこ}しずつ」が、{我|わ}が{家|や}の {合言葉|あいことば}に なって いる。"
+    ],
+    "translation_vi": "Từ mùa xuân năm ngoái, nhà tôi bắt đầu nỗ lực giảm rác nhựa. Lý do là đứa con gái học tiểu học của tôi được học ở trường về rác thải trên biển, rồi về hỏi: “Rác nhà mình cũng trôi ra biển à?”\n\nTrước tiên, chúng tôi thử kiểm tra rác thải trong một tuần. Kết quả là lượng nhựa nhiều đến bất ngờ. Nhiều nhất là túi và khay đựng rau, thịt, cùng chai nhựa.\n\nVì vậy cả nhà đặt ra ba quy tắc. Thứ nhất, đi mua sắm nhất định mang theo túi của mình. Thứ hai, đồ uống thì đựng trong bình nước mang theo. Thứ ba, rau thì cố gắng chọn loại không đựng trong túi.\n\nQuy tắc thứ nhất và thứ hai nhanh chóng thành thói quen. Khó là quy tắc thứ ba. Ở siêu thị gần nhà, hầu hết rau đều được bán trong túi. Cuối cùng, chúng tôi quyết định cuối tuần đi đến chợ sáng hơi xa một chút để mua gom rau cho cả tuần.\n\nNửa năm trôi qua, rác nhựa còn khoảng một nửa so với trước. Tất nhiên không thể loại bỏ hoàn toàn. Nhưng nếu nhắm đến sự hoàn hảo thì sẽ mệt mỏi và bỏ cuộc. “Từ những việc làm được, từng chút một” đã trở thành khẩu hiệu của nhà tôi.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {家族|かぞく}が プラスチックごみを {減|へ}らそうと {思|おも}ったのは なぜか。",
+        "options": [
+          "ごみの {量|りょう}を {調|しら}べる {宿題|しゅくだい}が {出|で}たから",
+          "{娘|むすめ}の {質問|しつもん}が きっかけに なったから",
+          "ごみを {出|だ}す {日|ひ}が {少|すく}なく なったから",
+          "{近所|きんじょ}の スーパーに {頼|たの}まれたから"
+        ],
+        "answer": 1,
+        "explanation_vi": "Lý do bắt đầu là câu hỏi của con gái: 「きっかけは、小学生の娘が…『うちのごみも海に行くの？』と聞いてきたことだった」."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{三|みっ}つの ルールの うち、{守|まも}るのが {難|むずか}しかったのは どれか。",
+        "options": [
+          "{水筒|すいとう}を {持|も}ち{歩|ある}く こと",
+          "ペットボトルを {捨|す}てない こと",
+          "{袋|ふくろ}に {入|はい}って いない {野菜|やさい}を {選|えら}ぶ こと",
+          "{自分|じぶん}の バッグを {持|も}って {行|い}く こと"
+        ],
+        "answer": 2,
+        "explanation_vi": "「難しかったのは三つ目だ」: quy tắc thứ ba là chọn rau không đựng trong túi. Quy tắc 1 và 2 đã nhanh chóng thành thói quen."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{難|むずか}しかった ルールに ついて、この {家族|かぞく}は どう したか。",
+        "options": [
+          "{週末|しゅうまつ}に {朝市|あさいち}で まとめて {買|か}う ことに した。",
+          "{野菜|やさい}を {自分|じぶん}で {育|そだ}てる ことに した。",
+          "スーパーに {袋|ふくろ}を やめるよう お{願|ねが}いした。",
+          "{野菜|やさい}を {買|か}う {量|りょう}を {減|へ}らした。"
+        ],
+        "answer": 0,
+        "explanation_vi": "Gia đình quyết định cuối tuần đi chợ sáng mua gom rau cả tuần: 「週末に少し遠い朝市まで行って、一週間分の野菜をまとめて買うことにした」."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "「できる ことから {少|すこ}しずつ」とは どういう {意味|いみ}か。",
+        "options": [
+          "ごみを {全部|ぜんぶ} なくす まで {頑張|がんば}る。",
+          "{家族|かぞく}の {一人|ひとり}ずつ {順番|じゅんばん}に {取|と}り{組|く}む。",
+          "{毎月|まいつき} ルールを {一|ひと}つずつ {増|ふ}やして いく。",
+          "{完璧|かんぺき}を {目指|めざ}さず、{無理|むり}の ない {範囲|はんい}で {続|つづ}ける。"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu trước: 「完璧を目指すと疲れてやめてしまう」. Khẩu hiệu nghĩa là làm trong khả năng, không đòi hỏi hoàn hảo."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-hoc-tro-con-trung",
+    "title": "{虫|むし}が {好|す}きな ケンタ",
+    "topic": "school",
+    "format": "long",
+    "estimated_minutes": 10,
+    "paragraphs": [
+      "{教師|きょうし}に なって {十年目|じゅうねんめ}の {春|はる}、{私|わたし}の クラスに ケンタと いう {男|おとこ}の {子|こ}が いた。ケンタは {一年生|いちねんせい}の ころから {学校|がっこう}を よく {休|やす}み、{来|き}ても {一日中|いちにちじゅう} {窓|まど}の {外|そと}を {見|み}て いた。{話|はな}しかけても、{短|みじか}い {返事|へんじ}しか {返|かえ}って こなかった。",
+      "ある {日|ひ}、{理科|りか}の {授業|じゅぎょう}で {学校|がっこう}の {庭|にわ}に いる {虫|むし}を {調|しら}べる ことに なった。ほかの {子|こ}どもたちが {虫|むし}を {怖|こわ}がって いる {中|なか}、ケンタだけは {平気|へいき}な {顔|かお}で {小|ちい}さな {虫|むし}を {手|て}に {乗|の}せ、その {名前|なまえ}を {次々|つぎつぎ}に {言|い}い{当|あ}てた。クラスの みんなは {驚|おどろ}いて、ケンタの {周|まわ}りに {集|あつ}まった。",
+      "{後|あと}で {話|はなし}を {聞|き}くと、ケンタは {家|いえ}の {近|ちか}くの {山|やま}で、{毎日|まいにち}の ように {虫|むし}を {観察|かんさつ}して いると いう。「{学校|がっこう}の {勉強|べんきょう}は つまらない。でも {虫|むし}の ことなら {何時間|なんじかん}でも {考|かんが}えて いられる」。",
+      "そこで {私|わたし}は、ケンタに クラスの 「{虫博士|むしはかせ}」に なって もらう ことに した。{教室|きょうしつ}の {後|うし}ろに {虫|むし}の コーナーを {作|つく}り、ケンタが {調|しら}べた ことを {紙|かみ}に {書|か}いて {貼|は}って もらった。{書|か}く ためには {漢字|かんじ}が {必要|ひつよう}だし、{虫|むし}の {大|おお}きさを {比|くら}べるには {算数|さんすう}も {使|つか}う。ケンタは {少|すこ}しずつ、ほかの {勉強|べんきょう}にも {興味|きょうみ}を {持|も}つ ように なった。",
+      "{卒業式|そつぎょうしき}の {日|ひ}、ケンタは {私|わたし}に {一冊|いっさつ}の ノートを くれた。{表紙|ひょうし}には 「{先生|せんせい}の ための {虫図鑑|むしずかん}」と {書|か}かれて いた。{今|いま}、ケンタは {大学|だいがく}で {昆虫|こんちゅう}の {研究|けんきゅう}を して いる。{子|こ}どもが {好|す}きな ことは、{学|まな}ぶ {力|ちから}の {入|い}り{口|ぐち}に なるのだと、{私|わたし}は ケンタから {教|おそ}わった。"
+    ],
+    "translation_vi": "Mùa xuân năm thứ mười làm giáo viên, lớp tôi có một cậu bé tên là Kenta. Kenta hay nghỉ học từ hồi lớp một, có đến lớp thì cả ngày cũng chỉ nhìn ra ngoài cửa sổ. Bắt chuyện thì chỉ nhận được những câu trả lời cụt lủn.\n\nMột hôm, trong giờ khoa học, cả lớp tìm hiểu về côn trùng trong sân trường. Trong khi những đứa trẻ khác sợ côn trùng, chỉ riêng Kenta thản nhiên đặt những con côn trùng nhỏ lên tay và gọi đúng tên của chúng hết con này đến con khác. Cả lớp ngạc nhiên, xúm lại quanh Kenta.\n\nSau đó hỏi chuyện mới biết, gần như ngày nào Kenta cũng quan sát côn trùng ở ngọn núi gần nhà. “Học ở trường chán lắm. Nhưng chuyện côn trùng thì con có thể nghĩ hàng giờ liền.”\n\nVì vậy tôi quyết định để Kenta làm “tiến sĩ côn trùng” của lớp. Tôi lập một góc côn trùng ở cuối lớp, nhờ Kenta viết những gì em tìm hiểu ra giấy rồi dán lên. Muốn viết thì cần chữ Hán, muốn so sánh kích thước côn trùng thì phải dùng đến toán. Dần dần, Kenta bắt đầu quan tâm cả đến những môn học khác.\n\nNgày lễ tốt nghiệp, Kenta tặng tôi một cuốn vở. Trên bìa viết “Sách tranh côn trùng dành cho cô”. Giờ Kenta đang nghiên cứu về côn trùng ở trường đại học. Kenta đã dạy tôi rằng điều trẻ yêu thích có thể trở thành cánh cửa dẫn đến khả năng học hỏi.",
+    "questions": [
+      {
+        "mondai_type": "comprehension",
+        "stem": "{最初|さいしょ}の ころの ケンタは どんな {子|こ}どもだったか。",
+        "options": [
+          "{虫|むし}を とても {怖|こわ}がる {子|こ}ども",
+          "{学校|がっこう}を よく {休|やす}み、{授業|じゅぎょう}に {興味|きょうみ}が ない {子|こ}ども",
+          "{友達|ともだち}と {外|そと}で よく {遊|あそ}ぶ {子|こ}ども",
+          "{勉強|べんきょう}は できるが、{話|はな}すのが {苦手|にがて}な {子|こ}ども"
+        ],
+        "answer": 1,
+        "explanation_vi": "「学校をよく休み、来ても一日中窓の外を見ていた」: hay nghỉ học, đến lớp cũng không để ý bài học."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "{理科|りか}の {授業|じゅぎょう}で、クラスの みんなが {驚|おどろ}いたのは なぜか。",
+        "options": [
+          "ケンタが {虫|むし}を たくさん {捕|つか}まえて {来|き}たから",
+          "ケンタが {初|はじ}めて {授業|じゅぎょう}で {手|て}を {挙|あ}げたから",
+          "ケンタが {虫|むし}の {名前|なまえ}を よく {知|し}って いたから",
+          "ケンタが {虫|むし}を {怖|こわ}がって {泣|な}いたから"
+        ],
+        "answer": 2,
+        "explanation_vi": "「その名前を次々に言い当てた。クラスのみんなは驚いて」: Kenta gọi đúng tên côn trùng hết con này đến con khác."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "ケンタが 「{虫博士|むしはかせ}」に なった {結果|けっか}、どう なったか。",
+        "options": [
+          "ほかの {教科|きょうか}にも {興味|きょうみ}を {持|も}ち{始|はじ}めた。",
+          "{虫|むし}の {勉強|べんきょう}だけを する ように なった。",
+          "クラスの みんなが {虫|むし}を {好|す}きに なった。",
+          "{学校|がっこう}を {休|やす}まなく なったが、{勉強|べんきょう}は しなかった。"
+        ],
+        "answer": 0,
+        "explanation_vi": "「ケンタは少しずつ、ほかの勉強にも興味を持つようになった」: viết cần chữ Hán, so sánh cần toán, nên em quan tâm cả các môn khác."
+      },
+      {
+        "mondai_type": "comprehension",
+        "stem": "この {文章|ぶんしょう}で 「{私|わたし}」が いちばん {言|い}いたい ことは {何|なに}か。",
+        "options": [
+          "{理科|りか}の {授業|じゅぎょう}は {外|そと}で する ほうが いい。",
+          "{学校|がっこう}を {休|やす}む {子|こ}どもには {厳|きび}しく する べきだ。",
+          "{教師|きょうし}は {子|こ}どもから {虫|むし}の ことを {学|まな}ぶ べきだ。",
+          "{子|こ}どもの {好|す}きな ことは、{学|まな}びの きっかけに なる。"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu cuối: 「子どもが好きなことは、学ぶ力の入り口になるのだ」."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-khoa-hoc-buoi-toi",
+    "title": "{文化|ぶんか}センター {夜|よる}の {講座|こうざ}",
+    "topic": "hobbies",
+    "format": "info",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "さくら{市|し} {文化|ぶんか}センター　{夜|よる}の {講座|こうざ}（10{月|がつ}～12{月|がつ}）",
+      "■ {初|はじ}めての {英会話|えいかいわ}：{毎週|まいしゅう} {火曜日|かようび} 19:00～20:30　{全|ぜん}10{回|かい}　{受講料|じゅこうりょう} 12,000{円|えん}（{教科書代|きょうかしょだい} 2,000{円|えん}は {別|べつ}）",
+      "■ {楽|たの}しい {写真教室|しゃしんきょうしつ}：{毎週|まいしゅう} {水曜日|すいようび} 19:00～20:30　{全|ぜん}8{回|かい}　{受講料|じゅこうりょう} 10,000{円|えん}　※カメラは ご{自分|じぶん}で ご{用意|ようい}ください。",
+      "■ {健康|けんこう}ヨガ：{毎週|まいしゅう} {木曜日|もくようび} 19:30～20:30　{全|ぜん}12{回|かい}　{受講料|じゅこうりょう} 9,000{円|えん}　※ヨガマットは {無料|むりょう}で お{貸|か}しします。",
+      "■ {家庭料理|かていりょうり}：{第|だい}1・{第|だい}3 {金曜日|きんようび} 18:30～20:30　{全|ぜん}6{回|かい}　{受講料|じゅこうりょう} 9,000{円|えん}（{材料費|ざいりょうひ}は {毎回|まいかい} 800{円|えん}）",
+      "【お{申|もう}し{込|こ}み】9{月|がつ}1{日|ついたち}から 20{日|はつか}まで、センターの {窓口|まどぐち}か ホームページで {受|う}け{付|つ}けます。さくら{市|し}に {住|す}んで いる {方|かた}、{働|はたら}いて いる {方|かた}は、{受講料|じゅこうりょう}が 2{割|わり}{引|び}きに なります。"
+    ],
+    "translation_vi": "Trung tâm văn hóa thành phố Sakura — Các khóa học buổi tối (tháng 10 đến tháng 12)\n\nTiếng Anh giao tiếp cho người mới bắt đầu: thứ ba hằng tuần, 19:00–20:30, tổng 10 buổi, học phí 12.000 yên (tiền giáo trình 2.000 yên tính riêng).\n\nLớp nhiếp ảnh vui vẻ: thứ tư hằng tuần, 19:00–20:30, tổng 8 buổi, học phí 10.000 yên. Học viên tự chuẩn bị máy ảnh.\n\nYoga sức khỏe: thứ năm hằng tuần, 19:30–20:30, tổng 12 buổi, học phí 9.000 yên. Cho mượn thảm yoga miễn phí.\n\nNấu ăn gia đình: thứ sáu tuần thứ 1 và thứ 3, 18:30–20:30, tổng 6 buổi, học phí 9.000 yên (tiền nguyên liệu mỗi buổi 800 yên).\n\nĐăng ký: từ ngày 1 đến ngày 20 tháng 9, tại quầy của trung tâm hoặc trên trang web. Người sống hoặc làm việc tại thành phố Sakura được giảm 20% học phí.",
+    "questions": [
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "さくら{市|し}に {住|す}んで いる ホアさんは、{家庭料理|かていりょうり}の {講座|こうざ}を {全部|ぜんぶ} {受|う}けたいと {思|おも}って います。{全部|ぜんぶ}で いくら {払|はら}いますか。",
+        "options": [
+          "7,200{円|えん}",
+          "9,000{円|えん}",
+          "12,000{円|えん}",
+          "13,800{円|えん}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Học phí 9.000 yên giảm 20% còn 7.200 yên (chỉ học phí được giảm). Tiền nguyên liệu 800 yên × 6 buổi = 4.800 yên. Tổng cộng 12.000 yên."
+      },
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "この {案内|あんない}の {内容|ないよう}と {合|あ}って いる ものは どれか。",
+        "options": [
+          "{英会話|えいかいわ}の {受講料|じゅこうりょう}には {教科書代|きょうかしょだい}が {入|はい}って いる。",
+          "{写真教室|しゃしんきょうしつ}では カメラを {貸|か}して もらえる。",
+          "{申|もう}し{込|こ}みは {電話|でんわ}でも できる。",
+          "ヨガの {講座|こうざ}は、{自分|じぶん}の マットが なくても {参加|さんか}できる。"
+        ],
+        "answer": 3,
+        "explanation_vi": "Thảm yoga được cho mượn miễn phí nên không cần mang thảm. Tiền giáo trình tiếng Anh tính riêng (別), máy ảnh phải tự chuẩn bị, đăng ký chỉ ở quầy hoặc trên trang web."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-phong-tap-cong-ty",
+    "title": "トレーニングルーム {利用案内|りようあんない}",
+    "topic": "work",
+    "format": "info",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "{社員用|しゃいんよう} トレーニングルーム　{利用案内|りようあんない}",
+      "■ {場所|ばしょ}：{本社|ほんしゃ}ビル {地下|ちか}1{階|かい}",
+      "■ {利用時間|りようじかん}：{平日|へいじつ}の {午前|ごぜん}7{時|じ}～9{時|じ}、{正午|しょうご}～{午後|ごご}1{時|じ}、{午後|ごご}6{時|じ}～10{時|じ}（{土曜日|どようび}・{日曜日|にちようび}・{祝日|しゅくじつ}は {休|やす}み）",
+      "■ {利用|りよう}できる {人|ひと}：{本社|ほんしゃ}の {社員|しゃいん}。{初|はじ}めて {利用|りよう}する {人|ひと}は、{事前|じぜん}に {総務課|そうむか}の {説明会|せつめいかい}に {出|で}て ください。{説明会|せつめいかい}は {毎週|まいしゅう} {月曜日|げつようび}の {午後|ごご}6{時|じ}からです。",
+      "■ {利用|りよう}の ルール",
+      "・{一回|いっかい}の {利用|りよう}は 60{分|ぷん}までです。",
+      "・{運動用|うんどうよう}の {靴|くつ}に {履|は}き{替|か}えて ください。",
+      "・{使|つか}った {機械|きかい}は、{備|そな}え{付|つ}けの タオルで ふいて ください。",
+      "・シャワーは {午後|ごご}9{時|じ}{半|はん}までに {済|す}ませて ください。"
+    ],
+    "translation_vi": "Hướng dẫn sử dụng phòng tập dành cho nhân viên\n\nĐịa điểm: tầng hầm 1, tòa nhà trụ sở chính.\n\nGiờ sử dụng: ngày thường 7–9 giờ sáng, 12 giờ trưa–1 giờ chiều, 6–10 giờ tối (thứ bảy, chủ nhật, ngày lễ nghỉ).\n\nĐối tượng: nhân viên trụ sở chính. Người sử dụng lần đầu phải tham dự buổi hướng dẫn của phòng hành chính trước. Buổi hướng dẫn bắt đầu lúc 6 giờ chiều thứ hai hằng tuần.\n\nQuy định sử dụng:\n- Mỗi lần sử dụng tối đa 60 phút.\n- Thay giày thể thao.\n- Lau máy đã dùng bằng khăn có sẵn.\n- Tắm vòi sen xong trước 9 giờ 30 tối.",
+    "questions": [
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "{本社|ほんしゃ}で {働|はたら}く キムさんは、まだ トレーニングルームを {使|つか}った ことが ありません。{来週|らいしゅう}から {使|つか}いたいと {思|おも}って います。まず {何|なに}を しなければ なりませんか。",
+        "options": [
+          "{総務課|そうむか}で {運動用|うんどうよう}の {靴|くつ}を {借|か}りる。",
+          "{月曜日|げつようび}の {午後|ごご}6{時|じ}からの {説明会|せつめいかい}に {出|で}る。",
+          "{昼休|ひるやす}みに トレーニングルームを {予約|よやく}する。",
+          "{総務課|そうむか}に タオルを {取|と}りに {行|い}く。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Người dùng lần đầu phải dự buổi hướng dẫn trước (事前に総務課の説明会に出てください), buổi này vào 6 giờ chiều thứ hai."
+      },
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "この {案内|あんない}の {内容|ないよう}と {合|あ}って いる ものは どれか。",
+        "options": [
+          "{土曜日|どようび}の {朝|あさ}も {利用|りよう}できる。",
+          "{一回|いっかい}に {二時間|にじかん} {使|つか}って よい。",
+          "{午後|ごご}10{時|じ}まで シャワーが {使|つか}える。",
+          "{平日|へいじつ}の {仕事|しごと}の {後|あと}、{午後|ごご}7{時|じ}から {一時間|いちじかん} {運動|うんどう}できる。"
+        ],
+        "answer": 3,
+        "explanation_vi": "Buổi tối mở 6–10 giờ, mỗi lần tối đa 60 phút, nên 7–8 giờ tối là được. Thứ bảy nghỉ, không được dùng 2 tiếng, tắm vòi sen chỉ đến 9 giờ 30."
+      }
+    ]
+  },
+  {
+    "slug": "n3-doc-tinh-nguyen-le-hoi",
+    "title": "みなと{祭|まつ}り ボランティア{募集|ぼしゅう}",
+    "topic": "culture",
+    "format": "info",
+    "estimated_minutes": 6,
+    "paragraphs": [
+      "みなと{祭|まつ}り　ボランティア{募集|ぼしゅう}",
+      "{今年|ことし}の みなと{祭|まつ}り（8{月|がつ}10{日|とおか}・11{日|にち}）を {一緒|いっしょ}に {盛|も}り{上|あ}げて くれる ボランティアを {募集|ぼしゅう}します。",
+      "■ {仕事|しごと}の {内容|ないよう}と {時間|じかん}",
+      "A　{会場|かいじょう}の {案内|あんない}（10:00～15:00）：{英語|えいご}か {中国語|ちゅうごくご}が {話|はな}せる {方|かた}",
+      "B　ごみの {分別|ぶんべつ}の {手伝|てつだ}い（15:00～21:00）：{高校生|こうこうせい}{以上|いじょう}",
+      "C　{子|こ}ども{広場|ひろば}の {手伝|てつだ}い（10:00～16:00）：18{歳|さい}{以上|いじょう}",
+      "D　{花火|はなび}の {後|あと}の {片付|かたづ}け（20:00～22:00）：18{歳|さい}{以上|いじょう}",
+      "■ お{礼|れい}：{参加|さんか}した {方|かた}には、{祭|まつ}りの T シャツと、{昼食|ちゅうしょく}（A・C）または {夕食|ゆうしょく}（B・D）を お{渡|わた}しします。",
+      "■ {申|もう}し{込|こ}み：7{月|がつ}15{日|にち}までに {市役所|しやくしょ}の ホームページから。お{一人|ひとり} {一|ひと}つの {仕事|しごと}だけ {申|もう}し{込|こ}めます。{両日|りょうじつ}の {参加|さんか}も できます。"
+    ],
+    "translation_vi": "Lễ hội Minato — Tuyển tình nguyện viên\n\nChúng tôi tuyển tình nguyện viên cùng góp sức làm sôi động lễ hội Minato năm nay (ngày 10 và 11 tháng 8).\n\nCông việc và thời gian:\nA. Hướng dẫn khu vực lễ hội (10:00–15:00): người nói được tiếng Anh hoặc tiếng Trung.\nB. Hỗ trợ phân loại rác (15:00–21:00): từ học sinh cấp ba trở lên.\nC. Hỗ trợ khu vui chơi trẻ em (10:00–16:00): từ 18 tuổi trở lên.\nD. Dọn dẹp sau pháo hoa (20:00–22:00): từ 18 tuổi trở lên.\n\nQuà cảm ơn: người tham gia được nhận áo phông lễ hội và bữa trưa (A, C) hoặc bữa tối (B, D).\n\nĐăng ký: trước ngày 15 tháng 7 trên trang web của tòa thị chính. Mỗi người chỉ đăng ký được một công việc. Có thể tham gia cả hai ngày.",
+    "questions": [
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "{高校|こうこう}{二年生|にねんせい}（17{歳|さい}）の ユキさんは、{午後|ごご}から ボランティアを したいと {思|おも}って います。{英語|えいご}も {中国語|ちゅうごくご}も {話|はな}せません。ユキさんが {申|もう}し{込|こ}める {仕事|しごと}は どれですか。",
+        "options": [
+          "A　{会場|かいじょう}の {案内|あんない}",
+          "B　ごみの {分別|ぶんべつ}の {手伝|てつだ}い",
+          "C　{子|こ}ども{広場|ひろば}の {手伝|てつだ}い",
+          "D　{花火|はなび}の {後|あと}の {片付|かたづ}け"
+        ],
+        "answer": 1,
+        "explanation_vi": "A cần nói tiếng Anh hoặc tiếng Trung và làm buổi sáng; C và D yêu cầu từ 18 tuổi. Chỉ B (từ học sinh cấp ba, bắt đầu 15 giờ) là phù hợp."
+      },
+      {
+        "mondai_type": "info_retrieval",
+        "stem": "この {案内|あんない}の {内容|ないよう}と {合|あ}って いる ものは どれか。",
+        "options": [
+          "{参加|さんか}した {人|ひと}は、{全員|ぜんいん} T シャツが もらえる。",
+          "{一人|ひとり}で A と C の {両方|りょうほう}に {申|もう}し{込|こ}める。",
+          "D の {仕事|しごと}を すると、{昼食|ちゅうしょく}が もらえる。",
+          "{申|もう}し{込|こ}みは {祭|まつ}りの {当日|とうじつ}まで できる。"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mọi người tham gia đều nhận áo phông (参加した方には、祭りのTシャツと…). Mỗi người chỉ đăng ký một việc, D nhận bữa tối, hạn đăng ký là 15 tháng 7."
+      }
+    ]
+  }
+]

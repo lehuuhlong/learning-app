@@ -1,0 +1,907 @@
+[
+  {
+    "slug": "n3-te-hoshii",
+    "pattern": "〜てほしい / 〜てもらいたい",
+    "meaning_vi": "Muốn (ai đó) làm gì",
+    "formation": "N に + V て + ほしい / もらいたい; V ないで + ほしい",
+    "explanation_md": "**〜てほしい** diễn tả **mong muốn người khác làm điều gì** (khác 〜たい là mình muốn làm): {母|はは}に もっと {長生|ながい}きし**てほしい** (Tôi muốn mẹ sống lâu hơn nữa).\n\n**〜てもらいたい** cùng nghĩa, lịch sự hơn một chút. Phủ định: 〜**ないでほしい** (mong đừng …).",
+    "nuance_md": "Người được mong muốn đi với に. Với người trên, nói thẳng てほしい có thể thất lễ; nên dùng 〜ていただきたい hoặc 〜ていただけませんか. Mong muốn về sự việc cũng dùng được: {早|はや}く {春|はる}に なって ほしい.",
+    "examples": [
+      {
+        "ja": "{子|こ}どもには {自由|じゆう}に {生|い}きて ほしい。",
+        "vi": "Tôi muốn con mình sống tự do."
+      },
+      {
+        "ja": "この ことは {誰|だれ}にも {言|い}わないで ほしい。",
+        "vi": "Mong anh đừng nói chuyện này với ai."
+      },
+      {
+        "ja": "{部長|ぶちょう}には {若|わか}い {社員|しゃいん}の {意見|いけん}も {聞|き}いて もらいたい。",
+        "vi": "Tôi muốn trưởng phòng lắng nghe cả ý kiến nhân viên trẻ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-tai",
+        "pattern": "V たい",
+        "note_vi": "たい là bản thân muốn làm; てほしい là muốn người khác làm."
+      },
+      {
+        "slug": "n4-te-ageru-kureru-morau",
+        "pattern": "〜てもらう",
+        "note_vi": "てもらう là được ai làm cho; てほしい / てもらいたい là mong muốn điều đó."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{弟|おとうと}には もっと {勉強|べんきょう}して（　）。",
+        "options": [
+          "みる",
+          "くれたい",
+          "ほしい",
+          "たい"
+        ],
+        "answer": 2,
+        "explanation_vi": "Muốn người khác (em trai) làm: 勉強して ほしい."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大事|だいじ}な {話|はなし}だから、{途中|とちゅう}で {帰|かえ}らないで（　）。",
+        "options": [
+          "ほしい",
+          "あげる",
+          "しまう",
+          "みたい"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phủ định: V ないで ほしい (mong đừng về giữa chừng)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}が {続|つづ}いて いる。{早|はや}く {晴|は}れて（　）なあ。",
+        "options": [
+          "たい",
+          "もらう",
+          "あげる",
+          "ほしい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Mong muốn về sự việc: 晴れて ほしい."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{母|はは}には ＿＿＿ ＿＿＿ ★ ＿＿＿ ほしい。",
+        "options": [
+          "{体|からだ}に",
+          "タバコを",
+          "{悪|わる}い",
+          "やめて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 母には 体に 悪い タバコを やめて ほしい (Tôi muốn mẹ bỏ thuốc lá, thứ có hại cho sức khỏe). Ô ★ là タバコを.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-te-miseru",
+    "pattern": "〜てみせる",
+    "meaning_vi": "Làm cho xem; nhất định sẽ làm được",
+    "formation": "V て + みせる",
+    "explanation_md": "**〜てみせる** có hai nghĩa.\n\n1. **Làm mẫu cho người khác xem**: {先生|せんせい}が {発音|はつおん}し**てみせた** (Thầy phát âm mẫu cho xem).\n2. **Quyết tâm mạnh mẽ**, nhất định làm được để mọi người thấy: {来年|らいねん}こそ {合格|ごうかく}し**てみせる** (Năm sau nhất định tôi sẽ đỗ cho mà xem).",
+    "nuance_md": "Nghĩa 2 thường ở thể từ điển, nói về chính mình, thể hiện ý chí mạnh. Khác 〜てみる (thử làm).",
+    "examples": [
+      {
+        "ja": "{店員|てんいん}が {使|つか}い{方|かた}を {実際|じっさい}に やって みせて くれた。",
+        "vi": "Nhân viên đã làm thử cho tôi xem cách dùng."
+      },
+      {
+        "ja": "{絶対|ぜったい}に {優勝|ゆうしょう}して みせる。",
+        "vi": "Nhất định tôi sẽ vô địch cho mà xem."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {平気|へいき}な {顔|かお}を して みせたが、{本当|ほんとう}は {悲|かな}しかった。",
+        "vi": "Cô ấy làm ra vẻ bình thản, nhưng thật ra rất buồn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-te-miru",
+        "pattern": "V てみる",
+        "note_vi": "てみる là làm thử; てみせる là làm cho người khác xem, hoặc quyết tâm."
+      },
+      {
+        "slug": "n3-furi-wo-suru",
+        "pattern": "〜ふりをする",
+        "note_vi": "ふりをする là giả vờ; て みせる (nghĩa làm ra vẻ) cũng gần nhưng nhấn vào việc cho người khác thấy."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{料理教室|りょうりきょうしつ}で、{先生|せんせい}が まず {切|き}り{方|かた}を やって（　）。",
+        "options": [
+          "みせた",
+          "いった",
+          "おいた",
+          "しまった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Làm mẫu cho học viên xem: やって みせた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "みんなに {無理|むり}だと {言|い}われたが、{必|かなら}ず {成功|せいこう}して（　）。",
+        "options": [
+          "おく",
+          "しまう",
+          "みせる",
+          "みる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Quyết tâm mạnh: 成功して みせる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{次|つぎ}の {試合|しあい}では {絶対|ぜったい}（　）みせる。",
+        "options": [
+          "{勝|か}ち",
+          "{勝|か}って",
+          "{勝|か}つ",
+          "{勝|か}った"
+        ],
+        "answer": 1,
+        "explanation_vi": "Thể て + みせる: 勝って みせる (nhất định thắng cho xem)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもに ＿＿＿ ＿＿＿ ★ ＿＿＿ みせた。",
+        "options": [
+          "{箸|はし}の",
+          "やって",
+          "{正|ただ}しい",
+          "{持|も}ち{方|かた}を"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 子どもに 正しい 箸の 持ち方を やって みせた (Tôi cầm đũa đúng cách làm mẫu cho con xem). Ô ★ là 持ち方を.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-tara-ii",
+    "pattern": "〜たらいい / 〜ばいい",
+    "meaning_vi": "Nên làm …; giá mà …",
+    "formation": "V たら / V ば + いい (のに / なあ)",
+    "explanation_md": "**〜たらいい / 〜ばいい** có hai cách dùng.\n\n1. **Khuyên, hỏi cách làm**: どう し**たらいい**ですか (Tôi nên làm thế nào?). {駅|えき}へは バスで {行|い}け**ばいい**ですよ.\n2. **Mong ước**: {明日|あした} {晴|は}れ**たらいい**なあ (Mai mà nắng thì tốt quá). Thêm のに là tiếc nuối điều không thật: もっと {時間|じかん}が あれ**ばいいのに**.",
+    "nuance_md": "Câu hỏi どうしたらいいですか / どうすればいいですか rất hay dùng khi xin lời khuyên. 〜ばよかった (N4) là hối tiếc về quá khứ.",
+    "examples": [
+      {
+        "ja": "{分|わ}からない ときは、{先生|せんせい}に {聞|き}けば いいよ。",
+        "vi": "Khi không hiểu thì hỏi thầy là được."
+      },
+      {
+        "ja": "{日本語|にほんご}が もっと {上手|じょうず}に なったら いいなあ。",
+        "vi": "Giá mà tiếng Nhật giỏi hơn nữa thì tốt."
+      },
+      {
+        "ja": "{毎日|まいにち}が {日曜日|にちようび}だったら いいのに。",
+        "vi": "Giá mà ngày nào cũng là Chủ nhật."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-ba-yokatta",
+        "pattern": "〜ばよかった",
+        "note_vi": "ばよかった là hối tiếc chuyện đã qua; ばいい / たらいい là lời khuyên hoặc mong ước."
+      },
+      {
+        "slug": "n3-ba-noni",
+        "pattern": "〜ば〜のに",
+        "note_vi": "ばいいのに là mong ước điều trái thực tế; ば〜のに nói rộng hơn: giá mà … thì đã …"
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{財布|さいふ}を {落|お}として しまいました。どう（　）いいですか。",
+        "options": [
+          "するなら ば",
+          "すれば",
+          "しても",
+          "したら ば"
+        ],
+        "answer": 1,
+        "explanation_vi": "Hỏi cách làm: どう すれば いいですか."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{明日|あした}の {運動会|うんどうかい}、{雨|あめ}が {降|ふ}らなければ（　）なあ。",
+        "options": [
+          "いけない",
+          "ならない",
+          "だめだ",
+          "いい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Mong ước: 降らなければ いい なあ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {部屋|へや}、もう {少|すこ}し {広|ひろ}ければ いい（　）。",
+        "options": [
+          "のに",
+          "ので",
+          "から",
+          "ため"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tiếc nuối điều trái thực tế: いい のに."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会議室|かいぎしつ}の ＿＿＿ ＿＿＿ ★ ＿＿＿ いいですか。",
+        "options": [
+          "{使|つか}った {後|あと}",
+          "{鍵|かぎ}は",
+          "どこに",
+          "{返|かえ}せば"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 会議室の 鍵は 使った 後 どこに 返せば いいですか (Chìa khóa phòng họp dùng xong thì trả ở đâu?). Ô ★ là どこに.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-kakeru",
+    "pattern": "〜かける / 〜かけの",
+    "meaning_vi": "Đang làm dở; suýt …",
+    "formation": "V ます bỏ ます + かける / かけの + N / かけだ",
+    "explanation_md": "**〜かける** nói về hành động **đã bắt đầu nhưng còn dở dang**: {読|よ}み**かけの** {本|ほん} (cuốn sách đang đọc dở), {食|た}べ**かけ**の パン (bánh mì ăn dở).\n\nCũng dùng cho việc **suýt xảy ra**: {死|し}に**かけた** (suýt chết), {言|い}い**かけて** やめた (định nói rồi thôi).",
+    "nuance_md": "Phân biệt với {話|はな}しかける (bắt chuyện), {呼|よ}びかける (kêu gọi): ở đây かける mang nghĩa hướng tới người khác, là từ riêng.",
+    "examples": [
+      {
+        "ja": "{机|つくえ}の {上|うえ}に {飲|の}みかけの コーヒーが ある。",
+        "vi": "Trên bàn có cốc cà phê uống dở."
+      },
+      {
+        "ja": "{彼|かれ}は {何|なに}か {言|い}いかけたが、{黙|だま}って しまった。",
+        "vi": "Anh ấy định nói gì đó rồi lại im lặng."
+      },
+      {
+        "ja": "{子|こ}どもの ころ、{川|かわ}で おぼれかけた ことが ある。",
+        "vi": "Hồi nhỏ tôi từng suýt chết đuối ở sông."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-kiru",
+        "pattern": "〜きる",
+        "note_vi": "きる là làm đến hết; かける là mới làm được một phần, còn dở."
+      },
+      {
+        "slug": "n4-tokoro-da",
+        "pattern": "〜ところだ",
+        "note_vi": "ているところだ là đang làm; かけ nhấn vào việc dừng lại giữa chừng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{書|か}き（　）の {手紙|てがみ}が {机|つくえ}の {引|ひ}き{出|だ}しに {入|はい}って いた。",
+        "options": [
+          "だし",
+          "あい",
+          "かけ",
+          "きり"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lá thư viết dở: 書きかけの 手紙."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{寝坊|ねぼう}して、{電車|でんしゃ}に {乗|の}り{遅|おく}れ（　）が、なんとか {間|ま}に{合|あ}った。",
+        "options": [
+          "かけた",
+          "きった",
+          "だした",
+          "あった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Suýt lỡ tàu nhưng vẫn kịp: 乗り遅れかけた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{読|よ}みかけた {本|ほん}は、{最後|さいご}まで（　）ほうが いい。",
+        "options": [
+          "{読|よ}みかけた",
+          "{読|よ}みかけの",
+          "{読|よ}みかけ",
+          "{読|よ}んだ"
+        ],
+        "answer": 3,
+        "explanation_vi": "Sách đọc dở thì nên đọc cho hết: 読んだ ほうが いい."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{冷蔵庫|れいぞうこ}に ＿＿＿ ＿＿＿ ★ ＿＿＿ ありました。",
+        "options": [
+          "{弟|おとうと}が",
+          "ケーキが",
+          "{食|た}べかけの",
+          "{置|お}いて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 冷蔵庫に 弟が 食べかけの ケーキが 置いて ありました (Trong tủ lạnh có chiếc bánh em trai ăn dở để đó). Ô ★ là ケーキが.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-kiru",
+    "pattern": "〜きる / 〜きれない",
+    "meaning_vi": "Làm hết, làm trọn; không thể … hết",
+    "formation": "V ます bỏ ます + きる / きれる / きれない",
+    "explanation_md": "**〜きる** nghĩa là **làm đến cùng, làm hết**: {全部|ぜんぶ} {食|た}べ**きった** (ăn hết sạch), {走|はし}り**きる** (chạy hết quãng đường).\n\n**〜きれない**: **không thể làm hết** vì quá nhiều: {多|おお}すぎて {食|た}べ**きれない** (nhiều quá ăn không hết). {数|かぞ}え**きれない** (đếm không xuể).",
+    "nuance_md": "Cũng dùng với nghĩa hoàn toàn, tột độ: {疲|つか}れ**きる** (mệt rã rời), {分|わ}かり**きった** こと (điều quá hiển nhiên).",
+    "examples": [
+      {
+        "ja": "{一晩|ひとばん}で {小説|しょうせつ}を {読|よ}みきった。",
+        "vi": "Tôi đọc hết cuốn tiểu thuyết trong một đêm."
+      },
+      {
+        "ja": "{空|そら}には {数|かぞ}えきれない ほどの {星|ほし}が {輝|かがや}いて いた。",
+        "vi": "Trên trời có vô số ngôi sao lấp lánh, đếm không xuể."
+      },
+      {
+        "ja": "{彼|かれ}は {仕事|しごと}で {疲|つか}れきって、すぐ {寝|ね}て しまった。",
+        "vi": "Anh ấy mệt rã rời vì công việc nên ngủ ngay."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-kakeru",
+        "pattern": "〜かける",
+        "note_vi": "かける là còn dở dang; きる là làm trọn đến hết."
+      },
+      {
+        "slug": "n4-te-shimau",
+        "pattern": "V てしまう",
+        "note_vi": "てしまう là làm xong (hoặc lỡ làm); きる nhấn vào việc làm đến tận cùng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "こんなに たくさんの {料理|りょうり}、{二人|ふたり}では {食|た}べ（　）よ。",
+        "options": [
+          "きれない",
+          "かけない",
+          "だせない",
+          "あわない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Quá nhiều nên ăn không hết: 食べきれない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "マラソンで {四十二|よんじゅうに}キロを {最後|さいご}まで {走|はし}り（　）。",
+        "options": [
+          "だした",
+          "なおした",
+          "きった",
+          "かけた"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chạy hết quãng đường: 走りきった."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}の {説明|せつめい}は {分|わ}かり（　）ことばかりで、つまらなかった。",
+        "options": [
+          "あった",
+          "きった",
+          "かけた",
+          "だした"
+        ],
+        "answer": 1,
+        "explanation_vi": "Điều quá hiển nhiên: 分かりきった こと."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{旅行|りょこう}の {思|おも}い{出|で}は ＿＿＿ ＿＿＿ ★ ＿＿＿ たくさん ある。",
+        "options": [
+          "{話|はな}し",
+          "ほど",
+          "{一日|いちにち}では",
+          "きれない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 旅行の 思い出は 一日では 話し きれない ほど たくさん ある (Kỷ niệm chuyến đi nhiều đến mức kể một ngày không hết). Ô ★ là きれない.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-dasu",
+    "pattern": "〜出す",
+    "meaning_vi": "Bắt đầu … (đột ngột)",
+    "formation": "V ます bỏ ます + 出す",
+    "explanation_md": "**V ます + 出す** nghĩa là **bắt đầu một cách đột ngột, bất ngờ**: {急|きゅう}に {雨|あめ}が {降|ふ}り**出した** (Trời đột nhiên đổ mưa). {赤|あか}ちゃんが {泣|な}き**出した** (Em bé òa khóc).",
+    "nuance_md": "Khác 〜{始|はじ}める: {始|はじ}める trung tính, có thể là có chủ ý ({勉強|べんきょう}し{始|はじ}める); 出す nhấn vào sự bất ngờ, không kiểm soát được. Không dùng 出す cho lời rủ rê, ý chí (×{一緒|いっしょ}に {食|た}べ{出|だ}しましょう).",
+    "examples": [
+      {
+        "ja": "{話|はなし}の {途中|とちゅう}で、{彼女|かのじょ}は {突然|とつぜん} {笑|わら}い{出|だ}した。",
+        "vi": "Đang nói chuyện, cô ấy đột nhiên phá lên cười."
+      },
+      {
+        "ja": "{信号|しんごう}が {青|あお}に なると、{車|くるま}が {一斉|いっせい}に {走|はし}り{出|だ}した。",
+        "vi": "Đèn chuyển xanh, xe cộ đồng loạt lao đi."
+      },
+      {
+        "ja": "{夜中|よなか}に {犬|いぬ}が {急|きゅう}に {吠|ほ}え{出|だ}した。",
+        "vi": "Nửa đêm con chó đột nhiên sủa ầm lên."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-te-iku-te-kuru",
+        "pattern": "V てくる",
+        "note_vi": "てくる cũng có nghĩa bắt đầu (雨が 降って きた) nhưng nhẹ nhàng, dần dần; 出す là đột ngột."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{映画|えいが}の {途中|とちゅう}で、{隣|となり}の {子|こ}どもが {急|きゅう}に {泣|な}き（　）。",
+        "options": [
+          "きった",
+          "{出|だ}した",
+          "{合|あ}った",
+          "{直|なお}した"
+        ],
+        "answer": 1,
+        "explanation_vi": "Đột nhiên òa khóc: 泣き出した."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{明日|あした}から {毎朝|まいあさ}、ジョギングを し（　）つもりだ。",
+        "options": [
+          "{出|だ}す",
+          "かける",
+          "きる",
+          "{始|はじ}める"
+        ],
+        "answer": 3,
+        "explanation_vi": "Có chủ ý, kế hoạch nên dùng 始める, không dùng 出す."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{空|そら}が {急|きゅう}に {暗|くら}く なって、{雪|ゆき}が（　）{出|だ}した。",
+        "options": [
+          "{降|ふ}り",
+          "{降|ふ}って",
+          "{降|ふ}る",
+          "{降|ふ}った"
+        ],
+        "answer": 0,
+        "explanation_vi": "V ます bỏ ます + 出す: 降り出した."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {出|だ}した。",
+        "options": [
+          "{顔|かお}を {見|み}ると",
+          "{私|わたし}の",
+          "{急|きゅう}に",
+          "{怒|おこ}り"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 彼は 私の 顔を 見ると 急に 怒り 出した (Anh ấy vừa thấy mặt tôi là đột nhiên nổi giận). Ô ★ là 急に.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-au",
+    "pattern": "〜合う",
+    "meaning_vi": "Cùng nhau …, … lẫn nhau",
+    "formation": "V ます bỏ ます + 合う",
+    "explanation_md": "**V ます + 合う** diễn tả **hành động qua lại giữa hai hay nhiều người**: {助|たす}け**合う** (giúp đỡ lẫn nhau), {話|はな}し**合う** (thảo luận với nhau), {愛|あい}し**合う** (yêu nhau).",
+    "nuance_md": "Chủ ngữ thường là nhiều người (〜と〜は, みんなで). Một số từ đã thành từ ghép cố định: {知|し}り{合|あ}い (người quen), {付|つ}き{合|あ}う (hẹn hò, giao du).",
+    "examples": [
+      {
+        "ja": "{困|こま}った ときは お{互|たが}いに {助|たす}け{合|あ}いましょう。",
+        "vi": "Lúc khó khăn hãy giúp đỡ lẫn nhau."
+      },
+      {
+        "ja": "{家族|かぞく}で よく {話|はな}し{合|あ}って {決|き}めた。",
+        "vi": "Cả nhà đã bàn bạc kỹ với nhau rồi quyết định."
+      },
+      {
+        "ja": "{二人|ふたり}は {顔|かお}を {見|み}{合|あ}わせて {笑|わら}った。",
+        "vi": "Hai người nhìn nhau rồi cười."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-to-together",
+        "pattern": "N と",
+        "note_vi": "と chỉ người cùng làm; 合う nhấn vào việc làm qua lại, cho nhau."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試合|しあい}の {後|あと}、{両|りょう}チームの {選手|せんしゅ}は {握手|あくしゅ}して、お{互|たが}いを {褒|ほ}め（　）。",
+        "options": [
+          "かけた",
+          "きった",
+          "{合|あ}った",
+          "{直|なお}した"
+        ],
+        "answer": 2,
+        "explanation_vi": "Khen ngợi lẫn nhau: 褒め合った."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {問題|もんだい}は クラスの みんなで {話|はな}し（　）{決|き}めましょう。",
+        "options": [
+          "{合|あ}って",
+          "{出|だ}して",
+          "かけて",
+          "きって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thảo luận với nhau: 話し合って."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{友達|ともだち}と {答|こた}えを（　）{合|あ}って、{間違|まちが}いを {見|み}つけた。",
+        "options": [
+          "{見|み}せて",
+          "{見|み}せる",
+          "{見|み}せた",
+          "{見|み}せ"
+        ],
+        "answer": 3,
+        "explanation_vi": "V ます bỏ ます + 合う: 見せ合って (cho nhau xem)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{兄弟|きょうだい}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {大切|たいせつ}だ。",
+        "options": [
+          "{困|こま}った {時|とき}に",
+          "{助|たす}け{合|あ}う",
+          "お{互|たが}いに",
+          "ことが"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 兄弟は 困った 時に お互いに 助け合う ことが 大切だ (Anh em khi khó khăn cần giúp đỡ lẫn nhau). Ô ★ là 助け合う.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-naosu",
+    "pattern": "〜直す",
+    "meaning_vi": "Làm lại (cho tốt hơn)",
+    "formation": "V ます bỏ ます + 直す",
+    "explanation_md": "**V ます + 直す** nghĩa là **làm lại một lần nữa để sửa hoặc làm tốt hơn**: レポートを {書|か}き**直す** (viết lại báo cáo), もう {一度|いちど} {考|かんが}え**直す** (suy nghĩ lại).",
+    "nuance_md": "Khác 〜てみる (thử) và もう一度 V (làm lại đơn thuần): 直す hàm ý lần trước chưa tốt. Hay gặp: やり{直|なお}す, {見直|みなお}す, {聞|き}き{直|なお}す, {言|い}い{直|なお}す.",
+    "examples": [
+      {
+        "ja": "{字|じ}が {汚|きたな}いので、{手紙|てがみ}を {書|か}き{直|なお}した。",
+        "vi": "Chữ xấu nên tôi viết lại lá thư."
+      },
+      {
+        "ja": "{間違|まちが}えたら、{最初|さいしょ}から やり{直|なお}せば いい。",
+        "vi": "Nếu sai thì làm lại từ đầu là được."
+      },
+      {
+        "ja": "{彼|かれ}の {話|はなし}を {聞|き}いて、{彼|かれ}を {見直|みなお}した。",
+        "vi": "Nghe anh ấy nói, tôi nhìn nhận lại (đánh giá cao hơn) về anh ấy."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-kakeru",
+        "pattern": "〜かける",
+        "note_vi": "かける là làm dở; 直す là làm lại từ đầu cho tốt hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電話番号|でんわばんごう}を {間違|まちが}えたので、もう {一度|いちど} かけ（　）。",
+        "options": [
+          "{直|なお}した",
+          "{合|あ}った",
+          "{出|だ}した",
+          "きれなかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Gọi lại vì nhầm số: かけ直した."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{答|こた}えを {出|だ}す {前|まえ}に、もう {一度|いちど} {計算|けいさん}を（　）{直|なお}して ください。",
+        "options": [
+          "する",
+          "した",
+          "し",
+          "して"
+        ],
+        "answer": 2,
+        "explanation_vi": "V ます bỏ ます + 直す: し直して."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先生|せんせい}に {注意|ちゅうい}されたので、{作文|さくぶん}を（　）。",
+        "options": [
+          "{書|か}きかけた",
+          "{書|か}き{直|なお}した",
+          "{書|か}き{出|だ}した",
+          "{書|か}き{合|あ}った"
+        ],
+        "answer": 1,
+        "explanation_vi": "Bị thầy nhắc nên viết lại bài văn: 書き直した."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{仕事|しごと}に {失敗|しっぱい}したが、＿＿＿ ＿＿＿ ★ ＿＿＿ {思|おも}う。",
+        "options": [
+          "{最初|さいしょ}から",
+          "と",
+          "{計画|けいかく}を",
+          "{考|かんが}え{直|なお}そう"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 仕事に 失敗したが、計画を 最初から 考え直そう と 思う (Công việc thất bại nên tôi định nghĩ lại kế hoạch từ đầu). Ô ★ là 考え直そう.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-garu",
+    "pattern": "〜がる / 〜がっている",
+    "meaning_vi": "Tỏ ra … (cảm xúc, mong muốn của người khác)",
+    "formation": "A い bỏ い / A な + がる; V たい bỏ い + がる",
+    "explanation_md": "Tính từ cảm xúc (うれしい, {寂|さび}しい, ほしい…) thường chỉ dùng cho người nói. Để nói về **cảm xúc của người thứ ba** qua biểu hiện bên ngoài, dùng **〜がる**: {妹|いもうと}は {新|あたら}しい {靴|くつ}を ほし**がって いる** (Em gái tỏ ra muốn đôi giày mới).",
+    "nuance_md": "V たい → V たがる: {子|こ}どもが {外|そと}で {遊|あそ}び**たがって いる**. Đối tượng của ほしがる, たがる đi với を. Không dùng cho người trên trước mặt họ vì nghe như nhận xét.",
+    "examples": [
+      {
+        "ja": "{息子|むすこ}は {注射|ちゅうしゃ}を とても {怖|こわ}がる。",
+        "vi": "Con trai tôi rất sợ tiêm."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {一人暮|ひとりぐ}らしを {寂|さび}しがって いる。",
+        "vi": "Cô ấy tỏ ra buồn vì sống một mình."
+      },
+      {
+        "ja": "{子|こ}どもたちが {海|うみ}へ {行|い}きたがって いる。",
+        "vi": "Bọn trẻ đang rất muốn đi biển."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-tai",
+        "pattern": "V たい",
+        "note_vi": "たい nói về mong muốn của chính mình; たがる nói về mong muốn của người khác qua biểu hiện."
+      },
+      {
+        "slug": "n5-ga-hoshii",
+        "pattern": "N が ほしい",
+        "note_vi": "ほしい cho bản thân; ほしがる cho người thứ ba, và đối tượng đi với を."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{弟|おとうと}は {新|あたら}しい ゲームを（　）いる。",
+        "options": [
+          "ほしかった",
+          "ほしがって",
+          "ほしくて",
+          "ほしい"
+        ],
+        "answer": 1,
+        "explanation_vi": "Người thứ ba tỏ ra muốn: ほしがって いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{娘|むすめ}は {暗|くら}い ところを（　）。",
+        "options": [
+          "{怖|こわ}い",
+          "{怖|こわ}くて",
+          "{怖|こわ}かった",
+          "{怖|こわ}がる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Đối tượng với を + がる: 暗い ところを 怖がる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{犬|いぬ}が {散歩|さんぽ}に {行|い}き（　）いる。",
+        "options": [
+          "たがって",
+          "たくて",
+          "たい",
+          "たかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mong muốn của người khác (con chó): V たい → たがる: 行きたがって いる."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{妹|いもうと}は ＿＿＿ ＿＿＿ ★ ＿＿＿ いる。",
+        "options": [
+          "{引|ひ}っ{越|こ}して",
+          "{友達|ともだち}が",
+          "とても",
+          "{寂|さび}しがって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 妹は 友達が 引っ越して とても 寂しがって いる (Em gái tôi rất buồn vì bạn chuyển nhà đi). Ô ★ là とても.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-furi-wo-suru",
+    "pattern": "〜ふりをする",
+    "meaning_vi": "Giả vờ …, làm ra vẻ …",
+    "formation": "V thường / A い / A な + な / N + の + ふりをする",
+    "explanation_md": "**〜ふりをする** nghĩa là **giả vờ, làm ra vẻ như thật**: {知|し}らない**ふりをする** (giả vờ không biết), {寝|ね}た**ふりをする** (giả vờ ngủ).",
+    "nuance_md": "Chủ thể là người, hành động có chủ ý. Các cách nói gần: 〜{顔|かお}を する (làm mặt …). Văn nói: 〜ふりして.",
+    "examples": [
+      {
+        "ja": "{母|はは}に {呼|よ}ばれたが、{聞|き}こえない ふりを した。",
+        "vi": "Bị mẹ gọi nhưng tôi giả vờ không nghe thấy."
+      },
+      {
+        "ja": "{彼|かれ}は {分|わ}かった ふりを して いたが、{本当|ほんとう}は {何|なに}も {分|わ}かって いなかった。",
+        "vi": "Anh ấy giả vờ đã hiểu, nhưng thật ra chẳng hiểu gì."
+      },
+      {
+        "ja": "{電車|でんしゃ}で お{年寄|としよ}りが {来|き}たのに、{寝|ね}た ふりを する {人|ひと}が いる。",
+        "vi": "Có người giả vờ ngủ khi người già lên tàu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-te-miseru",
+        "pattern": "〜てみせる",
+        "note_vi": "てみせる (nghĩa làm ra vẻ) nhấn vào cho người khác thấy; ふりをする là giả vờ điều không thật."
+      },
+      {
+        "slug": "n4-you-da-mitai-da",
+        "pattern": "〜ようだ / 〜みたいだ",
+        "note_vi": "ようだ là phán đoán bên ngoài; ふりをする là chủ thể cố ý giả vờ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{嫌|いや}な {人|ひと}に {会|あ}ったので、{気|き}が つかない（　）。",
+        "options": [
+          "わけに した",
+          "はずに した",
+          "ふりを した",
+          "ために した"
+        ],
+        "answer": 2,
+        "explanation_vi": "Giả vờ không để ý: 気が つかない ふりを した."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {元気|げんき}な（　）して いるが、{本当|ほんとう}は {疲|つか}れて いる。",
+        "options": [
+          "ふりを",
+          "ことを",
+          "ようを",
+          "わけを"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tính từ な + な + ふりを する: 元気な ふりを して いる (giả vờ khỏe khoắn)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{兄|あに}は {勉強|べんきょう}して いる ふりを して、（　）。",
+        "options": [
+          "{本当|ほんとう}に {勉強|べんきょう}して いた",
+          "{熱心|ねっしん}に {勉強|べんきょう}した",
+          "{試験|しけん}に {合格|ごうかく}した",
+          "{実|じつ}は マンガを {読|よ}んで いた"
+        ],
+        "answer": 3,
+        "explanation_vi": "Giả vờ học, thực ra đang đọc truyện tranh."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもは ＿＿＿ ＿＿＿ ★ ＿＿＿ {聞|き}いて いた。",
+        "options": [
+          "{寝|ね}た",
+          "{親|おや}の",
+          "ふりを して",
+          "{話|はなし}を"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 子どもは 寝た ふりを して 親の 話を 聞いて いた (Đứa trẻ giả vờ ngủ và nghe bố mẹ nói chuyện). Ô ★ là 親の.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]

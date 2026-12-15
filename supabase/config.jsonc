@@ -244,10 +244,13 @@
     },
 
     // Configure one of the supported captcha providers: `hcaptcha`, `turnstile`.
+    // Off locally. To try it, set NEXT_PUBLIC_TURNSTILE_SITE_KEY in .env.local and uncomment this with
+    // the matching secret (Cloudflare's test pair always passes). In production it is set in the
+    // dashboard: Authentication → Attack Protection (see docs/DEPLOY.md).
     // "captcha": {
     //   "enabled": true,
-    //   "provider": "hcaptcha",
-    //   "secret": ""
+    //   "provider": "turnstile",
+    //   "secret": "env(SUPABASE_AUTH_CAPTCHA_SECRET)"
     // },
 
     "email": {

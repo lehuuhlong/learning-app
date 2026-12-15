@@ -2,6 +2,7 @@
   "name": "longtime",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -27,6 +28,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
     "@hookform/resolvers": "^7.0.16",
+    "@sentry/nextjs": "^11.27.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "class-variance-authority": "^0.7.1",

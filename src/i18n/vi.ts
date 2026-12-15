@@ -63,6 +63,10 @@ export const vi = {
       oauthFailed: "Không đăng nhập được bằng Google. Vui lòng thử lại.",
       linkExpired: "Liên kết đã hết hạn hoặc không hợp lệ. Hãy yêu cầu lại.",
       generic: "Đã có lỗi xảy ra. Vui lòng thử lại.",
+      captchaRequired: "Hãy đợi bước xác minh chống spam hoàn tất (vài giây) rồi bấm lại.",
+      captchaFailed: "Xác minh chống spam không thành công. Vui lòng thử lại.",
+      captchaUnavailable:
+        "Không tải được bước xác minh chống spam. Hãy tắt trình chặn quảng cáo cho trang này hoặc tải lại trang.",
     },
   },
   errors: {
@@ -71,6 +75,8 @@ export const vi = {
     errorTitle: "Có lỗi xảy ra",
     errorBody: "Đã có sự cố ngoài ý muốn. Bạn thử tải lại nhé.",
     goHome: "Về trang chủ",
+    retry: "Thử lại",
+    errorCode: "Mã lỗi",
   },
 } as const;
 

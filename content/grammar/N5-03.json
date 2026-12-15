@@ -44,24 +44,24 @@
         "mondai_type": "grammar_form",
         "stem": "この {本|ほん}を（　）ください。おもしろいですよ。",
         "options": [
-          "{読|よ}んで",
           "{読|よ}みて",
           "{読|よ}って",
-          "{読|よ}いて"
+          "{読|よ}いて",
+          "{読|よ}んで"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "よみます (đuôi み) → よんで."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "あしたは はやく {学校|がっこう}へ（　）ください。",
         "options": [
+          "きって",
           "きて",
           "くて",
-          "こて",
-          "きって"
+          "こて"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "来ます (きます, nhóm III) có thể て là きて: Ngày mai hãy đến trường sớm."
       }
     ]
@@ -93,24 +93,24 @@
         "mondai_type": "grammar_form",
         "stem": "A「マイさんは どこですか。」B「{今|いま}、{部屋|へや}で {音楽|おんがく}を {聞|き}いて（　）。」",
         "options": [
+          "ください",
           "います",
           "あります",
-          "です",
-          "ください"
+          "です"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Hành động đang diễn ra: 聞いています (đang nghe nhạc)."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "A「この {人|ひと}を {知|し}って いますか。」B「いいえ、（　）。」",
         "options": [
-          "{知|し}りません",
           "{知|し}って いません",
           "{知|し}りませんでした",
-          "{知|し}りましょう"
+          "{知|し}りましょう",
+          "{知|し}りません"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Phủ định của しっています là しりません."
       }
     ]
@@ -160,12 +160,12 @@
         "mondai_type": "grammar_form",
         "stem": "A「たばこを すっても いいですか。」B「すみません、ここは（　）。」",
         "options": [
-          "ちょっと…",
-          "どうぞ",
           "いいですよ",
-          "すってください"
+          "すってください",
+          "ちょっと…",
+          "どうぞ"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Mở đầu bằng すみません là từ chối khéo: ちょっと…"
       }
     ]
@@ -203,12 +203,12 @@
         "mondai_type": "grammar_form",
         "stem": "{美術館|びじゅつかん}の {中|なか}で {写真|しゃしん}を とっては（　）。",
         "options": [
-          "いけません",
-          "いいです",
           "ください",
-          "います"
+          "います",
+          "いけません",
+          "いいです"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Lệnh cấm: とってはいけません (không được chụp ảnh)."
       },
       {
@@ -258,31 +258,31 @@
         "mondai_type": "grammar_form",
         "stem": "シャワーを（　）から、{寝|ね}ます。",
         "options": [
-          "あびて",
           "あびる",
           "あびた",
-          "あびます"
+          "あびます",
+          "あびて"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Trước から dùng thể て: あびてから (tắm xong rồi ngủ)."
       },
       {
         "mondai_type": "sentence_order",
         "stem": "{毎朝|まいあさ} ＿＿＿ ＿＿＿ ★ ＿＿＿ {行|い}きます。",
         "options": [
+          "{食|た}べて",
           "から",
           "{会社|かいしゃ}へ",
-          "{朝|あさ}ごはんを",
-          "{食|た}べて"
+          "{朝|あさ}ごはんを"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Câu đúng: 毎朝朝ごはんを食べてから会社へ行きます (Sáng nào tôi cũng ăn sáng rồi mới đi làm). Vị trí ★ là から.",
         "meta": {
           "order": [
-            2,
             3,
             0,
-            1
+            1,
+            2
           ]
         }
       }
@@ -321,24 +321,24 @@
         "mondai_type": "grammar_form",
         "stem": "{危|あぶ}ないですから、この {箱|はこ}に（　）ください。",
         "options": [
+          "さわないで",
           "さわらないで",
           "さわって",
-          "さわらなくて",
-          "さわないで"
+          "さわらなくて"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "さわります (nhóm I, đuôi り) → さわらない → さわらないでください: Nguy hiểm, xin đừng chạm vào."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "この ことは だれにも（　）ください。",
         "options": [
-          "{言|い}わないで",
           "{言|い}いないで",
           "{言|い}かないで",
-          "{言|い}わなくて"
+          "{言|い}わなくて",
+          "{言|い}わないで"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "いいます (đuôi い) → いわない (い đổi thành わ): Xin đừng nói với ai."
       }
     ]
@@ -382,12 +382,12 @@
         "mondai_type": "grammar_form",
         "stem": "{時間|じかん}が ありますから、{急|いそ}が（　）いいです。",
         "options": [
-          "なくても",
-          "なければ",
           "ないで",
-          "ては"
+          "ては",
+          "なくても",
+          "なければ"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Có thời gian nên không cần vội: 急がなくてもいいです."
       }
     ]
@@ -419,12 +419,12 @@
         "mondai_type": "grammar_form",
         "stem": "{弟|おとうと}は {百|ひゃく}メートル {泳|およ}ぐ（　）が できます。",
         "options": [
-          "こと",
-          "の",
           "もの",
-          "ところ"
+          "ところ",
+          "こと",
+          "の"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Thể từ điển + ことができます: 泳ぐことができます (có thể bơi 100 mét)."
       },
       {
@@ -474,24 +474,24 @@
         "mondai_type": "grammar_form",
         "stem": "{日本|にほん}へ（　）まえに、{日本語|にほんご}を {少|すこ}し {勉強|べんきょう}しました。",
         "options": [
-          "{来|く}る",
           "{来|き}た",
           "{来|き}て",
-          "{来|き}ます"
+          "{来|き}ます",
+          "{来|く}る"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Trước まえに luôn dùng thể từ điển: 来るまえに."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{授業|じゅぎょう}（　）まえに、{先生|せんせい}に {電話|でんわ}しました。",
         "options": [
+          "で",
           "の",
           "を",
-          "が",
-          "で"
+          "が"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Danh từ + の + まえに: 授業のまえに (trước giờ học)."
       }
     ]
@@ -523,24 +523,24 @@
         "mondai_type": "grammar_form",
         "stem": "わたしは {一度|いちど} {富士山|ふじさん}に（　）ことが あります。",
         "options": [
+          "{登|のぼ}ります",
           "{登|のぼ}った",
           "{登|のぼ}る",
-          "{登|のぼ}って",
-          "{登|のぼ}ります"
+          "{登|のぼ}って"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Kinh nghiệm: thể た + ことがあります: 登ったことがあります."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "A「すしを {食|た}べた ことが ありますか。」B「いいえ、まだ（　）。」",
         "options": [
-          "ありません",
           "いません",
           "{食|た}べません",
-          "しません"
+          "しません",
+          "ありません"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Chưa từng: 〜たことがありません, trả lời gọn là まだ ありません."
       }
     ]
@@ -584,12 +584,12 @@
         "mondai_type": "grammar_form",
         "stem": "{日曜日|にちようび}は {本|ほん}を {読|よ}んだり、{音楽|おんがく}を（　）します。",
         "options": [
-          "{聞|き}いたり",
-          "{聞|き}いて",
           "{聞|き}くり",
-          "{聞|き}きたり"
+          "{聞|き}きたり",
+          "{聞|き}いたり",
+          "{聞|き}いて"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Thể た của ききます là きいた, thêm り thành きいたり."
       }
     ]
@@ -627,12 +627,12 @@
         "mondai_type": "grammar_form",
         "stem": "{日本|にほん}は ベトナム（　）{寒|さむ}いです。",
         "options": [
-          "より",
-          "ほう",
           "が",
-          "でも"
+          "でも",
+          "より",
+          "ほう"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Nhật lạnh hơn Việt Nam: 日本はベトナムより寒いです."
       },
       {
@@ -682,24 +682,24 @@
         "mondai_type": "grammar_form",
         "stem": "{日本料理|にほんりょうり}（　）{何|なに}が いちばん おいしいですか。",
         "options": [
-          "で",
           "より",
           "は",
-          "を"
+          "を",
+          "で"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "Phạm vi so sánh đánh dấu bằng で."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{家族|かぞく}で（　）が いちばん {早|はや}く {起|お}きますか。",
         "options": [
+          "どちら",
           "だれ",
           "どれ",
-          "どこ",
-          "どちら"
+          "どこ"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "Hỏi về người trong gia đình: だれが いちばん…"
       }
     ]
@@ -731,24 +731,24 @@
         "mondai_type": "grammar_form",
         "stem": "{毎日|まいにち} {練習|れんしゅう}して、{日本語|にほんご}が {上手|じょうず}（　）なりました。",
         "options": [
+          "で",
           "に",
           "く",
-          "な",
-          "で"
+          "な"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation_vi": "上手 là tính từ な nên thêm に: 上手になりました."
       },
       {
         "mondai_type": "grammar_form",
         "stem": "{部屋|へや}を {掃除|そうじ}して、{部屋|へや}が {明|あか}る（　）なりました。",
         "options": [
-          "く",
           "に",
           "い",
-          "な"
+          "な",
+          "く"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_vi": "明るい là tính từ い: bỏ い thêm く → 明るくなりました."
       }
     ]
@@ -792,12 +792,12 @@
         "mondai_type": "grammar_form",
         "stem": "あの {公園|こうえん}は {夜|よる}は しずか（　）。",
         "options": [
-          "でしょう",
-          "だでしょう",
           "なでしょう",
-          "いでしょう"
+          "いでしょう",
+          "でしょう",
+          "だでしょう"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "Tính từ な + でしょう, không có だ/な: しずかでしょう."
       }
     ]
@@ -829,12 +829,12 @@
         "mondai_type": "grammar_form",
         "stem": "A「もう {昼|ひる}ごはんを {食|た}べましたか。」B「いいえ、まだ（　）。」",
         "options": [
-          "{食|た}べて いません",
-          "{食|た}べませんでした",
           "{食|た}べました",
-          "{食|た}べます"
+          "{食|た}べます",
+          "{食|た}べて いません",
+          "{食|た}べませんでした"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_vi": "\"Chưa ăn\" dùng まだ〜ていません."
       },
       {

@@ -134,6 +134,13 @@ export default function SourcesPage() {
         <strong>Báo lỗi</strong> trên trang đó.
       </p>
       <p>
+        Toàn bộ nội dung học này cũng được chia sẻ theo{" "}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">
+          CC BY-SA 4.0
+        </a>
+        . Mã nguồn của {site.name} theo giấy phép MIT.
+      </p>
+      <p>
         Đề thi thử được soạn theo cấu trúc đề JLPT hiện hành nhưng không phải đề thi thật, và {site.name} không liên quan tới Japan
         Foundation hay Japan Educational Exchanges and Services, đơn vị tổ chức kỳ thi.
       </p>

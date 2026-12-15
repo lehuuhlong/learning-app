@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 
 import { t } from "@/i18n";
+import { readCaptcha } from "@/lib/auth/captcha";
 import { authErrorMessage } from "@/lib/auth/errors";
 import { publicEnv } from "@/lib/env";
 import { safeNextPath } from "@/lib/routes";
@@ -36,9 +37,14 @@ export async function signIn(_prev: AuthFormState, formData: FormData): Promise<
     .safeParse({ email: field(formData, "email"), password: field(formData, "password") });
   const values = { email: field(formData, "email") };
   if (!parsed.success) return { error: parsed.error.issues[0]?.message, values };
+  const captcha = readCaptcha(formData);
+  if (!captcha.ok) return { error: t.auth.errors.captchaRequired, values };
 
   const supabase = await createClient();
-  const { error } = await supabase.auth.signInWithPassword(parsed.data);
+  const { error } = await supabase.auth.signInWithPassword({
+    ...parsed.data,
+    options: { captchaToken: captcha.token },
+  });
   if (error) return { error: authErrorMessage(error.code), values };
 
   redirect(safeNextPath(field(formData, "next")));
@@ -58,12 +64,15 @@ export async function signUp(_prev: AuthFormState, formData: FormData): Promise<
       displayName: values.displayName || undefined,
     });
   if (!parsed.success) return { error: parsed.error.issues[0]?.message, values };
+  const captcha = readCaptcha(formData);
+  if (!captcha.ok) return { error: t.auth.errors.captchaRequired, values };
 
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signUp({
     email: parsed.data.email,
     password: parsed.data.password,
     options: {
+      captchaToken: captcha.token,
       emailRedirectTo: callbackUrl("/onboarding"),
       data: parsed.data.displayName ? { full_name: parsed.data.displayName } : undefined,
     },
@@ -106,14 +115,19 @@ export async function requestPasswordReset(
   const values = { email: field(formData, "email") };
   const parsed = emailSchema.safeParse(values.email);
   if (!parsed.success) return { error: parsed.error.issues[0]?.message, values };
+  const captcha = readCaptcha(formData);
+  if (!captcha.ok) return { error: t.auth.errors.captchaRequired, values };
 
   const supabase = await createClient();
   const { error } = await supabase.auth.resetPasswordForEmail(parsed.data, {
+    captchaToken: captcha.token,
     redirectTo: callbackUrl("/reset-password"),
   });
   if (error?.code === "over_email_send_rate_limit" || error?.code === "over_request_rate_limit") {
     return { error: t.auth.errors.rateLimited, values };
   }
+  // A failed captcha says nothing about whether the account exists, so it can be reported.
+  if (error?.code === "captcha_failed") return { error: t.auth.errors.captchaFailed, values };
   // Same answer whether or not the account exists.
   return {
     success: "Nếu email này đã đăng ký, bạn sẽ nhận được liên kết đặt lại mật khẩu trong ít phút.",

@@ -1,0 +1,892 @@
+[
+  {
+    "slug": "n3-wo-kikkake-ni",
+    "pattern": "〜をきっかけに",
+    "meaning_vi": "Nhân dịp …, nhờ (sự việc) … mà bắt đầu",
+    "formation": "N / V た の + をきっかけに(して); 〜がきっかけで",
+    "explanation_md": "**〜をきっかけに** nghĩa là **lấy một sự việc làm cơ hội, động lực để bắt đầu hay thay đổi điều gì**: {留学|りゅうがく}**をきっかけに**、{料理|りょうり}を {始|はじ}めた (Nhân dịp đi du học, tôi bắt đầu nấu ăn).\n\nDạng **〜がきっかけで** cũng hay dùng: {友|とも}だちの {一言|ひとこと}**がきっかけで**、{日本語|にほんご}の {勉強|べんきょう}を {始|はじ}めた.",
+    "nuance_md": "Vế sau là sự thay đổi hay bắt đầu một việc mới, không dùng cho việc lặp lại hằng ngày. Sự việc ở vế trước thường cụ thể, có khi tình cờ (ốm, gặp gỡ, chuyển nhà).",
+    "examples": [
+      {
+        "ja": "{入院|にゅういん}を きっかけに、タバコを やめました。",
+        "vi": "Nhân lần nằm viện, tôi đã bỏ thuốc lá."
+      },
+      {
+        "ja": "この {映画|えいが}を {見|み}たのが きっかけで、{日本|にほん}に {興味|きょうみ}を {持|も}ちました。",
+        "vi": "Xem bộ phim này là cái cớ khiến tôi quan tâm đến Nhật Bản."
+      },
+      {
+        "ja": "{結婚|けっこん}を きっかけに、{仕事|しごと}を {変|か}えた。",
+        "vi": "Nhân dịp kết hôn, tôi đã đổi việc."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-te-irai",
+        "pattern": "〜て以来",
+        "note_vi": "て以来 chỉ mốc thời gian và trạng thái kéo dài đến nay; をきっかけに nói sự việc là cơ hội để bắt đầu."
+      },
+      {
+        "slug": "n3-wo-tsuujite",
+        "pattern": "〜を通じて",
+        "note_vi": "を通じて là thông qua một phương tiện, người trung gian."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{旅行|りょこう}（　）、{写真|しゃしん}に {興味|きょうみ}を {持|も}つように なった。",
+        "options": [
+          "に {対|たい}して",
+          "に よると",
+          "を きっかけに",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chuyến du lịch là cơ hội khiến tôi bắt đầu quan tâm đến nhiếp ảnh: 旅行を きっかけに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{友|とも}だちに {誘|さそ}われたのが（　）、テニスを {始|はじ}めました。",
+        "options": [
+          "きっかけで",
+          "きっかけを",
+          "きっかけに よって",
+          "きっかけと"
+        ],
+        "answer": 0,
+        "explanation_vi": "Dạng 〜が きっかけで: 誘われたのが きっかけで (được bạn rủ là cái cớ để bắt đầu chơi tennis)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{病気|びょうき}を きっかけに、{毎日|まいにち} {運動|うんどう}（　）。",
+        "options": [
+          "して いた",
+          "した ことが ある",
+          "する はずだった",
+          "する ように なった"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của をきっかけに là sự thay đổi, bắt đầu việc mới: 運動する ように なった."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{地震|じしん}を ＿＿＿ ★ ＿＿＿ ＿＿＿ {話|はな}し{合|あ}った。",
+        "options": [
+          "{避難|ひなん}の",
+          "{家族|かぞく}で",
+          "{方法|ほうほう}を",
+          "きっかけに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 地震を きっかけに 家族で 避難の 方法を 話し合った (Nhân trận động đất, cả nhà đã bàn về cách sơ tán). Ô ★ là 家族で.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-toori-ni",
+    "pattern": "〜とおりに / 〜どおりに",
+    "meaning_vi": "Theo đúng như …, đúng như …",
+    "formation": "V る / V た / N の + とおりに; N + どおりに",
+    "explanation_md": "**〜とおりに** nghĩa là **làm theo đúng như** lời nói, hướng dẫn, dự định: {説明書|せつめいしょ}の**とおりに** {組|く}み{立|た}てて ください (Hãy lắp theo đúng sách hướng dẫn). {先生|せんせい}が {言|い}った**とおりに** {書|か}きました.\n\nĐi liền sau danh từ thì đọc là **どおり**: {予定|よてい}**どおり**, {計画|けいかく}**どおり**, {思|おも}い**どおり**.",
+    "nuance_md": "Bổ nghĩa cho danh từ dùng 〜とおりの / 〜どおりの: {想像|そうぞう}どおりの {人|ひと} (người đúng như tưởng tượng). Phủ định: {思|おも}った とおりに いかない (không được như ý).",
+    "examples": [
+      {
+        "ja": "{地図|ちず}の とおりに {行|い}ったら、すぐ {見|み}つかりました。",
+        "vi": "Đi theo đúng bản đồ thì tìm thấy ngay."
+      },
+      {
+        "ja": "{電車|でんしゃ}は {時間|じかん}どおりに {着|つ}きました。",
+        "vi": "Tàu đến đúng giờ."
+      },
+      {
+        "ja": "やっぱり {思|おも}った とおりだ。{彼|かれ}が {犯人|はんにん}だった。",
+        "vi": "Quả đúng như tôi nghĩ. Anh ta là thủ phạm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-shitagatte",
+        "pattern": "〜にしたがって",
+        "note_vi": "にしたがって là tuân theo quy tắc, chỉ thị; とおりに là làm giống y như mẫu, như lời nói."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先生|せんせい}が {言|い}った（　）、もう {一度|いちど} {書|か}いて みなさい。",
+        "options": [
+          "とおりに",
+          "ように なって",
+          "ばかりに",
+          "ほどに"
+        ],
+        "answer": 0,
+        "explanation_vi": "V た + とおりに: viết lại đúng như thầy đã nói."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{工事|こうじ}は {予定|よてい}（　）{終|お}わりました。",
+        "options": [
+          "とおりで",
+          "どおりの",
+          "どおりに",
+          "の とおりを"
+        ],
+        "answer": 2,
+        "explanation_vi": "Danh từ + どおりに: 予定どおりに (đúng như dự định). どおりの phải đứng trước danh từ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この ケーキは レシピ（　）{作|つく}ったのに、おいしく ない。",
+        "options": [
+          "を とおりに",
+          "の とおりに",
+          "と とおりに",
+          "に とおりに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Danh từ + の + とおりに: レシピの とおりに (hoặc レシピどおりに)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{説明書|せつめいしょ}に ＿＿＿ ★ ＿＿＿ ＿＿＿ {動|うご}かない。",
+        "options": [
+          "この {機械|きかい}は",
+          "{書|か}いて ある",
+          "やって みたが",
+          "とおりに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 説明書に 書いて ある とおりに やって みたが この 機械は 動かない (Làm đúng như sách hướng dẫn mà máy vẫn không chạy). Ô ★ là とおりに.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-yotte",
+    "pattern": "〜によって / 〜による",
+    "meaning_vi": "Bởi (tác giả); tùy theo; do (nguyên nhân); bằng (cách thức)",
+    "formation": "N + によって; N + による + N",
+    "explanation_md": "**〜によって** có bốn cách dùng:\n\n1. **Người tạo ra trong câu bị động** (tác giả, người phát minh): この {寺|てら}は {有名|ゆうめい}な {人|ひと}**によって** {建|た}てられた.\n2. **Tùy theo**: {国|くに}**によって** {習慣|しゅうかん}が {違|ちが}う (Tùy nước mà phong tục khác nhau).\n3. **Nguyên nhân**: {台風|たいふう}**によって** {電車|でんしゃ}が {止|と}まった.\n4. **Phương tiện, cách thức**: {話|はな}し{合|あ}い**によって** {解決|かいけつ}する.\n\nBổ nghĩa cho danh từ dùng **〜による**: {地震|じしん}**による** {被害|ひがい} (thiệt hại do động đất).",
+    "nuance_md": "Nghĩa “tùy theo” thường đi với 違う, 変わる, さまざまだ. Bị động với によって dùng cho việc tạo ra, phát minh, khám phá (書く, 作る, 発見する), không dùng cho hành động thường ngày: ×{母|はは}に よって しかられた → {母|はは}に しかられた.",
+    "examples": [
+      {
+        "ja": "この {小説|しょうせつ}は {有名|ゆうめい}な {作家|さっか}に よって {書|か}かれました。",
+        "vi": "Cuốn tiểu thuyết này do một nhà văn nổi tiếng viết."
+      },
+      {
+        "ja": "{人|ひと}に よって {考|かんが}え{方|かた}は {違|ちが}います。",
+        "vi": "Mỗi người có cách nghĩ khác nhau."
+      },
+      {
+        "ja": "{大雨|おおあめ}に よる {被害|ひがい}が {広|ひろ}がって いる。",
+        "vi": "Thiệt hại do mưa lớn đang lan rộng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-yoru-to",
+        "pattern": "〜によると",
+        "note_vi": "によると là theo nguồn tin; によって là bởi, tùy theo, do."
+      },
+      {
+        "slug": "n4-passive",
+        "pattern": "V られる (bị động)",
+        "note_vi": "Bị động thường ngày dùng に ({母|はは}に しかられた); によって cho người tạo ra, phát minh."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電話|でんわ}は ベル（　）{発明|はつめい}されました。",
+        "options": [
+          "に {対|たい}して",
+          "に よって",
+          "に とって",
+          "に ついて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Người phát minh trong câu bị động: ベルに よって 発明された."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{季節|きせつ}（　）、この {店|みせ}の メニューは {変|か}わります。",
+        "options": [
+          "に よると",
+          "に とって",
+          "として",
+          "に よって"
+        ],
+        "answer": 3,
+        "explanation_vi": "Tùy theo mùa mà thực đơn thay đổi: 季節に よって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{事故|じこ}（　）{渋滞|じゅうたい}で、{会議|かいぎ}に {遅|おく}れて しまった。",
+        "options": [
+          "に よる",
+          "に よって",
+          "に よると",
+          "に よれば"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho danh từ 渋滞 dùng による: 事故に よる 渋滞 (tắc đường do tai nạn)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {問題|もんだい}は ＿＿＿ ＿＿＿ ★ ＿＿＿ と {思|おも}います。",
+        "options": [
+          "に よって",
+          "{話|はな}し{合|あ}い",
+          "{解決|かいけつ}",
+          "できる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: この 問題は 話し合い に よって 解決 できる と 思います (Tôi nghĩ vấn đề này có thể giải quyết bằng cách bàn bạc). Ô ★ là 解決.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-yoru-to",
+    "pattern": "〜によると / 〜によれば",
+    "meaning_vi": "Theo … (nguồn tin) thì nghe nói …",
+    "formation": "N + によると / によれば … (そうだ / らしい / ということだ)",
+    "explanation_md": "**〜によると / 〜によれば** nêu **nguồn của thông tin**: {天気予報|てんきよほう}**によると**、{明日|あした}は {雪|ゆき}が {降|ふ}る**そうです** (Theo dự báo thời tiết, ngày mai có tuyết).\n\nCuối câu thường có từ chỉ truyền đạt: **そうだ, らしい, ということだ, とのことだ**.",
+    "nuance_md": "Không dùng によると cho ý kiến của chính mình (×{私|わたし}に よると). Nguồn thường là bản tin, báo, lời người khác, khảo sát.",
+    "examples": [
+      {
+        "ja": "ニュースに よると、{駅前|えきまえ}に {大|おお}きな {病院|びょういん}が できるそうです。",
+        "vi": "Theo bản tin, trước ga sẽ có một bệnh viện lớn."
+      },
+      {
+        "ja": "{友|とも}だちの {話|はなし}に よれば、あの {店|みせ}は {来月|らいげつ} {閉店|へいてん}するらしい。",
+        "vi": "Theo lời bạn tôi, cửa hàng đó có vẻ sẽ đóng cửa vào tháng sau."
+      },
+      {
+        "ja": "{調査|ちょうさ}に よると、{若者|わかもの}の {読書時間|どくしょじかん}は {減|へ}って いると いう ことだ。",
+        "vi": "Theo khảo sát, thời gian đọc sách của giới trẻ đang giảm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-yotte",
+        "pattern": "〜によって",
+        "note_vi": "によって là bởi, tùy theo, do; によると chỉ nguồn tin."
+      },
+      {
+        "slug": "n4-sou-da-hearsay",
+        "pattern": "〜そうだ (nghe nói)",
+        "note_vi": "そうだ cuối câu là dấu hiệu truyền đạt, hay đi cùng によると."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{天気予報|てんきよほう}（　）、{午後|ごご}から {雨|あめ}が {降|ふ}るそうです。",
+        "options": [
+          "に とって",
+          "に ついて",
+          "に よると",
+          "に よって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nêu nguồn tin, cuối câu có そうです: 天気予報に よると."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{新聞|しんぶん}に よれば、{来年|らいねん} {電車|でんしゃ}の {料金|りょうきん}が {上|あ}がる（　）。",
+        "options": [
+          "そうだ",
+          "ように する",
+          "つもりだ",
+          "ことに する"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau của によれば là từ truyền đạt: 上がる そうだ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先輩|せんぱい}の {話|はなし}（　）、この {授業|じゅぎょう}は とても {厳|きび}しいらしい。",
+        "options": [
+          "に よる",
+          "と よると",
+          "を よると",
+          "に よると"
+        ],
+        "answer": 3,
+        "explanation_vi": "Nêu nguồn tin là lời đàn anh: N + に よると (先輩の 話に よると)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{警察|けいさつ}の ＿＿＿ ＿＿＿ ★ ＿＿＿ そうだ。",
+        "options": [
+          "{発表|はっぴょう}に",
+          "{事故|じこ}の {原因|げんいん}は",
+          "よると",
+          "スピードの {出|だ}しすぎだ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 警察の 発表に よると 事故の 原因は スピードの 出しすぎだ そうだ (Theo công bố của cảnh sát, nguyên nhân vụ tai nạn là chạy quá tốc độ). Ô ★ là 事故の 原因は.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-totte",
+    "pattern": "〜にとって",
+    "meaning_vi": "Đối với … (xét từ lập trường của …)",
+    "formation": "N + にとって(は / も / の)",
+    "explanation_md": "**〜にとって** nghĩa là **xét từ lập trường của người hay tổ chức đó**, theo sau là sự đánh giá ({大切|たいせつ}だ, {難|むずか}しい, {必要|ひつよう}だ…): {私|わたし}**にとって**、{家族|かぞく}が いちばん {大切|たいせつ}です (Đối với tôi, gia đình là quan trọng nhất).",
+    "nuance_md": "Vế sau là nhận xét, đánh giá (tính từ hay danh từ), không phải hành động hướng tới ai. Hành động, thái độ hướng về đối tượng thì dùng 〜に{対|たい}して: {客|きゃく}に {対|たい}して {丁寧|ていねい}に {話|はな}す.",
+    "examples": [
+      {
+        "ja": "{子|こ}どもに とって、{遊|あそ}びは {勉強|べんきょう}と {同|おな}じぐらい {大切|たいせつ}だ。",
+        "vi": "Đối với trẻ con, chơi quan trọng ngang với học."
+      },
+      {
+        "ja": "この {写真|しゃしん}は {私|わたし}に とって {一番|いちばん}の {宝物|たからもの}です。",
+        "vi": "Bức ảnh này đối với tôi là báu vật quý nhất."
+      },
+      {
+        "ja": "{外国人|がいこくじん}に とって、{敬語|けいご}は {難|むずか}しい。",
+        "vi": "Đối với người nước ngoài, kính ngữ thật khó."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-taishite",
+        "pattern": "〜に対して",
+        "note_vi": "に対して đi với hành động, thái độ hướng về đối tượng; にとって đi với đánh giá từ lập trường của ai."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{留学生|りゅうがくせい}（　）、アルバイトは {大切|たいせつ}な {収入|しゅうにゅう}です。",
+        "options": [
+          "に とって",
+          "に {対|たい}して",
+          "に よって",
+          "に ついて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đánh giá từ lập trường của du học sinh: 留学生に とって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先生|せんせい}は {学生|がくせい}（　）{優|やさ}しく {話|はな}します。",
+        "options": [
+          "に よると",
+          "として",
+          "に {対|たい}して",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Thái độ, hành động hướng về học sinh: 学生に 対して. にとって chỉ đi với đánh giá."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{私|わたし}に とって、この {仕事|しごと}は（　）。",
+        "options": [
+          "{頑張|がんば}って ください",
+          "とても やりがいが ある",
+          "{一生懸命|いっしょうけんめい} する",
+          "{毎日|まいにち} {続|つづ}けよう"
+        ],
+        "answer": 1,
+        "explanation_vi": "Sau にとって là sự đánh giá: やりがいが ある (đáng làm, có ý nghĩa)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{日本|にほん}の {夏|なつ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ でしょう。",
+        "options": [
+          "{厳|きび}しい",
+          "{暑|あつ}い {国|くに}から {来|き}た",
+          "とっても",
+          "{人|ひと}に"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 日本の 夏は 暑い 国から 来た 人に とっても 厳しい でしょう (Mùa hè Nhật chắc là khắc nghiệt ngay cả với người đến từ nước nóng). Ô ★ là 人に.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-taishite",
+    "pattern": "〜に対して",
+    "meaning_vi": "Đối với, hướng tới (đối tượng); trái lại, ngược với",
+    "formation": "N + に対して / に対する + N; 〜の + に対して (so sánh)",
+    "explanation_md": "**〜に対して** có hai cách dùng.\n\n1. **Hành động, thái độ, cảm xúc hướng về một đối tượng**: {先生|せんせい}は {誰|だれ}**に対しても** {親切|しんせつ}だ. Bổ nghĩa danh từ: {質問|しつもん}**に対する** {答|こた}え.\n2. **So sánh đối lập hai sự việc**: {兄|あに}が {静|しず}かな**のに対して**、{弟|おとうと}は にぎやかだ (Anh trai trầm lặng, trái lại em trai thì sôi nổi).",
+    "nuance_md": "Cách 1 khác にとって: にとって + đánh giá, に対して + hành động, thái độ. Cách 2 hay gặp trong văn viết, báo cáo.",
+    "examples": [
+      {
+        "ja": "{目上|めうえ}の {人|ひと}に {対|たい}して、{敬語|けいご}を {使|つか}います。",
+        "vi": "Với người trên, ta dùng kính ngữ."
+      },
+      {
+        "ja": "お{客様|きゃくさま}からの {質問|しつもん}に {対|たい}する {答|こた}えを {準備|じゅんび}した。",
+        "vi": "Tôi đã chuẩn bị câu trả lời cho câu hỏi của khách hàng."
+      },
+      {
+        "ja": "{北|きた}の {地方|ちほう}は {雪|ゆき}が {多|おお}いのに {対|たい}して、{南|みなみ}は ほとんど {降|ふ}らない。",
+        "vi": "Miền bắc nhiều tuyết, trái lại miền nam hầu như không có."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-totte",
+        "pattern": "〜にとって",
+        "note_vi": "にとって đi với đánh giá từ lập trường của ai; に対して đi với hành động, thái độ hướng về đối tượng."
+      },
+      {
+        "slug": "n3-ni-tsuite",
+        "pattern": "〜について",
+        "note_vi": "について là về nội dung, chủ đề; に対して là hướng về đối tượng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもの {質問|しつもん}（　）、{丁寧|ていねい}に {答|こた}えて あげて ください。",
+        "options": [
+          "に よると",
+          "に {対|たい}して",
+          "に とって",
+          "に よって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Hành động trả lời hướng về câu hỏi: 質問に 対して."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{環境問題|かんきょうもんだい}に（　）{関心|かんしん}が {高|たか}まって いる。",
+        "options": [
+          "{対|たい}して",
+          "とって",
+          "よる",
+          "{対|たい}する"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bổ nghĩa cho danh từ 関心: に 対する 関心 (sự quan tâm đến vấn đề môi trường)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{姉|あね}は {料理|りょうり}が {得意|とくい}な（　）、{私|わたし}は {全然|ぜんぜん} できない。",
+        "options": [
+          "のに {対|たい}して",
+          "に とって",
+          "に よって",
+          "の とおりに"
+        ],
+        "answer": 0,
+        "explanation_vi": "So sánh đối lập: 姉は 得意なのに 対して、私は できない."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{社長|しゃちょう}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {意見|いけん}を {言|い}った。",
+        "options": [
+          "{対|たい}して",
+          "{考|かんが}えに",
+          "{社員|しゃいん}たちは",
+          "はっきり"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 社長の 考えに 対して 社員たちは はっきり 意見を 言った (Nhân viên đã nói rõ ý kiến của mình đối với suy nghĩ của giám đốc). Ô ★ là 社員たちは.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-tsuite",
+    "pattern": "〜について / 〜に関して",
+    "meaning_vi": "Về …, liên quan đến …",
+    "formation": "N + について / に関して; N + についての / に関する + N",
+    "explanation_md": "**〜について** nêu **chủ đề, nội dung** của các hành động nói, nghĩ, viết, điều tra: {日本|にほん}の {歴史|れきし}**について** {調|しら}べて いる.\n\n**〜に関して** cùng nghĩa nhưng **trang trọng hơn**, hay dùng trong văn viết, thông báo. Bổ nghĩa danh từ: **〜についての** / **〜に関する**: {環境|かんきょう}**に関する** {本|ほん}.",
+    "nuance_md": "Hay đi với 話す, 考える, 書く, 説明する, 調べる, 質問する. Không dùng cho thái độ hướng về người (khi đó dùng に{対|たい}して).",
+    "examples": [
+      {
+        "ja": "{将来|しょうらい}に ついて、{両親|りょうしん}と {話|はな}し{合|あ}いました。",
+        "vi": "Tôi đã bàn với bố mẹ về tương lai."
+      },
+      {
+        "ja": "この {件|けん}に {関|かん}して、{何|なに}か ご{質問|しつもん}は ありますか。",
+        "vi": "Về việc này, quý vị có câu hỏi gì không?"
+      },
+      {
+        "ja": "{日本|にほん}の {食文化|しょくぶんか}に ついての レポートを {書|か}いた。",
+        "vi": "Tôi đã viết báo cáo về văn hóa ẩm thực Nhật Bản."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-taishite",
+        "pattern": "〜に対して",
+        "note_vi": "に対して là hướng về đối tượng; について là về chủ đề, nội dung."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{明日|あした}の {会議|かいぎ}では、{新|あたら}しい {商品|しょうひん}（　）{話|はな}し{合|あ}います。",
+        "options": [
+          "に よって",
+          "に {対|たい}して",
+          "に ついて",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nội dung của cuộc bàn bạc: 新しい 商品に ついて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{地震|じしん}に（　）{情報|じょうほう}は、{市|し}の ホームページで {見|み}られます。",
+        "options": [
+          "{関|かん}する",
+          "{関|かん}して",
+          "ついて",
+          "とって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho danh từ 情報: に 関する 情報 (thông tin về động đất)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{事故|じこ}の {原因|げんいん}（　）、{現在|げんざい} {調査|ちょうさ}して います。",
+        "options": [
+          "に とって",
+          "に よって",
+          "として",
+          "に {関|かん}して"
+        ],
+        "answer": 3,
+        "explanation_vi": "Nội dung điều tra, văn phong trang trọng: 原因に 関して."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{先生|せんせい}に ＿＿＿ ＿＿＿ ★ ＿＿＿ もらいました。",
+        "options": [
+          "{日本|にほん}の",
+          "ついて",
+          "{敬語|けいご}に",
+          "{説明|せつめい}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 先生に 日本の 敬語に ついて 説明して もらいました (Tôi được thầy giải thích về kính ngữ tiếng Nhật). Ô ★ là ついて.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-to-shite",
+    "pattern": "〜として",
+    "meaning_vi": "Với tư cách là …, như là …",
+    "formation": "N + として(は / も / の)",
+    "explanation_md": "**〜として** nêu **tư cách, vai trò, lập trường hay mục đích sử dụng**: {留学生|りゅうがくせい}**として** {日本|にほん}に {来|き}た (Tôi đến Nhật với tư cách du học sinh). この {部屋|へや}は {会議室|かいぎしつ}**として** {使|つか}われて いる.",
+    "nuance_md": "としては nêu lập trường để đánh giá: {私|わたし}としては {賛成|さんせい}です (về phần tôi thì tán thành). としても: cả với tư cách … cũng. Bổ nghĩa danh từ: としての.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {通訳|つうやく}として {会議|かいぎ}に {参加|さんか}した。",
+        "vi": "Anh ấy tham gia cuộc họp với tư cách phiên dịch."
+      },
+      {
+        "ja": "{京都|きょうと}は {古|ふる}い {町|まち}として {有名|ゆうめい}です。",
+        "vi": "Kyoto nổi tiếng là một thành phố cổ."
+      },
+      {
+        "ja": "{親|おや}として、{子|こ}どもの {将来|しょうらい}が {心配|しんぱい}です。",
+        "vi": "Là cha mẹ, tôi lo cho tương lai của con."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-totte",
+        "pattern": "〜にとって",
+        "note_vi": "にとって là xét từ góc độ ai để đánh giá; として là với tư cách, vai trò."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {歌手|かしゅ}（　）だけでなく、{女優|じょゆう}と しても {活躍|かつやく}して いる。",
+        "options": [
+          "として",
+          "に とって",
+          "に よって",
+          "に {対|たい}して"
+        ],
+        "answer": 0,
+        "explanation_vi": "Với tư cách ca sĩ, và cả với tư cách diễn viên: 歌手として."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {古|ふる}い {建物|たてもの}は、{今|いま}は {美術館|びじゅつかん}（　）{使|つか}われて いる。",
+        "options": [
+          "に ついて",
+          "に よると",
+          "として",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Mục đích sử dụng: 美術館として 使われて いる (được dùng làm bảo tàng)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会社|かいしゃ}の {代表|だいひょう}（　）、{責任|せきにん}を {感|かん}じて います。",
+        "options": [
+          "を はじめ",
+          "として",
+          "に よって",
+          "に ついて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Với tư cách người đại diện công ty: 代表として."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{日本語|にほんご}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {今|いま}は {仕事|しごと}で {使|つか}って います。",
+        "options": [
+          "のですが",
+          "{趣味|しゅみ}",
+          "{始|はじ}めた",
+          "として"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 日本語は 趣味 として 始めた のですが 今は 仕事で 使って います (Tiếng Nhật tôi bắt đầu học như một sở thích, nhưng giờ dùng trong công việc). Ô ★ là として.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-wo-hajime",
+    "pattern": "〜をはじめ",
+    "meaning_vi": "Tiêu biểu là …, trước hết là … (và nhiều cái khác)",
+    "formation": "N + をはじめ(として); N + をはじめとする + N",
+    "explanation_md": "**〜をはじめ** nêu **một ví dụ tiêu biểu nhất, rồi bao gồm cả những cái khác cùng loại**: {東京|とうきょう}**をはじめ**、{日本|にほん}の {大都市|だいとし}は {物価|ぶっか}が {高|たか}い (Đứng đầu là Tokyo, các thành phố lớn của Nhật đều đắt đỏ).\n\nBổ nghĩa danh từ: **〜をはじめとする**: {社長|しゃちょう}**をはじめとする** {社員|しゃいん}{全員|ぜんいん}.",
+    "nuance_md": "Vế sau thường có từ chỉ số nhiều: みんな, {多|おお}くの, いろいろな, {全員|ぜんいん}. Hay dùng trong lời phát biểu trang trọng: {校長先生|こうちょうせんせい}をはじめ、{先生方|せんせいがた}には …",
+    "examples": [
+      {
+        "ja": "{寿司|すし}を はじめ、{日本料理|にほんりょうり}は {外国|がいこく}でも {人気|にんき}が ある。",
+        "vi": "Đứng đầu là sushi, món Nhật được ưa chuộng cả ở nước ngoài."
+      },
+      {
+        "ja": "{両親|りょうしん}を はじめ、{多|おお}くの {人|ひと}に {支|ささ}えられて きました。",
+        "vi": "Tôi đã được nhiều người ủng hộ, trước hết là bố mẹ."
+      },
+      {
+        "ja": "{部長|ぶちょう}を はじめと する {社員|しゃいん}{全員|ぜんいん}が {会議|かいぎ}に {出|で}た。",
+        "vi": "Toàn bộ nhân viên, đứng đầu là trưởng phòng, đã dự họp."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wo-chuushin-ni",
+        "pattern": "〜を中心に",
+        "note_vi": "を中心に là lấy làm trung tâm, trọng điểm; をはじめ là nêu ví dụ tiêu biểu nhất."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {町|まち}には、{有名|ゆうめい}な お{寺|てら}（　）、{見|み}る ところが たくさん ある。",
+        "options": [
+          "に {対|たい}して",
+          "を はじめ",
+          "に とって",
+          "に よって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nêu ví dụ tiêu biểu rồi mở rộng: お寺を はじめ、見る ところが たくさん ある."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{校長先生|こうちょうせんせい}を（　）{先生方|せんせいがた}に、{心|こころ}から お{礼|れい}を {申|もう}し{上|あ}げます。",
+        "options": [
+          "はじめに",
+          "はじめて",
+          "はじめる",
+          "はじめ"
+        ],
+        "answer": 3,
+        "explanation_vi": "Nêu người tiêu biểu nhất: 校長先生を はじめ. はじめに (trước tiên) và はじめて (lần đầu) không đi với を ở nghĩa này."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本語学校|にほんごがっこう}には ベトナム（　）、いろいろな {国|くに}の {学生|がくせい}が いる。",
+        "options": [
+          "を はじめ",
+          "を {中心|ちゅうしん}で",
+          "として",
+          "に ついて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đứng đầu là Việt Nam, có học viên từ nhiều nước: ベトナムを はじめ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {店|みせ}では ＿＿＿ ＿＿＿ ★ ＿＿＿ {売|う}って いる。",
+        "options": [
+          "はじめ",
+          "ラーメンを",
+          "いろいろな",
+          "{料理|りょうり}を"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: この 店では ラーメンを はじめ いろいろな 料理を 売って いる (Quán này bán nhiều món, tiêu biểu là mì ramen). Ô ★ là いろいろな.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-wo-chuushin-ni",
+    "pattern": "〜を中心に",
+    "meaning_vi": "Lấy … làm trung tâm, chủ yếu là …",
+    "formation": "N + を中心に(して) / を中心として; N + を中心とする + N",
+    "explanation_md": "**〜を中心に** nghĩa là **lấy cái đó làm trung tâm, trọng điểm** (về không gian, con người hay nội dung): {駅|えき}**を中心に** {町|まち}が {広|ひろ}がって いる (Thị trấn trải rộng quanh nhà ga). {若者|わかもの}**を中心に** {人気|にんき}が ある (Được ưa chuộng chủ yếu trong giới trẻ).",
+    "nuance_md": "Bổ nghĩa danh từ: を{中心|ちゅうしん}とした / を{中心|ちゅうしん}とする: {学生|がくせい}を{中心|ちゅうしん}とした {活動|かつどう}. Khác をはじめ: をはじめ nêu ví dụ đầu tiên, を中心に nêu phần trọng tâm.",
+    "examples": [
+      {
+        "ja": "{台風|たいふう}は {九州|きゅうしゅう}を {中心|ちゅうしん}に {大|おお}きな {被害|ひがい}を {出|だ}した。",
+        "vi": "Cơn bão gây thiệt hại lớn, chủ yếu ở Kyushu."
+      },
+      {
+        "ja": "この {授業|じゅぎょう}では {会話|かいわ}を {中心|ちゅうしん}に {勉強|べんきょう}します。",
+        "vi": "Lớp này học chủ yếu về hội thoại."
+      },
+      {
+        "ja": "{地球|ちきゅう}は {太陽|たいよう}を {中心|ちゅうしん}に {回|まわ}って いる。",
+        "vi": "Trái Đất quay quanh Mặt Trời."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wo-hajime",
+        "pattern": "〜をはじめ",
+        "note_vi": "をはじめ nêu ví dụ tiêu biểu đầu tiên; を中心に nêu trọng tâm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この アニメは {子|こ}ども（　）{人気|にんき}が {広|ひろ}がって いる。",
+        "options": [
+          "に {対|たい}して",
+          "の とおりに",
+          "を {中心|ちゅうしん}に",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Được ưa chuộng chủ yếu ở trẻ em: 子どもを 中心に."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{学生|がくせい}を {中心|ちゅうしん}と（　）グループが ボランティアを して いる。",
+        "options": [
+          "する",
+          "して",
+          "しない",
+          "したい"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho danh từ グループ: を 中心と する グループ (nhóm mà sinh viên là nòng cốt)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今度|こんど}の {試験|しけん}は、{文法|ぶんぽう}（　）{出題|しゅつだい}されるそうだ。",
+        "options": [
+          "に とって",
+          "に よると",
+          "に {対|たい}して",
+          "を {中心|ちゅうしん}に"
+        ],
+        "answer": 3,
+        "explanation_vi": "Nội dung đề thi chủ yếu là ngữ pháp: 文法を 中心に."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{東京|とうきょう}の {電車|でんしゃ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ いる。",
+        "options": [
+          "{山手線|やまのてせん}を",
+          "{網|あみ}の {目|め}のように",
+          "{中心|ちゅうしん}に",
+          "{広|ひろ}がって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 東京の 電車は 山手線を 中心に 網の 目のように 広がって いる (Tàu điện Tokyo trải ra như mạng lưới, lấy tuyến Yamanote làm trung tâm). Ô ★ là 網の 目のように.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]

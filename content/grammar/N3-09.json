@@ -1,0 +1,912 @@
+[
+  {
+    "slug": "n3-you-to-suru",
+    "pattern": "〜ようとする",
+    "meaning_vi": "Định làm …; sắp sửa …; cố gắng …",
+    "formation": "V ý chí (V よう / V おう) + とする",
+    "explanation_md": "**V (よ)うとする** có ba sắc thái.\n\n1. **Định làm thì (việc khác xảy ra)**: {出|で}かけ**ようとした**とき、{電話|でんわ}が {鳴|な}った (Vừa định ra ngoài thì điện thoại reo).\n2. **Cố gắng làm**: {思|おも}い{出|だ}そ**うとして**も、{思|おも}い{出|だ}せない (Cố nhớ mà không nhớ ra).\n3. **Sắp sửa** (sự vật): {日|ひ}が {沈|しず}も**うとして** いる (Mặt trời sắp lặn).",
+    "nuance_md": "Thường đi với とき, ところ, が. Khác 〜(よ)うと思う (N4): と思う là ý định trong lòng, とする là hành động đã bắt đầu hướng tới.",
+    "examples": [
+      {
+        "ja": "{寝|ね}ようと した とき、{隣|となり}の {部屋|へや}から {大|おお}きな {音|おと}が した。",
+        "vi": "Vừa định ngủ thì từ phòng bên có tiếng động lớn."
+      },
+      {
+        "ja": "{赤|あか}ちゃんが {一人|ひとり}で {立|た}とうと して いる。",
+        "vi": "Em bé đang cố tự đứng dậy."
+      },
+      {
+        "ja": "ドアを {開|あ}けようと したが、{鍵|かぎ}が かかって いた。",
+        "vi": "Tôi định mở cửa nhưng cửa đã khóa."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-you-to-omou",
+        "pattern": "V (よ)うと思う",
+        "note_vi": "と思う là ý định trong lòng; とする là bắt đầu hành động hay cố gắng làm."
+      },
+      {
+        "slug": "n3-you-to-shinai",
+        "pattern": "〜ようとしない",
+        "note_vi": "ようとしない là không chịu làm; ようとする là định, cố làm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家|いえ}を {出|で}（　）とした とき、{雨|あめ}が {降|ふ}り{出|だ}した。",
+        "options": [
+          "よう",
+          "る",
+          "て",
+          "た"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thể ý chí + とする: 出よう と した とき (vừa định ra khỏi nhà)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}の {名前|なまえ}を {思|おも}い{出|だ}そうと（　）が、どうしても {思|おも}い{出|だ}せなかった。",
+        "options": [
+          "なった",
+          "あった",
+          "した",
+          "いた"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cố gắng nhớ: 思い出そうと した."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電車|でんしゃ}に {乗|の}ろうと した（　）、ドアが {閉|し}まって しまった。",
+        "options": [
+          "までに",
+          "ところ",
+          "うちに",
+          "あいだ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Định làm thì việc khác xảy ra: ところ / とき."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{猫|ねこ}が ＿＿＿ ＿＿＿ ★ ＿＿＿ して いる。",
+        "options": [
+          "{魚|さかな}を",
+          "と",
+          "{机|つくえ}の {上|うえ}の",
+          "{取|と}ろう"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 猫が 机の 上の 魚を 取ろう と して いる (Con mèo đang định lấy con cá trên bàn). Ô ★ là 取ろう.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-you-to-shinai",
+    "pattern": "〜ようとしない",
+    "meaning_vi": "Không chịu …, nhất định không …",
+    "formation": "V ý chí (V よう / V おう) + としない",
+    "explanation_md": "**V (よ)うとしない** nói rằng **người khác (ngôi thứ ba) không có ý định, không chịu làm** dù cần phải làm: {息子|むすこ}は {何度|なんど} {言|い}っても {部屋|へや}を {片付|かたづ}け**ようとしない** (Dù nói bao nhiêu lần, con trai tôi cũng không chịu dọn phòng).",
+    "nuance_md": "Thường mang ý phàn nàn, không dùng cho chính người nói (với bản thân dùng 〜まいとする, 〜ないように している).",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {自分|じぶん}の {間違|まちが}いを {認|みと}めようと しない。",
+        "vi": "Anh ta không chịu thừa nhận sai lầm của mình."
+      },
+      {
+        "ja": "{子|こ}どもが {熱|ねつ}が あるのに {薬|くすり}を {飲|の}もうと しない。",
+        "vi": "Con bị sốt mà không chịu uống thuốc."
+      },
+      {
+        "ja": "{誰|だれ}も {彼|かれ}の {意見|いけん}を {聞|き}こうと しなかった。",
+        "vi": "Không ai chịu lắng nghe ý kiến của anh ấy."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-you-to-suru",
+        "pattern": "〜ようとする",
+        "note_vi": "ようとする là định, cố làm; ようとしない là không chịu làm."
+      },
+      {
+        "slug": "n4-zuni",
+        "pattern": "V ずに",
+        "note_vi": "ずに là không làm mà …; ようとしない nhấn vào thái độ không chịu làm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{弟|おとうと}は ゲームばかりして、{宿題|しゅくだい}を（　）としない。",
+        "options": [
+          "やった",
+          "やろう",
+          "やる",
+          "やって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Thể ý chí + としない: やろう と しない (không chịu làm bài tập)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{何度|なんど} {注意|ちゅうい}しても、{彼|かれ}は タバコを やめようと（　）。",
+        "options": [
+          "見えない",
+          "ならない",
+          "いけない",
+          "しない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không chịu bỏ thuốc lá: やめようと しない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{母|はは}が {病院|びょういん}に {行|い}こうと しないので、（　）。",
+        "options": [
+          "{心配|しんぱい}だ",
+          "{安心|あんしん}した",
+          "うれしい",
+          "{楽|たの}しみだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Không chịu đi viện thì người nói lo lắng."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{娘|むすめ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ しない。",
+        "options": [
+          "{閉|と}じこもって",
+          "{部屋|へや}に",
+          "{誰|だれ}とも {話|はな}そう",
+          "と"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 娘は 部屋に 閉じこもって 誰とも 話そう と しない (Con gái tôi nhốt mình trong phòng, không chịu nói chuyện với ai). Ô ★ là 誰とも 話そう.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-wari-ni",
+    "pattern": "〜わりに(は)",
+    "meaning_vi": "So với … thì (lại) …",
+    "formation": "V / A thường + わりに; A な + な / N + の + わりに",
+    "explanation_md": "**〜わりに** nói rằng **kết quả không tương xứng với mức thông thường của điều đó**: この {店|みせ}は {値段|ねだん}の**わりに** おいしい (Quán này so với giá thì ngon).",
+    "nuance_md": "Có thể đánh giá tốt hoặc xấu: {勉強|べんきょう}した**わりに** {点数|てんすう}が {低|ひく}い (Học nhiều mà điểm lại thấp). Khác 〜にしては: にしては thường dùng khi tiêu chuẩn là một sự thật cụ thể, わりに dùng cho mức độ ({年齢|ねんれい}, {値段|ねだん}, {努力|どりょく}).",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {年|とし}の わりに {若|わか}く {見|み}える。",
+        "vi": "Anh ấy trông trẻ so với tuổi."
+      },
+      {
+        "ja": "この {仕事|しごと}は {大変|たいへん}な わりに {給料|きゅうりょう}が {安|やす}い。",
+        "vi": "Công việc này vất vả mà lương lại thấp."
+      },
+      {
+        "ja": "たくさん {練習|れんしゅう}した わりには、{上手|じょうず}に ならなかった。",
+        "vi": "So với việc đã luyện tập nhiều thì chẳng giỏi lên mấy."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-shite-wa",
+        "pattern": "〜にしては",
+        "note_vi": "にしては đi với danh từ, sự thật cụ thể (子どもにしては); わりに đi với mức độ (年齢のわりに)."
+      },
+      {
+        "slug": "n4-noni",
+        "pattern": "〜のに",
+        "note_vi": "のに là trái với mong đợi, kèm bất mãn; わりに là không tương xứng với mức thường gặp."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この カメラは {小|ちい}さい（　）、{性能|せいのう}が いい。",
+        "options": [
+          "ばかりに",
+          "までに",
+          "わりに",
+          "せいで"
+        ],
+        "answer": 2,
+        "explanation_vi": "So với kích thước nhỏ thì tính năng tốt: 小さい わりに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{兄|あに}は よく {食|た}べる わりに（　）。",
+        "options": [
+          "{太|ふと}らない",
+          "{太|ふと}って いる",
+          "よく {食|た}べる",
+          "お{腹|なか}が すく"
+        ],
+        "answer": 0,
+        "explanation_vi": "Không tương xứng: ăn nhiều mà không béo."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {町|まち}は {都会|とかい}に {近|ちか}い わりに、{家賃|やちん}が（　）。",
+        "options": [
+          "{高|たか}い",
+          "{高|たか}すぎる",
+          "{上|あ}がった",
+          "{安|やす}い"
+        ],
+        "answer": 3,
+        "explanation_vi": "Gần thành phố (thường đắt) mà giá nhà lại rẻ: không tương xứng."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{妹|いもうと}は ＿＿＿ ＿＿＿ ★ ＿＿＿ しっかりして いる。",
+        "options": [
+          "まだ",
+          "の",
+          "{中学生|ちゅうがくせい}",
+          "わりに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 妹は まだ 中学生 の わりに しっかりして いる (Em gái tôi mới học cấp hai mà khá chín chắn). Ô ★ là の.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-shite-wa",
+    "pattern": "〜にしては",
+    "meaning_vi": "So với (việc là) … thì …",
+    "formation": "N / V thường + にしては",
+    "explanation_md": "**〜にしては** dùng khi **kết quả khác với điều người ta thường nghĩ từ một sự thật cụ thể**: {日本|にほん}に {来|き}て {一年|いちねん}**にしては**、{日本語|にほんご}が {上手|じょうず}だ (Mới sang Nhật một năm thì tiếng Nhật thế là giỏi).",
+    "nuance_md": "Thường bày tỏ sự ngạc nhiên (khen hoặc chê). Vế trước là một sự thật cụ thể (子ども, 初めて, プロ…). Không dùng với tính từ.",
+    "examples": [
+      {
+        "ja": "{初|はじ}めて {作|つく}った にしては、よく できて いる。",
+        "vi": "Lần đầu làm mà như thế là tốt rồi."
+      },
+      {
+        "ja": "プロの {選手|せんしゅ}に しては、{簡単|かんたん}な ミスが {多|おお}い。",
+        "vi": "Là vận động viên chuyên nghiệp mà mắc nhiều lỗi đơn giản."
+      },
+      {
+        "ja": "{十二月|じゅうにがつ}に しては {暖|あたた}かい {日|ひ}が {続|つづ}いて いる。",
+        "vi": "Là tháng Mười hai mà trời ấm mãi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wari-ni",
+        "pattern": "〜わりに",
+        "note_vi": "わりに đi với mức độ (年齢, 値段) và cả tính từ; にしては đi với sự thật cụ thể, thường là danh từ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{小学生|しょうがくせい}（　）、{難|むずか}しい {漢字|かんじ}を よく {知|し}って いる。",
+        "options": [
+          "に しては",
+          "の ために",
+          "の せいで",
+          "の おかげで"
+        ],
+        "answer": 0,
+        "explanation_vi": "Danh từ chỉ sự thật cụ thể + にしては (ngạc nhiên, khen): 小学生に しては."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {十年|じゅうねん}も アメリカに {住|す}んで いた（　）、{英語|えいご}が {下手|へた}だ。",
+        "options": [
+          "ために",
+          "うえに",
+          "に しては",
+          "おかげで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Sống ở Mỹ mười năm mà tiếng Anh dở: ngạc nhiên, chê."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今日|きょう}は {夏|なつ}に しては（　）。",
+        "options": [
+          "{普通|ふつう}だ",
+          "{涼|すず}しい",
+          "{暑|あつ}い",
+          "{夏|なつ}らしい"
+        ],
+        "answer": 1,
+        "explanation_vi": "Ngược với mong đợi về mùa hè: mát mẻ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{一人|ひとり}で ＿＿＿ ＿＿＿ ★ ＿＿＿ {料理|りょうり}だ。",
+        "options": [
+          "に しては",
+          "おいしい",
+          "{作|つく}った",
+          "とても"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 一人で 作った に しては とても おいしい 料理だ (Món ăn rất ngon so với việc chỉ một người nấu). Ô ★ là とても.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-kuse-ni",
+    "pattern": "〜くせに",
+    "meaning_vi": "Vậy mà …, … mà lại … (trách móc)",
+    "formation": "V / A thường + くせに; A な + な / N + の + くせに",
+    "explanation_md": "**〜くせに** biểu thị **sự khó chịu, trách móc** khi hành động không phù hợp với tư cách, hoàn cảnh: {知|し}って いる**くせに**、{教|おし}えて くれない (Biết rồi mà lại không chịu chỉ cho tôi).",
+    "nuance_md": "Sắc thái tiêu cực mạnh, văn nói, dùng với người ngang hàng hoặc dưới. Chủ ngữ hai vế phải là một. Khác 〜のに: のに nhẹ nhàng hơn, chủ ngữ hai vế có thể khác nhau.",
+    "examples": [
+      {
+        "ja": "{自分|じぶん}は {何|なに}も しない くせに、{文句|もんく}ばかり {言|い}う。",
+        "vi": "Bản thân chẳng làm gì mà toàn phàn nàn."
+      },
+      {
+        "ja": "{子|こ}どもの くせに、{生意気|なまいき}な ことを {言|い}うな。",
+        "vi": "Trẻ con mà nói năng hỗn hào."
+      },
+      {
+        "ja": "{下手|へた}な くせに、{歌|うた}いたがる。",
+        "vi": "Hát dở mà cứ thích hát."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-noni",
+        "pattern": "〜のに",
+        "note_vi": "のに nhẹ hơn, chủ ngữ hai vế có thể khác; くせに mang ý trách móc mạnh, chủ ngữ hai vế là một."
+      },
+      {
+        "slug": "n3-ni-mo-kakawarazu",
+        "pattern": "〜にもかかわらず",
+        "note_vi": "にもかかわらず là văn viết, trung tính; くせに là văn nói, trách móc."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は お{金|かね}が ある（　）、いつも {人|ひと}に おごって もらう。",
+        "options": [
+          "ように",
+          "くせに",
+          "おかげで",
+          "ために"
+        ],
+        "answer": 1,
+        "explanation_vi": "Trách móc: có tiền mà lúc nào cũng để người khác bao."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{男|おとこ}の（　）、そんな ことで {泣|な}くな。",
+        "options": [
+          "わりに",
+          "おかげで",
+          "せいで",
+          "くせに"
+        ],
+        "answer": 3,
+        "explanation_vi": "N + の + くせに: 男の くせに (trách: là con trai mà…)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{何|なに}も {知|し}らない くせに、（　）。",
+        "options": [
+          "{偉|えら}そうに {言|い}わないで",
+          "{教|おし}えて くれて ありがとう",
+          "よく {勉強|べんきょう}して いる",
+          "{質問|しつもん}して ください"
+        ],
+        "answer": 0,
+        "explanation_vi": "Sau くせに là lời trách: đừng nói như thể ta đây giỏi."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{兄|あに}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {怒|おこ}る。",
+        "options": [
+          "{遅|おそ}く {帰|かえ}る",
+          "{自分|じぶん}も",
+          "くせに",
+          "{私|わたし}が {遅|おく}れると"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 兄は 自分も 遅く 帰る くせに 私が 遅れると 怒る (Anh tôi bản thân cũng về muộn mà tôi về trễ là giận). Ô ★ là くせに.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ni-mo-kakawarazu",
+    "pattern": "〜にもかかわらず",
+    "meaning_vi": "Mặc dù …, bất chấp …",
+    "formation": "V / A い thường + にもかかわらず; A な / N + (である) + にもかかわらず",
+    "explanation_md": "**〜にもかかわらず** nghĩa là **mặc dù có điều đó nhưng kết quả lại trái với dự đoán**: {雨|あめ}**にもかかわらず**、{大勢|おおぜい}の {人|ひと}が {集|あつ}まった (Mặc dù trời mưa, rất nhiều người đã tập trung).",
+    "nuance_md": "Văn viết, trang trọng; nghĩa gần 〜のに nhưng không mang cảm xúc bất mãn. Vế sau không dùng mệnh lệnh, rủ rê.",
+    "examples": [
+      {
+        "ja": "{何度|なんど}も {注意|ちゅうい}した にも かかわらず、{同|おな}じ ミスが {続|つづ}いた。",
+        "vi": "Mặc dù đã nhắc nhở nhiều lần, lỗi tương tự vẫn tiếp diễn."
+      },
+      {
+        "ja": "{平日|へいじつ}に も かかわらず、{会場|かいじょう}は {満員|まんいん}だった。",
+        "vi": "Mặc dù là ngày thường, hội trường vẫn kín chỗ."
+      },
+      {
+        "ja": "お{忙|いそが}しい にも かかわらず、お{越|こ}し いただき ありがとう ございます。",
+        "vi": "Cảm ơn quý vị đã đến dù đang bận rộn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-noni",
+        "pattern": "〜のに",
+        "note_vi": "のに là văn nói, có cảm xúc tiếc, bất mãn; にもかかわらず là văn viết, khách quan."
+      },
+      {
+        "slug": "n3-kuse-ni",
+        "pattern": "〜くせに",
+        "note_vi": "くせに trách móc, văn nói; にもかかわらず trung tính, trang trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{台風|たいふう}が {来|き}て いる（　）、{試合|しあい}は {予定|よてい}どおり {行|おこな}われた。",
+        "options": [
+          "ために",
+          "に よって",
+          "にも かかわらず",
+          "おかげで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Mặc dù có bão nhưng trận đấu vẫn diễn ra: にも かかわらず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {病気|びょうき}（　）にも かかわらず、{会議|かいぎ}に {出席|しゅっせき}した。",
+        "options": [
+          "で ある",
+          "だ",
+          "な",
+          "の"
+        ],
+        "answer": 0,
+        "explanation_vi": "Danh từ + である + にもかかわらず: 病気で ある にも かかわらず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{十分|じゅうぶん} {準備|じゅんび}した にも かかわらず、（　）。",
+        "options": [
+          "{合格|ごうかく}できた",
+          "{準備|じゅんび}が {役|やく}に {立|た}った",
+          "{自信|じしん}が ついた",
+          "{試験|しけん}に {落|お}ちて しまった"
+        ],
+        "answer": 3,
+        "explanation_vi": "Kết quả trái với dự đoán: chuẩn bị kỹ mà vẫn trượt."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "＿＿＿ ＿＿＿ ★ ＿＿＿ {多|おお}くの {人|ひと}が {参加|さんか}して くれた。",
+        "options": [
+          "{平日|へいじつ}の",
+          "にも かかわらず",
+          "{朝早|あさはや}い {時間|じかん}で ある",
+          "{思|おも}ったより"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 平日の 朝早い 時間で ある にも かかわらず 思ったより 多くの 人が 参加して くれた (Dù là sáng sớm ngày thường, nhiều người hơn dự kiến đã tham gia). Ô ★ là にも かかわらず.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-tame-cause",
+    "pattern": "〜ため(に) (nguyên nhân)",
+    "meaning_vi": "Vì …, do … (nguyên nhân)",
+    "formation": "V / A thường + ため(に); A な + な / N + の + ため(に)",
+    "explanation_md": "Ngoài nghĩa mục đích (N4), **〜ため(に)** còn chỉ **nguyên nhân, lý do** trong văn trang trọng: {大雪|おおゆき}の**ため**、{電車|でんしゃ}が {止|と}まって います (Do tuyết lớn, tàu đang ngừng chạy).",
+    "nuance_md": "Hay gặp trong thông báo, tin tức. Phân biệt: mục đích thì vế trước là V る ý chí ({合格|ごうかく}する ために {勉強|べんきょう}する); nguyên nhân thì thường là V た, trạng thái, hay danh từ sự kiện.",
+    "examples": [
+      {
+        "ja": "{事故|じこ}の ため、{道路|どうろ}が {混|こ}んで います。",
+        "vi": "Do tai nạn, đường đang đông."
+      },
+      {
+        "ja": "{熱|ねつ}が あった ため、{学校|がっこう}を {休|やす}みました。",
+        "vi": "Vì bị sốt nên tôi đã nghỉ học."
+      },
+      {
+        "ja": "{工事|こうじ}の ため、この {道|みち}は {通|とお}れません。",
+        "vi": "Do thi công, con đường này không đi qua được."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-tame-ni",
+        "pattern": "〜ために (mục đích)",
+        "note_vi": "ために ở N4 là mục đích (để); ở đây là nguyên nhân (vì, do)."
+      },
+      {
+        "slug": "n3-sei-de",
+        "pattern": "〜せいで",
+        "note_vi": "せいで là nguyên nhân của kết quả xấu, kèm ý đổ lỗi; ため trung tính, trang trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大雨|おおあめ}の（　）、{今日|きょう}の {試合|しあい}は {中止|ちゅうし}に なりました。",
+        "options": [
+          "ため",
+          "おかげ",
+          "くせに",
+          "わりに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thông báo trang trọng, nguyên nhân: 大雨の ため."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電車|でんしゃ}が {遅|おく}れた（　）、{会議|かいぎ}に {間|ま}に{合|あ}わなかった。",
+        "options": [
+          "ほど",
+          "うちに",
+          "ため",
+          "ように"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nguyên nhân: 遅れた ため."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{次|つぎ}の {文|ぶん}で、「ため」が {原因|げんいん}を {表|あらわ}して いるのは どれですか。",
+        "options": [
+          "{家族|かぞく}の ために {働|はたら}く。",
+          "{風邪|かぜ}を ひいた ため、{欠席|けっせき}した。",
+          "{留学|りゅうがく}する ため、お{金|かね}を {貯|た}めて いる。",
+          "{健康|けんこう}の ため、{毎朝|まいあさ} {走|はし}る。"
+        ],
+        "answer": 1,
+        "explanation_vi": "Chỉ câu 風邪を ひいた ため là nguyên nhân; các câu còn lại là mục đích hoặc vì lợi ích."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{台風|たいふう}が ＿＿＿ ＿＿＿ ★ ＿＿＿ {欠航|けっこう}に なった。",
+        "options": [
+          "ため",
+          "{飛行機|ひこうき}が",
+          "{近|ちか}づいて いる",
+          "{全|すべ}ての"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 台風が 近づいて いる ため 全ての 飛行機が 欠航に なった (Do bão đang đến gần, tất cả chuyến bay đều bị hủy). Ô ★ là 全ての.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-sei-de",
+    "pattern": "〜せいで / 〜せいだ",
+    "meaning_vi": "Tại vì …, do … (kết quả xấu)",
+    "formation": "V / A thường + せいで; A な + な / N + の + せいで",
+    "explanation_md": "**〜せいで** chỉ **nguyên nhân dẫn đến kết quả xấu**, thường kèm ý **đổ lỗi**: {寝不足|ねぶそく}の**せいで**、{頭|あたま}が {痛|いた}い (Tại thiếu ngủ nên đau đầu). {君|きみ}の**せいだ** (Tại cậu đấy).",
+    "nuance_md": "〜せいか: có lẽ do … ({年|とし}の せいか、{疲|つか}れやすい). Kết quả tốt thì dùng 〜おかげで.",
+    "examples": [
+      {
+        "ja": "{雨|あめ}の せいで、ピクニックが {中止|ちゅうし}に なった。",
+        "vi": "Tại mưa nên buổi dã ngoại bị hủy."
+      },
+      {
+        "ja": "{彼|かれ}が {遅|おく}れた せいで、みんな {電車|でんしゃ}に {乗|の}り{遅|おく}れた。",
+        "vi": "Tại anh ấy đến muộn mà cả bọn lỡ tàu."
+      },
+      {
+        "ja": "{気|き}の せいか、{最近|さいきん} {彼女|かのじょ}が {元気|げんき}が ない ように {見|み}える。",
+        "vi": "Không biết có phải do mình tưởng tượng không, dạo này cô ấy trông thiếu sức sống."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-okage-de",
+        "pattern": "〜おかげで",
+        "note_vi": "おかげで cho kết quả tốt (nhờ có); せいで cho kết quả xấu (tại vì)."
+      },
+      {
+        "slug": "n3-tame-cause",
+        "pattern": "〜ため (nguyên nhân)",
+        "note_vi": "ため trung tính, trang trọng; せいで có ý đổ lỗi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{隣|となり}の {工事|こうじ}の {音|おと}の（　）、{全然|ぜんぜん} {眠|ねむ}れなかった。",
+        "options": [
+          "くせに",
+          "せいで",
+          "おかげで",
+          "わりに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Kết quả xấu (không ngủ được), đổ lỗi tiếng ồn: せいで."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試合|しあい}に {負|ま}けたのは、{私|わたし}が ミスを した（　）だ。",
+        "options": [
+          "おかげ",
+          "わり",
+          "くせ",
+          "せい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Kết quả xấu, tự nhận lỗi: 私の ミスの せいだ / ミスを した せいだ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{年|とし}の せい（　）、{最近|さいきん} {目|め}が {疲|つか}れやすい。",
+        "options": [
+          "か",
+          "に",
+          "が",
+          "を"
+        ],
+        "answer": 0,
+        "explanation_vi": "Có lẽ do tuổi tác: 年の せいか."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{昨日|きのう} ＿＿＿ ＿＿＿ ★ ＿＿＿ {痛|いた}い。",
+        "options": [
+          "{食|た}べ{過|す}ぎた",
+          "{冷|つめ}たい {物|もの}を",
+          "せいで",
+          "お{腹|なか}が"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 昨日 冷たい 物を 食べ過ぎた せいで お腹が 痛い (Tại hôm qua ăn quá nhiều đồ lạnh nên bị đau bụng). Ô ★ là せいで.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-okage-de",
+    "pattern": "〜おかげで",
+    "meaning_vi": "Nhờ có …",
+    "formation": "V / A thường + おかげで; A な + な / N + の + おかげで",
+    "explanation_md": "**〜おかげで** chỉ **nguyên nhân dẫn đến kết quả tốt**, kèm lòng biết ơn: {先生|せんせい}の**おかげで**、{合格|ごうかく}できました (Nhờ thầy mà em đã đỗ).",
+    "nuance_md": "Câu chào quen thuộc: おかげさまで (nhờ trời, nhờ anh chị). Đôi khi dùng mỉa mai cho kết quả xấu: {君|きみ}の おかげで {遅刻|ちこく}したよ (Nhờ cậu mà tớ đi muộn đấy).",
+    "examples": [
+      {
+        "ja": "{友達|ともだち}が {手伝|てつだ}って くれた おかげで、{早|はや}く {終|お}わった。",
+        "vi": "Nhờ bạn giúp mà xong sớm."
+      },
+      {
+        "ja": "この {薬|くすり}の おかげで、{熱|ねつ}が {下|さ}がった。",
+        "vi": "Nhờ thuốc này mà hạ sốt."
+      },
+      {
+        "ja": "「お{元気|げんき}ですか。」「おかげさまで、{元気|げんき}です。」",
+        "vi": "“Anh khỏe không?” “Nhờ trời, tôi khỏe.”"
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-sei-de",
+        "pattern": "〜せいで",
+        "note_vi": "せいで cho kết quả xấu; おかげで cho kết quả tốt, kèm biết ơn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{皆様|みなさま}の ご{協力|きょうりょく}の（　）、{無事|ぶじ}に イベントが {終|お}わりました。",
+        "options": [
+          "くせに",
+          "わりに",
+          "おかげで",
+          "せいで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Kết quả tốt, biết ơn: おかげで."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} {練習|れんしゅう}した おかげで、（　）。",
+        "options": [
+          "ピアノが {上手|じょうず}に なった",
+          "{指|ゆび}を けがした",
+          "{練習|れんしゅう}が {嫌|いや}に なった",
+          "{試合|しあい}に {負|ま}けた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Sau おかげで là kết quả tốt."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}から {近|ちか}い（　）、{通勤|つうきん}が {楽|らく}に なった。",
+        "options": [
+          "せいで",
+          "くせに",
+          "ばかりに",
+          "おかげで"
+        ],
+        "answer": 3,
+        "explanation_vi": "Kết quả tốt (đi làm nhẹ nhàng): 近い おかげで."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{先輩|せんぱい}が ＿＿＿ ＿＿＿ ★ ＿＿＿ {慣|な}れる ことが できた。",
+        "options": [
+          "{親切|しんせつ}に",
+          "おかげで",
+          "{教|おし}えて くれた",
+          "{新|あたら}しい {仕事|しごと}に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 先輩が 親切に 教えて くれた おかげで 新しい 仕事に 慣れる ことが できた (Nhờ đàn anh tận tình chỉ bảo mà tôi đã quen được với công việc mới). Ô ★ là おかげで.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-kara-ni-kakete",
+    "pattern": "〜から〜にかけて",
+    "meaning_vi": "Từ … đến … (khoảng, không rõ ranh giới)",
+    "formation": "N1 (thời gian / nơi chốn) + から + N2 + にかけて",
+    "explanation_md": "**N1 から N2 にかけて** chỉ **một khoảng thời gian hay phạm vi không gian rộng, không rõ ranh giới**: {今夜|こんや}**から** {明日|あした}の {朝|あさ}**にかけて**、{雨|あめ}が {降|ふ}るでしょう (Từ tối nay đến sáng mai trời sẽ mưa).",
+    "nuance_md": "Khác 〜から〜まで: まで có điểm bắt đầu và kết thúc rõ ràng; にかけて chỉ phạm vi đại khái, hay dùng trong dự báo thời tiết, tin tức.",
+    "examples": [
+      {
+        "ja": "{関東|かんとう}から {東北|とうほく}に かけて {大雪|おおゆき}が {降|ふ}った。",
+        "vi": "Tuyết rơi dày từ vùng Kanto đến vùng Tohoku."
+      },
+      {
+        "ja": "{三月|さんがつ}から {四月|しがつ}に かけて、{桜|さくら}が {咲|さ}きます。",
+        "vi": "Hoa anh đào nở trong khoảng từ tháng Ba đến tháng Tư."
+      },
+      {
+        "ja": "{肩|かた}から {背中|せなか}に かけて {痛|いた}みが ある。",
+        "vi": "Đau từ vai xuống lưng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-kara-made",
+        "pattern": "〜から〜まで",
+        "note_vi": "から〜まで có ranh giới rõ; から〜にかけて chỉ phạm vi đại khái."
+      },
+      {
+        "slug": "n3-wo-tsuujite",
+        "pattern": "〜を通じて",
+        "note_vi": "を通じて là suốt cả một thời kỳ; にかけて là trong khoảng từ … đến …."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{明日|あした}の {朝|あさ}から {昼|ひる}（　）、{強|つよ}い {風|かぜ}が {吹|ふ}くでしょう。",
+        "options": [
+          "に かけて",
+          "に ついて",
+          "に よって",
+          "に とって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phạm vi thời gian đại khái trong dự báo: から 昼に かけて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{九州|きゅうしゅう}（　）{四国|しこく}に かけて、{大雨|おおあめ}に {注意|ちゅうい}して ください。",
+        "options": [
+          "に",
+          "で",
+          "から",
+          "まで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cặp cố định: から 〜 に かけて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {店|みせ}の {営業時間|えいぎょうじかん}は {午前|ごぜん}{十時|じゅうじ}から {午後|ごご}{八時|はちじ}（　）です。",
+        "options": [
+          "に わたって",
+          "まで",
+          "に かけて",
+          "に つれて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Giờ mở cửa có ranh giới rõ ràng nên dùng まで."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {地方|ちほう}では ＿＿＿ ＿＿＿ ★ ＿＿＿ {雪|ゆき}が {多|おお}い。",
+        "options": [
+          "から",
+          "かけて",
+          "{十二月|じゅうにがつ}",
+          "{二月|にがつ}に"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この 地方では 十二月 から 二月に かけて 雪が 多い (Vùng này từ tháng Mười hai đến tháng Hai tuyết nhiều). Ô ★ là 二月に.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

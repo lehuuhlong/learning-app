@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n2-ni-tsuki",
+    "pattern": "〜につき",
+    "meaning_vi": "Vì …; mỗi …",
+    "formation": "N + につき",
+    "explanation_md": "1. **Lý do** (trang trọng, dùng trong thông báo, biển báo): {工事中|こうじちゅう}**につき**、{立|た}ち{入|い}り{禁止|きんし} (Đang thi công, cấm vào).\n2. **Mỗi, cho mỗi** (đơn vị): {一人|ひとり}**につき** {三枚|さんまい}まで (Mỗi người tối đa ba tấm).",
+    "nuance_md": "Nghĩa 1 rất hay gặp trên biển thông báo: {本日|ほんじつ}は {定休日|ていきゅうび}につき, {準備中|じゅんびちゅう}につき. Khác について (về).",
+    "examples": [
+      {
+        "ja": "{本日|ほんじつ}は {祝日|しゅくじつ}に つき、{休業|きゅうぎょう}いたします。",
+        "vi": "Hôm nay là ngày lễ nên chúng tôi nghỉ."
+      },
+      {
+        "ja": "{駐車料金|ちゅうしゃりょうきん}は {一時間|いちじかん}に つき {三百円|さんびゃくえん}です。",
+        "vi": "Phí đỗ xe là 300 yên mỗi giờ."
+      },
+      {
+        "ja": "{雨天|うてん}に つき、{運動会|うんどうかい}は {延期|えんき}と なりました。",
+        "vi": "Vì trời mưa nên hội thao được hoãn lại."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-tsuite",
+        "pattern": "〜について / 〜に関して",
+        "note_vi": "について là “về (chủ đề)”; につき là “vì” hoặc “mỗi”."
+      },
+      {
+        "slug": "n3-goto-ni",
+        "pattern": "〜ごとに",
+        "note_vi": "ごとに là “mỗi (lặp lại)”; につき là “mỗi (đơn vị tính)” trong văn bản trang trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{店内|てんない} {改装中|かいそうちゅう}（　）、しばらく {休業|きゅうぎょう}いたします。",
+        "options": [
+          "に つけ",
+          "に とって",
+          "に つき",
+          "に ついて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vì đang sửa sang cửa hàng nên tạm nghỉ: 改装中につき (lý do, văn thông báo)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {講座|こうざ}の {受講料|じゅこうりょう}は、{一回|いっかい}（　）{二千円|にせんえん}です。",
+        "options": [
+          "に つき",
+          "に つけ",
+          "に かけて",
+          "に ついて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Học phí là 2.000 yên mỗi buổi: 一回につき (mỗi)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「{会議中|かいぎちゅう}に つき、（　）」",
+        "options": [
+          "{入室|にゅうしつ}して ください",
+          "{会議|かいぎ}を {始|はじ}めましょう",
+          "{会議|かいぎ}に {参加|さんか}したい",
+          "{入室|にゅうしつ}を ご{遠慮|えんりょ}ください"
+        ],
+        "answer": 3,
+        "explanation_vi": "Biển báo: đang họp nên xin vui lòng không vào phòng."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{駐車場|ちゅうしゃじょう}は ＿＿＿ ＿＿＿ ★ ＿＿＿ ください。",
+        "options": [
+          "{工事中|こうじちゅう}",
+          "{近|ちか}くの",
+          "に つき、",
+          "{有料駐車場|ゆうりょうちゅうしゃじょう}を ご{利用|りよう}"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 駐車場は 工事中 につき、近くの 有料駐車場をご利用 ください (Bãi đỗ xe đang thi công, xin vui lòng dùng bãi có phí gần đó). Ô ★ là 近くの.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-tsuke",
+    "pattern": "〜につけ",
+    "meaning_vi": "Mỗi khi … thì (lại)",
+    "formation": "V thể từ điển + につけ; A につけ B につけ",
+    "explanation_md": "1. **Mỗi khi … thì lại (nảy sinh cảm xúc, nhớ lại)**: この {写真|しゃしん}を {見|み}る**につけ**、{故郷|こきょう}を {思|おも}い{出|だ}す (Mỗi khi xem bức ảnh này lại nhớ quê).\n2. **A につけ B につけ**: dù A hay B (trong mọi trường hợp): {良|よ}い**につけ** {悪|わる}い**につけ** (dù tốt hay xấu).",
+    "nuance_md": "Nghĩa 1 hay đi với: {見|み}る, {聞|き}く, {考|かんが}える + {思|おも}い{出|だ}す, {感|かん}じる. Thành ngữ: {何|なに}かにつけ (hễ có chuyện gì là …).",
+    "examples": [
+      {
+        "ja": "この {歌|うた}を {聞|き}く につけ、{学生時代|がくせいじだい}を {思|おも}い{出|だ}す。",
+        "vi": "Mỗi khi nghe bài hát này, tôi lại nhớ thời học sinh."
+      },
+      {
+        "ja": "{嬉|うれ}しい に つけ {悲|かな}しい に つけ、{家族|かぞく}が そばに いて くれた。",
+        "vi": "Dù vui hay buồn, gia đình luôn ở bên tôi."
+      },
+      {
+        "ja": "{母|はは}は {何|なに}かに つけ、{私|わたし}の {心配|しんぱい}を する。",
+        "vi": "Hễ có chuyện gì là mẹ lại lo cho tôi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-tsuki",
+        "pattern": "〜につき",
+        "note_vi": "につき là “vì / mỗi” trong văn bản; につけ là “mỗi khi … lại”."
+      },
+      {
+        "slug": "n3-tabi-ni",
+        "pattern": "〜たびに",
+        "note_vi": "たびに là “mỗi lần” khách quan; につけ thường đi với cảm xúc, hồi tưởng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{事故|じこ}の ニュースを {聞|き}く（　）、{交通安全|こうつうあんぜん}の {大切|たいせつ}さを {感|かん}じる。",
+        "options": [
+          "に つけ",
+          "に つき",
+          "に ついて",
+          "に とって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mỗi khi nghe tin tai nạn lại thấy an toàn giao thông quan trọng: 聞くにつけ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{良|よ}い に つけ {悪|わる}い（　）、{親|おや}は {子|こ}どもの ことを {考|かんが}える。",
+        "options": [
+          "に ついて",
+          "に とって",
+          "に つけ",
+          "に つき"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cặp A につけ B につけ: dù tốt hay xấu."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昔|むかし}の {写真|しゃしん}を {見|み}る に つけ、（　）。",
+        "options": [
+          "{写真|しゃしん}は {一枚|いちまい}も ない",
+          "{亡|な}くなった {祖父|そふ}の ことが {思|おも}い{出|だ}される",
+          "{写真|しゃしん}を {撮|と}ろう",
+          "{写真|しゃしん}を {見|み}せて ください"
+        ],
+        "answer": 1,
+        "explanation_vi": "Vế sau của につけ là cảm xúc, hồi tưởng: 祖父のことが思い出される."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもの {成長|せいちょう}を ＿＿＿ ★ ＿＿＿ ＿＿＿ {感|かん}じる。",
+        "options": [
+          "{早|はや}さを",
+          "{見|み}る",
+          "{時間|じかん}の",
+          "に つけ、"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 子どもの成長を 見る につけ、時間の 早さを 感じる (Mỗi khi nhìn con lớn lên lại thấy thời gian trôi nhanh). Ô ★ là につけ、.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-hanshite",
+    "pattern": "〜に反して",
+    "meaning_vi": "Trái với …, ngược với …",
+    "formation": "N + に反して; N + に反する / に反した + N",
+    "explanation_md": "Diễn tả **kết quả ngược lại với dự đoán, kỳ vọng, ý muốn**: {予想|よそう}**に反して**、{試験|しけん}は {簡単|かんたん}だった (Trái với dự đoán, bài thi lại dễ).\n\nCũng dùng với nghĩa **vi phạm** (luật, quy tắc): {規則|きそく}**に反する** {行為|こうい} (hành vi vi phạm quy tắc).",
+    "nuance_md": "Hay đi với: {予想|よそう}, {期待|きたい}, {予測|よそく}, {意志|いし}, {希望|きぼう}, {法律|ほうりつ}, {規則|きそく}.",
+    "examples": [
+      {
+        "ja": "{親|おや}の {期待|きたい}に {反|はん}して、{彼|かれ}は {大学|だいがく}を やめた。",
+        "vi": "Trái với kỳ vọng của cha mẹ, anh ấy đã bỏ đại học."
+      },
+      {
+        "ja": "{天気予報|てんきよほう}に {反|はん}して、{一日中|いちにちじゅう} {晴|は}れた。",
+        "vi": "Trái với dự báo thời tiết, trời nắng cả ngày."
+      },
+      {
+        "ja": "それは {法律|ほうりつ}に {反|はん}する {行為|こうい}だ。",
+        "vi": "Đó là hành vi vi phạm pháp luật."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-taishite",
+        "pattern": "〜に対して",
+        "note_vi": "に対して là “đối với / trái lại (so sánh)”; に反して là “trái với dự đoán, kỳ vọng”."
+      },
+      {
+        "slug": "n2-ni-sotte",
+        "pattern": "〜に沿って",
+        "note_vi": "に沿って là “theo (kế hoạch, mong muốn)”, nghĩa ngược với に反して."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大方|おおかた}の {予想|よそう}（　）、{新人|しんじん}の {選手|せんしゅ}が {優勝|ゆうしょう}した。",
+        "options": [
+          "に {基|もと}づいて",
+          "に {反|はん}して",
+          "に {沿|そ}って",
+          "に {応|おう}じて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Trái với dự đoán của đa số, tuyển thủ mới lại vô địch: 予想に反して."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{本人|ほんにん}の {意志|いし}に {反|はん}して、（　）。",
+        "options": [
+          "{希望|きぼう}どおり {留学|りゅうがく}した",
+          "{本人|ほんにん}が {決|き}めた",
+          "{本人|ほんにん}は {喜|よろこ}んだ",
+          "{転勤|てんきん}が {決|き}まった"
+        ],
+        "answer": 3,
+        "explanation_vi": "Trái với ý muốn của bản thân, việc chuyển công tác đã được quyết định."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会社|かいしゃ}の {規則|きそく}（　）{行為|こうい}は {許|ゆる}されない。",
+        "options": [
+          "に {反|はん}する",
+          "に {反|はん}して",
+          "を {反|はん}する",
+          "が {反|はん}して"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho danh từ 行為 nên dùng に反する."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{売|う}り{上|あ}げは ＿＿＿ ＿＿＿ ＿＿＿ ★ しまった。",
+        "options": [
+          "{社長|しゃちょう}の",
+          "{反|はん}して、",
+          "{大幅|おおはば}に {減|へ}って",
+          "{期待|きたい}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 売り上げは 社長の 期待に 反して、大幅に減って しまった (Trái với kỳ vọng của giám đốc, doanh thu đã giảm mạnh). Ô ★ là 大幅に減って.",
+        "meta": {
+          "order": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-motozuite",
+    "pattern": "〜に基づいて",
+    "meaning_vi": "Dựa trên, căn cứ vào …",
+    "formation": "N + に基づいて / に基づき; N + に基づく / に基づいた + N",
+    "explanation_md": "Diễn tả **lấy N làm căn cứ, nền tảng** để làm gì đó: {調査|ちょうさ}の {結果|けっか}**に基づいて**、{計画|けいかく}を {立|た}てる (Lập kế hoạch dựa trên kết quả điều tra).\n\nN thường là: {事実|じじつ}, データ, {経験|けいけん}, {法律|ほうりつ}, {規則|きそく}, {資料|しりょう}.",
+    "nuance_md": "Khác をもとに: に基づいて nhấn mạnh căn cứ chặt chẽ (luật, sự thật); をもとに là lấy làm chất liệu, gợi ý để tạo ra cái mới.",
+    "examples": [
+      {
+        "ja": "この {映画|えいが}は {実話|じつわ}に {基|もと}づいて {作|つく}られた。",
+        "vi": "Bộ phim này được làm dựa trên chuyện có thật."
+      },
+      {
+        "ja": "{法律|ほうりつ}に {基|もと}づき、{処分|しょぶん}を {決定|けってい}した。",
+        "vi": "Đã quyết định hình thức xử lý dựa trên pháp luật."
+      },
+      {
+        "ja": "データに {基|もと}づいた {判断|はんだん}が {必要|ひつよう}だ。",
+        "vi": "Cần có phán đoán dựa trên dữ liệu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-wo-moto-ni",
+        "pattern": "〜をもとに",
+        "note_vi": "をもとに là lấy làm chất liệu, gợi ý; に基づいて là căn cứ chặt chẽ."
+      },
+      {
+        "slug": "n2-ni-sotte",
+        "pattern": "〜に沿って",
+        "note_vi": "に沿って là “theo (đường hướng)”; に基づいて là “dựa trên (căn cứ)”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{調査|ちょうさ}の {結果|けっか}（　）、{新|あたら}しい {商品|しょうひん}を {開発|かいはつ}した。",
+        "options": [
+          "に かけては",
+          "に {先立|さきだ}って",
+          "に {基|もと}づいて",
+          "に {反|はん}して"
+        ],
+        "answer": 2,
+        "explanation_vi": "Phát triển sản phẩm mới dựa trên kết quả khảo sát: 結果に基づいて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {規則|きそく}は {過去|かこ}の {経験|けいけん}に（　）{作|つく}られた。",
+        "options": [
+          "{基|もと}づいて",
+          "{基|もと}づく",
+          "{基|もと}づいた",
+          "{基|もと}づき の"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho động từ 作られた nên dùng に基づいて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{事実|じじつ}に {基|もと}づかない（　）は {書|か}かないで ください。",
+        "options": [
+          "{記事|きじ}を",
+          "{記事|きじ}で",
+          "{記事|きじ}に",
+          "{記事|きじ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "に基づかない + danh từ: 事実に基づかない記事 (bài viết không dựa trên sự thật)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{医師|いし}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {決|き}めた。",
+        "options": [
+          "{検査|けんさ}の",
+          "{基|もと}づいて",
+          "{結果|けっか}に",
+          "{治療方法|ちりょうほうほう}を"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 医師は 検査の 結果に 基づいて 治療方法を 決めた (Bác sĩ quyết định cách điều trị dựa trên kết quả xét nghiệm). Ô ★ là 基づいて.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-hoka-naranai",
+    "pattern": "〜にほかならない",
+    "meaning_vi": "Chính là …, không gì khác ngoài …",
+    "formation": "N / 〜から + にほかならない",
+    "explanation_md": "Khẳng định mạnh mẽ **đó chính là (lý do, bản chất) chứ không phải gì khác**: {彼|かれ}が {成功|せいこう}したのは、{努力|どりょく}の {結果|けっか}**にほかならない** (Anh ấy thành công chính là nhờ kết quả của nỗ lực).\n\nDạng **〜からにほかならない** nhấn mạnh lý do: {厳|きび}しく {言|い}うのは、{君|きみ}に {期待|きたい}して いる**からにほかならない**.",
+    "nuance_md": "Văn viết, trang trọng. Viết bằng kanji: に{他|ほか}ならない.",
+    "examples": [
+      {
+        "ja": "この {本|ほん}が {売|う}れたのは、{内容|ないよう}が よかった からに ほかならない。",
+        "vi": "Cuốn sách này bán chạy chính là vì nội dung hay."
+      },
+      {
+        "ja": "{失敗|しっぱい}は {成功|せいこう}への {一歩|いっぽ}に ほかならない。",
+        "vi": "Thất bại chính là một bước tiến tới thành công."
+      },
+      {
+        "ja": "{親|おや}が {叱|しか}るのは、{子|こ}どもを {愛|あい}して いる からに ほかならない。",
+        "vi": "Cha mẹ la mắng chính là vì yêu thương con."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-suginai",
+        "pattern": "〜に過ぎない",
+        "note_vi": "に過ぎない là “chỉ là” (đánh giá thấp); にほかならない là “chính là” (khẳng định mạnh)."
+      },
+      {
+        "slug": "n2-kara-koso",
+        "pattern": "〜からこそ",
+        "note_vi": "からこそ nhấn mạnh lý do, dùng cả trong hội thoại; からにほかならない là văn viết trang trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}が {合格|ごうかく}できたのは、{毎日|まいにち}の {努力|どりょく}の {成果|せいか}（　）。",
+        "options": [
+          "に ほかならない",
+          "っこない",
+          "に かかわらず",
+          "に {応|おう}じて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đỗ được chính là thành quả của nỗ lực mỗi ngày: 成果にほかならない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{私|わたし}が {注意|ちゅうい}するのは、あなたの ことを {思|おも}って いる（　）。",
+        "options": [
+          "に ほかならない から",
+          "からに ならない",
+          "からに ほかならない",
+          "からに ほか ない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nhấn mạnh lý do: 思っているからにほかならない (chính là vì nghĩ cho bạn)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{言葉|ことば}は {文化|ぶんか}そのもの（　）。",
+        "options": [
+          "が ほかならない",
+          "に ほかならない",
+          "に ほかに ない",
+          "を ほかならない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Ngôn ngữ chính là văn hóa: N + にほかならない."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {町|まち}が {有名|ゆうめい}に なったのは、＿＿＿ ★ ＿＿＿ ＿＿＿。",
+        "options": [
+          "に ほかならない",
+          "{住民|じゅうみん}の",
+          "あった から",
+          "{努力|どりょく}が"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この町が有名になったのは、住民の 努力が あったから にほかならない (Thị trấn nổi tiếng chính là nhờ nỗ lực của người dân). Ô ★ là 努力が.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-suginai",
+    "pattern": "〜に過ぎない",
+    "meaning_vi": "Chỉ là …, chẳng qua chỉ là …",
+    "formation": "N / V thể thường + に過ぎない",
+    "explanation_md": "Nhấn mạnh **chỉ ở mức đó, không hơn** (thường là mức thấp, ít, không quan trọng): これは {私|わたし}の {個人的|こじんてき}な {意見|いけん}**に過ぎない** (Đây chỉ là ý kiến cá nhân của tôi).\n\nHay đi với số lượng nhỏ: {参加者|さんかしゃ}は {十人|じゅうにん}**に過ぎなかった** (Người tham gia chỉ có mười người).",
+    "nuance_md": "Văn viết. Gần nghĩa でしかない (đánh giá thấp rõ hơn).",
+    "examples": [
+      {
+        "ja": "{合格|ごうかく}したのは {受験者|じゅけんしゃ}の {一割|いちわり}に {過|す}ぎない。",
+        "vi": "Người đỗ chỉ chiếm một phần mười số thí sinh."
+      },
+      {
+        "ja": "それは うわさに {過|す}ぎないから、{気|き}に しないで。",
+        "vi": "Đó chỉ là tin đồn thôi, đừng bận tâm."
+      },
+      {
+        "ja": "{私|わたし}は {言|い}われた ことを した に {過|す}ぎません。",
+        "vi": "Tôi chỉ làm những gì được bảo thôi."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-de-shika-nai",
+        "pattern": "〜でしかない",
+        "note_vi": "でしかない nhấn mạnh đánh giá thấp hơn; に過ぎない trung tính hơn, hay dùng với số lượng."
+      },
+      {
+        "slug": "n2-ni-hoka-naranai",
+        "pattern": "〜にほかならない",
+        "note_vi": "にほかならない là “chính là” (khẳng định mạnh); に過ぎない là “chỉ là”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本語|にほんご}が {話|はな}せると いっても、{簡単|かんたん}な {挨拶|あいさつ}が できる（　）。",
+        "options": [
+          "に {違|ちが}いない",
+          "に {過|す}ぎない",
+          "に ほかならない",
+          "に {限|かぎ}る"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nói là nói được tiếng Nhật nhưng chỉ chào hỏi đơn giản được thôi: できるに過ぎない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {話|はなし}は {作|つく}り{話|ばなし}（　）。{本当|ほんとう}の ことでは ない。",
+        "options": [
+          "に {限|かぎ}らず",
+          "に かかわる",
+          "に {応|おう}じて",
+          "に {過|す}ぎない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu chuyện này chỉ là bịa đặt: 作り話に過ぎない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会議|かいぎ}に {参加|さんか}したのは、{社員|しゃいん}の {半分|はんぶん}に（　）。",
+        "options": [
+          "{過|す}ぎなかった",
+          "{過|す}ぎた",
+          "{過|す}ぎて いた",
+          "{過|す}ぎる ところだった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Người dự họp chỉ là một nửa số nhân viên: 半分に過ぎなかった."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{私|わたし}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {過|す}ぎません。",
+        "options": [
+          "ことを",
+          "した に",
+          "{言|い}われた",
+          "{上司|じょうし}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 私は 上司に 言われた ことを したに 過ぎません (Tôi chỉ làm theo lời cấp trên thôi). Ô ★ là 言われた.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-koshita-koto-wa-nai",
+    "pattern": "〜に越したことはない",
+    "meaning_vi": "… là tốt nhất, … thì tốt hơn cả",
+    "formation": "V thể từ điển / A い / A な (である) / N (である) + に越したことはない",
+    "explanation_md": "Nêu **lẽ thường: làm như vậy là tốt nhất** (dù không bắt buộc): {健康|けんこう}の ためには、{早|はや}く {寝|ね}る**に越したことはない** (Vì sức khỏe thì ngủ sớm là tốt nhất).\n\nHay dùng: {安|やす}いに{越|こ}したことはない, {用心|ようじん}するに{越|こ}したことはない.",
+    "nuance_md": "Là nhận định chung theo lẽ thường, khác に限る (ý kiến chủ quan). Vế sau hay có が, けれど: 〜に越したことはないが、〜.",
+    "examples": [
+      {
+        "ja": "{旅行|りょこう}の {荷物|にもつ}は {少|すく}ない に {越|こ}した ことは ない。",
+        "vi": "Hành lý du lịch thì càng ít càng tốt."
+      },
+      {
+        "ja": "{家賃|やちん}は {安|やす}い に {越|こ}した ことは ないが、{駅|えき}から {遠|とお}すぎるのは {困|こま}る。",
+        "vi": "Tiền thuê nhà rẻ thì tốt nhất, nhưng xa ga quá thì cũng khổ."
+      },
+      {
+        "ja": "{念|ねん}の ため、{確認|かくにん}して おく に {越|こ}した ことは ない。",
+        "vi": "Để chắc chắn thì kiểm tra trước vẫn là tốt nhất."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-kagiru",
+        "pattern": "〜に限る",
+        "note_vi": "に限る là ý kiến chủ quan mạnh mẽ “… là nhất”; に越したことはない là lẽ thường chung."
+      },
+      {
+        "slug": "n3-koto-da",
+        "pattern": "〜ことだ",
+        "note_vi": "ことだ là lời khuyên trực tiếp cho người nghe; に越したことはない là nhận định chung."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}の {準備|じゅんび}は {早|はや}く {始|はじ}める（　）。",
+        "options": [
+          "に ほかならない",
+          "どころでは ない",
+          "に {越|こ}した ことは ない",
+          "に {過|す}ぎない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chuẩn bị thi thì bắt đầu sớm là tốt nhất: 始めるに越したことはない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{安全|あんぜん}な {方法|ほうほう}を {選|えら}ぶ（　）ことは ない。",
+        "options": [
+          "に {越|こ}した",
+          "を {越|こ}した",
+          "に {越|こ}す",
+          "が {越|こ}した"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cấu trúc cố định: V + に越したことはない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{薬|くすり}は {飲|の}まないで {治|なお}る に {越|こ}した ことは ない（　）。",
+        "options": [
+          "から、{絶対|ぜったい}に {飲|の}んでは いけない",
+          "ので、{毎日|まいにち} {飲|の}みなさい",
+          "し、{薬|くすり}は {体|からだ}に いい",
+          "が、{熱|ねつ}が {高|たか}い {時|とき}は {飲|の}んだ ほうが いい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Thường nối bằng が: khỏi bệnh mà không cần uống thuốc là tốt nhất, nhưng sốt cao thì nên uống."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{地震|じしん}に ＿＿＿ ★ ＿＿＿ ＿＿＿ ない。",
+        "options": [
+          "に {越|こ}した",
+          "{準備|じゅんび}して おく",
+          "ことは",
+          "{備|そな}えて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 地震に 備えて 準備しておく に越した ことは ない (Chuẩn bị sẵn để phòng động đất là tốt nhất). Ô ★ là 準備しておく.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-kotaete",
+    "pattern": "〜にこたえて",
+    "meaning_vi": "Đáp lại, đáp ứng (kỳ vọng, yêu cầu)",
+    "formation": "N + にこたえて / にこたえ; N + にこたえる + N",
+    "explanation_md": "Diễn tả **hành động để đáp lại kỳ vọng, yêu cầu, sự ủng hộ** của người khác: ファンの {声援|せいえん}**にこたえて**、{選手|せんしゅ}は {手|て}を {振|ふ}った (Đáp lại sự cổ vũ của người hâm mộ, cầu thủ vẫy tay).\n\nN thường là: {期待|きたい}, {要望|ようぼう}, {希望|きぼう}, {声援|せいえん}, リクエスト.",
+    "nuance_md": "Viết bằng kanji: に{応|こた}えて (cùng chữ 応 với に応じて nhưng đọc khác).",
+    "examples": [
+      {
+        "ja": "お{客様|きゃくさま}の {要望|ようぼう}に こたえて、{営業時間|えいぎょうじかん}を {延長|えんちょう}しました。",
+        "vi": "Đáp ứng mong muốn của khách hàng, chúng tôi đã kéo dài giờ mở cửa."
+      },
+      {
+        "ja": "{両親|りょうしん}の {期待|きたい}に こたえる ために、{一生懸命|いっしょうけんめい} {勉強|べんきょう}した。",
+        "vi": "Để đáp lại kỳ vọng của bố mẹ, tôi đã học hết sức."
+      },
+      {
+        "ja": "アンコールに こたえて、{歌手|かしゅ}は もう {一曲|いっきょく} {歌|うた}った。",
+        "vi": "Đáp lại tiếng hô encore, ca sĩ hát thêm một bài."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-oujite",
+        "pattern": "〜に応じて",
+        "note_vi": "に応じて là “tương ứng, tùy theo”; にこたえて là “đáp lại kỳ vọng, yêu cầu”."
+      },
+      {
+        "slug": "n2-ni-sotte",
+        "pattern": "〜に沿って",
+        "note_vi": "に沿って là “theo (mong muốn, kế hoạch)”; にこたえて nhấn mạnh hành động đáp lại."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{観客|かんきゃく}の {拍手|はくしゅ}（　）、{歌手|かしゅ}は もう {一度|いちど} {舞台|ぶたい}に {出|で}て きた。",
+        "options": [
+          "に こたえて",
+          "に {反|はん}して",
+          "に かけては",
+          "に {先立|さきだ}って"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đáp lại tràng pháo tay của khán giả, ca sĩ lại ra sân khấu: 拍手にこたえて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{市民|しみん}の {声|こえ}に（　）、{市|し}は {新|あたら}しい {公園|こうえん}を {作|つく}った。",
+        "options": [
+          "こたえた",
+          "こたえ の",
+          "こたえて",
+          "こたえる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nối với vế sau bằng にこたえて (đáp ứng tiếng nói của người dân)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{監督|かんとく}の {期待|きたい}に こたえ、（　）。",
+        "options": [
+          "{彼|かれ}は {期待|きたい}されたい",
+          "{彼|かれ}は {見事|みごと}に ゴールを {決|き}めた",
+          "{彼|かれ}は {試合|しあい}に {出|で}なかった",
+          "{監督|かんとく}は {彼|かれ}に {期待|きたい}した"
+        ],
+        "answer": 1,
+        "explanation_vi": "Đáp lại kỳ vọng của huấn luyện viên, anh ấy đã ghi bàn tuyệt đẹp."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{利用者|りようしゃ}の ★ ＿＿＿ ＿＿＿ ＿＿＿ なりました。",
+        "options": [
+          "{図書館|としょかん}は",
+          "こたえて、",
+          "{夜|よる}も {開館|かいかん}する ことに",
+          "{要望|ようぼう}に"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 利用者の 要望に こたえて、図書館は 夜も開館することに なりました (Đáp ứng mong muốn của người dùng, thư viện sẽ mở cửa cả buổi tối). Ô ★ là 要望に.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-tomonatte",
+    "pattern": "〜に伴って",
+    "meaning_vi": "Cùng với …, kéo theo …",
+    "formation": "N / V thể từ điển + に伴って / に伴い; に伴う + N",
+    "explanation_md": "Diễn tả **khi A thay đổi / xảy ra thì B cũng thay đổi / xảy ra theo**: {人口|じんこう}の {増加|ぞうか}**に伴って**、{住宅|じゅうたく}が {不足|ふそく}して きた (Cùng với việc dân số tăng, nhà ở bắt đầu thiếu).\n\nBổ nghĩa danh từ: 〜に{伴|ともな}う N ({地震|じしん}に{伴|ともな}う {津波|つなみ}: sóng thần kèm theo động đất).",
+    "nuance_md": "Văn viết, trang trọng. Gần nghĩa につれて, とともに nhưng に伴って nhấn mạnh quan hệ kéo theo, hay dùng cho thay đổi xã hội, sự kiện lớn.",
+    "examples": [
+      {
+        "ja": "{経済|けいざい}の {発展|はってん}に {伴|ともな}って、{環境問題|かんきょうもんだい}が {深刻|しんこく}に なった。",
+        "vi": "Cùng với sự phát triển kinh tế, vấn đề môi trường trở nên nghiêm trọng."
+      },
+      {
+        "ja": "{台風|たいふう}の {接近|せっきん}に {伴|ともな}い、{電車|でんしゃ}が {運休|うんきゅう}する。",
+        "vi": "Do bão đến gần, tàu điện sẽ tạm ngừng chạy."
+      },
+      {
+        "ja": "{引|ひ}っ{越|こ}しに {伴|ともな}う {手続|てつづ}きは {意外|いがい}と {多|おお}い。",
+        "vi": "Thủ tục đi kèm việc chuyển nhà nhiều ngoài dự đoán."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-tsurete",
+        "pattern": "〜につれて",
+        "note_vi": "につれて là thay đổi song song dần dần; に伴って nhấn mạnh quan hệ kéo theo, trang trọng hơn."
+      },
+      {
+        "slug": "n3-to-tomo-ni",
+        "pattern": "〜とともに",
+        "note_vi": "とともに nghĩa rộng (cùng với, đồng thời); に伴って chỉ quan hệ thay đổi kéo theo."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{高齢化|こうれいか}（　）、{医療費|いりょうひ}が {増|ふ}え{続|つづ}けて いる。",
+        "options": [
+          "を {問|と}わず",
+          "に {伴|ともな}って",
+          "に {反|はん}して",
+          "に かけては"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cùng với già hóa dân số, chi phí y tế tiếp tục tăng: 高齢化に伴って."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{工事|こうじ}に（　）{騒音|そうおん}に ついて、{住民|じゅうみん}から {苦情|くじょう}が {出|で}た。",
+        "options": [
+          "{伴|ともな}って",
+          "{伴|ともな}い",
+          "{伴|ともな}った から",
+          "{伴|ともな}う"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bổ nghĩa cho danh từ 騒音 nên dùng に伴う (tiếng ồn do thi công)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会社|かいしゃ}の {移転|いてん}に {伴|ともな}い、（　）。",
+        "options": [
+          "{電話番号|でんわばんごう}が {変|か}わります",
+          "{移転|いてん}したいです",
+          "{会社|かいしゃ}を {見学|けんがく}しましょう",
+          "{移転|いてん}は まだです"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thay đổi kéo theo việc chuyển văn phòng: số điện thoại sẽ thay đổi."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "インターネットの ＿＿＿ ★ ＿＿＿ ＿＿＿ {増|ふ}えて いる。",
+        "options": [
+          "ネットでの",
+          "トラブルも",
+          "{伴|ともな}って、",
+          "{普及|ふきゅう}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: インターネットの 普及に 伴って、ネットでの トラブルも 増えている (Cùng với sự phổ biến của Internet, rắc rối trên mạng cũng tăng). Ô ★ là 伴って、.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-watatte",
+    "pattern": "〜にわたって",
+    "meaning_vi": "Suốt, trải khắp (phạm vi thời gian, không gian)",
+    "formation": "N + にわたって / にわたり; N + にわたる + N",
+    "explanation_md": "Diễn tả **sự việc trải dài trên toàn bộ một phạm vi rộng** (thời gian, không gian, số lần, lĩnh vực): {会議|かいぎ}は {五時間|ごじかん}**にわたって** {続|つづ}いた (Cuộc họp kéo dài suốt năm tiếng).\n\nBổ nghĩa danh từ: 〜にわたる N ({三日間|みっかかん}にわたる {祭|まつ}り: lễ hội kéo dài ba ngày).",
+    "nuance_md": "N thường là khoảng có độ lớn: {長年|ながねん}, {全国|ぜんこく}, {広範囲|こうはんい}, {十年|じゅうねん}, {何度|なんど}. Khác から〜にかけて (khoảng từ … đến …, mơ hồ).",
+    "examples": [
+      {
+        "ja": "{三日間|みっかかん}に わたって、{国際会議|こくさいかいぎ}が {開|ひら}かれた。",
+        "vi": "Hội nghị quốc tế được tổ chức suốt ba ngày."
+      },
+      {
+        "ja": "{台風|たいふう}の {影響|えいきょう}で、{広|ひろ}い {範囲|はんい}に わたって {停電|ていでん}した。",
+        "vi": "Do ảnh hưởng của bão, mất điện trên diện rộng."
+      },
+      {
+        "ja": "{彼|かれ}は {十年|じゅうねん}に わたる {研究|けんきゅう}の {結果|けっか}を {発表|はっぴょう}した。",
+        "vi": "Anh ấy công bố kết quả nghiên cứu kéo dài mười năm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-kara-ni-kakete",
+        "pattern": "〜から〜にかけて",
+        "note_vi": "から〜にかけて là khoảng “từ … đến …” (mơ hồ); にわたって nhấn mạnh toàn bộ phạm vi rộng."
+      },
+      {
+        "slug": "n3-wo-tsuujite",
+        "pattern": "〜を通じて / 〜を通して",
+        "note_vi": "を通じて là “suốt (thời gian)” hoặc “thông qua”; にわたって nhấn mạnh quy mô."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{手術|しゅじゅつ}は {十時間|じゅうじかん}（　）{行|おこな}われた。",
+        "options": [
+          "に {沿|そ}って",
+          "に つき",
+          "に わたって",
+          "に かけて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Ca phẫu thuật kéo dài suốt mười tiếng: 十時間にわたって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{関東地方|かんとうちほう}の {広|ひろ}い {範囲|はんい}に（　）、{大雪|おおゆき}が {降|ふ}った。",
+        "options": [
+          "わたって",
+          "わたる",
+          "わたった",
+          "わたり の"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho động từ 降った nên dùng にわたって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{二度|にど}に わたる {話|はな}し{合|あ}いの {結果|けっか}、（　）。",
+        "options": [
+          "{話|はな}し{合|あ}いを {始|はじ}めよう",
+          "{話|はな}し{合|あ}いたい",
+          "{話|はな}し{合|あ}って ください",
+          "{両社|りょうしゃ}は {合意|ごうい}した"
+        ],
+        "answer": 3,
+        "explanation_vi": "Sau hai lần đàm phán, hai công ty đã đạt được thỏa thuận."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {祭|まつ}りは ＿＿＿ ＿＿＿ ＿＿＿ ★ {続|つづ}いて きた。",
+        "options": [
+          "に わたって、",
+          "{途切|とぎ}れる ことなく",
+          "{三百年|さんびゃくねん}",
+          "{一度|いちど}も"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: この祭りは 三百年 にわたって、一度も 途切れることなく 続いてきた (Lễ hội này đã kéo dài suốt ba trăm năm chưa một lần gián đoạn). Ô ★ là 途切れることなく.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

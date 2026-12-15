@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n1-nari-soon",
+    "pattern": "〜なり (vừa mới)",
+    "meaning_vi": "Vừa mới … thì liền …",
+    "formation": "V từ điển + なり",
+    "explanation_md": "**Ngay sau hành động ở vế trước, một hành động bất ngờ, khác thường xảy ra**: {彼|かれ}は {家|いえ}に {帰|かえ}る**なり**、{部屋|へや}に {閉|と}じこもって しまった (Anh ấy vừa về đến nhà là nhốt mình trong phòng).",
+    "nuance_md": "Chủ ngữ hai vế là một người (ngôi thứ ba). Không dùng cho bản thân người nói, không dùng vế sau ý chí, mệnh lệnh. Khác なり〜なり (hoặc … hoặc).",
+    "examples": [
+      {
+        "ja": "{娘|むすめ}は {電話|でんわ}を {切|き}る なり、{泣|な}き{出|だ}した。",
+        "vi": "Con gái vừa cúp máy là òa khóc."
+      },
+      {
+        "ja": "{部長|ぶちょう}は {報告書|ほうこくしょ}を {読|よ}む なり、{顔色|かおいろ}を {変|か}えた。",
+        "vi": "Trưởng phòng vừa đọc báo cáo là biến sắc."
+      },
+      {
+        "ja": "{彼|かれ}は {私|わたし}の {顔|かお}を {見|み}る なり、{大声|おおごえ}で {笑|わら}い{出|だ}した。",
+        "vi": "Anh ta vừa nhìn thấy mặt tôi là cười phá lên."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-ga-hayai-ka",
+        "pattern": "〜が早いか",
+        "note_vi": "Cùng nghĩa “vừa … thì”; なり nhấn mạnh hành động bất ngờ của cùng một người."
+      },
+      {
+        "slug": "n1-ya-ina-ya",
+        "pattern": "〜や否や",
+        "note_vi": "や否や có thể có hai chủ ngữ khác nhau; なり thường cùng một chủ ngữ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{父|ちち}は {新聞|しんぶん}を {広|ひろ}げる（　）、「なんだ、これは」と {叫|さけ}んだ。",
+        "options": [
+          "なり",
+          "なりに",
+          "なりとも",
+          "ならでは"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bố vừa mở báo là hét lên: V từ điển + なり."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {部屋|へや}に {入|はい}る なり、（　）。",
+        "options": [
+          "{窓|まど}を {開|あ}けて ください",
+          "{窓|まど}を {開|あ}けたい",
+          "{窓|まど}を {全部|ぜんぶ} {開|あ}け{放|はな}った",
+          "{窓|まど}を {開|あ}けよう と {思|おも}う"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau là hành động thực tế của người thứ ba, không phải ý chí, mệnh lệnh."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{弟|おとうと}は {夕飯|ゆうはん}を {食|た}べ{終|お}わる（　）、{遊|あそ}びに {出|で}かけて しまった。",
+        "options": [
+          "たる",
+          "なり",
+          "かたわら",
+          "ずくめ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Em trai vừa ăn tối xong là đi chơi ngay."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{客|きゃく}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {払|はら}わずに {出|で}て いった。",
+        "options": [
+          "{一口|ひとくち} {食|た}べる なり",
+          "お{金|かね}も",
+          "{料理|りょうり}を",
+          "{顔|かお}を しかめ、"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 客は 料理を 一口食べるなり 顔をしかめ、お金も 払わずに出ていった (Vị khách vừa ăn một miếng là nhăn mặt, bỏ đi không trả tiền). Ô ★ là 顔をしかめ、.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-nari-nari",
+    "pattern": "〜なり〜なり",
+    "meaning_vi": "Hoặc … hoặc … (gợi ý lựa chọn)",
+    "formation": "V từ điển / N + なり + V từ điển / N + なり",
+    "explanation_md": "**Đưa ra vài ví dụ để gợi ý**, ngụ ý “chọn cách nào cũng được, nhưng hãy làm gì đó”: {分|わ}からない ことは、{先生|せんせい}に {聞|き}く**なり**、{辞書|じしょ}で {調|しら}べる**なり**して ください (Chỗ nào không hiểu thì hỏi thầy hoặc tra từ điển đi).",
+    "nuance_md": "Vế sau thường là lời khuyên, đề nghị, mệnh lệnh. Không dùng cho sự việc quá khứ. Hay dùng khi nói với người dưới hoặc ngang hàng.",
+    "examples": [
+      {
+        "ja": "{困|こま}った ときは、{電話|でんわ}する なり メールする なり して ください。",
+        "vi": "Khi gặp khó khăn thì gọi điện hay gửi mail gì đó nhé."
+      },
+      {
+        "ja": "{休|やす}みの {日|ひ}くらい、{映画|えいが}を {見|み}る なり {散歩|さんぽ}する なり して {気分|きぶん}を {変|か}えたら？",
+        "vi": "Ít ra ngày nghỉ thì xem phim hay đi dạo gì đó cho đổi không khí?"
+      },
+      {
+        "ja": "コーヒーなり お{茶|ちゃ}なり、{好|す}きな ものを {飲|の}んで ください。",
+        "vi": "Cà phê hay trà, cứ uống thứ anh thích."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-to-ii-to-ii",
+        "pattern": "〜といい〜といい",
+        "note_vi": "といい〜といい là “cả … lẫn” để đánh giá; なり〜なり là “hoặc … hoặc” để gợi ý hành động."
+      },
+      {
+        "slug": "n2-yara-yara",
+        "pattern": "〜やら〜やら",
+        "note_vi": "やら〜やら là liệt kê sự việc đã xảy ra; なり〜なり là gợi ý cho tương lai."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{熱|ねつ}が あるなら、{病院|びょういん}へ {行|い}く（　）{薬|くすり}を {飲|の}む なり しなさい。",
+        "options": [
+          "がてら",
+          "なり",
+          "やら",
+          "とか {言|い}って"
+        ],
+        "answer": 1,
+        "explanation_vi": "Gợi ý lựa chọn: đi viện hoặc uống thuốc → なり〜なり."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{意見|いけん}が あるなら、{会議|かいぎ}で {言|い}う なり {文書|ぶんしょ}で {出|だ}す なり（　）。",
+        "options": [
+          "した",
+          "して いた",
+          "したかった",
+          "すれば いい"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là lời khuyên: なり〜なりすればいい. Không dùng cho quá khứ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{東京|とうきょう}なり {大阪|おおさか}なり、（　）。",
+        "options": [
+          "{好|す}きな {所|ところ}で {働|はたら}けば いい",
+          "{去年|きょねん} {両方|りょうほう} {行|い}った",
+          "どちらも {行|い}った ことが ない",
+          "{大阪|おおさか}の ほうが {大|おお}きい"
+        ],
+        "answer": 0,
+        "explanation_vi": "Gợi ý chọn một: Tokyo hay Osaka, làm ở đâu thích là được."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{部屋|へや}が {暑|あつ}いなら、{窓|まど}を {開|あ}ける なり ＿＿＿ ＿＿＿ ★ ＿＿＿ いいのに。",
+        "options": [
+          "つける",
+          "エアコンを",
+          "なり",
+          "すれば"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 部屋が暑いなら、窓を開けるなり エアコンを つける なり すれば いいのに (Phòng nóng thì mở cửa sổ hay bật điều hòa đi chứ). Ô ★ là なり.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-nari-ni",
+    "pattern": "〜なりに / 〜なりの",
+    "meaning_vi": "Theo cách của …, tương xứng với …",
+    "formation": "N / V thể thường / A + なりに / なりの + N",
+    "explanation_md": "**Trong phạm vi, khả năng hạn chế của N, theo cách tương xứng với N**: {子|こ}ども**なりに** {親|おや}の ことを {心配|しんぱい}して いる (Trẻ con cũng lo cho bố mẹ theo cách của trẻ con).\n\n**{私|わたし}なりの {考|かんが}え** (suy nghĩ riêng của tôi), **{安|やす}い なりに** (rẻ thì rẻ nhưng cũng tương xứng).",
+    "nuance_md": "Ngụ ý N không hoàn hảo, có giới hạn, nhưng đã cố gắng trong khả năng đó. Không dùng để nói về người trên (×社長なりに).",
+    "examples": [
+      {
+        "ja": "{私|わたし}なりに {頑張|がんば}った つもりです。",
+        "vi": "Tôi nghĩ mình đã cố gắng theo cách của mình."
+      },
+      {
+        "ja": "{新人|しんじん}には {新人|しんじん}なりの {良|よ}さが ある。",
+        "vi": "Người mới cũng có điểm tốt riêng của người mới."
+      },
+      {
+        "ja": "{狭|せま}い なりに、{工夫|くふう}すれば {快適|かいてき}に {暮|く}らせる。",
+        "vi": "Chật thì chật nhưng khéo bố trí thì vẫn sống thoải mái."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-rashii-typical",
+        "pattern": "〜らしい (đúng chất)",
+        "note_vi": "らしい là “đúng chất, đúng kiểu” (khen); なりに là “trong khả năng hạn chế của”."
+      },
+      {
+        "slug": "n2-ni-oujite",
+        "pattern": "〜に応じて",
+        "note_vi": "に応じて là “tương ứng với (thay đổi theo)”; なりに nhấn mạnh cố gắng trong giới hạn của bản thân."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{結果|けっか}は よくなかったが、{彼|かれ}は {彼|かれ}（　）{精一杯|せいいっぱい} {努力|どりょく}した。",
+        "options": [
+          "なくして",
+          "ながらに",
+          "なりに",
+          "ならでは"
+        ],
+        "answer": 2,
+        "explanation_vi": "Anh ấy đã cố hết sức theo khả năng của mình: 彼なりに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {問題|もんだい}に ついては、{私|わたし}（　）{考|かんが}えが あります。",
+        "options": [
+          "なりの",
+          "ならではの",
+          "あっての",
+          "たる"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tôi có suy nghĩ riêng của mình: 私なりの考え."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{給料|きゅうりょう}が {少|すく}ない なりに、（　）。",
+        "options": [
+          "{好|す}きな だけ お{金|かね}を {使|つか}う",
+          "{給料|きゅうりょう}は {多|おお}い",
+          "{全然|ぜんぜん} {生活|せいかつ}できない",
+          "{工夫|くふう}して {貯金|ちょきん}して いる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Lương ít thì ít nhưng vẫn xoay xở tiết kiệm (cố gắng trong giới hạn)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもは ＿＿＿ ＿＿＿ ★ ＿＿＿ いる ものだ。",
+        "options": [
+          "{子|こ}ども",
+          "{親|おや}の {苦労|くろう}を",
+          "なりに",
+          "{理解|りかい}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 子どもは 子ども なりに 親の苦労を 理解して いるものだ (Trẻ con cũng hiểu nỗi vất vả của cha mẹ theo cách của trẻ con). Ô ★ là 親の苦労を.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-atte",
+    "pattern": "〜にあって",
+    "meaning_vi": "Ở trong (hoàn cảnh, vị trí đặc biệt) …",
+    "formation": "N + にあって (は / も)",
+    "explanation_md": "**Ở trong một hoàn cảnh, thời đại, vị trí đặc biệt** thì …: {不況|ふきょう}の {時代|じだい}**にあって**、この {会社|かいしゃ}は {成長|せいちょう}を {続|つづ}けて いる (Ở thời kỳ suy thoái, công ty này vẫn tiếp tục tăng trưởng).\n\n**にあっては**: trong hoàn cảnh đó thì (đương nhiên); **にあっても**: dù trong hoàn cảnh đó vẫn.",
+    "nuance_md": "Văn viết, trang trọng hơn で / において. N là hoàn cảnh đặc biệt: 非常時, 異国, 極限状態, 現代社会, 責任ある立場.",
+    "examples": [
+      {
+        "ja": "{非常時|ひじょうじ}にあっては、{冷静|れいせい}な {判断|はんだん}が {求|もと}められる。",
+        "vi": "Trong tình huống khẩn cấp, cần có phán đoán bình tĩnh."
+      },
+      {
+        "ja": "{彼|かれ}は {異国|いこく}の {地|ち}にあっても、{故郷|こきょう}の {言葉|ことば}を {忘|わす}れなかった。",
+        "vi": "Dù ở nơi đất khách, anh ấy vẫn không quên tiếng quê hương."
+      },
+      {
+        "ja": "{情報|じょうほう}が あふれる {現代|げんだい}にあって、{正|ただ}しい {情報|じょうほう}を {選|えら}ぶ {力|ちから}は {重要|じゅうよう}だ。",
+        "vi": "Trong thời hiện đại tràn ngập thông tin, khả năng chọn thông tin đúng rất quan trọng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-oite",
+        "pattern": "〜において",
+        "note_vi": "において chỉ nơi chốn, lĩnh vực chung; にあって nhấn mạnh hoàn cảnh đặc biệt."
+      },
+      {
+        "slug": "n2-ni-atatte",
+        "pattern": "〜にあたって",
+        "note_vi": "にあたって là “nhân dịp, khi bắt đầu”; にあって là “ở trong hoàn cảnh”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{戦争|せんそう}という {極限|きょくげん}{状態|じょうたい}（　）、{人々|ひとびと}は {助|たす}け{合|あ}って {生|い}きた。",
+        "options": [
+          "に あって",
+          "に あたって",
+          "に かけて",
+          "に そくして"
+        ],
+        "answer": 0,
+        "explanation_vi": "Trong hoàn cảnh cực đoan chiến tranh: にあって."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{責任|せきにん}ある {立場|たちば}に あっては、（　）。",
+        "options": [
+          "{発言|はつげん}を しよう",
+          "{昨日|きのう} {発言|はつげん}した",
+          "{軽率|けいそつ}な {発言|はつげん}は {慎|つつし}む べきだ",
+          "{何|なに}を {言|い}っても かまわない"
+        ],
+        "answer": 2,
+        "explanation_vi": "にあっては + điều đương nhiên phải làm trong hoàn cảnh đó."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{物価|ぶっか}が {上|あ}がり{続|つづ}ける {中|なか}に（　）も、この {店|みせ}は {値段|ねだん}を {据|す}え{置|お}いて いる。",
+        "options": [
+          "わたって",
+          "あって",
+          "あたって",
+          "かけて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Dù trong lúc giá cả tăng mãi: 中にあっても."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{激動|げきどう}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {守|まも}り{続|つづ}けた。",
+        "options": [
+          "{彼|かれ}は",
+          "{信念|しんねん}を",
+          "{時代|じだい}に あって、",
+          "{自分|じぶん}の"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 激動の 時代にあって、彼は 自分の 信念を 守り続けた (Giữa thời đại biến động, ông ấy vẫn giữ vững niềm tin của mình). Ô ★ là 自分の.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-itatte",
+    "pattern": "〜に至って / 〜に至っては / 〜に至る(まで)",
+    "meaning_vi": "Đến mức …; đến khi … (mới); đến cả …",
+    "formation": "N / V từ điển + に至って(は) / に至る / に至るまで",
+    "explanation_md": "- **に至って(はじめて)**: phải đến tình trạng nghiêm trọng đó **mới** …: {死者|ししゃ}が {出|で}る**に至って**、{国|くに}は やっと {対策|たいさく}を {始|はじ}めた.\n- **に至っては**: nêu **ví dụ cực đoan nhất** trong một nhóm: {弟|おとうと}**に至っては**、{一度|いちど}も {来|こ}なかった.\n- **に至るまで**: “cho đến cả”: {子|こ}どもから {老人|ろうじん}**に至るまで**.",
+    "nuance_md": "Văn viết. に至っては thường mang ý tiêu cực, chê trách.",
+    "examples": [
+      {
+        "ja": "{会社|かいしゃ}が {倒産|とうさん}する に {至|いた}って、{社長|しゃちょう}は やっと {責任|せきにん}を {認|みと}めた。",
+        "vi": "Đến khi công ty phá sản, giám đốc mới chịu nhận trách nhiệm."
+      },
+      {
+        "ja": "{家族|かぞく}は みんな {野菜|やさい}が {嫌|きら}いだ。{父|ちち}に {至|いた}っては、{一口|ひとくち}も {食|た}べない。",
+        "vi": "Cả nhà đều ghét rau. Bố tôi thì đến một miếng cũng không ăn."
+      },
+      {
+        "ja": "この {店|みせ}は {食器|しょっき}から {家具|かぐ}に {至|いた}るまで、{全部|ぜんぶ} {手作|てづく}りだ。",
+        "vi": "Quán này từ bát đĩa cho đến đồ đạc đều làm thủ công."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-to-mo-naru-to",
+        "pattern": "〜ともなると",
+        "note_vi": "ともなると là mốc cao kéo theo thay đổi đương nhiên; に至っては là ví dụ cực đoan nhất trong nhóm."
+      },
+      {
+        "slug": "n2-sue-ni",
+        "pattern": "〜末(に)",
+        "note_vi": "末に là kết quả sau quá trình dài; に至って là “phải đến tình trạng đó mới”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{被害|ひがい}が {全国|ぜんこく}に {広|ひろ}がる（　）、{政府|せいふ}は ようやく {調査|ちょうさ}に {乗|の}り{出|だ}した。",
+        "options": [
+          "に {足|た}る",
+          "に {至|いた}って",
+          "に {先駆|さきが}けて",
+          "に {即|そく}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Phải đến khi thiệt hại lan khắp nước, chính phủ mới vào cuộc: に至って."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この クラスの {学生|がくせい}は {遅刻|ちこく}が {多|おお}い。{田中|たなか}さん（　）、{一度|いちど}も {時間|じかん}{通|どお}りに {来|き}た ことが ない。",
+        "options": [
+          "に {至|いた}るまで",
+          "に ひきかえ",
+          "に {即|そく}して",
+          "に {至|いた}っては"
+        ],
+        "answer": 3,
+        "explanation_vi": "Ví dụ cực đoan nhất: riêng Tanaka thì chưa lần nào đến đúng giờ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {図書館|としょかん}には、{古|ふる}い {文献|ぶんけん}から {最新|さいしん}の {雑誌|ざっし}（　）、あらゆる {資料|しりょう}が そろって いる。",
+        "options": [
+          "に {至|いた}るまで",
+          "に {至|いた}っては",
+          "に して",
+          "に あって"
+        ],
+        "answer": 0,
+        "explanation_vi": "から〜に至るまで: từ tài liệu cổ cho đến cả tạp chí mới nhất."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{問題|もんだい}が ＿＿＿ ＿＿＿ ★ ＿＿＿ {気|き}づいた。",
+        "options": [
+          "{大|おお}きく なる に {至|いた}って",
+          "ここまで",
+          "{初|はじ}めて",
+          "{事|こと}の {重大|じゅうだい}さに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 問題が ここまで 大きくなるに至って 初めて 事の重大さに 気づいた (Vấn đề lớn đến mức này mới nhận ra tính nghiêm trọng). Ô ★ là 初めて.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-kakatte-iru",
+    "pattern": "〜にかかっている",
+    "meaning_vi": "Phụ thuộc vào …, tùy thuộc ở …",
+    "formation": "N / 〜か(どうか) + にかかっている",
+    "explanation_md": "**Kết quả, thành bại phụ thuộc hoàn toàn vào N**: {試合|しあい}に {勝|か}てるか どうかは、{選手|せんしゅ}{一人一人|ひとりひとり}の {努力|どりょく}**にかかっている** (Thắng được trận hay không là tùy vào nỗ lực của từng cầu thủ).",
+    "nuance_md": "Hay đi với 〜か(どうか)は〜にかかっている. Gần nghĩa 〜次第だ.",
+    "examples": [
+      {
+        "ja": "{計画|けいかく}が {成功|せいこう}するか どうかは、{君|きみ}の {働|はたら}きに かかって いる。",
+        "vi": "Kế hoạch có thành công hay không là tùy vào cậu."
+      },
+      {
+        "ja": "{会社|かいしゃ}の {将来|しょうらい}は、{若|わか}い {社員|しゃいん}に かかって いる。",
+        "vi": "Tương lai công ty phụ thuộc vào các nhân viên trẻ."
+      },
+      {
+        "ja": "{患者|かんじゃ}の {命|いのち}は {医師|いし}の {判断|はんだん}に かかって いる。",
+        "vi": "Tính mạng bệnh nhân phụ thuộc vào phán đoán của bác sĩ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-shidai-depends",
+        "pattern": "〜次第だ",
+        "note_vi": "次第だ dùng rộng; にかかっている nhấn mạnh đó là yếu tố quyết định duy nhất."
+      },
+      {
+        "slug": "n1-ikan-de",
+        "pattern": "〜いかんで",
+        "note_vi": "いかんで văn viết cứng; にかかっている dùng cả văn nói."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本|にほん}の {未来|みらい}は {教育|きょういく}（　）と {言|い}っても {過言|かごん}では ない。",
+        "options": [
+          "に {即|そく}して いる",
+          "に かまけて いる",
+          "に かかって いる",
+          "に {至|いた}って いる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Tương lai nước Nhật phụ thuộc vào giáo dục: にかかっている."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{合格|ごうかく}できるか どうかは、（　）。",
+        "options": [
+          "これからの {頑張|がんば}りに かかって いる",
+          "{昨日|きのう}に かかって いる",
+          "{合格|ごうかく}に かかって いた",
+          "どこに かかって いるか"
+        ],
+        "answer": 0,
+        "explanation_vi": "〜かどうかは〜にかかっている: tùy vào sự cố gắng từ nay."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この プロジェクトの {成否|せいひ}は、チーム{全員|ぜんいん}の {協力|きょうりょく}に（　）。",
+        "options": [
+          "{至|いた}る",
+          "{足|た}る",
+          "{即|そく}する",
+          "かかって いる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Thành bại của dự án phụ thuộc vào sự hợp tác của cả đội."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{新商品|しんしょうひん}が ＿＿＿ ＿＿＿ ★ ＿＿＿ かかって いる。",
+        "options": [
+          "{売|う}れるか",
+          "{宣伝|せんでん}の",
+          "どうかは",
+          "{効果|こうか}に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 新商品が 売れるか どうかは 宣伝の 効果に かかっている (Sản phẩm mới có bán chạy hay không là tùy vào hiệu quả quảng cáo). Ô ★ là 宣伝の.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-kakotsukete",
+    "pattern": "〜にかこつけて",
+    "meaning_vi": "Viện cớ …, lấy cớ …",
+    "formation": "N + にかこつけて",
+    "explanation_md": "**Lấy N làm cái cớ** (không phải lý do thật) để làm việc mình muốn: {出張|しゅっちょう}**にかこつけて**、{観光|かんこう}を {楽|たの}しんだ (Lấy cớ đi công tác để đi tham quan).",
+    "nuance_md": "Mang ý phê phán: lý do thật khác lý do bề ngoài. Hay đi với 仕事, 病気, 出張, 用事, 雨.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {体調|たいちょう}{不良|ふりょう}に かこつけて、{面倒|めんどう}な {会議|かいぎ}を {欠席|けっせき}した。",
+        "vi": "Anh ta lấy cớ không khỏe để vắng mặt cuộc họp phiền phức."
+      },
+      {
+        "ja": "{子|こ}どもの {勉強|べんきょう}に かこつけて、{自分|じぶん}が {欲|ほ}しい パソコンを {買|か}った。",
+        "vi": "Lấy cớ con học để mua chiếc máy tính mình thích."
+      },
+      {
+        "ja": "{雨|あめ}に かこつけて、{今日|きょう}の {練習|れんしゅう}を さぼった。",
+        "vi": "Viện cớ trời mưa để trốn buổi tập hôm nay."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wo-kikkake-ni",
+        "pattern": "〜をきっかけに",
+        "note_vi": "をきっかけに là “nhân dịp (thật sự là khởi đầu)”; にかこつけて là “lấy cớ” (lý do giả)."
+      },
+      {
+        "slug": "n1-ni-kamakete",
+        "pattern": "〜にかまけて",
+        "note_vi": "にかまけて là “mải mê … mà bỏ bê”; にかこつけて là “viện cớ”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{父|ちち}は {付|つ}き{合|あ}い（　）、{毎晩|まいばん} {飲|の}み{歩|ある}いて いる。",
+        "options": [
+          "に かこつけて",
+          "に かまけて",
+          "に {即|そく}して",
+          "に {至|いた}って"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bố lấy cớ giao tế để đêm nào cũng đi nhậu: にかこつけて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {仕事|しごと}に かこつけて、（　）。",
+        "options": [
+          "{会社|かいしゃ}で {昇進|しょうしん}した",
+          "{仕事|しごと}を {辞|や}めた",
+          "{家事|かじ}を {全然|ぜんぜん} {手伝|てつだ}わない",
+          "{一生懸命|いっしょうけんめい} {働|はたら}いて いる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lấy cớ công việc để không giúp việc nhà (lý do bề ngoài)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{社員|しゃいん}{旅行|りょこう}の {下見|したみ}（　）、{部長|ぶちょう}は {温泉|おんせん}を {楽|たの}しんで きた。",
+        "options": [
+          "に {足|た}る",
+          "に かこつけて",
+          "を {皮切|かわき}りに",
+          "を {限|かぎ}りに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Lấy cớ đi khảo sát trước cho chuyến du lịch công ty để tắm suối nước nóng."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {出|で}かけて いった。",
+        "options": [
+          "{見舞|みま}いに",
+          "{競馬場|けいばじょう}へ",
+          "{友人|ゆうじん}の",
+          "かこつけて"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 彼は 友人の 見舞いに かこつけて 競馬場へ 出かけていった (Anh ta lấy cớ đi thăm bạn ốm để đi trường đua ngựa). Ô ★ là かこつけて.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-kataku-nai",
+    "pattern": "〜にかたくない",
+    "meaning_vi": "Không khó để (tưởng tượng, hiểu) …",
+    "formation": "N (想像, 理解, 察する…) / V từ điển + にかたくない",
+    "explanation_md": "**Dễ dàng tưởng tượng, hiểu được** điều gì: {家族|かぞく}を {失|うしな}った {彼|かれ}の {悲|かな}しみは {想像|そうぞう}**にかたくない** (Nỗi đau mất gia đình của anh ấy thì không khó để tưởng tượng).",
+    "nuance_md": "Rất cố định: 想像にかたくない, 理解にかたくない, 察するにかたくない. かたくない = 難くない.",
+    "examples": [
+      {
+        "ja": "{一人|ひとり}で {三人|さんにん}の {子|こ}どもを {育|そだ}てる {苦労|くろう}は、{想像|そうぞう}に かたくない。",
+        "vi": "Không khó để tưởng tượng nỗi vất vả khi một mình nuôi ba đứa con."
+      },
+      {
+        "ja": "{彼|かれ}が {怒|おこ}った {理由|りゆう}は {理解|りかい}に かたくない。",
+        "vi": "Lý do anh ấy giận không khó để hiểu."
+      },
+      {
+        "ja": "{試合|しあい}に {負|ま}けた {選手|せんしゅ}たちの {悔|くや}しさは、{察|さっ}する に かたくない。",
+        "vi": "Nỗi cay đắng của các cầu thủ thua trận thì dễ dàng cảm thông."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-uru-enai",
+        "pattern": "〜得る / 〜得ない",
+        "note_vi": "得る là “có thể (xảy ra)”; にかたくない là “dễ dàng (tưởng tượng)”, cố định với vài từ."
+      },
+      {
+        "slug": "n2-made-mo-nai",
+        "pattern": "〜までもない",
+        "note_vi": "までもない là “không cần (vì quá rõ)”; にかたくない là “không khó để”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{突然|とつぜん} {職|しょく}を {失|うしな}った {彼|かれ}の {不安|ふあん}は、{想像|そうぞう}（　）。",
+        "options": [
+          "に あたらない",
+          "に かたくない",
+          "に たえない",
+          "に {足|た}らない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nỗi bất an khi mất việc đột ngột thì không khó tưởng tượng: 想像にかたくない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} {深夜|しんや}まで {働|はたら}いて いれば、{体|からだ}を {壊|こわ}すのは {想像|そうぞう}に（　）。",
+        "options": [
+          "たえない",
+          "あたらない",
+          "かかって いる",
+          "かたくない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Làm đến khuya mỗi ngày thì hỏng sức khỏe là điều dễ tưởng tượng."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{親|おや}の {気持|きも}ちを {察|さっ}する（　）。",
+        "options": [
+          "に かたくない",
+          "に たる",
+          "に かまけて",
+          "に {即|そく}して"
+        ],
+        "answer": 0,
+        "explanation_vi": "察するにかたくない: dễ dàng cảm thông tâm trạng cha mẹ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{長年|ながねん}の {夢|ゆめ}が ＿＿＿ ＿＿＿ ★ ＿＿＿ かたくない。",
+        "options": [
+          "ときの {彼|かれ}の",
+          "{叶|かな}った",
+          "{喜|よろこ}びは",
+          "{想像|そうぞう}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 長年の夢が 叶った ときの彼の 喜びは 想像に かたくない (Niềm vui của anh ấy khi giấc mơ nhiều năm thành hiện thực thì không khó tưởng tượng). Ô ★ là 喜びは.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-kamakete",
+    "pattern": "〜にかまけて",
+    "meaning_vi": "Mải mê … (mà bỏ bê việc khác)",
+    "formation": "N + にかまけて",
+    "explanation_md": "**Quá bận rộn, mải mê với N nên bỏ bê việc khác** (thường là việc quan trọng): {仕事|しごと}**にかまけて**、{家族|かぞく}との {時間|じかん}を {大切|たいせつ}に しなかった (Mải mê công việc mà không trân trọng thời gian với gia đình).",
+    "nuance_md": "Mang ý tự trách hoặc phê phán. Vế sau là việc bị bỏ bê: 〜を怠る, 〜しない, 〜がおろそかになる.",
+    "examples": [
+      {
+        "ja": "{忙|いそが}しさに かまけて、{友人|ゆうじん}への {連絡|れんらく}を {怠|おこた}って しまった。",
+        "vi": "Mải bận rộn mà tôi quên liên lạc với bạn bè."
+      },
+      {
+        "ja": "{遊|あそ}びに かまけて、{勉強|べんきょう}が おろそかに なって いる。",
+        "vi": "Mải chơi nên việc học bị lơ là."
+      },
+      {
+        "ja": "{趣味|しゅみ}に かまけて、{部屋|へや}の {掃除|そうじ}を {一|いっ}か{月|げつ}も して いない。",
+        "vi": "Mải mê sở thích mà cả tháng chưa dọn phòng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-ni-kakotsukete",
+        "pattern": "〜にかこつけて",
+        "note_vi": "にかこつけて là “viện cớ”; にかまけて là “mải mê mà bỏ bê”."
+      },
+      {
+        "slug": "n2-bakari-ni",
+        "pattern": "〜ばかりに",
+        "note_vi": "ばかりに là “chỉ vì (một nguyên nhân) mà dẫn đến kết quả xấu”; にかまけて là bận rộn với N nên bỏ bê việc khác."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子育|こそだ}て（　）、{自分|じぶん}の {健康|けんこう}{管理|かんり}を {怠|おこた}って いた。",
+        "options": [
+          "に {即|そく}して",
+          "に かたくなく",
+          "に かまけて",
+          "に かこつけて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Mải nuôi con mà lơ là chăm sóc sức khỏe bản thân: にかまけて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "ゲームに かまけて、（　）。",
+        "options": [
+          "{宿題|しゅくだい}を すっかり {忘|わす}れて いた",
+          "{宿題|しゅくだい}を {早|はや}く {終|お}わらせた",
+          "{成績|せいせき}が {上|あ}がった",
+          "ゲームを やめた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau là việc bị bỏ bê: quên mất bài tập."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日々|ひび}の {雑事|ざつじ}（　）、{本|ほん}を {読|よ}む {時間|じかん}が なかなか {取|と}れない。",
+        "options": [
+          "を {皮切|かわき}りに",
+          "に {至|いた}って",
+          "を {押|お}して",
+          "に かまけて"
+        ],
+        "answer": 3,
+        "explanation_vi": "Mải lo việc vặt hằng ngày nên không có thời gian đọc sách."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼|かれ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ しまった。",
+        "options": [
+          "{仕事|しごと}に",
+          "{健康|けんこう}{診断|しんだん}を",
+          "かまけて",
+          "{受|う}けずに {放|ほう}って おいて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 彼は 仕事に かまけて 健康診断を 受けずに放っておいて しまった (Anh ấy mải công việc mà bỏ mặc không đi khám sức khỏe). Ô ★ là 健康診断を.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-ni-sokushite",
+    "pattern": "〜に即して / 〜に即した",
+    "meaning_vi": "Theo đúng …, dựa sát vào …",
+    "formation": "N + に即して / に即した + N",
+    "explanation_md": "**Hành động theo đúng, phù hợp với thực tế, quy định, sự thật**: {事実|じじつ}**に即して** {報告|ほうこく}して ください (Hãy báo cáo đúng theo sự thật).\n\nN hay đi: {事実|じじつ}, {現実|げんじつ}, {実態|じったい}, {規則|きそく}, {法律|ほうりつ}, {経験|けいけん}.",
+    "nuance_md": "Văn viết. Gần nghĩa に沿って, に基づいて nhưng nhấn mạnh “khớp sát với thực tế”.",
+    "examples": [
+      {
+        "ja": "{現場|げんば}の {実態|じったい}に {即|そく}した {対策|たいさく}が {必要|ひつよう}だ。",
+        "vi": "Cần có biện pháp sát với thực tế tại hiện trường."
+      },
+      {
+        "ja": "{規則|きそく}に {即|そく}して {処分|しょぶん}を {決|き}める。",
+        "vi": "Quyết định kỷ luật theo đúng quy định."
+      },
+      {
+        "ja": "{自分|じぶん}の {経験|けいけん}に {即|そく}して {話|はな}して ください。",
+        "vi": "Hãy nói dựa trên kinh nghiệm của bản thân."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-sotte",
+        "pattern": "〜に沿って",
+        "note_vi": "に沿って là “theo (kế hoạch, mong muốn)”; に即して nhấn mạnh khớp với thực tế, sự thật, quy định."
+      },
+      {
+        "slug": "n2-ni-motozuite",
+        "pattern": "〜に基づいて",
+        "note_vi": "に基づいて là “dựa trên (căn cứ)”; に即して là “sát với, khớp với”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{教科書|きょうかしょ}の {内容|ないよう}は、{時代|じだい}の {変化|へんか}（　）{見直|みなお}す {必要|ひつよう}が ある。",
+        "options": [
+          "に {即|そく}して",
+          "に かこつけて",
+          "に かまけて",
+          "に かたくなく"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cần xem lại nội dung giáo trình cho sát với sự thay đổi của thời đại."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{実際|じっさい}の {状況|じょうきょう}に {即|そく}した（　）を {考|かんが}える べきだ。",
+        "options": [
+          "{支援|しえん}して",
+          "{支援|しえん}しよう",
+          "{支援|しえん}{策|さく}",
+          "{支援|しえん}する"
+        ],
+        "answer": 2,
+        "explanation_vi": "に即した + danh từ: chính sách hỗ trợ sát thực tế."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}の {採点|さいてん}は、{基準|きじゅん}に（　）{公平|こうへい}に {行|おこな}われる。",
+        "options": [
+          "{至|いた}って",
+          "{即|そく}して",
+          "かまけて",
+          "かこつけて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Chấm thi theo đúng tiêu chuẩn một cách công bằng."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会議|かいぎ}では、＿＿＿ ＿＿＿ ★ ＿＿＿ {求|もと}められる。",
+        "options": [
+          "{現実|げんじつ}に",
+          "{議論|ぎろん}が",
+          "{理想論|りそうろん}では なく",
+          "{即|そく}した"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 会議では、理想論ではなく 現実に 即した 議論が 求められる (Trong cuộc họp cần những trao đổi sát thực tế chứ không phải lý tưởng suông). Ô ★ là 即した.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

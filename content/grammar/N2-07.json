@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n2-ni-oite",
+    "pattern": "〜において / 〜における",
+    "meaning_vi": "Tại, ở, trong (địa điểm, lĩnh vực, thời đại)",
+    "formation": "N + において; N1 + における + N2",
+    "explanation_md": "Cách nói **trang trọng của で**, chỉ **địa điểm, thời gian, lĩnh vực** nơi sự việc diễn ra: {会議|かいぎ}は {本社|ほんしゃ}**において** {行|おこな}われる (Cuộc họp được tổ chức tại trụ sở chính).\n\nBổ nghĩa danh từ: N1 **における** N2: {現代|げんだい}**における** {問題|もんだい} (vấn đề trong thời hiện đại).",
+    "nuance_md": "Văn viết, dùng trong thông báo, báo cáo, tin tức. Không dùng cho hành động thường ngày (×{家|いえ}において ご{飯|はん}を {食|た}べる).",
+    "examples": [
+      {
+        "ja": "{卒業式|そつぎょうしき}は {体育館|たいいくかん}において {行|おこな}われます。",
+        "vi": "Lễ tốt nghiệp được tổ chức tại nhà thể chất."
+      },
+      {
+        "ja": "{医学|いがく}の {分野|ぶんや}において、{大|おお}きな {発見|はっけん}が あった。",
+        "vi": "Trong lĩnh vực y học đã có một phát hiện lớn."
+      },
+      {
+        "ja": "{江戸時代|えどじだい}における {人々|ひとびと}の {暮|く}らしを {研究|けんきゅう}して いる。",
+        "vi": "Tôi đang nghiên cứu đời sống của con người thời Edo."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-atatte",
+        "pattern": "〜にあたって",
+        "note_vi": "にあたって chỉ thời điểm làm việc quan trọng; において chỉ nơi chốn, lĩnh vực."
+      },
+      {
+        "slug": "n3-ni-tsuite",
+        "pattern": "〜について / 〜に関して",
+        "note_vi": "について là “về (chủ đề)”; において là “tại, trong (phạm vi)”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{国際会議|こくさいかいぎ}は {京都|きょうと}（　）{開催|かいさい}される。",
+        "options": [
+          "に {対|たい}して",
+          "において",
+          "にとって",
+          "について"
+        ],
+        "answer": 1,
+        "explanation_vi": "Hội nghị quốc tế được tổ chức tại Kyoto: 京都において (trang trọng của で)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{現代社会|げんだいしゃかい}（　）{問題|もんだい}に ついて {話|はな}し{合|あ}った。",
+        "options": [
+          "において",
+          "について",
+          "にとって",
+          "における"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bổ nghĩa cho danh từ 問題 nên dùng における: 現代社会における問題."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {経済学|けいざいがく}の {分野|ぶんや}（　）{有名|ゆうめい}な {研究者|けんきゅうしゃ}だ。",
+        "options": [
+          "において",
+          "にあたって",
+          "に {反|はん}して",
+          "に {沿|そ}って"
+        ],
+        "answer": 0,
+        "explanation_vi": "Trong lĩnh vực kinh tế học: 分野において."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{面接|めんせつ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {予定|よてい}です。",
+        "options": [
+          "において",
+          "{行|おこな}われる",
+          "{会議室|かいぎしつ}",
+          "{本社|ほんしゃ}の"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 面接は 本社の 会議室 において 行われる 予定です (Buổi phỏng vấn dự kiến tổ chức tại phòng họp của trụ sở chính). Ô ★ là 会議室.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-oujite",
+    "pattern": "〜に応じて",
+    "meaning_vi": "Tùy theo, tương ứng với, đáp ứng theo",
+    "formation": "N + に応じて; N + に応じた + N",
+    "explanation_md": "Diễn tả **thay đổi cho phù hợp với N** (số lượng, mức độ, yêu cầu, hoàn cảnh): {収入|しゅうにゅう}**に応じて**、{税金|ぜいきん}の {額|がく}が {変|か}わる (Tùy theo thu nhập mà số thuế thay đổi).\n\nBổ nghĩa danh từ: 〜に{応|おう}じた N ({能力|のうりょく}に{応|おう}じた {給料|きゅうりょう}: lương tương xứng năng lực).",
+    "nuance_md": "Thường đi với: {年齢|ねんれい}, {能力|のうりょく}, {必要|ひつよう}, {状況|じょうきょう}, {希望|きぼう}, {予算|よさん}. Gần nghĩa によって nhưng nhấn mạnh sự điều chỉnh cho phù hợp.",
+    "examples": [
+      {
+        "ja": "お{客|きゃく}さまの {予算|よさん}に {応|おう}じて、{旅行|りょこう}プランを {作|つく}ります。",
+        "vi": "Chúng tôi lập kế hoạch du lịch tùy theo ngân sách của quý khách."
+      },
+      {
+        "ja": "{必要|ひつよう}に {応|おう}じて、{資料|しりょう}を {追加|ついか}して ください。",
+        "vi": "Hãy bổ sung tài liệu khi cần thiết."
+      },
+      {
+        "ja": "{年齢|ねんれい}に {応|おう}じた {運動|うんどう}を する ことが {大切|たいせつ}だ。",
+        "vi": "Việc vận động phù hợp với độ tuổi là quan trọng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-yotte",
+        "pattern": "〜によって / 〜による",
+        "note_vi": "によって là “tùy theo” (khác nhau tùy trường hợp); に応じて nhấn mạnh sự điều chỉnh cho phù hợp."
+      },
+      {
+        "slug": "n2-ni-kotaete",
+        "pattern": "〜にこたえて",
+        "note_vi": "にこたえて là “đáp lại (kỳ vọng, yêu cầu)”; に応じて là “tương ứng, phù hợp với”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この アルバイトは、{働|はたら}いた {時間|じかん}（　）{給料|きゅうりょう}が {支払|しはら}われる。",
+        "options": [
+          "に {先立|さきだ}って",
+          "に かけては",
+          "に {応|おう}じて",
+          "に {反|はん}して"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lương được trả tương ứng với số giờ làm: 時間に応じて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{学生|がくせい}の レベル（　）クラスを {分|わ}けて いる。",
+        "options": [
+          "に {応|おう}じて",
+          "と {応|おう}じて",
+          "を {応|おう}じて",
+          "が {応|おう}じて"
+        ],
+        "answer": 0,
+        "explanation_vi": "N + に応じて: レベルに応じて (chia lớp theo trình độ)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{社員|しゃいん}の {能力|のうりょく}に {応|おう}じた（　）を {与|あた}える。",
+        "options": [
+          "{働|はたら}く",
+          "{働|はたら}いて",
+          "{仕事|しごと}する",
+          "{仕事|しごと}"
+        ],
+        "answer": 3,
+        "explanation_vi": "に応じた + danh từ: 能力に応じた仕事 (công việc phù hợp năng lực)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{参加者|さんかしゃ}の ★ ＿＿＿ ＿＿＿ ＿＿＿ {用意|ようい}する。",
+        "options": [
+          "{食事|しょくじ}を",
+          "{人数|にんずう}に",
+          "{部屋|へや}や",
+          "{応|おう}じて、"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 参加者の 人数に 応じて、部屋や 食事を 用意する (Chuẩn bị phòng và đồ ăn tùy theo số người tham gia). Ô ★ là 人数に.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-kakawarazu",
+    "pattern": "〜にかかわらず",
+    "meaning_vi": "Bất kể, không phân biệt …",
+    "formation": "N + にかかわらず; V る V ない + にかかわらず",
+    "explanation_md": "Diễn tả **sự việc không bị ảnh hưởng bởi N** (thường là thứ có sự khác biệt, đối lập): {年齢|ねんれい}**にかかわらず**、{誰|だれ}でも {参加|さんか}できます (Bất kể tuổi tác, ai cũng có thể tham gia).\n\nHay đi với cặp đối lập: {晴雨|せいう}, {男女|だんじょ}, {経験|けいけん}の {有無|うむ}, {参加|さんか}する しない.",
+    "nuance_md": "Gần nghĩa với を問わず. Viết bằng kanji là に関わらず. Khác にもかかわらず (mặc dù).",
+    "examples": [
+      {
+        "ja": "{天候|てんこう}に かかわらず、{試合|しあい}は {行|おこな}われます。",
+        "vi": "Bất kể thời tiết, trận đấu vẫn diễn ra."
+      },
+      {
+        "ja": "{経験|けいけん}の {有無|うむ}に かかわらず、{応募|おうぼ}できます。",
+        "vi": "Có kinh nghiệm hay không đều có thể ứng tuyển."
+      },
+      {
+        "ja": "{参加|さんか}する しないに かかわらず、{返事|へんじ}を ください。",
+        "vi": "Dù tham gia hay không cũng xin hãy trả lời."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-mo-kakawarazu",
+        "pattern": "〜にもかかわらず",
+        "note_vi": "にもかかわらず là “mặc dù” (nghịch tiếp); にかかわらず là “bất kể”."
+      },
+      {
+        "slug": "n2-wo-towazu",
+        "pattern": "〜を問わず",
+        "note_vi": "を問わず gần nghĩa, hay dùng trong tuyển dụng; にかかわらず đi được cả với cặp V る V ない."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {店|みせ}は {曜日|ようび}（　）、{夜|よる} {十時|じゅうじ}まで {営業|えいぎょう}して いる。",
+        "options": [
+          "に かかわらず",
+          "にも かかわらず",
+          "に かかわって",
+          "に かかわる"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bất kể thứ mấy trong tuần, quán mở đến 10 giờ tối: 曜日にかかわらず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{行|い}く（　）に かかわらず、{明日|あした}までに {連絡|れんらく}して ください。",
+        "options": [
+          "{行|い}こう",
+          "{行|い}けば",
+          "{行|い}かない",
+          "{行|い}った"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cặp V る V ない + にかかわらず: 行く行かないにかかわらず."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}が {降|ふ}った（　）、{試合|しあい}は {中止|ちゅうし}に ならなかった。",
+        "options": [
+          "に {応|おう}じて",
+          "にも かかわらず",
+          "に かかわらず",
+          "を {問|と}わず"
+        ],
+        "answer": 1,
+        "explanation_vi": "Vế trước là sự việc cụ thể đã xảy ra (trời đã mưa) nên dùng にもかかわらず (mặc dù); にかかわらず chỉ đi với N có sự khác biệt."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {講座|こうざ}は ＿＿＿ ＿＿＿ ＿＿＿ ★ できます。",
+        "options": [
+          "{年齢|ねんれい}や",
+          "かかわらず、",
+          "{経験|けいけん}に",
+          "{誰|だれ}でも {受講|じゅこう}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この講座は 年齢や 経験に かかわらず、誰でも受講 できます (Khóa học này ai cũng có thể theo học, bất kể tuổi tác hay kinh nghiệm). Ô ★ là 誰でも受講.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-kakawaru",
+    "pattern": "〜にかかわる",
+    "meaning_vi": "Liên quan đến, ảnh hưởng đến (điều hệ trọng)",
+    "formation": "N + にかかわる",
+    "explanation_md": "Diễn tả **có liên quan, ảnh hưởng nghiêm trọng đến N** (sinh mạng, danh dự, tương lai…): {命|いのち}**にかかわる** {病気|びょうき} (căn bệnh nguy hiểm đến tính mạng), {会社|かいしゃ}の {信用|しんよう}**にかかわる** {問題|もんだい} (vấn đề ảnh hưởng đến uy tín công ty).",
+    "nuance_md": "N thường là danh từ hệ trọng: {命|いのち}, {名誉|めいよ}, {将来|しょうらい}, {信用|しんよう}, {評判|ひょうばん}. Động từ {関|かか}わる còn có nghĩa “dính líu, tham gia vào”.",
+    "examples": [
+      {
+        "ja": "{小|ちい}さな ミスでも、{命|いのち}に かかわる ことが ある。",
+        "vi": "Dù là lỗi nhỏ cũng có khi nguy hiểm đến tính mạng."
+      },
+      {
+        "ja": "これは {学校|がっこう}の {評判|ひょうばん}に かかわる {問題|もんだい}だ。",
+        "vi": "Đây là vấn đề ảnh hưởng đến danh tiếng của trường."
+      },
+      {
+        "ja": "{進学|しんがく}は {将来|しょうらい}に かかわる {大事|だいじ}な {選択|せんたく}だ。",
+        "vi": "Học lên là lựa chọn quan trọng ảnh hưởng đến tương lai."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-kakawarazu",
+        "pattern": "〜にかかわらず",
+        "note_vi": "にかかわらず là “bất kể”; にかかわる là “liên quan đến, ảnh hưởng đến”."
+      },
+      {
+        "slug": "n3-ni-tsuite",
+        "pattern": "〜について / 〜に関して",
+        "note_vi": "に関して là “về (chủ đề)” trung tính; にかかわる nhấn mạnh ảnh hưởng nghiêm trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{薬|くすり}の {飲|の}み{方|かた}を {間違|まちが}えると、{命|いのち}（　）ことも ある。",
+        "options": [
+          "と かかわらない",
+          "に かかわる",
+          "に かかわらず",
+          "を かかわる"
+        ],
+        "answer": 1,
+        "explanation_vi": "Uống thuốc sai cách có khi nguy hiểm đến tính mạng: 命にかかわる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会社|かいしゃ}の {信用|しんよう}に かかわる（　）なので、{慎重|しんちょう}に {対応|たいおう}して ください。",
+        "options": [
+          "{問題|もんだい}で",
+          "{問題|もんだい}だ",
+          "{問題|もんだい}に",
+          "{問題|もんだい}"
+        ],
+        "answer": 3,
+        "explanation_vi": "にかかわる + danh từ: 信用にかかわる問題なので."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "その {判断|はんだん}は、{子|こ}どもたちの {将来|しょうらい}（　）{大切|たいせつ}な ものだ。",
+        "options": [
+          "に かかわる",
+          "に かかわらず",
+          "に {応|おう}じて",
+          "に {先立|さきだ}つ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Quyết định ảnh hưởng đến tương lai của bọn trẻ: 将来にかかわる."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "これは ＿＿＿ ＿＿＿ ★ ＿＿＿ {簡単|かんたん}には {話|はな}せない。",
+        "options": [
+          "{名誉|めいよ}に",
+          "{個人|こじん}の",
+          "かかわる",
+          "{問題|もんだい}なので"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: これは 個人の 名誉に かかわる 問題なので 簡単には話せない (Đây là chuyện liên quan đến danh dự cá nhân nên không thể nói tùy tiện). Ô ★ là かかわる.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-kakete-wa",
+    "pattern": "〜にかけては",
+    "meaning_vi": "Về khoản …, riêng về mặt … thì (giỏi nhất)",
+    "formation": "N + にかけては / にかけても",
+    "explanation_md": "Nêu **lĩnh vực mà ai đó có năng lực vượt trội, không thua ai**: {料理|りょうり}の {腕|うで}**にかけては**、{母|はは}に {勝|か}てる {人|ひと}は いない (Về khoản nấu ăn thì không ai hơn được mẹ tôi).\n\nVế sau là **đánh giá tích cực**: {誰|だれ}にも {負|ま}けない, {一番|いちばん}だ, {自信|じしん}が ある.",
+    "nuance_md": "Khác にかけて trong から〜にかけて (từ … đến …, chỉ thời gian, không gian).",
+    "examples": [
+      {
+        "ja": "{足|あし}の {速|はや}さに かけては、クラスで {彼|かれ}に かなう {人|ひと}は いない。",
+        "vi": "Về tốc độ chạy thì trong lớp không ai bằng cậu ấy."
+      },
+      {
+        "ja": "{計算|けいさん}の {正確|せいかく}さに かけては、{誰|だれ}にも {負|ま}けない {自信|じしん}が ある。",
+        "vi": "Về độ chính xác khi tính toán, tôi tự tin không thua ai."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {歌|うた}に かけては プロ {並|な}みだ。",
+        "vi": "Riêng về ca hát, cô ấy ngang tầm dân chuyên nghiệp."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-kara-ni-kakete",
+        "pattern": "〜から〜にかけて",
+        "note_vi": "から〜にかけて chỉ khoảng thời gian, không gian; にかけては chỉ lĩnh vực sở trường."
+      },
+      {
+        "slug": "n3-ni-totte",
+        "pattern": "〜にとって",
+        "note_vi": "にとって là “đối với (ai)”; にかけては là “về khoản (năng lực)”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{記憶力|きおくりょく}（　）、{兄|あに}は {家族|かぞく}の {中|なか}で {一番|いちばん}だ。",
+        "options": [
+          "に {応|おう}じて",
+          "に かかわる",
+          "に かけては",
+          "に とって"
+        ],
+        "answer": 2,
+        "explanation_vi": "Về khoản trí nhớ, anh trai giỏi nhất nhà: 記憶力にかけては."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{細|こま}かい {作業|さぎょう}に かけては、（　）。",
+        "options": [
+          "{彼|かれ}の {右|みぎ}に {出|で}る {者|もの}は いない",
+          "{彼|かれ}は {苦手|にがて}だ",
+          "{少|すこ}し {休|やす}もう",
+          "{手伝|てつだ}って ください"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau là đánh giá tích cực: 右に出る者はいない (không ai hơn được)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {店|みせ}は、{魚|さかな}の {新鮮|しんせん}さ（　）{町一番|まちいちばん}だ。",
+        "options": [
+          "から かけて",
+          "を かけて",
+          "に かけるの",
+          "に かけては"
+        ],
+        "answer": 3,
+        "explanation_vi": "Về độ tươi của cá thì quán này nhất phố: 新鮮さにかけては."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{機械|きかい}の ＿＿＿ ★ ＿＿＿ ＿＿＿ いない。",
+        "options": [
+          "{父|ちち}より",
+          "かけては、",
+          "{上手|じょうず}な {人|ひと}は",
+          "{修理|しゅうり}に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 機械の 修理に かけては、父より 上手な人は いない (Về khoản sửa máy móc thì không ai giỏi hơn bố tôi). Ô ★ là かけては、.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-sakidatte",
+    "pattern": "〜に先立って",
+    "meaning_vi": "Trước khi …, trước …",
+    "formation": "N / V thể từ điển + に先立って / に先立ち; に先立つ + N",
+    "explanation_md": "Diễn tả **trước khi tiến hành một việc quan trọng thì làm trước một việc chuẩn bị**: {工事|こうじ}**に先立って**、{住民|じゅうみん}への {説明会|せつめいかい}が {開|ひら}かれた (Trước khi thi công, đã tổ chức buổi giải thích cho cư dân).\n\nBổ nghĩa danh từ: 〜に{先立|さきだ}つ N.",
+    "nuance_md": "Trang trọng, dùng trong thông báo, tin tức. Không dùng cho việc thường ngày (×{寝|ね}るに {先立|さきだ}って {歯|は}を {磨|みが}く).",
+    "examples": [
+      {
+        "ja": "{映画|えいが}の {公開|こうかい}に {先立|さきだ}って、{試写会|ししゃかい}が {行|おこな}われた。",
+        "vi": "Trước khi công chiếu phim, đã tổ chức buổi chiếu thử."
+      },
+      {
+        "ja": "{試合|しあい}に {先立|さきだ}ち、{開会式|かいかいしき}が {行|おこな}われます。",
+        "vi": "Trước trận đấu sẽ có lễ khai mạc."
+      },
+      {
+        "ja": "{出発|しゅっぱつ}に {先立|さきだ}つ {準備|じゅんび}は {万全|ばんぜん}だ。",
+        "vi": "Công tác chuẩn bị trước khi xuất phát đã hoàn tất chu đáo."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-atatte",
+        "pattern": "〜にあたって",
+        "note_vi": "にあたって là “vào lúc, nhân dịp”; に先立って nhấn mạnh việc chuẩn bị trước đó."
+      },
+      {
+        "slug": "n5-mae-ni",
+        "pattern": "V る まえに / N の まえに",
+        "note_vi": "まえに dùng chung cho mọi việc; に先立って trang trọng, dùng cho sự kiện quan trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{新|あたら}しい {法律|ほうりつ}の {実施|じっし}（　）、{説明会|せつめいかい}が {開|ひら}かれた。",
+        "options": [
+          "に {先立|さきだ}って",
+          "に かけては",
+          "に {応|おう}じて",
+          "に かかわらず"
+        ],
+        "answer": 0,
+        "explanation_vi": "Trước khi luật mới có hiệu lực, đã mở buổi giải thích: 実施に先立って."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試合|しあい}に（　）、{選手|せんしゅ}たちが {紹介|しょうかい}された。",
+        "options": [
+          "{先立|さきだ}って いる",
+          "{先立|さきだ}たず",
+          "{先立|さきだ}ち",
+          "{先立|さきだ}つ"
+        ],
+        "answer": 2,
+        "explanation_vi": "に先立ち (dạng liên dụng) nối với vế sau: 試合に先立ち."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{本番|ほんばん}に {先立|さきだ}って、（　）。",
+        "options": [
+          "{拍手|はくしゅ}が {起|お}こった",
+          "リハーサルが {行|おこな}われた",
+          "{本番|ほんばん}が {終|お}わった",
+          "{打|う}ち{上|あ}げを した"
+        ],
+        "answer": 1,
+        "explanation_vi": "Việc làm trước buổi diễn chính: リハーサルが行われた (đã tổng duyệt)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{新商品|しんしょうひん}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {開|ひら}かれた。",
+        "options": [
+          "{先立|さきだ}って、",
+          "{向|む}けの {説明会|せつめいかい}が",
+          "{発売|はつばい}に",
+          "{関係者|かんけいしゃ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 新商品の 発売に 先立って、関係者 向けの説明会が 開かれた (Trước khi bán sản phẩm mới, đã tổ chức buổi giới thiệu cho các bên liên quan). Ô ★ là 関係者.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-shitemo",
+    "pattern": "〜にしても",
+    "meaning_vi": "Dù là … đi nữa (thì cũng)",
+    "formation": "V / A thể thường / N + にしても",
+    "explanation_md": "1. **Dù cho như vậy thì cũng** (thừa nhận rồi nêu ý khác): {忙|いそが}しい**にしても**、{連絡|れんらく}ぐらいは できる はずだ (Dù có bận thì chí ít cũng liên lạc được chứ).\n2. **A にしても B にしても**: dù A hay B: {行|い}く**にしても** {行|い}かない**にしても**、{早|はや}く {決|き}めた ほうが いい.",
+    "nuance_md": "Gần nghĩa với としても, にせよ, にしろ. Vế sau thường là ý kiến, phê phán của người nói.",
+    "examples": [
+      {
+        "ja": "{冗談|じょうだん}に しても、{言|い}って いい ことと {悪|わる}い ことが ある。",
+        "vi": "Dù là nói đùa thì cũng có điều nên nói và không nên nói."
+      },
+      {
+        "ja": "{失敗|しっぱい}した に しても、{最後|さいご}まで {頑張|がんば}った ことは {立派|りっぱ}だ。",
+        "vi": "Dù thất bại nhưng việc cố gắng đến cùng thật đáng khen."
+      },
+      {
+        "ja": "{賛成|さんせい}する に しても {反対|はんたい}する に しても、{理由|りゆう}を {説明|せつめい}して ください。",
+        "vi": "Dù tán thành hay phản đối, xin hãy giải thích lý do."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-shiro",
+        "pattern": "〜にしろ / 〜にせよ",
+        "note_vi": "にしろ / にせよ cùng nghĩa, cứng hơn; にしても dùng nhiều trong hội thoại."
+      },
+      {
+        "slug": "n3-to-shitemo",
+        "pattern": "〜としても",
+        "note_vi": "としても là giả định “cho dù”; にしても thường thừa nhận sự việc rồi nêu ý kiến."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "いくら {急|いそ}いで いた（　）、{信号|しんごう}を {無視|むし}しては いけない。",
+        "options": [
+          "に かけては",
+          "に しても",
+          "に しては",
+          "に とって"
+        ],
+        "answer": 1,
+        "explanation_vi": "Dù có vội thế nào cũng không được vượt đèn đỏ: 急いでいたにしても."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{買|か}う に しても {買|か}わない に しても、（　）。",
+        "options": [
+          "{絶対|ぜったい}に {買|か}う",
+          "{何|なに}も {買|か}わなかった",
+          "{高|たか}すぎて {買|か}えない",
+          "{一度|いちど} {見|み}に {行|い}こう"
+        ],
+        "answer": 3,
+        "explanation_vi": "Dù mua hay không thì cũng nên đi xem một lần: vế sau là ý kiến, đề nghị."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもの いたずら（　）、ひどすぎる。",
+        "options": [
+          "に しても",
+          "に とって",
+          "に かけて",
+          "に {応|おう}じて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Dù là trò nghịch của trẻ con thì cũng quá đáng: いたずらにしても."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{理由|りゆう}が ＿＿＿ ★ ＿＿＿ ＿＿＿ べきだ。",
+        "options": [
+          "{遅刻|ちこく}した",
+          "ことは {謝|あやま}る",
+          "に しても、",
+          "あった"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 理由が あった にしても、遅刻した ことは謝る べきだ (Dù có lý do thì việc đến muộn cũng nên xin lỗi). Ô ★ là にしても、.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-shiro",
+    "pattern": "〜にしろ / 〜にせよ",
+    "meaning_vi": "Dù … (hay …) thì cũng",
+    "formation": "V / A thể thường / N + にしろ / にせよ",
+    "explanation_md": "Cách nói **cứng, trang trọng hơn にしても**: {理由|りゆう}は {何|なん}**にせよ**、{遅刻|ちこく}は {遅刻|ちこく}だ (Dù lý do là gì thì đi muộn vẫn là đi muộn).\n\nDạng **A にしろ B にしろ**: dù A hay B: {行|い}く**にしろ** {行|い}かない**にしろ**、{連絡|れんらく}して ください.",
+    "nuance_md": "にせよ trang trọng hơn にしろ. Hay đi với từ nghi vấn: {何|なに}にせよ, いずれにせよ, どちらにしろ.",
+    "examples": [
+      {
+        "ja": "いずれに せよ、{明日|あした}までに {決|き}めなければ ならない。",
+        "vi": "Dù sao đi nữa cũng phải quyết định trước ngày mai."
+      },
+      {
+        "ja": "{肉|にく}に しろ {魚|さかな}に しろ、{新鮮|しんせん}な ものを {選|えら}ぶ べきだ。",
+        "vi": "Dù là thịt hay cá cũng nên chọn đồ tươi."
+      },
+      {
+        "ja": "{冗談|じょうだん}に しろ、そんな ことを {言|い}うのは よくない。",
+        "vi": "Dù là nói đùa thì nói như vậy cũng không hay."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-shitemo",
+        "pattern": "〜にしても",
+        "note_vi": "にしても dùng nhiều trong hội thoại; にしろ / にせよ cứng hơn."
+      },
+      {
+        "slug": "n3-temo-nakutemo",
+        "pattern": "〜ても〜なくても",
+        "note_vi": "ても〜なくても là “dù … hay không”; にしろ〜にしろ dùng được cả với danh từ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（　）、{一度|いちど} {会|あ}って {話|はな}した ほうが いい。",
+        "options": [
+          "いずれに すると",
+          "いずれに したら",
+          "いずれに せよ",
+          "いずれに すれば"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cụm cố định いずれにせよ (dù sao đi nữa)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電車|でんしゃ}で {行|い}く（　）バスで {行|い}く に しろ、{一時間|いちじかん}は かかる。",
+        "options": [
+          "に しろ",
+          "と しろ",
+          "で しろ",
+          "が しろ"
+        ],
+        "answer": 0,
+        "explanation_vi": "A にしろ B にしろ: dù đi tàu hay xe buýt cũng mất một tiếng."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{何|なに}が {原因|げんいん}だった に せよ、（　）。",
+        "options": [
+          "{何|なに}が {原因|げんいん}ですか",
+          "{原因|げんいん}は {何|なん}だろう",
+          "{何|なに}が {原因|げんいん}だったか",
+          "{責任|せきにん}は {私|わたし}に ある"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của にせよ là nhận định của người nói, không phải câu hỏi: 責任は私にある."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{参加|さんか}する ＿＿＿ ＿＿＿ ★ ＿＿＿ {返事|へんじ}を ください。",
+        "options": [
+          "に しろ",
+          "{今週中|こんしゅうちゅう}",
+          "しない に しろ、",
+          "に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 参加する にしろ しないにしろ、今週中 に 返事をください (Dù tham gia hay không, xin trả lời trong tuần này). Ô ★ là 今週中.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-sureba",
+    "pattern": "〜にすれば / 〜にしたら",
+    "meaning_vi": "Đối với (lập trường của) …, nếu đứng ở vị trí của …",
+    "formation": "N (người) + にすれば / にしたら / にしてみれば",
+    "explanation_md": "**Đứng ở lập trường của người khác** để suy đoán cảm nghĩ của họ: {子|こ}ども**にすれば**、{毎日|まいにち} {塾|じゅく}に {通|かよ}うのは つらい だろう (Đứng ở góc độ trẻ con thì ngày nào cũng đi học thêm chắc là khổ).\n\nにしてみれば nhấn mạnh hơn.",
+    "nuance_md": "Dùng cho người (hoặc tổ chức), không dùng cho chính người nói. Khác にとって: にとって nêu đánh giá chung; にすれば là suy đoán cảm xúc, suy nghĩ.",
+    "examples": [
+      {
+        "ja": "{親|おや}に すれば、{子|こ}どもは いつまでも {心配|しんぱい}な ものだ。",
+        "vi": "Đối với cha mẹ, con cái lúc nào cũng là nỗi lo."
+      },
+      {
+        "ja": "{店|みせ}に したら、{雨|あめ}の {日|ひ}は お{客|きゃく}が {少|すく}なくて {困|こま}る だろう。",
+        "vi": "Với cửa hàng thì ngày mưa ít khách chắc là khó khăn."
+      },
+      {
+        "ja": "{彼|かれ}に して みれば、{親切|しんせつ}の つもりだった のだろう。",
+        "vi": "Với anh ấy thì có lẽ đó là ý tốt."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-totte",
+        "pattern": "〜にとって",
+        "note_vi": "にとって nêu đánh giá chung đối với ai; にすれば suy đoán cảm nghĩ từ lập trường người đó."
+      },
+      {
+        "slug": "n2-kara-suru-to",
+        "pattern": "〜からすると / 〜からすれば",
+        "note_vi": "からすれば dùng được cả cho căn cứ phán đoán; にすれば chỉ dùng cho lập trường người."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} {残業|ざんぎょう}させられる {社員|しゃいん}（　）、{会社|かいしゃ}の {方針|ほうしん}は {不満|ふまん}だろう。",
+        "options": [
+          "に すれば",
+          "に かけては",
+          "に {先立|さきだ}って",
+          "に {応|おう}じて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đứng ở lập trường nhân viên bị bắt tăng ca: 社員にすれば."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{犬|いぬ}に したら、（　）。",
+        "options": [
+          "{犬|いぬ}を {飼|か}いましょう",
+          "{犬|いぬ}を {散歩|さんぽ}させて ください",
+          "{狭|せま}い {部屋|へや}で {一日中|いちにちじゅう} {待|ま}つのは つまらない だろう",
+          "{私|わたし}は {犬|いぬ}が {好|す}きだ"
+        ],
+        "answer": 2,
+        "explanation_vi": "にしたら + suy đoán cảm nghĩ của đối tượng: つまらないだろう."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{転校|てんこう}する {子|こ}ども（　）、{友達|ともだち}と {別|わか}れるのは {悲|かな}しい ことだ。",
+        "options": [
+          "に {先立|さきだ}って",
+          "に して みれば",
+          "に して みたら いい",
+          "に {応|おう}じて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Với đứa trẻ phải chuyển trường thì chia tay bạn bè là chuyện buồn: にしてみれば."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{突然|とつぜん} ＿＿＿ ＿＿＿ ★ ＿＿＿ {迷惑|めいわく}だった だろう。",
+        "options": [
+          "{来|こ}られた",
+          "すれば",
+          "{訪|たず}ねて",
+          "{相手|あいて}に"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 突然 訪ねて 来られた 相手に すれば 迷惑だっただろう (Với người bị đến thăm đột ngột thì chắc là phiền lắm). Ô ★ là 相手に.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-ni-sotte",
+    "pattern": "〜に沿って",
+    "meaning_vi": "Dọc theo …; theo (kế hoạch, mong muốn)",
+    "formation": "N + に沿って; N + に沿った + N",
+    "explanation_md": "1. **Dọc theo** (đường, sông…): {川|かわ}**に沿って** {桜|さくら}の {木|き}が {並|なら}んで いる (Hàng cây anh đào trồng dọc bờ sông).\n2. **Theo, phù hợp với** (kế hoạch, phương châm, mong muốn): {計画|けいかく}**に沿って** {工事|こうじ}を {進|すす}める (Tiến hành thi công theo kế hoạch).\n\nBổ nghĩa danh từ: 〜に{沿|そ}った N.",
+    "nuance_md": "Nghĩa 2 hay đi với: {方針|ほうしん}, {計画|けいかく}, マニュアル, {希望|きぼう}, {目的|もくてき}. Gần nghĩa với に{従|したが}って, に{基|もと}づいて.",
+    "examples": [
+      {
+        "ja": "{線路|せんろ}に {沿|そ}って {歩|ある}いて いくと、{駅|えき}に {着|つ}きます。",
+        "vi": "Đi dọc theo đường ray sẽ đến ga."
+      },
+      {
+        "ja": "マニュアルに {沿|そ}って {作業|さぎょう}を {進|すす}めて ください。",
+        "vi": "Hãy tiến hành công việc theo sách hướng dẫn."
+      },
+      {
+        "ja": "お{客様|きゃくさま}の ご{希望|きぼう}に {沿|そ}った プランを ご{提案|ていあん}します。",
+        "vi": "Chúng tôi xin đề xuất kế hoạch phù hợp với mong muốn của quý khách."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-motozuite",
+        "pattern": "〜に基づいて",
+        "note_vi": "に基づいて là “dựa trên (căn cứ)”; に沿って là “theo (đường hướng)”."
+      },
+      {
+        "slug": "n3-toori-ni",
+        "pattern": "〜とおりに / 〜どおりに",
+        "note_vi": "とおりに là “đúng như”; に沿って nhấn mạnh việc đi theo hướng đã định."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{海岸|かいがん}（　）{道路|どうろ}が {続|つづ}いて いる。",
+        "options": [
+          "に {反|はん}して",
+          "に {沿|そ}って",
+          "に {応|おう}じて",
+          "に かけては"
+        ],
+        "answer": 1,
+        "explanation_vi": "Con đường chạy dọc bờ biển: 海岸に沿って."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会社|かいしゃ}の {方針|ほうしん}（　）、{新|あたら}しい {計画|けいかく}を {立|た}てた。",
+        "options": [
+          "を {沿|そ}って",
+          "に {沿|そ}う",
+          "の {沿|そ}って",
+          "に {沿|そ}って"
+        ],
+        "answer": 3,
+        "explanation_vi": "N + に沿って: 方針に沿って (theo phương châm công ty)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {道|みち}は {川|かわ}に（　）{続|つづ}いて いる。",
+        "options": [
+          "{沿|そ}って",
+          "{沿|そ}った",
+          "{沿|そ}う",
+          "{沿|そ}い {方|かた}"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bổ nghĩa cho động từ 続いている nên dùng に沿って."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{式|しき}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {行|おこな}われた。",
+        "options": [
+          "プログラムに",
+          "{沿|そ}って",
+          "{決|き}めた",
+          "{事前|じぜん}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 式は 事前に 決めた プログラムに 沿って 行われた (Buổi lễ được tiến hành theo chương trình đã định trước). Ô ★ là 決めた.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

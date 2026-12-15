@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "n4-sou-da-appearance",
+    "pattern": "〜そうだ (dáng vẻ)",
+    "meaning_vi": "Trông có vẻ …; sắp … (theo những gì nhìn thấy)",
+    "formation": "Vます (bỏ ます) / Aい (bỏ い) / Aな + そうだ; いい → よさそう, ない → なさそう",
+    "explanation_md": "**〜そうだ** (dáng vẻ) là **phán đoán dựa trên những gì người nói tận mắt thấy**, trước khi xác nhận.\n\n- Với tính từ: この ケーキは おいし**そう**です (Bánh này trông ngon quá).\n- Với động từ: {雨|あめ}が {降|ふ}り**そう**です (Trời sắp mưa đến nơi).\n\n**Chia như tính từ な**:\n\n- **そうな + N**: {楽|たの}し**そうな** {顔|かお}\n- **そうに + V**: おいし**そうに** {食|た}べる\n\nDạng đặc biệt: いい → **よさ**そう, ない → **なさ**そう.",
+    "nuance_md": "Không dùng với tính từ chỉ đặc điểm nhìn là thấy ngay: không nói きれいそう, {赤|あか}そう. Phủ định: Aくなさそう ({高|たか}くなさそう), Vそうに ない / Vそうも ない ({終|お}わりそうに ない: không có vẻ gì sẽ xong).",
+    "examples": [
+      { "ja": "この ラーメン、おいしそうですね。", "vi": "Bát mì ramen này trông ngon nhỉ." },
+      { "ja": "{空|そら}が {暗|くら}く なって、{雨|あめ}が {降|ふ}りそうです。", "vi": "Trời tối sầm lại, có vẻ sắp mưa." },
+      { "ja": "{子|こ}どもたちが {楽|たの}しそうに {遊|あそ}んで います。", "vi": "Bọn trẻ đang chơi đùa trông rất vui vẻ." },
+      { "ja": "この {仕事|しごと}は {今日中|きょうじゅう}に {終|お}わりそうに ありません。", "vi": "Việc này không có vẻ gì sẽ xong trong hôm nay." }
+    ],
+    "confusables": [
+      { "slug": "n4-sou-da-hearsay", "pattern": "〜そうだ (nghe nói)", "note_vi": "Nghe nói dùng thể thường + そうだ: {降|ふ}る そうだ; dáng vẻ dùng thân động từ: {降|ふ}りそうだ." },
+      { "slug": "n4-you-da-mitai-da", "pattern": "〜ようだ / 〜みたいだ", "note_vi": "ようだ là suy đoán từ nhiều dấu hiệu; そうだ là ấn tượng trực tiếp bằng mắt." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "わあ、この ケーキ、（　） ですね。", "options": ["おいしい そう", "おいしそう", "おいしかった そう", "おいしく そう"], "answer": 1, "explanation_vi": "Dáng vẻ: tính từ い bỏ い + そう: おいしそう (Bánh trông ngon quá)." },
+      { "mondai_type": "grammar_form", "stem": "{風|かぜ}が {強|つよ}くて、{木|き}が （　） です。", "options": ["{倒|たお}れそう", "{倒|たお}れる そう", "{倒|たお}れた そう", "{倒|たお}れて そう"], "answer": 0, "explanation_vi": "Sắp xảy ra trước mắt: thân động từ + そう: {倒|たお}れそう (Gió mạnh quá, cái cây như sắp đổ)." },
+      { "mondai_type": "grammar_form", "stem": "{田中|たなか}さんは {今日|きょう}、{元気|げんき}が （　） ですね。", "options": ["なそう", "なくそう", "ないそう", "なさそう"], "answer": 3, "explanation_vi": "ない + そう thành なさそう: Hôm nay anh Tanaka trông không được khỏe nhỉ." },
+      { "mondai_type": "grammar_form", "stem": "{妹|いもうと}は プレゼントを もらって、（　） {笑|わら}いました。", "options": ["うれしそうな", "うれしいそうに", "うれしそうに", "うれしそうで"], "answer": 2, "explanation_vi": "Bổ nghĩa cho động từ {笑|わら}う dùng そうに: うれしそうに {笑|わら}いました (cười trông rất vui)." }
+    ]
+  },
+  {
+    "slug": "n4-sou-da-hearsay",
+    "pattern": "〜そうだ (nghe nói)",
+    "meaning_vi": "Nghe nói …; theo … thì …",
+    "formation": "Thể thường (V / Aい / Aな だ / N だ) + そうだ",
+    "explanation_md": "**〜そうだ** (truyền đạt) dùng để **kể lại thông tin nghe hoặc đọc được** từ người khác, tin tức, dự báo… Người nói không chịu trách nhiệm về độ chính xác.\n\n- {天気予報|てんきよほう}**に よると**、{明日|あした}は {雨|あめ}が {降|ふ}る**そうです** (Theo dự báo thời tiết, mai trời mưa).\n- {田中|たなか}さんは {来月|らいげつ} {結婚|けっこん}する**そうです**.\n\nĐứng trước そうだ là **thể thường đầy đủ**: {高|たか}い**そうだ**, {静|しず}か**だそうだ**, {学生|がくせい}**だそうだ**, {行|い}かなかった**そうだ**.\n\nNguồn tin thường nêu bằng **〜に よると / 〜に よれば / 〜の {話|はなし}では**.",
+    "nuance_md": "そうだ (nghe nói) không có dạng phủ định hay quá khứ: không nói そうではない, そうだった. Muốn nói nghe rằng không, thì phủ định vế trước: {来|こ}ない そうです.",
+    "examples": [
+      { "ja": "{天気予報|てんきよほう}に よると、{明日|あした}は {雪|ゆき}が {降|ふ}るそうです。", "vi": "Theo dự báo thời tiết, ngày mai có tuyết." },
+      { "ja": "{山田|やまだ}さんの {話|はなし}では、あの {店|みせ}は とても {安|やす}いそうです。", "vi": "Theo lời anh Yamada, cửa hàng đó rất rẻ." },
+      { "ja": "{鈴木|すずき}さんの お{父|とう}さんは {医者|いしゃ}だそうです。", "vi": "Nghe nói bố của chị Suzuki là bác sĩ." },
+      { "ja": "{昨日|きのう}の {試合|しあい}は {中止|ちゅうし}に なったそうだ。", "vi": "Nghe nói trận đấu hôm qua đã bị hủy." }
+    ],
+    "confusables": [
+      { "slug": "n4-sou-da-appearance", "pattern": "〜そうだ (dáng vẻ)", "note_vi": "{降|ふ}りそう là trông như sắp mưa; {降|ふ}る そう là nghe nói sẽ mưa." },
+      { "slug": "n4-rashii", "pattern": "〜らしい", "note_vi": "らしい cũng dựa trên tin nghe được nhưng có phần suy đoán của người nói." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "ニュースに よると、{来週|らいしゅう} ガソリンが （　） そうです。", "options": ["{高|たか}く なり", "{高|たか}く なる", "{高|たか}い なる", "{高|たか}く なって"], "answer": 1, "explanation_vi": "Truyền đạt: thể thường + そうだ: {高|たか}く なる そうです (Theo tin tức, tuần sau giá xăng sẽ tăng)." },
+      { "mondai_type": "grammar_form", "stem": "{友|とも}だちの {話|はなし}では、あの {先生|せんせい}は とても （　） そうです。", "options": ["きびしい", "きびし", "きびしく", "きびしいだ"], "answer": 0, "explanation_vi": "Tính từ い để nguyên + そうだ (nghe nói): きびしい そうです. きびしそう là trông có vẻ nghiêm." },
+      { "mondai_type": "grammar_form", "stem": "{兄|あに}の {話|はなし}では、{駅前|えきまえ}の {図書館|としょかん}は とても （　） そうです。", "options": ["{静|しず}か", "{静|しず}かな", "{静|しず}かに", "{静|しず}かだ"], "answer": 3, "explanation_vi": "Tính từ な + だ + そうだ khi truyền đạt: {静|しず}かだ そうです. {静|しず}かそう là trông có vẻ yên tĩnh." },
+      { "mondai_type": "grammar_form", "stem": "{田中|たなか}さんは {昨日|きのう}の パーティーに （　） そうです。", "options": ["{来|こ}なそう", "{来|き}そう", "{来|こ}なかった", "{来|く}るの"], "answer": 2, "explanation_vi": "Kể lại sự việc đã qua: thể thường quá khứ + そうだ: {来|こ}なかった そうです (Nghe nói hôm qua anh Tanaka không đến tiệc)." }
+    ]
+  },
+  {
+    "slug": "n4-rashii",
+    "pattern": "〜らしい",
+    "meaning_vi": "Hình như …, nghe đâu … (theo thông tin có được)",
+    "formation": "V / Aい (thể thường) + らしい; Aな / N (bỏ だ) + らしい",
+    "explanation_md": "**〜らしい** diễn tả **suy đoán dựa trên thông tin nghe được hoặc dấu hiệu khách quan**. Người nói không chắc chắn hoàn toàn và giữ khoảng cách với thông tin.\n\n- {田中|たなか}さんは {会社|かいしゃ}を {辞|や}める**らしい**です (Hình như anh Tanaka sắp nghỉ việc).\n- {道|みち}が {濡|ぬ}れて いる。{夜|よる}、{雨|あめ}が {降|ふ}った**らしい** (Đường ướt, có vẻ đêm qua trời mưa).\n\nTính từ な và danh từ **bỏ だ**: {静|しず}か**らしい**, {学生|がくせい}**らしい**.",
+    "nuance_md": "N + らしい còn có nghĩa thứ hai là **đúng chất, ra dáng**: {男|おとこ}らしい (ra dáng đàn ông), {今日|きょう}は {春|はる}らしい {天気|てんき}です (thời tiết đúng kiểu mùa xuân). Nghĩa nào là do ngữ cảnh.",
+    "examples": [
+      { "ja": "あの {二人|ふたり}は {来月|らいげつ} {結婚|けっこん}するらしいよ。", "vi": "Nghe đâu hai người đó tháng sau cưới đấy." },
+      { "ja": "{教室|きょうしつ}が {静|しず}かだ。{授業|じゅぎょう}は もう {始|はじ}まったらしい。", "vi": "Lớp học yên ắng. Hình như giờ học đã bắt đầu rồi." },
+      { "ja": "{今日|きょう}は {暖|あたた}かくて、{春|はる}らしい {一日|いちにち}でした。", "vi": "Hôm nay ấm áp, đúng là một ngày xuân." }
+    ],
+    "confusables": [
+      { "slug": "n4-you-da-mitai-da", "pattern": "〜ようだ / 〜みたいだ", "note_vi": "ようだ dựa trên quan sát, cảm nhận của chính người nói; らしい nghiêng về thông tin bên ngoài." },
+      { "slug": "n4-sou-da-hearsay", "pattern": "〜そうだ (nghe nói)", "note_vi": "そうだ chỉ chuyển lời nguyên vẹn; らしい có thêm suy đoán, ít chắc chắn hơn." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{田中|たなか}さんは {風邪|かぜ}で {休|やす}み（　）よ。{電話|でんわ}が あったって。", "options": ["そうな", "らしい", "ような", "みたいな"], "answer": 1, "explanation_vi": "Thông tin nghe được (có người gọi điện báo), hình như anh Tanaka nghỉ vì cảm: {休|やす}みらしい. Danh từ {休|やす}み + らしい." },
+      { "mondai_type": "grammar_form", "stem": "{隣|となり}の {部屋|へや}は {電気|でんき}が ついて いない。{山田|やまだ}さんは （　） らしい。", "options": ["{留守|るす}だ", "{留守|るす}な", "{留守|るす}", "{留守|るす}の"], "answer": 2, "explanation_vi": "Danh từ + らしい không có だ: {留守|るす}らしい (Phòng bên tắt đèn, hình như anh Yamada đi vắng)." },
+      { "mondai_type": "grammar_form", "stem": "{彼|かれ}は いつも {元気|げんき}で、{明|あか}るくて、とても {若者|わかもの}（　） {人|ひと}です。", "options": ["そうな", "ような", "みたいな", "らしい"], "answer": 3, "explanation_vi": "Nghĩa đúng chất: {若者|わかもの}らしい {人|ひと} (người đúng chất tuổi trẻ)." },
+      { "mondai_type": "grammar_form", "stem": "{地面|じめん}が {濡|ぬ}れて いる。{夜|よる}の {間|あいだ}に {雨|あめ}が （　） らしい。", "options": ["{降|ふ}った", "{降|ふ}り", "{降|ふ}って", "{降|ふ}ろう"], "answer": 0, "explanation_vi": "Thể thường quá khứ + らしい: {降|ふ}った らしい (Mặt đất ướt, có vẻ đêm qua trời mưa)." }
+    ]
+  },
+  {
+    "slug": "n4-you-da-mitai-da",
+    "pattern": "〜ようだ / 〜みたいだ",
+    "meaning_vi": "Có vẻ như …; giống như …",
+    "formation": "V / Aい (thể thường) + ようだ; Aな + な ようだ; N + の ようだ. みたいだ: V / Aい / Aな / N (bỏ だ) + みたいだ",
+    "explanation_md": "**〜ようだ** diễn tả **suy đoán dựa trên quan sát, cảm nhận của chính người nói** (nhìn, nghe, ngửi, sờ…).\n\n- {誰|だれ}か {来|き}た**ようです** (Hình như có ai đến).\n- この {部屋|へや}は {誰|だれ}も いない**ようだ**.\n\nNghĩa thứ hai là **so sánh, ví von**: まるで {夢|ゆめ}の**ようだ** (Cứ như mơ vậy).\n\n**〜みたいだ** cùng nghĩa, dùng trong **văn nói**, nối khác một chút:\n\n| | ようだ | みたいだ |\n|---|---|---|\n| Động từ | {行|い}く**ようだ** | {行|い}く**みたいだ** |\n| Tính từ な | {静|しず}か**な**ようだ | {静|しず}か**みたいだ** |\n| Danh từ | {子|こ}ども**の**ようだ | {子|こ}ども**みたいだ** |\n\nChia như tính từ な: **ような / みたいな + N**, **ように / みたいに + V**.",
+    "nuance_md": "まるで thường đi kèm khi so sánh ví von. ような + N còn dùng để nêu ví dụ: {東京|とうきょう}の ような {大|おお}きい {町|まち} (thành phố lớn như Tokyo).",
+    "examples": [
+      { "ja": "{電気|でんき}が {消|き}えて いますね。{誰|だれ}も いない ようです。", "vi": "Đèn tắt rồi nhỉ. Có vẻ không có ai cả." },
+      { "ja": "{熱|ねつ}が ある みたい。{頭|あたま}が {痛|いた}いんだ。", "vi": "Hình như mình bị sốt. Đau đầu quá." },
+      { "ja": "{彼女|かのじょ}の {手|て}は まるで {氷|こおり}の ように {冷|つめ}たかった。", "vi": "Tay cô ấy lạnh như băng." },
+      { "ja": "{父|ちち}みたいな {医者|いしゃ}に なりたいです。", "vi": "Tôi muốn trở thành bác sĩ giống như bố." }
+    ],
+    "confusables": [
+      { "slug": "n4-rashii", "pattern": "〜らしい", "note_vi": "らしい dựa nhiều vào thông tin nghe từ người khác." },
+      { "slug": "n4-sou-da-appearance", "pattern": "〜そうだ (dáng vẻ)", "note_vi": "そうだ là ấn tượng tức thời bằng mắt; ようだ là kết luận từ nhiều dấu hiệu." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{隣|となり}の {部屋|へや}から {音|おと}が します。{誰|だれ}か いる （　） です。", "options": ["よう", "そう", "らしく", "みたいな"], "answer": 0, "explanation_vi": "Suy đoán từ âm thanh nghe thấy: いる ようです (Có tiếng động, hình như có ai trong phòng bên)." },
+      { "mondai_type": "grammar_form", "stem": "{彼|かれ}は {日本語|にほんご}が {上手|じょうず}で、まるで {日本人|にほんじん}（　） です。", "options": ["そう", "らしい", "みたい", "ような"], "answer": 2, "explanation_vi": "Danh từ + みたいだ để ví von: まるで {日本人|にほんじん}みたいです. ような phải đi trước danh từ." },
+      { "mondai_type": "grammar_form", "stem": "この {部屋|へや}は {誰|だれ}も {使|つか}って いなくて、とても {静|しず}か（　） ようです。", "options": ["の", "だ", "に", "な"], "answer": 3, "explanation_vi": "Tính từ な + な + ようだ: {静|しず}かな ようです." },
+      { "mondai_type": "grammar_form", "stem": "{桜|さくら}の {花|はな}が {雪|ゆき}の （　） {散|ち}って います。", "options": ["ような", "ように", "みたいな", "ようで"], "answer": 1, "explanation_vi": "Bổ nghĩa cho động từ {散|ち}る dùng ように: {雪|ゆき}の ように {散|ち}って います (Hoa anh đào rơi như tuyết)." }
+    ]
+  },
+  {
+    "slug": "n4-kamoshirenai",
+    "pattern": "〜かもしれない",
+    "meaning_vi": "Có lẽ …, không chừng …",
+    "formation": "V / Aい (thể thường) + かもしれない; Aな / N (bỏ だ) + かもしれない",
+    "explanation_md": "**〜かもしれない** nghĩa là **có lẽ, có thể** (khả năng khoảng 50% hoặc thấp hơn). Lịch sự: **〜かもしれません**.\n\n- {明日|あした}は {雨|あめ}が {降|ふ}る**かもしれません** (Mai có lẽ trời mưa).\n- {会議|かいぎ}に {間|ま}に {合|あ}わない**かもしれない**.\n- あの {人|ひと}は {先生|せんせい}**かもしれません**.\n\nTính từ な và danh từ **không có だ** trước かもしれない.",
+    "nuance_md": "Mức độ chắc chắn (tăng dần): かもしれない (có lẽ) < でしょう / だろう (chắc là) < はずだ (chắc chắn, có căn cứ). Văn nói thân mật rút gọn thành かも: {遅|おく}れるかも.",
+    "examples": [
+      { "ja": "{道|みち}が {込|こ}んで いるので、{遅|おく}れるかもしれません。", "vi": "Đường đang kẹt nên có lẽ tôi sẽ đến muộn." },
+      { "ja": "{財布|さいふ}は {車|くるま}の {中|なか}かもしれない。", "vi": "Cái ví không chừng ở trong xe." },
+      { "ja": "この {問題|もんだい}は {子|こ}どもには ちょっと {難|むずか}しいかもしれません。", "vi": "Bài này có lẽ hơi khó với trẻ con." }
+    ],
+    "confusables": [
+      { "slug": "n4-hazu-da", "pattern": "〜はずだ", "note_vi": "はずだ chắc chắn hơn nhiều, dựa trên căn cứ rõ ràng." },
+      { "slug": "n5-deshou", "pattern": "〜でしょう", "note_vi": "でしょう là chắc là, mức độ chắc chắn cao hơn かもしれない." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{空|そら}が {暗|くら}いですね。{午後|ごご}から {雨|あめ}に なる （　）。", "options": ["かもしれません", "はずです", "ことに します", "ように します"], "answer": 0, "explanation_vi": "Phỏng đoán không chắc: {雨|あめ}に なる かもしれません (Trời tối quá, có lẽ chiều sẽ mưa)." },
+      { "mondai_type": "grammar_form", "stem": "あの {人|ひと}は {田中|たなか}さんの お{兄|にい}さん（　）。", "options": ["だかもしれません", "なかもしれません", "でかもしれません", "かもしれません"], "answer": 3, "explanation_vi": "Danh từ đứng ngay trước かもしれない, không thêm だ: お{兄|にい}さんかもしれません." },
+      { "mondai_type": "grammar_form", "stem": "A：{山田|やまだ}さん、{来|き}ませんね。　B：ええ、{約束|やくそく}を {忘|わす}れて いる （　）。", "options": ["そうです", "ことです", "かもしれません", "ためです"], "answer": 2, "explanation_vi": "Phỏng đoán: có lẽ anh ấy quên hẹn rồi: {忘|わす}れて いる かもしれません." },
+      { "mondai_type": "grammar_form", "stem": "この {仕事|しごと}は {一人|ひとり}では （　） かもしれない。", "options": ["{無理|むり}だ", "{無理|むり}", "{無理|むり}な", "{無理|むり}に"], "answer": 1, "explanation_vi": "Tính từ な bỏ だ trước かもしれない: {無理|むり}かもしれない (Việc này một mình có lẽ không làm nổi)." }
+    ]
+  },
+  {
+    "slug": "n4-hazu-da",
+    "pattern": "〜はずだ",
+    "meaning_vi": "Chắc chắn là …, lẽ ra là … (theo suy luận có căn cứ)",
+    "formation": "V / Aい (thể thường) + はずだ; Aな + な はずだ; N + の はずだ",
+    "explanation_md": "**〜はずだ** diễn tả **kết luận chắc chắn dựa trên căn cứ, lý lẽ** (lịch trình, thông tin đã biết, quy luật).\n\n- {田中|たなか}さんは {今日|きょう} {休|やす}みだと {言|い}って いたから、{家|いえ}に いる**はずです** (Anh Tanaka nói hôm nay nghỉ, nên chắc chắn đang ở nhà).\n- {荷物|にもつ}は {明日|あした} {着|つ}く**はずです**.\n\n**〜はずが ない**: không thể nào: あの {真面目|まじめ}な {人|ひと}が うそを つく**はずが ない**.",
+    "nuance_md": "はずだった: lẽ ra đã… (nhưng thực tế khác): {三時|さんじ}に {着|つ}く はずだったのに、まだ {来|こ}ない. Không dùng はずだ cho ý định của chính mình (dùng つもりだ).",
+    "examples": [
+      { "ja": "{会議|かいぎ}は {三時|さんじ}に {終|お}わる はずです。", "vi": "Cuộc họp chắc chắn sẽ kết thúc lúc 3 giờ." },
+      { "ja": "{彼|かれ}は {十年|じゅうねん} {日本|にほん}に {住|す}んで いたから、{日本語|にほんご}が {上手|じょうず}な はずだ。", "vi": "Anh ấy sống ở Nhật 10 năm nên chắc chắn giỏi tiếng Nhật." },
+      { "ja": "かぎは {机|つくえ}の {上|うえ}に {置|お}いた はずなのに、ありません。", "vi": "Tôi chắc chắn đã để chìa khóa trên bàn vậy mà không thấy đâu." },
+      { "ja": "あんなに {練習|れんしゅう}したんだから、{負|ま}ける はずが ない。", "vi": "Đã luyện tập nhiều thế thì không thể nào thua được." }
+    ],
+    "confusables": [
+      { "slug": "n4-kamoshirenai", "pattern": "〜かもしれない", "note_vi": "かもしれない chỉ là có thể, không chắc chắn." },
+      { "slug": "n4-tsumori-da", "pattern": "〜つもりだ", "note_vi": "Ý định của bản thân dùng つもりだ, không dùng はずだ." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{手紙|てがみ}は {先週|せんしゅう} {出|だ}したから、もう {届|とど}いて いる （　）。", "options": ["つもりです", "はずです", "ことに しました", "ばかりです"], "answer": 1, "explanation_vi": "Suy luận có căn cứ (đã gửi từ tuần trước): {届|とど}いて いる はずです (chắc chắn đã đến nơi rồi)." },
+      { "mondai_type": "grammar_form", "stem": "あの {店|みせ}は {人気|にんき}が ありますから、{週末|しゅうまつ}は {込|こ}んで いる （　） です。", "options": ["つもり", "ところ", "はず", "ばかり"], "answer": 2, "explanation_vi": "Có căn cứ (quán đông khách): {込|こ}んで いる はずです (cuối tuần chắc chắn đông)." },
+      { "mondai_type": "grammar_form", "stem": "{今日|きょう}は {日曜日|にちようび}だから、{銀行|ぎんこう}は {休|やす}み（　） はずです。", "options": ["の", "な", "だ", "で"], "answer": 0, "explanation_vi": "Danh từ + の + はずだ: {休|やす}みの はずです (Hôm nay chủ nhật nên chắc chắn ngân hàng nghỉ)." },
+      { "mondai_type": "grammar_form", "stem": "{彼|かれ}は とても {正直|しょうじき}な {人|ひと}だから、うそを つく （　）。", "options": ["はずです", "ことが あります", "かもしれません", "はずが ありません"], "answer": 3, "explanation_vi": "Không thể nào: うそを つく はずが ありません (Anh ấy rất thật thà, không thể nào nói dối)." }
+    ]
+  },
+  {
+    "slug": "n4-you-to-omou",
+    "pattern": "V (よ)うと 思う",
+    "meaning_vi": "Định làm …, tính làm …",
+    "formation": "Thể ý chí: nhóm I う → おう ({行|い}く → {行|い}こう); nhóm II る → よう ({食|た}べる → {食|た}べよう); する → しよう, {来|く}る → {来|こ}よう. + と {思|おも}う",
+    "explanation_md": "**Thể ý chí** (〜う / 〜よう) là dạng thường của 〜ましょう: {行|い}こう = {行|い}きましょう (thân mật).\n\n**〜(よ)うと {思|おも}う** diễn tả **ý định của người nói**:\n\n- {夏休|なつやす}みに {国|くに}へ {帰|かえ}ろう**と {思|おも}います** (Tôi định về nước vào kỳ nghỉ hè).\n- **〜(よ)うと {思|おも}って います**: ý định đã có từ trước và vẫn còn: {来年|らいねん} {大学院|だいがくいん}に {入|はい}ろう**と {思|おも}って います**.\n\n| Nhóm | Thể từ điển | Thể ý chí |\n|---|---|---|\n| I | {書|か}く · {待|ま}つ · {飲|の}む | {書|か}こう · {待|ま}とう · {飲|の}もう |\n| II | {見|み}る · {寝|ね}る | {見|み}よう · {寝|ね}よう |\n| III | する · {来|く}る | しよう · {来|こ}よう |",
+    "nuance_md": "Nói về ý định của người thứ ba phải dùng と {思|おも}って います: {兄|あに}は {車|くるま}を {買|か}おうと {思|おも}って います. Thể ý chí đứng một mình là lời rủ rê: {一緒|いっしょ}に {帰|かえ}ろう.",
+    "examples": [
+      { "ja": "{週末|しゅうまつ}は {家|いえ}で ゆっくり {休|やす}もうと {思|おも}います。", "vi": "Cuối tuần tôi định ở nhà nghỉ ngơi thong thả." },
+      { "ja": "{来年|らいねん}、{日本語能力試験|にほんごのうりょくしけん}の N3を {受|う}けようと {思|おも}って います。", "vi": "Năm sau tôi định thi năng lực tiếng Nhật N3." },
+      { "ja": "もう {遅|おそ}いから、そろそろ {寝|ね}よう。", "vi": "Muộn rồi, đi ngủ thôi." }
+    ],
+    "confusables": [
+      { "slug": "n4-tsumori-da", "pattern": "〜つもりだ", "note_vi": "つもりだ là dự định đã quyết chắc hơn; (よ)うと {思|おも}う có thể là ý định vừa nảy ra." },
+      { "slug": "n5-mashou", "pattern": "V ましょう", "note_vi": "ましょう là thể lịch sự của thể ý chí, dùng để rủ rê." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{明日|あした}から {毎朝|まいあさ} {走|はし}（　） と {思|おも}って います。", "options": ["るう", "りよう", "ろう", "れよう"], "answer": 2, "explanation_vi": "{走|はし}る là động từ nhóm I, る → ろう: {走|はし}ろうと {思|おも}って います (Tôi định từ mai sáng nào cũng chạy)." },
+      { "mondai_type": "grammar_form", "stem": "{今晩|こんばん}は {早|はや}く （　） と {思|おも}います。", "options": ["{寝|ね}よう", "{寝|ね}ろう", "{寝|ね}るよう", "{寝|ね}ましょう"], "answer": 0, "explanation_vi": "{寝|ね}る nhóm II: る → よう: {寝|ね}ようと {思|おも}います." },
+      { "mondai_type": "grammar_form", "stem": "{来年|らいねん}、{友|とも}だちと {一緒|いっしょ}に {会社|かいしゃ}を （　） と {思|おも}って います。", "options": ["{作|つく}よう", "{作|つく}りよう", "{作|つく}るよう", "{作|つく}ろう"], "answer": 3, "explanation_vi": "{作|つく}る nhóm I: る → ろう: {作|つく}ろうと {思|おも}って います (Năm sau tôi định cùng bạn lập công ty)." },
+      { "mondai_type": "grammar_form", "stem": "{日曜日|にちようび}は {部屋|へや}の {掃除|そうじ}を （　） と {思|おも}います。", "options": ["する", "しよう", "しろう", "すろう"], "answer": 1, "explanation_vi": "Thể ý chí của する là しよう: {掃除|そうじ}を しようと {思|おも}います (Chủ nhật tôi định dọn phòng)." }
+    ]
+  },
+  {
+    "slug": "n4-tsumori-da",
+    "pattern": "V つもりだ",
+    "meaning_vi": "Dự định …, định …",
+    "formation": "Vる / Vない + つもりだ",
+    "explanation_md": "**〜つもりだ** diễn tả **dự định, ý định đã quyết khá chắc chắn** của người nói.\n\n- {大学|だいがく}を {卒業|そつぎょう}したら、{日本|にほん}で {働|はたら}く**つもりです** (Tốt nghiệp xong tôi định làm việc ở Nhật).\n- **Phủ định**: もう たばこは {吸|す}わない**つもりです** (Tôi định không hút thuốc nữa). Dạng つもりは ありません phủ định mạnh hơn: {結婚|けっこん}する**つもりは ありません** (Tôi hoàn toàn không có ý định kết hôn).",
+    "nuance_md": "Không dùng つもりですか để hỏi trực tiếp cấp trên vì nghe như chất vấn; nên hỏi 〜ますか hoặc 〜ご{予定|よてい}ですか. Vた + つもり là cứ tưởng là đã, coi như đã ({買|か}った つもりで {貯金|ちょきん}する).",
+    "examples": [
+      { "ja": "{夏休|なつやす}みに {北海道|ほっかいどう}へ {旅行|りょこう}する つもりです。", "vi": "Kỳ nghỉ hè tôi định đi du lịch Hokkaido." },
+      { "ja": "{今年|ことし}は もう {車|くるま}を {買|か}わない つもりです。", "vi": "Năm nay tôi định không mua ô tô nữa." },
+      { "ja": "{彼|かれ}は {会社|かいしゃ}を {辞|や}める つもりは ないと {言|い}って いました。", "vi": "Anh ấy nói không có ý định nghỉ việc." }
+    ],
+    "confusables": [
+      { "slug": "n4-you-to-omou", "pattern": "V (よ)うと 思う", "note_vi": "(よ)うと {思|おも}う nhẹ hơn, ý định có thể vừa mới nghĩ ra." },
+      { "slug": "n4-yotei-da", "pattern": "〜予定だ", "note_vi": "{予定|よてい}だ là lịch trình đã sắp xếp, thường khách quan." },
+      { "slug": "n4-koto-ni-suru", "pattern": "V ことに する", "note_vi": "ことに した là quyết định vừa đưa ra." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{大学|だいがく}を {卒業|そつぎょう}したら、{国|くに}へ {帰|かえ}らないで、{日本|にほん}で {働|はたら}く （　） です。", "options": ["はず", "つもり", "そう", "ところ"], "answer": 1, "explanation_vi": "Dự định của bản thân: {働|はたら}く つもりです." },
+      { "mondai_type": "grammar_form", "stem": "{体|からだ}に {悪|わる}いので、もう お{酒|さけ}は （　） つもりです。", "options": ["{飲|の}まない", "{飲|の}まなく", "{飲|の}まず", "{飲|の}まないで"], "answer": 0, "explanation_vi": "Vない + つもりだ: {飲|の}まない つもりです (Tôi định không uống rượu nữa)." },
+      { "mondai_type": "grammar_form", "stem": "{私|わたし}は {今|いま}の {仕事|しごと}が {好|す}きなので、{会社|かいしゃ}を {辞|や}める （　）。", "options": ["はずです", "ことに なりました", "つもりは ありません", "ところです"], "answer": 2, "explanation_vi": "Phủ định mạnh ý định: {辞|や}める つもりは ありません (Tôi thích công việc hiện tại, hoàn toàn không có ý định nghỉ)." },
+      { "mondai_type": "sentence_order", "stem": "{来年|らいねん}の {春|はる}、＿＿＿ ＿＿＿ ★ ＿＿＿ です。", "options": ["{大学院|だいがくいん}", "{受|う}ける", "つもり", "の {試験|しけん}を"], "answer": 1, "explanation_vi": "Câu đúng: {来年|らいねん}の {春|はる}、{大学院|だいがくいん} の {試験|しけん}を {受|う}ける つもり です (Mùa xuân năm sau tôi định thi vào cao học). Ô ★ là {受|う}ける.", "meta": { "order": [0, 3, 1, 2] } }
+    ]
+  },
+  {
+    "slug": "n4-yotei-da",
+    "pattern": "〜予定だ",
+    "meaning_vi": "Theo kế hoạch, theo lịch là …",
+    "formation": "Vる + {予定|よてい}だ; N の + {予定|よてい}だ",
+    "explanation_md": "**〜{予定|よてい}だ** nói về **lịch trình, kế hoạch đã được sắp xếp**, thường mang tính khách quan (công việc, chuyến đi, sự kiện).\n\n- {会議|かいぎ}は {三時|さんじ}から**の {予定|よてい}です** (Cuộc họp theo lịch bắt đầu từ 3 giờ).\n- {来週|らいしゅう} {大阪|おおさか}へ {出張|しゅっちょう}する**{予定|よてい}です**.\n\n**〜{予定|よてい}だった**: theo kế hoạch là… (nhưng đã thay đổi).",
+    "nuance_md": "So sánh ba mẫu nói về tương lai: {予定|よてい}だ (lịch đã định, khách quan) · つもりだ (ý định của bản thân) · (よ)うと {思|おも}う (ý định nhẹ, vừa nghĩ ra).",
+    "examples": [
+      { "ja": "{新|あたら}しい {駅|えき}は {来年|らいねん}の {春|はる}に できる {予定|よてい}です。", "vi": "Nhà ga mới theo kế hoạch sẽ hoàn thành vào mùa xuân năm sau." },
+      { "ja": "{明日|あした}の {飛行機|ひこうき}は {朝|あさ} {九時|くじ} {出発|しゅっぱつ}の {予定|よてい}です。", "vi": "Chuyến bay ngày mai theo lịch cất cánh lúc 9 giờ sáng." },
+      { "ja": "{土曜日|どようび}に {友|とも}だちと {会|あ}う {予定|よてい}だったが、{雨|あめ}で やめた。", "vi": "Thứ bảy định gặp bạn nhưng vì mưa nên thôi." }
+    ],
+    "confusables": [
+      { "slug": "n4-tsumori-da", "pattern": "〜つもりだ", "note_vi": "つもりだ là ý định chủ quan của người nói." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{社長|しゃちょう}は {来週|らいしゅう}の {月曜日|げつようび}に アメリカから {帰|かえ}る （　） です。", "options": ["{予定|よてい}", "ところ", "そう", "ため"], "answer": 0, "explanation_vi": "Lịch trình đã sắp xếp: {帰|かえ}る {予定|よてい}です (Giám đốc theo lịch thứ hai tuần sau từ Mỹ về)." },
+      { "mondai_type": "grammar_form", "stem": "{試験|しけん}は {七月|しちがつ}{五日|いつか}（　） {予定|よてい}です。", "options": ["な", "に", "で", "の"], "answer": 3, "explanation_vi": "Danh từ + の + {予定|よてい}: {七月|しちがつ}{五日|いつか}の {予定|よてい}です (Kỳ thi dự kiến vào ngày 5 tháng 7)." },
+      { "mondai_type": "grammar_form", "stem": "{昨日|きのう}は {映画|えいが}を {見|み}に {行|い}く {予定|よてい}（　）が、{仕事|しごと}が {入|はい}って {行|い}けませんでした。", "options": ["です", "でした", "でしょう", "なら"], "answer": 1, "explanation_vi": "Kế hoạch trong quá khứ bị thay đổi: {予定|よてい}でしたが (Hôm qua định đi xem phim nhưng có việc nên không đi được)." },
+      { "mondai_type": "grammar_form", "stem": "A：{結婚式|けっこんしき}は いつですか。　B：{十月|じゅうがつ}に （　） です。", "options": ["する はず", "した {予定|よてい}", "する {予定|よてい}", "したい {予定|よてい}"], "answer": 2, "explanation_vi": "Vる + {予定|よてい}だ: {十月|じゅうがつ}に する {予定|よてい}です (Dự kiến tổ chức vào tháng 10)." }
+    ]
+  },
+  {
+    "slug": "n4-nagara",
+    "pattern": "V ながら",
+    "meaning_vi": "Vừa … vừa …",
+    "formation": "Vます (bỏ ます) + ながら",
+    "explanation_md": "**〜ながら** diễn tả **hai hành động diễn ra đồng thời bởi cùng một người**. Hành động **chính** đứng **sau**, hành động phụ đi với ながら.\n\n- {音楽|おんがく}を {聞|き}き**ながら**、{勉強|べんきょう}します (Vừa nghe nhạc vừa học, việc chính là học).\n- {歩|ある}き**ながら** スマホを {見|み}ないで ください.\n\nCòn dùng cho trạng thái kéo dài: {働|はたら}き**ながら** {大学|だいがく}に {通|かよ}って います (Vừa đi làm vừa học đại học).",
+    "nuance_md": "Hai hành động phải cùng một chủ ngữ. Hai người khác nhau làm hai việc cùng lúc thì dùng 〜{間|あいだ}, 〜{時|とき}. Ở N2 có ながら mang nghĩa tuy… nhưng ({残念|ざんねん}ながら).",
+    "examples": [
+      { "ja": "{父|ちち}は いつも {新聞|しんぶん}を {読|よ}みながら、{朝|あさ}ご{飯|はん}を {食|た}べます。", "vi": "Bố tôi lúc nào cũng vừa đọc báo vừa ăn sáng." },
+      { "ja": "{運転|うんてん}しながら {電話|でんわ}を しては いけません。", "vi": "Không được vừa lái xe vừa gọi điện thoại." },
+      { "ja": "{彼|かれ}は アルバイトを しながら、{専門学校|せんもんがっこう}で {勉強|べんきょう}して います。", "vi": "Anh ấy vừa làm thêm vừa học trường dạy nghề." }
+    ],
+    "confusables": [
+      { "slug": "n5-tari-tari", "pattern": "〜たり 〜たり", "note_vi": "たり たり là liệt kê các hành động, không nhất thiết đồng thời." },
+      { "slug": "n4-aida-ni", "pattern": "〜あいだに", "note_vi": "あいだに dùng khi hai chủ ngữ khác nhau hoặc chỉ khoảng thời gian." }
+    ],
+    "exercises": [
+      { "mondai_type": "grammar_form", "stem": "{私|わたし}は いつも コーヒーを （　） ながら、メールを {読|よ}みます。", "options": ["{飲|の}む", "{飲|の}んで", "{飲|の}み", "{飲|の}んだ"], "answer": 2, "explanation_vi": "ながら gắn với thân động từ (bỏ ます): {飲|の}みながら." },
+      { "mondai_type": "grammar_form", "stem": "{彼女|かのじょ}は {歌|うた}を （　）、{料理|りょうり}を {作|つく}って います。", "options": ["{歌|うた}いながら", "{歌|うた}うながら", "{歌|うた}ったり", "{歌|うた}ってから"], "answer": 0, "explanation_vi": "Hai hành động cùng lúc: {歌|うた}いながら (Cô ấy vừa hát vừa nấu ăn)." },
+      { "mondai_type": "grammar_form", "stem": "{子|こ}どもの {時|とき}、{母|はは}は （　）、{私|わたし}たち {三人|さんにん}を {育|そだ}てて くれました。", "options": ["{働|はたら}いたまま", "{働|はたら}くために", "{働|はたら}いたのに", "{働|はたら}きながら"], "answer": 3, "explanation_vi": "Trạng thái kéo dài song song: {働|はたら}きながら (Hồi chúng tôi còn nhỏ, mẹ vừa đi làm vừa nuôi ba anh em)." },
+      { "mondai_type": "sentence_order", "stem": "{危|あぶ}ないですから、＿＿＿ ＿＿＿ ★ ＿＿＿ ください。", "options": ["{見|み}ないで", "スマホを", "ながら", "{歩|ある}き"], "answer": 1, "explanation_vi": "Câu đúng: {危|あぶ}ないですから、{歩|ある}き ながら スマホを {見|み}ないで ください (Nguy hiểm nên đừng vừa đi vừa xem điện thoại). Ô ★ là スマホを.", "meta": { "order": [3, 2, 1, 0] } }
+    ]
+  }
+]

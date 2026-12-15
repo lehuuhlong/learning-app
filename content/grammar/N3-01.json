@@ -1,0 +1,912 @@
+[
+  {
+    "slug": "n3-uchi-ni",
+    "pattern": "〜うちに",
+    "meaning_vi": "Nhân lúc còn …; trong khi … thì (thay đổi lúc nào không hay)",
+    "formation": "V る / V ている / Aい / Aな な / N の + うちに",
+    "explanation_md": "**〜うちに** có hai cách dùng chính.\n\n1. **Nhân lúc một trạng thái còn kéo dài**, làm việc gì đó trước khi nó thay đổi: {若|わか}い**うちに** いろいろな {国|くに}へ {行|い}きたい (Nhân lúc còn trẻ, tôi muốn đi nhiều nước).\n2. **Trong khi đang làm A thì B thay đổi lúc nào không hay**: {話|はな}して いる**うちに**、{仲|なか}よく なった (Nói chuyện một hồi thì thân nhau lúc nào không biết).",
+    "nuance_md": "Cách 1 hàm ý nếu để trạng thái thay đổi thì sẽ khó làm hoặc không làm được nữa. Cách 2 có vế sau là thay đổi tự nhiên (〜て くる, 〜く なる, 〜ように なる), hay đi với いつの{間|ま}にか. Với mốc thời gian cụ thể (3{時|じ}までに) thì không dùng うちに.",
+    "examples": [
+      {
+        "ja": "{温|あたた}かい うちに {食|た}べて ください。",
+        "vi": "Hãy ăn khi còn nóng."
+      },
+      {
+        "ja": "{日本|にほん}に いる うちに、{富士山|ふじさん}に {登|のぼ}りたいです。",
+        "vi": "Trong lúc còn ở Nhật, tôi muốn leo núi Phú Sĩ."
+      },
+      {
+        "ja": "{何度|なんど}も {聞|き}いて いる うちに、この {歌|うた}が {好|す}きに なりました。",
+        "vi": "Nghe đi nghe lại mãi, tôi thích bài hát này lúc nào không hay."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-nai-uchi-ni",
+        "pattern": "〜ないうちに",
+        "note_vi": "ないうちに nhấn vào việc làm trước khi điều không mong muốn xảy ra."
+      },
+      {
+        "slug": "n4-aida-ni",
+        "pattern": "〜あいだに",
+        "note_vi": "あいだに chỉ khoảng thời gian; うちに thêm ý nhân lúc trạng thái chưa thay đổi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{明|あか}るい（　）、{家|いえ}に {帰|かえ}りましょう。",
+        "options": [
+          "ところで",
+          "うちに",
+          "までに",
+          "とたんに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nhân lúc trời còn sáng thì về nhà: 明るい うちに. までに cần một mốc thời gian, とたんに đi sau thể た."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{本|ほん}を {読|よ}んで いる（　）、いつの{間|ま}にか {寝|ね}て しまった。",
+        "options": [
+          "ついでに",
+          "たびに",
+          "とたんに",
+          "うちに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Đang đọc sách thì ngủ quên lúc nào không hay: 読んで いる うちに. いつの間にか là dấu hiệu của cách dùng này."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{若|わか}い（　）、いろいろな ことに {挑戦|ちょうせん}した ほうが いい。",
+        "options": [
+          "うちに",
+          "ために",
+          "{最中|さいちゅう}に",
+          "ところに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nhân lúc còn trẻ (trước khi già đi) nên thử sức nhiều việc: 若い うちに."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "ビールが ＿＿＿ ＿＿＿ ★ ＿＿＿ ください。",
+        "options": [
+          "うちに",
+          "{冷|つめ}たい",
+          "どうぞ",
+          "{飲|の}んで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: ビールが 冷たい うちに どうぞ 飲んで ください (Mời uống bia khi còn lạnh). Ô ★ là どうぞ.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-nai-uchi-ni",
+    "pattern": "〜ないうちに",
+    "meaning_vi": "Trước khi … (điều không mong muốn xảy ra)",
+    "formation": "V ない + うちに",
+    "explanation_md": "**V ない うちに** nghĩa là **làm việc gì đó trước khi một điều (thường là không mong muốn) xảy ra**: {雨|あめ}が {降|ふ}らない**うちに** {帰|かえ}ろう (Về thôi, trước khi trời mưa).\n\nCách nói này gần với 〜{前|まえ}に nhưng nhấn mạnh **nếu để muộn thì sẽ bất lợi**.",
+    "nuance_md": "Vế sau thường là ý chí, lời khuyên (〜よう, 〜ましょう, 〜た ほうが いい). Còn có nghĩa “chưa kịp … thì đã …”: {五分|ごふん}も {経|た}たない うちに {電話|でんわ}が {鳴|な}った (Chưa đầy năm phút thì điện thoại đã reo).",
+    "examples": [
+      {
+        "ja": "{暗|くら}く ならない うちに、{家|いえ}に {帰|かえ}りましょう。",
+        "vi": "Về nhà thôi, trước khi trời tối."
+      },
+      {
+        "ja": "{忘|わす}れない うちに、{今日|きょう}の ことを {日記|にっき}に {書|か}いて おこう。",
+        "vi": "Ghi chuyện hôm nay vào nhật ký trước khi quên."
+      },
+      {
+        "ja": "{始|はじ}まって {十分|じゅっぷん}も {経|た}たない うちに、{子|こ}どもは {寝|ね}て しまった。",
+        "vi": "Bắt đầu chưa được mười phút thì đứa bé đã ngủ mất."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-uchi-ni",
+        "pattern": "〜うちに",
+        "note_vi": "うちに đi với trạng thái đang kéo dài (若い うちに); ないうちに nhấn vào trước khi điều xấu xảy ra."
+      },
+      {
+        "slug": "n5-mae-ni",
+        "pattern": "V る まえに",
+        "note_vi": "まえに chỉ trình tự thời gian trung tính; ないうちに có cảm giác gấp, sợ để muộn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{雨|あめ}が {降|ふ}ら（　）うちに、{洗濯物|せんたくもの}を {入|い}れて ください。",
+        "options": [
+          "ず",
+          "なくて",
+          "ない",
+          "なかった"
+        ],
+        "answer": 2,
+        "explanation_vi": "V ない + うちに: 降らない うちに (trước khi trời mưa)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{料理|りょうり}が {冷|さ}め（　）、{早|はや}く {食|た}べましょう。",
+        "options": [
+          "ない うちに",
+          "た うちに",
+          "る までに",
+          "ない あいだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Ăn trước khi món ăn nguội: 冷めない うちに. 冷めた うちに sai nghĩa; までに cần mốc thời gian."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{忘|わす}れない うちに、{先生|せんせい}に {言|い}われた ことを メモ（　）。",
+        "options": [
+          "して しまった",
+          "して いた",
+          "した ばかりだ",
+          "して おこう"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của ないうちに thường là ý chí hay lời khuyên: メモして おこう (ghi lại sẵn)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもが ＿＿＿ ★ ＿＿＿ ＿＿＿ しまいましょう。",
+        "options": [
+          "{掃除|そうじ}を",
+          "うちに",
+          "{済|す}ませて",
+          "{起|お}きない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 子どもが 起きない うちに 掃除を 済ませて しまいましょう (Dọn dẹp cho xong trước khi bọn trẻ thức dậy). Ô ★ là うちに.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-saichuu-ni",
+    "pattern": "〜最中に",
+    "meaning_vi": "Đúng lúc đang …",
+    "formation": "V ている / N の + 最中に (cuối câu: 最中だ)",
+    "explanation_md": "**〜最中に** nói **đúng vào lúc một việc đang diễn ra sôi nổi nhất thì một chuyện khác (thường bất ngờ, gây trở ngại) xảy ra**: {会議|かいぎ}の**最中に** {電話|でんわ}が {鳴|な}った (Đúng lúc đang họp thì điện thoại reo).\n\nCuối câu dùng **〜最中だ**: {今|いま}、{食事|しょくじ}の**最中**です (Bây giờ đang ăn dở).",
+    "nuance_md": "最中 nhấn mạnh hành động đang ở giữa chừng, nên vế sau thường là sự cố cắt ngang. Không dùng với trạng thái kéo dài lâu như {住|す}んで いる.",
+    "examples": [
+      {
+        "ja": "{試験|しけん}の {最中|さいちゅう}に、{気分|きぶん}が {悪|わる}く なった。",
+        "vi": "Đang làm bài thi thì thấy khó chịu trong người."
+      },
+      {
+        "ja": "{料理|りょうり}を して いる {最中|さいちゅう}に、{停電|ていでん}に なった。",
+        "vi": "Đang nấu ăn thì mất điện."
+      },
+      {
+        "ja": "{今|いま}、{部屋|へや}を {片付|かたづ}けて いる {最中|さいちゅう}です。",
+        "vi": "Bây giờ tôi đang dọn phòng dở."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-aida-ni",
+        "pattern": "〜あいだに",
+        "note_vi": "あいだに chỉ trong một khoảng thời gian; 最中に là đúng lúc đang giữa chừng và thường có sự cố chen vào."
+      },
+      {
+        "slug": "n4-tokoro-da",
+        "pattern": "〜ところだ",
+        "note_vi": "ている ところだ chỉ đang làm; 最中だ nhấn mạnh đang giữa chừng, không dứt ra được."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大事|だいじ}な {話|はなし}の（　）、{携帯|けいたい}が {鳴|な}りだした。",
+        "options": [
+          "{最中|さいちゅう}に",
+          "うちに",
+          "たびに",
+          "ついでに"
+        ],
+        "answer": 0,
+        "explanation_vi": "N の + 最中に: đúng lúc đang nói chuyện quan trọng thì điện thoại reo."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "シャワーを {浴|あ}びて いる（　）、{玄関|げんかん}の ベルが {鳴|な}った。",
+        "options": [
+          "{最中|さいちゅう}で",
+          "{最中|さいちゅう}を",
+          "{最中|さいちゅう}に",
+          "{最中|さいちゅう}の"
+        ],
+        "answer": 2,
+        "explanation_vi": "V ている + 最中に, sau đó là sự việc chen vào."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "すみません、{今|いま} {会議|かいぎ}の {最中|さいちゅう}（　）、あとで かけ{直|なお}します。",
+        "options": [
+          "だけど",
+          "なので",
+          "なのに",
+          "でも"
+        ],
+        "answer": 1,
+        "explanation_vi": "Giữa câu dùng 最中だ ở dạng nêu lý do: 最中なので (vì đang họp nên lát nữa tôi gọi lại)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{試合|しあい}の ＿＿＿ ＿＿＿ ★ ＿＿＿ なりました。",
+        "options": [
+          "{雨|あめ}が {降|ふ}って",
+          "{中止|ちゅうし}に",
+          "{最中|さいちゅう}に",
+          "{試合|しあい}は"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 試合の 最中に 雨が 降って 試合は 中止に なりました (Đang thi đấu thì mưa, trận đấu bị hủy). Ô ★ là 試合は.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-ta-totan",
+    "pattern": "〜たとたん(に)",
+    "meaning_vi": "Vừa … thì ngay lập tức …",
+    "formation": "V た + とたん(に)",
+    "explanation_md": "**V た とたん(に)** diễn tả **ngay khoảnh khắc A vừa xảy ra thì B xảy ra**, thường là điều **bất ngờ** với người nói: {窓|まど}を {開|あ}けた**とたん**、{強|つよ}い {風|かぜ}が {入|はい}って きた (Vừa mở cửa sổ thì gió mạnh thổi vào).",
+    "nuance_md": "Vế sau là sự việc ngoài ý muốn mà người nói chứng kiến, nên **không** dùng ý chí, mệnh lệnh, rủ rê: ×{着|つ}いた とたん、{電話|でんわ}して ください → {着|つ}いたら すぐ {電話|でんわ}して ください.",
+    "examples": [
+      {
+        "ja": "{立|た}ち{上|あ}がった とたん、{頭|あたま}が くらくらした。",
+        "vi": "Vừa đứng dậy thì thấy chóng mặt."
+      },
+      {
+        "ja": "{彼|かれ}は {有名|ゆうめい}に なった とたんに、{態度|たいど}が {変|か}わった。",
+        "vi": "Anh ta vừa nổi tiếng là thái độ thay đổi ngay."
+      },
+      {
+        "ja": "ドアを {開|あ}けた とたん、{猫|ねこ}が {飛|と}び{出|だ}して きた。",
+        "vi": "Vừa mở cửa thì con mèo lao ra."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-ta-bakari",
+        "pattern": "V たばかり",
+        "note_vi": "たばかり là mới làm xong (khoảng thời gian ngắn); たとたん là ngay khoảnh khắc đó có việc bất ngờ xảy ra."
+      },
+      {
+        "slug": "n4-tara",
+        "pattern": "V たら",
+        "note_vi": "たら có thể đi với ý chí, nhờ vả; たとたん thì không."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家|いえ}を {出|で}た（　）、{雨|あめ}が {降|ふ}り{出|だ}した。",
+        "options": [
+          "ついでに",
+          "とたん",
+          "うちに",
+          "{最中|さいちゅう}に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Vừa ra khỏi nhà thì trời đổ mưa: 出た とたん."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "ベルが（　）とたん、{学生|がくせい}たちは {教室|きょうしつ}を {飛|と}び{出|だ}した。",
+        "options": [
+          "{鳴|な}る",
+          "{鳴|な}って",
+          "{鳴|な}り",
+          "{鳴|な}った"
+        ],
+        "answer": 3,
+        "explanation_vi": "とたん đi sau thể た: 鳴った とたん (chuông vừa reo là học sinh lao ra khỏi lớp)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}に（　）、すぐ {電話|でんわ}して ください。",
+        "options": [
+          "{着|つ}いたら",
+          "{着|つ}いた とたん",
+          "{着|つ}いた {最中|さいちゅう}に",
+          "{着|つ}く うちに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vế sau là lời nhờ nên không dùng たとたん; dùng たら: 着いたら すぐ 電話して ください."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼女|かのじょ}は その ＿＿＿ ★ ＿＿＿ ＿＿＿ しまった。",
+        "options": [
+          "とたん",
+          "{泣|な}き{出|だ}して",
+          "{聞|き}いた",
+          "{知|し}らせを"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 彼女は その 知らせを 聞いた とたん 泣き出して しまった (Vừa nghe tin đó, cô ấy đã òa khóc). Ô ★ là 聞いた.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-tabi-ni",
+    "pattern": "〜たびに",
+    "meaning_vi": "Mỗi khi …, mỗi lần … là",
+    "formation": "V る / N の + たびに",
+    "explanation_md": "**〜たびに** nghĩa là **mỗi lần làm A thì lần nào cũng B**: この {写真|しゃしん}を {見|み}る**たびに**、{国|くに}の {家族|かぞく}を {思|おも}い{出|だ}す (Mỗi lần nhìn tấm ảnh này, tôi lại nhớ gia đình ở quê).",
+    "nuance_md": "Vế sau là việc lặp lại mỗi lần, thường gắn với cảm xúc hay sự thay đổi. Danh từ chỉ hành động đi với の: {旅行|りょこう}の たびに. Chu kỳ đều đặn theo lịch thì dùng 〜ごとに hoặc {毎|まい}〜.",
+    "examples": [
+      {
+        "ja": "{旅行|りょこう}の たびに、{家族|かぞく}に お{土産|みやげ}を {買|か}います。",
+        "vi": "Mỗi lần đi du lịch, tôi đều mua quà cho gia đình."
+      },
+      {
+        "ja": "この {歌|うた}を {聞|き}く たびに、{学生|がくせい}{時代|じだい}を {思|おも}い{出|だ}します。",
+        "vi": "Mỗi lần nghe bài hát này, tôi lại nhớ thời sinh viên."
+      },
+      {
+        "ja": "{会|あ}う たびに、{彼女|かのじょ}は きれいに なって いる。",
+        "vi": "Mỗi lần gặp, cô ấy lại đẹp hơn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-goto-ni",
+        "pattern": "〜ごとに",
+        "note_vi": "ごとに nhấn vào chu kỳ đều đặn (1{時間|じかん}ごとに); たびに nhấn vào mỗi lần sự việc xảy ra."
+      },
+      {
+        "slug": "n4-to-conditional",
+        "pattern": "〜と",
+        "note_vi": "と cũng là hễ A thì B, nhưng たびに nhấn mạnh lần nào cũng vậy."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {会|あ}う（　）、{違|ちが}う {彼女|かのじょ}を {連|つ}れて いる。",
+        "options": [
+          "とたんに",
+          "{最中|さいちゅう}に",
+          "たびに",
+          "うちに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lần nào gặp cũng thấy anh ta dẫn một cô bạn gái khác: 会う たびに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{出張|しゅっちょう}の（　）、{地元|じもと}の お{酒|さけ}を {買|か}って {帰|かえ}ります。",
+        "options": [
+          "たびに",
+          "たびで",
+          "たびを",
+          "たびが"
+        ],
+        "answer": 0,
+        "explanation_vi": "Danh từ + の + たびに: 出張の たびに (mỗi lần đi công tác)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {道|みち}を {通|とお}る たびに、{昔|むかし}の ことを（　）。",
+        "options": [
+          "{思|おも}い{出|だ}そう",
+          "{思|おも}い{出|だ}して ください",
+          "{思|おも}い{出|だ}しなさい",
+          "{思|おも}い{出|だ}す"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của たびに là việc lặp lại mỗi lần, ở thể thường: 思い出す. Không dùng ý chí hay mệnh lệnh."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{国|くに}の {母|はは}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {聞|き}きます。",
+        "options": [
+          "{電話|でんわ}を",
+          "たびに",
+          "する",
+          "{元気|げんき}かと"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 国の 母は 電話を する たびに 元気かと 聞きます (Mỗi lần gọi điện, mẹ ở quê đều hỏi tôi có khỏe không). Ô ★ là たびに.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-tsuide-ni",
+    "pattern": "〜ついでに",
+    "meaning_vi": "Nhân tiện …, tiện thể …",
+    "formation": "V る / V た / N の + ついでに",
+    "explanation_md": "**〜ついでに** nghĩa là **nhân dịp làm việc chính A, làm thêm việc phụ B**: {買|か}い{物|もの}に {行|い}く**ついでに**、{郵便局|ゆうびんきょく}に {寄|よ}った (Nhân tiện đi mua sắm, tôi ghé bưu điện).",
+    "nuance_md": "Vế trước là việc chính, vế sau là việc phụ làm thêm cho tiện; hay đi với {寄|よ}る, {買|か}う, {頼|たの}む. Có thể đứng một mình đầu câu: ついでに これも お{願|ねが}い (tiện thể nhờ cái này luôn).",
+    "examples": [
+      {
+        "ja": "{散歩|さんぽ}の ついでに、パンを {買|か}って きました。",
+        "vi": "Nhân tiện đi dạo, tôi mua bánh mì về."
+      },
+      {
+        "ja": "{東京|とうきょう}へ {出張|しゅっちょう}した ついでに、{友|とも}だちに {会|あ}いました。",
+        "vi": "Nhân chuyến công tác Tokyo, tôi gặp bạn."
+      },
+      {
+        "ja": "コンビニに {行|い}くなら、ついでに {牛乳|ぎゅうにゅう}も {買|か}って きて。",
+        "vi": "Nếu đi cửa hàng tiện lợi thì tiện mua sữa luôn nhé."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-nagara",
+        "pattern": "V ながら",
+        "note_vi": "ながら là hai hành động diễn ra cùng lúc; ついでに là nhân dịp việc chính thì làm thêm việc phụ."
+      },
+      {
+        "slug": "n3-uchi-ni",
+        "pattern": "〜うちに",
+        "note_vi": "うちに là nhân lúc trạng thái chưa thay đổi; ついでに là nhân dịp làm việc khác."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}へ {行|い}く（　）、この {手紙|てがみ}を {出|だ}して きて くれない？",
+        "options": [
+          "ついでに",
+          "ながら",
+          "たびに",
+          "とたんに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nhân tiện ra ga thì gửi giúp lá thư này: 行く ついでに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{買|か}い{物|もの}の（　）、{本屋|ほんや}に {寄|よ}りました。",
+        "options": [
+          "ついでを",
+          "ついでが",
+          "ついでに",
+          "ついでで"
+        ],
+        "answer": 2,
+        "explanation_vi": "Danh từ + の + ついでに: 買い物の ついでに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{髪|かみ}を {切|き}りに {行|い}った（　）、{新|あたら}しい {服|ふく}も {買|か}った。",
+        "options": [
+          "うちに",
+          "ついでに",
+          "{最中|さいちゅう}に",
+          "とたんに"
+        ],
+        "answer": 1,
+        "explanation_vi": "V た + ついでに: nhân tiện đi cắt tóc, tôi mua luôn quần áo mới."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会社|かいしゃ}の {帰|かえ}りに ＿＿＿ ＿＿＿ ★ ＿＿＿ {寄|よ}った。",
+        "options": [
+          "{行|い}った",
+          "{花屋|はなや}にも",
+          "スーパーへ",
+          "ついでに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 会社の 帰りに スーパーへ 行った ついでに 花屋にも 寄った (Trên đường đi làm về, nhân tiện đi siêu thị tôi ghé luôn tiệm hoa). Ô ★ là ついでに.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-te-kara-de-nai-to",
+    "pattern": "〜てからでないと",
+    "meaning_vi": "Nếu chưa … thì không thể …",
+    "formation": "V て + からでないと / からでなければ",
+    "explanation_md": "**V て からでないと** nghĩa là **phải làm A trước; nếu chưa làm A thì không thể (không nên) làm B**: {親|おや}に {相談|そうだん}して**からでないと**、{決|き}められません (Chưa bàn với bố mẹ thì tôi không quyết được).",
+    "nuance_md": "Vế sau luôn mang nghĩa phủ định hoặc khó khăn: 〜できない, 〜ては いけない, 〜は {無理|むり}だ, 〜は {危|あぶ}ない. Dạng trang trọng hơn: 〜て からでなければ.",
+    "examples": [
+      {
+        "ja": "{実物|じつぶつ}を {見|み}て からでないと、{買|か}うか どうか {決|き}められない。",
+        "vi": "Chưa xem hàng thật thì không quyết được có mua hay không."
+      },
+      {
+        "ja": "{準備運動|じゅんびうんどう}を して からでないと、プールに {入|はい}っては いけません。",
+        "vi": "Chưa khởi động thì không được xuống bể bơi."
+      },
+      {
+        "ja": "{店長|てんちょう}に {聞|き}いて からでないと、お{答|こた}え できません。",
+        "vi": "Tôi phải hỏi cửa hàng trưởng đã mới trả lời được ạ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-te-kara",
+        "pattern": "V1 て から、V2",
+        "note_vi": "てから chỉ trình tự (làm A rồi làm B); てからでないと thêm ý A là điều kiện bắt buộc."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{予約|よやく}して（　）、この レストランには {入|はい}れません。",
+        "options": [
+          "からには",
+          "からでないと",
+          "からなら",
+          "からこそ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Chưa đặt chỗ thì không vào được nhà hàng này: 予約して からでないと."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{熱|ねつ}が {下|さ}がって からでないと、{学校|がっこう}へ（　）。",
+        "options": [
+          "{行|い}っても いい",
+          "{行|い}きなさい",
+          "{行|い}こう",
+          "{行|い}っては いけない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của てからでないと mang nghĩa không thể / không được: 行っては いけない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {薬|くすり}は {食事|しょくじ}を（　）からでないと、{飲|の}んでは いけません。",
+        "options": [
+          "して",
+          "する",
+          "した",
+          "しない"
+        ],
+        "answer": 0,
+        "explanation_vi": "V て + からでないと: 食事を して から (phải ăn rồi mới được uống thuốc)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{両親|りょうしん}と ＿＿＿ ＿＿＿ ★ ＿＿＿ できません。",
+        "options": [
+          "からでないと",
+          "{相談|そうだん}して",
+          "{留学|りゅうがく}の",
+          "{返事|へんじ}は"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 両親と 相談して からでないと 留学の 返事は できません (Chưa bàn với bố mẹ thì tôi chưa trả lời chuyện du học được). Ô ★ là 留学の.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-tokoro-ni-he-wo",
+    "pattern": "〜ところに / 〜ところへ / 〜ところを",
+    "meaning_vi": "Đúng lúc … (thì có người đến, có việc xảy ra, bị bắt gặp)",
+    "formation": "V る / V ている / V た + ところに・ところへ・ところを",
+    "explanation_md": "**〜ところに / 〜ところへ** diễn tả **đúng vào lúc đó thì có ai đến hoặc có việc xảy ra làm ảnh hưởng**: {出|で}かけようと した**ところに**、{友|とも}だちが {来|き}た (Đúng lúc định ra ngoài thì bạn đến).\n\n**〜ところを** đi với các động từ như {見|み}る, {見|み}つかる, {助|たす}ける: **bị (được) ai nhìn thấy, bắt gặp, giúp đỡ đúng lúc đang …**: タバコを {吸|す}って いる**ところを** {先生|せんせい}に {見|み}られた (Bị thầy bắt gặp đúng lúc đang hút thuốc).",
+    "nuance_md": "ところに và ところへ gần như giống nhau; ところへ hay đi với động từ di chuyển ({来|く}る, {帰|かえ}る). ところを thường đi với bị động. Lời cảm ơn trang trọng: お{忙|いそが}しい ところを ありがとうございます.",
+    "examples": [
+      {
+        "ja": "{寝|ね}ようと した ところに、{電話|でんわ}が かかって きた。",
+        "vi": "Đúng lúc định đi ngủ thì có điện thoại."
+      },
+      {
+        "ja": "{困|こま}って いる ところへ、{親切|しんせつ}な {人|ひと}が {来|き}て くれた。",
+        "vi": "Đúng lúc đang gặp khó thì có người tốt bụng đến giúp."
+      },
+      {
+        "ja": "{弟|おとうと}は ケーキを こっそり {食|た}べて いる ところを {母|はは}に {見|み}つかった。",
+        "vi": "Em trai bị mẹ bắt gặp đúng lúc đang lén ăn bánh."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-tokoro-da",
+        "pattern": "〜ところだ",
+        "note_vi": "ところだ chỉ giai đoạn của hành động (sắp, đang, vừa); ところに/へ/を nói có việc xảy ra đúng lúc đó."
+      },
+      {
+        "slug": "n3-saichuu-ni",
+        "pattern": "〜最中に",
+        "note_vi": "最中に nhấn mạnh đang giữa chừng; ところに thường đi với người đến hoặc việc chen vào."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家|いえ}を {出|で}ようと した（　）、{雨|あめ}が {降|ふ}って きた。",
+        "options": [
+          "ところだ",
+          "ところだけ",
+          "ところに",
+          "ところを"
+        ],
+        "answer": 2,
+        "explanation_vi": "Đúng lúc định ra khỏi nhà thì trời mưa: 出ようと した ところに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{授業中|じゅぎょうちゅう}に {寝|ね}て いる（　）{先生|せんせい}に {見|み}られて しまった。",
+        "options": [
+          "ところを",
+          "ところに",
+          "ところへ",
+          "ところだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bị thầy nhìn thấy đúng lúc đang ngủ: 見られる đi với を, nên dùng ところを."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{夕飯|ゆうはん}を {食|た}べて いる ところ（　）、{父|ちち}が {帰|かえ}って きた。",
+        "options": [
+          "を",
+          "が",
+          "まで",
+          "へ"
+        ],
+        "answer": 3,
+        "explanation_vi": "Đúng lúc đang ăn tối thì bố về: ところへ đi với động từ di chuyển như 帰って くる."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{困|こま}って いる ＿＿＿ ＿＿＿ ★ ＿＿＿ くれた。",
+        "options": [
+          "ところを",
+          "{人|ひと}が",
+          "{近|ちか}くに いた",
+          "{助|たす}けて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 困って いる ところを 近くに いた 人が 助けて くれた (Đúng lúc tôi đang khó khăn thì người ở gần đó giúp tôi). Ô ★ là 人が.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-tokoro-datta",
+    "pattern": "〜ところだった",
+    "meaning_vi": "Suýt nữa thì …",
+    "formation": "V る + ところだった (hay đi với もう{少|すこ}しで, {危|あや}うく)",
+    "explanation_md": "**V る ところだった** nói **suýt nữa thì một việc (thường là xấu) đã xảy ra, nhưng thực tế không xảy ra**: もう {少|すこ}しで {電車|でんしゃ}に {乗|の}り{遅|おく}れる**ところだった** (Suýt nữa thì lỡ tàu).\n\nHay đi với **もう少しで**, **{危|あや}うく**, hoặc vế điều kiện nêu lý do được cứu: 〜なかったら / 〜おかげで.",
+    "nuance_md": "Khác V た ところだ (vừa mới làm xong): ところだった ở đây chỉ việc **đã không xảy ra**. Thường kèm cảm giác nhẹ nhõm: {君|きみ}が {言|い}って くれなかったら、{忘|わす}れる ところだった.",
+    "examples": [
+      {
+        "ja": "{危|あや}うく {車|くるま}に ひかれる ところだった。",
+        "vi": "Suýt nữa thì bị xe tông."
+      },
+      {
+        "ja": "{目覚|めざ}まし{時計|どけい}が {鳴|な}らなかったら、{遅刻|ちこく}する ところだった。",
+        "vi": "Nếu đồng hồ báo thức không reo thì suýt nữa đã đi muộn."
+      },
+      {
+        "ja": "もう {少|すこ}しで {大事|だいじ}な {書類|しょるい}を {捨|す}てる ところだった。",
+        "vi": "Suýt nữa thì vứt mất giấy tờ quan trọng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-tokoro-da",
+        "pattern": "〜ところだ",
+        "note_vi": "ところだ (sắp, đang, vừa) nói việc thật sự đang diễn ra; ところだった là việc suýt xảy ra nhưng đã không xảy ra."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}が {教|おし}えて くれなかったら、{約束|やくそく}を {忘|わす}れる（　）。",
+        "options": [
+          "ところだった",
+          "ところだ",
+          "ばかりだった",
+          "はずだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Nếu anh ấy không nhắc thì suýt nữa đã quên cuộc hẹn: 忘れる ところだった."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "もう {少|すこ}しで {階段|かいだん}から（　）ところだった。",
+        "options": [
+          "{落|お}ちて",
+          "{落|お}ちて いる",
+          "{落|お}ちる",
+          "{落|お}ちた"
+        ],
+        "answer": 2,
+        "explanation_vi": "ところだった đi với thể từ điển: 落ちる ところだった (suýt ngã cầu thang)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "「もう {少|すこ}しで {終電|しゅうでん}に {乗|の}り{遅|おく}れる ところだった。」この {人|ひと}は {終電|しゅうでん}に（　）。",
+        "options": [
+          "{乗|の}る つもりが なかった",
+          "{間|ま}に{合|あ}った",
+          "{間|ま}に{合|あ}わなかった",
+          "{乗|の}らなかった"
+        ],
+        "answer": 1,
+        "explanation_vi": "ところだった nghĩa là suýt nữa thì lỡ, nhưng thực tế người này đã kịp chuyến tàu cuối."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "あなたが ＿＿＿ ＿＿＿ ★ ＿＿＿ ところでした。",
+        "options": [
+          "かけて",
+          "{乗|の}り{過|す}ごす",
+          "{声|こえ}を",
+          "くれなかったら"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: あなたが 声を かけて くれなかったら 乗り過ごす ところでした (Nếu bạn không gọi thì suýt nữa tôi đã đi quá ga). Ô ★ là くれなかったら.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-te-irai",
+    "pattern": "〜て以来",
+    "meaning_vi": "Kể từ khi … (đến nay)",
+    "formation": "V て + 以来; N + 以来",
+    "explanation_md": "**V て 以来** nghĩa là **kể từ khi A xảy ra, một trạng thái kéo dài cho đến bây giờ**: {日本|にほん}に {来|き}て**以来**、ずっと この {町|まち}に {住|す}んで いる (Kể từ khi đến Nhật, tôi sống ở thị trấn này suốt).",
+    "nuance_md": "Vế sau là trạng thái tiếp diễn đến nay (ずっと 〜て いる, 一度も 〜ない). Không dùng cho mốc quá gần (×{昨日|きのう}{以来|いらい}) hay một việc xảy ra một lần. Với danh từ: {卒業|そつぎょう}{以来|いらい}, あの {日|ひ}{以来|いらい}.",
+    "examples": [
+      {
+        "ja": "{卒業|そつぎょう}して {以来|いらい}、{彼|かれ}とは {一度|いちど}も {会|あ}って いない。",
+        "vi": "Kể từ khi tốt nghiệp, tôi chưa gặp anh ấy lần nào."
+      },
+      {
+        "ja": "この {町|まち}に {引|ひ}っ{越|こ}して {以来|いらい}、{毎朝|まいあさ} {走|はし}って います。",
+        "vi": "Kể từ khi chuyển đến thị trấn này, sáng nào tôi cũng chạy bộ."
+      },
+      {
+        "ja": "{結婚|けっこん}{以来|いらい}、{妻|つま}と {一度|いちど}も けんかした ことが ない。",
+        "vi": "Từ khi cưới đến nay, tôi chưa từng cãi nhau với vợ lần nào."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n5-te-kara",
+        "pattern": "V1 て から、V2",
+        "note_vi": "てから chỉ trình tự hai hành động; て以来 nói trạng thái kéo dài từ đó đến nay."
+      },
+      {
+        "slug": "n3-wo-kikkake-ni",
+        "pattern": "〜をきっかけに",
+        "note_vi": "をきっかけに nói sự việc là cơ hội để bắt đầu; て以来 chỉ mốc thời gian."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{去年|きょねん} {日本|にほん}に {来|き}て（　）、{一度|いちど}も {国|くに}へ {帰|かえ}って いません。",
+        "options": [
+          "{最中|さいちゅう}",
+          "{以来|いらい}",
+          "から {先|さき}",
+          "{以後|いご}に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Kể từ khi đến Nhật năm ngoái, tôi chưa về nước lần nào: 来て 以来."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{入院|にゅういん}して {以来|いらい}、{父|ちち}は お{酒|さけ}を（　）。",
+        "options": [
+          "{飲|の}まなかった",
+          "{飲|の}むだろう",
+          "{飲|の}もう",
+          "{飲|の}んで いない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của て以来 là trạng thái kéo dài đến bây giờ: 飲んで いない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {事故|じこ}（　）、{彼|かれ}は {車|くるま}を {運転|うんてん}しなく なった。",
+        "options": [
+          "{以来|いらい}",
+          "{以来|いらい}に",
+          "の {以来|いらい}",
+          "で {以来|いらい}"
+        ],
+        "answer": 0,
+        "explanation_vi": "Danh từ đi thẳng với 以来: あの 事故 以来 (kể từ vụ tai nạn đó)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{東京|とうきょう}に ＿＿＿ ★ ＿＿＿ ＿＿＿ います。",
+        "options": [
+          "ずっと",
+          "{同|おな}じ {会社|かいしゃ}に {勤|つと}めて",
+          "{以来|いらい}",
+          "{引|ひ}っ{越|こ}して"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 東京に 引っ越して 以来 ずっと 同じ 会社に 勤めて います (Từ khi chuyển đến Tokyo, tôi làm suốt ở cùng một công ty). Ô ★ là 以来.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

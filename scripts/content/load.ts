@@ -332,6 +332,14 @@ async function pruneQuestions(db: Admin, prefix: string, keep: Set<string>) {
 async function loadGrammar(db: Admin | null) {
   console.log("Ngữ pháp");
   const files = readJsonFiles("grammar", grammarSchema);
+  // Confusables link to /grammar/{slug}, so every slug they name must exist somewhere.
+  const slugs = new Set<string>();
+  for (const { file, items } of files) {
+    for (const g of items) {
+      if (slugs.has(g.slug)) throw new Error(`grammar/${file}: slug ${g.slug} bị trùng`);
+      slugs.add(g.slug);
+    }
+  }
   const nextPosition = positionCounter();
   let count = 0;
   for (const { level, file, items } of files) {
@@ -340,6 +348,9 @@ async function loadGrammar(db: Admin | null) {
       const position = nextPosition(level);
       count += 1;
       const report = checkGrammar(g);
+      for (const c of g.confusables) {
+        if (!slugs.has(c.slug)) report.warnings.push(`dễ nhầm với ${c.slug}: chưa có mẫu này, liên kết sẽ dẫn tới trang 404`);
+      }
       const status = statusOf(report, `ngữ pháp ${g.pattern}`);
       if (!db) continue;
       const { data, error } = await db

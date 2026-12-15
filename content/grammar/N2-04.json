@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n2-zaru-wo-enai",
+    "pattern": "〜ざるを得ない",
+    "meaning_vi": "Buộc phải …, đành phải …",
+    "formation": "V ない bỏ ない + ざるを得ない (する → せざるを得ない)",
+    "explanation_md": "Diễn tả **không muốn nhưng vì hoàn cảnh, không còn lựa chọn nào khác nên buộc phải làm**: {台風|たいふう}が {来|く}るので、{旅行|りょこう}は {中止|ちゅうし}せ**ざるを得ない** (Vì bão đến nên đành phải hủy chuyến đi).\n\nBiến đổi đặc biệt: する → **せ**ざるを得ない, {来|く}る → **こ**ざるを得ない.",
+    "nuance_md": "Trang trọng hơn しかない. 得ない đọc là えない. Nhấn mạnh sự miễn cưỡng của người nói.",
+    "examples": [
+      {
+        "ja": "{熱|ねつ}が {高|たか}いので、{今日|きょう}の {試合|しあい}は {休|やす}まざるを {得|え}ない。",
+        "vi": "Sốt cao nên trận hôm nay đành phải nghỉ."
+      },
+      {
+        "ja": "{上司|じょうし}の {命令|めいれい}なら、{従|したが}わざるを {得|え}ない。",
+        "vi": "Đã là mệnh lệnh của cấp trên thì buộc phải tuân theo."
+      },
+      {
+        "ja": "これだけ {証拠|しょうこ}が あれば、{彼|かれ}も {認|みと}めざるを {得|え}ない だろう。",
+        "vi": "Có nhiều bằng chứng thế này thì anh ta cũng buộc phải thừa nhận."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-shika-nai",
+        "pattern": "〜しかない",
+        "note_vi": "しかない là “chỉ còn cách”, dùng nhiều trong hội thoại; ざるを得ない trang trọng, nhấn mạnh sự miễn cưỡng."
+      },
+      {
+        "slug": "n3-wake-ni-wa-ikanai",
+        "pattern": "〜わけにはいかない",
+        "note_vi": "ないわけにはいかない là “không thể không” vì lý do xã hội, đạo đức; ざるを得ない là bị hoàn cảnh ép."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{部長|ぶちょう}に {頼|たの}まれたら、{引|ひ}き{受|う}け（　）。",
+        "options": [
+          "ないを {得|え}ない",
+          "ざるを {得|え}ない",
+          "ざるを {得|え}る",
+          "ずに {得|え}ない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Được trưởng phòng nhờ thì buộc phải nhận: 引き受けざるを得ない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{予算|よさん}が {足|た}りないので、{計画|けいかく}を {変更|へんこう}（　）を {得|え}ない。",
+        "options": [
+          "しざる",
+          "さざる",
+          "すざる",
+          "せざる"
+        ],
+        "answer": 3,
+        "explanation_vi": "する → せざるを得ない: 変更せざるを得ない (buộc phải thay đổi kế hoạch)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{終電|しゅうでん}を {逃|のが}したので、（　）。",
+        "options": [
+          "タクシーで {帰|かえ}らざるを {得|え}なかった",
+          "タクシーで {帰|かえ}らざるを {得|え}た",
+          "タクシーで {帰|かえ}る ざるを {得|え}なかった",
+          "タクシーで {帰|かえ}らずを {得|え}なかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Lỡ chuyến tàu cuối nên đành phải về bằng taxi: 帰らざるを得なかった."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{会社|かいしゃ}の {経営|けいえい}が ＿＿＿ ★ ＿＿＿ ＿＿＿ を {得|え}ない。",
+        "options": [
+          "{社員|しゃいん}を {減|へ}らさ",
+          "ざる",
+          "なれば、",
+          "{苦|くる}しく"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 会社の経営が 苦しく なれば、社員を減らさ ざる を得ない (Nếu công ty làm ăn khó khăn thì buộc phải cắt giảm nhân viên). Ô ★ là なれば、.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-shidai-soon",
+    "pattern": "〜次第 (ngay sau khi)",
+    "meaning_vi": "Ngay sau khi … (thì sẽ)",
+    "formation": "V ます bỏ ます / N (する) + 次第",
+    "explanation_md": "Diễn tả **ngay khi việc A xong thì sẽ làm B**: {資料|しりょう}が {届|とど}き**次第**、お{送|おく}りします (Tài liệu đến là tôi gửi ngay).\n\nVế sau là **ý chí, yêu cầu của người nói** (sẽ làm, xin hãy làm).",
+    "nuance_md": "Trang trọng, hay dùng trong công việc. Không dùng cho sự việc đã xảy ra trong quá khứ: ×{家|いえ}に {着|つ}き{次第|しだい}、{雨|あめ}が {降|ふ}り{出|だ}した (dùng たとたん).",
+    "examples": [
+      {
+        "ja": "{結果|けっか}が わかり{次第|しだい}、ご{連絡|れんらく}いたします。",
+        "vi": "Có kết quả là tôi sẽ liên lạc ngay."
+      },
+      {
+        "ja": "{準備|じゅんび}が でき{次第|しだい}、{出発|しゅっぱつ}しましょう。",
+        "vi": "Chuẩn bị xong là xuất phát ngay nhé."
+      },
+      {
+        "ja": "{雨|あめ}が {止|や}み{次第|しだい}、{試合|しあい}を {再開|さいかい}します。",
+        "vi": "Mưa tạnh là trận đấu sẽ được tiếp tục ngay."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ta-totan",
+        "pattern": "〜たとたん(に)",
+        "note_vi": "たとたん dùng cho sự việc bất ngờ đã xảy ra; 次第 dùng cho dự định, ý chí ở tương lai."
+      },
+      {
+        "slug": "n2-shidai-depends",
+        "pattern": "〜次第だ / 〜次第で",
+        "note_vi": "N 次第だ là “tùy thuộc vào N”, khác hẳn nghĩa “ngay sau khi”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会議|かいぎ}が {終|お}わり（　）、そちらに {向|む}かいます。",
+        "options": [
+          "とたん",
+          "{最中|さいちゅう}",
+          "{次第|しだい}",
+          "{次第|しだい}で"
+        ],
+        "answer": 2,
+        "explanation_vi": "Họp xong là tôi sẽ qua đó ngay: 終わり次第."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{商品|しょうひん}が {入荷|にゅうか}（　）、お{知|し}らせいたします。",
+        "options": [
+          "{次第|しだい}",
+          "した {次第|しだい}",
+          "する {次第|しだい}",
+          "の {次第|しだい}"
+        ],
+        "answer": 0,
+        "explanation_vi": "N (する) + 次第: 入荷次第 (hàng về là báo ngay)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}に {着|つ}き{次第|しだい}、（　）。",
+        "options": [
+          "{雨|あめ}が {降|ふ}り{出|だ}した",
+          "{友達|ともだち}に {会|あ}った",
+          "{疲|つか}れて しまった",
+          "{電話|でんわ}して ください"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của 次第 là yêu cầu, ý chí: 電話してください."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{詳|くわ}しい ＿＿＿ ＿＿＿ ★ ＿＿＿ お{知|し}らせします。",
+        "options": [
+          "{日程|にってい}が",
+          "{次第|しだい}、",
+          "{決|き}まり",
+          "メールで"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 詳しい 日程が 決まり 次第、メールで お知らせします (Lịch cụ thể được quyết định là sẽ báo ngay qua email). Ô ★ là 次第、.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-shidai-depends",
+    "pattern": "〜次第だ / 〜次第で",
+    "meaning_vi": "Tùy thuộc vào …",
+    "formation": "N + 次第だ / 次第で / 次第では",
+    "explanation_md": "Diễn tả **sự việc được quyết định bởi N**: {合格|ごうかく}できるか どうかは、あなたの {努力|どりょく}**次第だ** (Đỗ hay không là tùy vào nỗ lực của bạn).\n\n**N 次第では**: tùy N mà có thể xảy ra một trường hợp đặc biệt: {天気|てんき}**次第では**、{中止|ちゅうし}に なる かもしれない.",
+    "nuance_md": "Trong văn bản còn có 〜という次第だ / 〜た次第です nghĩa “sự tình là …”: {以上|いじょう}の {理由|りゆう}で、{延期|えんき}した {次第|しだい}です.",
+    "examples": [
+      {
+        "ja": "{旅行|りょこう}に {行|い}くか どうかは、{天気|てんき}{次第|しだい}だ。",
+        "vi": "Đi du lịch hay không tùy thuộc vào thời tiết."
+      },
+      {
+        "ja": "{考|かんが}え{方|かた}{次第|しだい}で、{人生|じんせい}は {楽|たの}しく なる。",
+        "vi": "Tùy cách suy nghĩ mà cuộc đời trở nên vui vẻ."
+      },
+      {
+        "ja": "{成績|せいせき}{次第|しだい}では、{奨学金|しょうがくきん}が もらえる かもしれない。",
+        "vi": "Tùy thành tích, có thể sẽ nhận được học bổng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-yotte",
+        "pattern": "〜によって / 〜による",
+        "note_vi": "によって là “tùy theo” trung tính (人によって違う); 次第 nhấn mạnh N là yếu tố quyết định."
+      },
+      {
+        "slug": "n2-shidai-soon",
+        "pattern": "〜次第 (ngay sau khi)",
+        "note_vi": "V ます + 次第 là “ngay sau khi”; N + 次第だ là “tùy thuộc vào”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {計画|けいかく}が {成功|せいこう}するか どうかは、{君|きみ}たちの {頑張|がんば}り（　）。",
+        "options": [
+          "{次第|しだい}だ",
+          "{次第|しだい}に",
+          "{次第|しだい}で",
+          "{次第|しだい}なら"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thành công hay không tùy vào sự cố gắng của các em: 頑張り次第だ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{交渉|こうしょう}の {結果|けっか}（　）、{計画|けいかく}を {変|か}える {必要|ひつよう}が ある。",
+        "options": [
+          "{次第|しだい}だ",
+          "{次第|しだい}な",
+          "{次第|しだい}では",
+          "{次第|しだい}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Tùy kết quả đàm phán mà có thể phải đổi kế hoạch: 結果次第では."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{値段|ねだん}（　）、{買|か}うか どうか {決|き}めます。",
+        "options": [
+          "{次第|しだい}が",
+          "{次第|しだい}で",
+          "{次第|しだい}に",
+          "{次第|しだい}を"
+        ],
+        "answer": 1,
+        "explanation_vi": "Tùy giá cả mà quyết định mua hay không: 値段次第で."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{使|つか}い{方|かた} ★ ＿＿＿ ＿＿＿ ＿＿＿。",
+        "options": [
+          "{便利|べんり}な {道具|どうぐ}に",
+          "スマホは",
+          "なる",
+          "{次第|しだい}で、"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 使い方 次第で、スマホは 便利な道具に なる (Tùy cách dùng mà điện thoại thông minh trở thành công cụ tiện lợi). Ô ★ là 次第で、.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-sue-ni",
+    "pattern": "〜末(に)",
+    "meaning_vi": "Sau khi … (lâu, vất vả), cuối cùng …",
+    "formation": "V た / N の + 末(に)",
+    "explanation_md": "Diễn tả **sau một quá trình dài, nhiều cân nhắc hay vất vả** thì **cuối cùng** đi đến kết quả: よく {考|かんが}えた**末に**、{会社|かいしゃ}を {辞|や}める ことに した (Sau khi suy nghĩ kỹ, cuối cùng tôi quyết định nghỉ việc).\n\nDạng bổ nghĩa danh từ: 〜{末|すえ}の N ({苦労|くろう}の {末|すえ}の {成功|せいこう}).",
+    "nuance_md": "Kết quả có thể tốt hoặc xấu. Khác あげく: あげく thường dẫn tới kết quả xấu, mang sắc thái bực bội.",
+    "examples": [
+      {
+        "ja": "{何度|なんど}も {話|はな}し{合|あ}った {末|すえ}、{計画|けいかく}は {中止|ちゅうし}に なった。",
+        "vi": "Sau nhiều lần bàn bạc, kế hoạch cuối cùng bị hủy."
+      },
+      {
+        "ja": "{長|なが}い {苦労|くろう}の {末|すえ}に、{新|あたら}しい {薬|くすり}が {完成|かんせい}した。",
+        "vi": "Sau bao năm vất vả, loại thuốc mới cuối cùng đã hoàn thành."
+      },
+      {
+        "ja": "{悩|なや}んだ {末|すえ}に、{留学|りゅうがく}を {決|き}めた。",
+        "vi": "Sau khi đắn đo mãi, tôi đã quyết định đi du học."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ageku",
+        "pattern": "〜あげく",
+        "note_vi": "あげく thường dẫn tới kết quả xấu; 末に dùng cho cả kết quả tốt và trung tính."
+      },
+      {
+        "slug": "n2-ta-tokoro",
+        "pattern": "〜たところ",
+        "note_vi": "たところ là “làm thử thì (phát hiện)”; 末に nhấn mạnh quá trình dài trước kết quả."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{激|はげ}しい {戦|たたか}いの（　）、{日本|にほん}チームが {優勝|ゆうしょう}した。",
+        "options": [
+          "{末|すえ}で",
+          "{末|すえ}に",
+          "とたんに",
+          "{上|うえ}は"
+        ],
+        "answer": 1,
+        "explanation_vi": "Sau trận chiến khốc liệt, cuối cùng đội Nhật vô địch: 戦いの末に."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{三時間|さんじかん}も {議論|ぎろん}した（　）、{結論|けつろん}は {来週|らいしゅう}に {持|も}ち{越|こ}された。",
+        "options": [
+          "{次第|しだい}",
+          "{以上|いじょう}",
+          "{一方|いっぽう}",
+          "{末|すえ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Sau ba tiếng tranh luận, kết luận bị dời sang tuần sau: 議論した末."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{何度|なんど}も {失敗|しっぱい}した {末|すえ}に、（　）。",
+        "options": [
+          "ついに {実験|じっけん}が {成功|せいこう}した",
+          "{実験|じっけん}を {始|はじ}めよう",
+          "{実験|じっけん}を {手伝|てつだ}って ください",
+          "{実験|じっけん}は まだ {始|はじ}まって いない"
+        ],
+        "answer": 0,
+        "explanation_vi": "末に + kết quả cuối cùng: ついに実験が成功した."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{二人|ふたり}は ＿＿＿ ★ ＿＿＿ ＿＿＿ した。",
+        "options": [
+          "{末|すえ}に",
+          "{結婚|けっこん}",
+          "{交際|こうさい}の",
+          "{十年|じゅうねん}の"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 二人は 十年の 交際の 末に 結婚 した (Hai người kết hôn sau mười năm hẹn hò). Ô ★ là 交際の.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-zu-ni-wa-irarenai",
+    "pattern": "〜ずにはいられない / 〜ないではいられない",
+    "meaning_vi": "Không thể không …, không kìm được mà …",
+    "formation": "V ない bỏ ない + ずにはいられない (する → せずには); V ない + ではいられない",
+    "explanation_md": "Diễn tả **cảm xúc, hành động tự nhiên trào lên, không thể kìm nén**: この {映画|えいが}を {見|み}ると、{泣|な}か**ずにはいられない** (Xem phim này là không thể không khóc).\n\nChủ ngữ thường là người nói.",
+    "nuance_md": "Khác ざるを得ない (bị hoàn cảnh ép): ずにはいられない là do cảm xúc bên trong. Với ngôi thứ ba thêm ようだ / らしい.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {話|はなし}は おかしくて、{笑|わら}わずには いられなかった。",
+        "vi": "Câu chuyện của anh ấy buồn cười quá, tôi không nhịn được cười."
+      },
+      {
+        "ja": "{困|こま}って いる {人|ひと}を {見|み}ると、{助|たす}けずには いられない。",
+        "vi": "Thấy người gặp khó khăn là tôi không thể không giúp."
+      },
+      {
+        "ja": "{試験|しけん}の {結果|けっか}が {気|き}に なって、{確認|かくにん}しないでは いられない。",
+        "vi": "Lo về kết quả thi nên tôi không thể không kiểm tra."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-zaru-wo-enai",
+        "pattern": "〜ざるを得ない",
+        "note_vi": "ざるを得ない là bị hoàn cảnh bắt buộc; ずにはいられない là cảm xúc tự trào lên."
+      },
+      {
+        "slug": "n3-te-tamaranai",
+        "pattern": "〜てたまらない",
+        "note_vi": "てたまらない diễn tả cảm giác mạnh (嬉しくてたまらない); ずにはいられない diễn tả hành động không kìm được."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あまりに {美|うつく}しい {景色|けしき}に、{写真|しゃしん}を {撮|と}ら（　）。",
+        "options": [
+          "ずには いる",
+          "ず いられなかった",
+          "ずには いられなかった",
+          "ずには いられた"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cảnh đẹp quá nên không kìm được mà chụp ảnh: 撮らずにはいられなかった."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {本|ほん}を {読|よ}むと、{誰|だれ}でも {感動|かんどう}（　）だろう。",
+        "options": [
+          "せずには いられない",
+          "しずには いられない",
+          "すずには いられない",
+          "さずには いられない"
+        ],
+        "answer": 0,
+        "explanation_vi": "する → せずには: 感動せずにはいられない (không thể không xúc động)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "その ニュースを {聞|き}いて、{怒|いか}りを {感|かん}じない（　）。",
+        "options": [
+          "ずには いられなかった",
+          "に いられなかった",
+          "をは いられなかった",
+          "では いられなかった"
+        ],
+        "answer": 3,
+        "explanation_vi": "V ない + ではいられない: 感じないではいられなかった (không thể không thấy phẫn nộ)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{母|はは}の {手紙|てがみ}を ＿＿＿ ★ ＿＿＿ ＿＿＿ いられなかった。",
+        "options": [
+          "{流|なが}さず",
+          "{涙|なみだ}を",
+          "には",
+          "{読|よ}んで、"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 母の手紙を 読んで、涙を 流さず には いられなかった (Đọc thư mẹ, tôi không cầm được nước mắt). Ô ★ là 涙を.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-zu-ni-sumu",
+    "pattern": "〜ずにすむ / 〜ないですむ",
+    "meaning_vi": "Khỏi phải …, may mà không phải …",
+    "formation": "V ない bỏ ない + ずにすむ (する → せずにすむ); V ない + ですむ; N + ですむ",
+    "explanation_md": "Diễn tả **nhờ có điều gì đó mà không phải làm / không phải chịu** điều đã lo: {友達|ともだち}が {車|くるま}で {送|おく}って くれたので、{雨|あめ}に {濡|ぬ}れ**ずにすんだ** (Bạn đưa về bằng xe nên tôi khỏi bị ướt mưa).\n\n**N ですむ**: chỉ cần N là xong (nhẹ hơn dự đoán): {軽|かる}い けが**ですんだ** (Chỉ bị thương nhẹ).",
+    "nuance_md": "Ngược nghĩa với ずにはすまない / ないではすまない (không thể không làm vì nghĩa vụ).",
+    "examples": [
+      {
+        "ja": "{早|はや}めに {予約|よやく}した ので、{並|なら}ばずに すんだ。",
+        "vi": "Đặt chỗ sớm nên khỏi phải xếp hàng."
+      },
+      {
+        "ja": "{薬|くすり}を {飲|の}んだら {熱|ねつ}が {下|さ}がって、{学校|がっこう}を {休|やす}まないで すんだ。",
+        "vi": "Uống thuốc là hạ sốt nên khỏi phải nghỉ học."
+      },
+      {
+        "ja": "{事故|じこ}に {遭|あ}ったが、{幸|さいわ}い {軽|かる}い けがで すんだ。",
+        "vi": "Gặp tai nạn nhưng may chỉ bị thương nhẹ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-zu-ni-wa-irarenai",
+        "pattern": "〜ずにはいられない",
+        "note_vi": "ずにはいられない là không kìm được; ずにすむ là khỏi phải làm."
+      },
+      {
+        "slug": "n3-koto-wa-nai",
+        "pattern": "〜ことはない",
+        "note_vi": "ことはない là “không cần phải” (lời khuyên); ずにすむ là kết quả may mắn khỏi phải làm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先輩|せんぱい}が {教科書|きょうかしょ}を くれたので、{新|あたら}しいのを {買|か}わ（　）。",
+        "options": [
+          "ずに すんだ",
+          "ずには いられなかった",
+          "ざるを {得|え}なかった",
+          "ずに ならなかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Được đàn anh cho sách nên khỏi phải mua mới: 買わずにすんだ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家|いえ}で {仕事|しごと}が できれば、{満員電車|まんいんでんしゃ}に {乗|の}らない（　）。",
+        "options": [
+          "ずに すむ",
+          "に すむ",
+          "で すむ",
+          "では すまない"
+        ],
+        "answer": 2,
+        "explanation_vi": "V ない + ですむ: 乗らないですむ (khỏi phải đi tàu đông)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{電話|でんわ}で {説明|せつめい}できれば、わざわざ {会|あ}いに {行|い}か（　）のだが。",
+        "options": [
+          "ず すむ",
+          "ずに すむ",
+          "ずには いられない",
+          "ざるを {得|え}ない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Nếu giải thích qua điện thoại được thì khỏi phải mất công đến gặp: 行かずにすむ."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{近|ちか}くに {住|す}む ＿＿＿ ＿＿＿ ＿＿＿ ★ すむ。",
+        "options": [
+          "{兄|あに}が",
+          "ので、",
+          "{手伝|てつだ}って くれる",
+          "{業者|ぎょうしゃ}を {頼|たの}まずに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 近くに住む 兄が 手伝ってくれる ので、業者を頼まずに すむ (Anh trai sống gần giúp nên khỏi phải thuê dịch vụ). Ô ★ là 業者を頼まずに.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-sura",
+    "pattern": "〜すら",
+    "meaning_vi": "Ngay cả …, thậm chí …",
+    "formation": "N + すら (N で すら, N に すら)",
+    "explanation_md": "Nêu **một ví dụ cực đoan** để ngụ ý những cái khác càng như vậy: {忙|いそが}しくて、{寝|ね}る {時間|じかん}**すら** ない (Bận đến mức thời gian ngủ còn không có).\n\nThường đi với phủ định hoặc ý tiêu cực.",
+    "nuance_md": "Văn viết, nghĩa giống さえ. Không có dạng 〜すら〜ば (chỉ dùng さえ〜ば).",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {自分|じぶん}の {名前|なまえ}すら {書|か}けない。",
+        "vi": "Anh ta ngay cả tên mình cũng không viết được."
+      },
+      {
+        "ja": "そんな {簡単|かんたん}な ことは、{子|こ}どもで すら {知|し}って いる。",
+        "vi": "Chuyện đơn giản thế thì ngay cả trẻ con cũng biết."
+      },
+      {
+        "ja": "{疲|つか}れて いて、{話|はな}す {元気|げんき}すら なかった。",
+        "vi": "Mệt đến mức không còn sức để nói."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-sae",
+        "pattern": "〜さえ",
+        "note_vi": "さえ dùng cả trong hội thoại và có dạng さえ〜ば; すら mang tính văn viết, chỉ nghĩa “ngay cả”."
+      },
+      {
+        "slug": "n2-dokoro-ka",
+        "pattern": "〜どころか",
+        "note_vi": "どころか là “chẳng những không … mà còn”; すら là ví dụ cực đoan."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{入院中|にゅういんちゅう}の {祖母|そぼ}は、{水|みず}（　）{一人|ひとり}で {飲|の}めない。",
+        "options": [
+          "なら",
+          "すら",
+          "こそ",
+          "ほど"
+        ],
+        "answer": 1,
+        "explanation_vi": "Bà đang nằm viện, ngay cả nước cũng không tự uống được: 水すら."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {問題|もんだい}は {専門家|せんもんか}（　）{解|と}けない そうだ。",
+        "options": [
+          "と すら",
+          "を すら",
+          "へ すら",
+          "で すら"
+        ],
+        "answer": 3,
+        "explanation_vi": "N で すら: 専門家ですら (ngay cả chuyên gia)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本|にほん}に {来|き}た ばかりの ころは、ひらがな（　）{読|よ}めなかった。",
+        "options": [
+          "すら",
+          "こそ",
+          "ずつ",
+          "ほど"
+        ],
+        "answer": 0,
+        "explanation_vi": "Hồi mới sang Nhật, ngay cả hiragana cũng không đọc được: ひらがなすら."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{忙|いそが}しすぎて ★ ＿＿＿ ＿＿＿ ＿＿＿ なかった。",
+        "options": [
+          "すら",
+          "{話|はな}す",
+          "{家族|かぞく}と",
+          "{時間|じかん}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 忙しすぎて 家族と 話す 時間 すら なかった (Bận đến mức không có cả thời gian nói chuyện với gia đình). Ô ★ là 家族と.",
+        "meta": {
+          "order": [
+            2,
+            1,
+            3,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-sei-ka",
+    "pattern": "〜せいか",
+    "meaning_vi": "Có lẽ vì … (mà)",
+    "formation": "V / A thể thường / A な な / N の + せいか",
+    "explanation_md": "Nêu **nguyên nhân không chắc chắn** mà người nói phỏng đoán: {年|とし}の**せいか**、{最近|さいきん} {疲|つか}れやすい (Có lẽ do tuổi tác mà dạo này dễ mệt).\n\nKết quả thường là xấu, đôi khi trung tính.",
+    "nuance_md": "せいで là nguyên nhân chắc chắn; せいか thêm か để thể hiện sự không chắc. Thành ngữ: {気|き}の せいか (không biết có phải do mình tưởng tượng không).",
+    "examples": [
+      {
+        "ja": "{寝不足|ねぶそく}の せいか、{頭|あたま}が {痛|いた}い。",
+        "vi": "Có lẽ do thiếu ngủ mà tôi đau đầu."
+      },
+      {
+        "ja": "{気|き}の せいか、{彼女|かのじょ}は {元気|げんき}が ない ように {見|み}える。",
+        "vi": "Không biết có phải do tôi tưởng tượng không, cô ấy trông không được khỏe."
+      },
+      {
+        "ja": "{暖|あたた}かく なった せいか、{公園|こうえん}に {人|ひと}が {増|ふ}えた。",
+        "vi": "Có lẽ vì trời ấm lên nên người đến công viên đông hơn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-sei-de",
+        "pattern": "〜せいで / 〜せいだ",
+        "note_vi": "せいで nêu nguyên nhân chắc chắn; せいか là phỏng đoán."
+      },
+      {
+        "slug": "n3-okage-de",
+        "pattern": "〜おかげで",
+        "note_vi": "おかげで dùng cho kết quả tốt (biết ơn); せいか thường đi với kết quả không tốt."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昨日|きのう} {飲|の}みすぎた（　）、{今朝|けさ}は {気分|きぶん}が {悪|わる}い。",
+        "options": [
+          "くせに",
+          "わりに",
+          "せいか",
+          "おかげか"
+        ],
+        "answer": 2,
+        "explanation_vi": "Có lẽ do hôm qua uống quá nhiều mà sáng nay thấy khó chịu: せいか (kết quả xấu)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{年|とし}の（　）、{最近|さいきん} {物忘|ものわす}れが {多|おお}く なった。",
+        "options": [
+          "せいか",
+          "せいに",
+          "せいを",
+          "せいが"
+        ],
+        "answer": 0,
+        "explanation_vi": "N の + せいか: 年のせいか (có lẽ do tuổi)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{気|き}の せいか、（　）。",
+        "options": [
+          "{今日|きょう}は {早|はや}く {帰|かえ}りましょう",
+          "{今日|きょう}は {早|はや}く {寝|ね}て ください",
+          "{今日|きょう}は {絶対|ぜったい}に {勝|か}ちたい",
+          "{今日|きょう}の {彼|かれ}は {元気|げんき}が ない ように {見|み}える"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau của せいか là kết quả quan sát được: 元気がないように見える."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{引|ひ}っ{越|こ}して ＿＿＿ ＿＿＿ ★ ＿＿＿ {眠|ねむ}れない。",
+        "options": [
+          "きた",
+          "せいか、",
+          "ばかりの",
+          "よく"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 引っ越して きた ばかりの せいか、よく 眠れない (Có lẽ vì mới chuyển nhà nên ngủ không ngon). Ô ★ là せいか、.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-dake-atte",
+    "pattern": "〜だけあって / 〜だけに",
+    "meaning_vi": "Quả không hổ danh …; chính vì … nên (càng)",
+    "formation": "V / A thể thường / A な な / N + だけあって / だけに",
+    "explanation_md": "1. **だけあって**: kết quả **xứng đáng với** tài năng, địa vị, công sức…, thường là lời khen: {十年|じゅうねん} {日本|にほん}に {住|す}んで いた**だけあって**、{日本語|にほんご}が {上手|じょうず}だ (Quả là đã sống ở Nhật mười năm, tiếng Nhật rất giỏi).\n2. **だけに**: **chính vì … nên càng** (kết quả tốt hoặc xấu): {期待|きたい}して いた**だけに**、{負|ま}けた ときの ショックは {大|おお}きかった (Chính vì đã kỳ vọng nên cú sốc khi thua càng lớn).",
+    "nuance_md": "だけあって hầu như chỉ dùng cho đánh giá tích cực, hay đi với さすが. だけに dùng được cả hai chiều. Dạng cố định: 〜だけの ことは ある (quả xứng đáng).",
+    "examples": [
+      {
+        "ja": "さすが プロの {料理人|りょうりにん}だけあって、どの {料理|りょうり}も おいしい。",
+        "vi": "Quả không hổ danh đầu bếp chuyên nghiệp, món nào cũng ngon."
+      },
+      {
+        "ja": "この ホテルは {高|たか}い だけあって、サービスが いい。",
+        "vi": "Khách sạn này đắt nên dịch vụ đúng là tốt."
+      },
+      {
+        "ja": "{一生懸命|いっしょうけんめい} {準備|じゅんび}した だけに、{失敗|しっぱい}した ときは {悔|くや}しかった。",
+        "vi": "Chính vì đã chuẩn bị hết sức nên khi thất bại càng thấy tiếc."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-ni-shite-wa",
+        "pattern": "〜にしては",
+        "note_vi": "にしては là “so với … thì (trái dự đoán)”; だけあって là “xứng đáng với”."
+      },
+      {
+        "slug": "n2-dake-no",
+        "pattern": "〜だけの",
+        "note_vi": "だけの là “đủ để …”, khác nghĩa với だけあって."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "さすが {歌手|かしゅ}を {目指|めざ}して いる（　）、{彼女|かのじょ}の {歌|うた}は すばらしい。",
+        "options": [
+          "だけあって",
+          "にしては",
+          "わりに",
+          "くせに"
+        ],
+        "answer": 0,
+        "explanation_vi": "さすが … だけあって: quả không hổ là người theo đuổi nghề ca sĩ, cô ấy hát rất hay."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{有名|ゆうめい}な {大学|だいがく}だけあって、（　）。",
+        "options": [
+          "{学生|がくせい}の レベルは わからない",
+          "{入学|にゅうがく}したい",
+          "{学生|がくせい}の レベルが {高|たか}い",
+          "{学生|がくせい}の レベルが {低|ひく}い"
+        ],
+        "answer": 2,
+        "explanation_vi": "だけあって + đánh giá xứng đáng: 学生のレベルが高い."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{楽|たの}しみに して いた（　）、{中止|ちゅうし}に なって とても {残念|ざんねん}だ。",
+        "options": [
+          "だけしか",
+          "だけに",
+          "だけあって",
+          "だけで"
+        ],
+        "answer": 1,
+        "explanation_vi": "Kết quả xấu nên dùng だけに (chính vì đã mong chờ nên càng tiếc); だけあって chỉ dùng cho đánh giá tốt."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この {店|みせ}は いつも ＿＿＿ ＿＿＿ ＿＿＿ ★ {味|あじ}も サービスも {最高|さいこう}だ。",
+        "options": [
+          "{行列|ぎょうれつ}が",
+          "{人気店|にんきてん}",
+          "できる",
+          "だけあって、"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この店は いつも 行列が できる 人気店 だけあって、味もサービスも最高だ (Quán này đúng là quán đông khách luôn có hàng dài, cả hương vị lẫn phục vụ đều tuyệt). Ô ★ là だけあって、.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-dake-no",
+    "pattern": "〜だけの",
+    "meaning_vi": "Đủ để …; tất cả những gì …",
+    "formation": "V thể từ điển / V khả năng + だけの + N",
+    "explanation_md": "1. **Đủ (mức độ) để làm …**: {家|いえ}を {買|か}う**だけの** お{金|かね}は ない (Không có đủ tiền để mua nhà).\n2. **Tất cả những gì có thể**: できる**だけの** ことは した (Đã làm tất cả những gì có thể).",
+    "nuance_md": "Thường đi với danh từ: お{金|かね}, {力|ちから}, {時間|じかん}, {余裕|よゆう}, {価値|かち}, {実力|じつりょく}.",
+    "examples": [
+      {
+        "ja": "{今|いま}の {私|わたし}には、{留学|りゅうがく}する だけの {余裕|よゆう}は ない。",
+        "vi": "Hiện tôi không có đủ điều kiện để đi du học."
+      },
+      {
+        "ja": "{彼|かれ}には {社長|しゃちょう}に なる だけの {実力|じつりょく}が ある。",
+        "vi": "Anh ấy có đủ thực lực để trở thành giám đốc."
+      },
+      {
+        "ja": "{言|い}いたい だけの ことは {言|い}ったので、すっきりした。",
+        "vi": "Đã nói hết những gì muốn nói nên thấy nhẹ nhõm."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-dake-atte",
+        "pattern": "〜だけあって",
+        "note_vi": "だけあって là “quả xứng đáng”; だけの + N là “đủ để”."
+      },
+      {
+        "slug": "n3-hodo-kurai",
+        "pattern": "〜ほど / 〜くらい",
+        "note_vi": "ほど / くらい chỉ mức độ chung; だけの nhấn mạnh “đủ để làm”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今|いま}の {給料|きゅうりょう}では、{車|くるま}を {買|か}う（　）お{金|かね}は ない。",
+        "options": [
+          "からの",
+          "だけの",
+          "ほどに",
+          "ばかりの"
+        ],
+        "answer": 1,
+        "explanation_vi": "Không đủ tiền để mua xe: 買うだけのお金."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{疲|つか}れて いて、{夕食|ゆうしょく}を {作|つく}る（　）{元気|げんき}も {残|のこ}って いない。",
+        "options": [
+          "だけに",
+          "だけあって",
+          "だけで",
+          "だけの"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không còn đủ sức để nấu bữa tối: 作るだけの元気."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {絵|え}には、{一億円|いちおくえん} {払|はら}う（　）{価値|かち}が ある。",
+        "options": [
+          "だけの",
+          "だけで",
+          "だけしか",
+          "だけに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bức tranh có giá trị đáng để trả một trăm triệu yên: 払うだけの価値."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{家族|かぞく}を ＿＿＿ ★ ＿＿＿ ＿＿＿ {必要|ひつよう}だ。",
+        "options": [
+          "だけの",
+          "{収入|しゅうにゅう}が",
+          "いける",
+          "{養|やしな}って"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 家族を 養って いける だけの 収入が 必要だ (Cần có thu nhập đủ để nuôi gia đình). Ô ★ là いける.",
+        "meta": {
+          "order": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

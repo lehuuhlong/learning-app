@@ -113,7 +113,8 @@ async function GrammarView({ params }: { params: PageProps<"/grammar/[slug]">["p
               <li key={c.slug}>
                 <Link href={`/grammar/${c.slug}`} className="grid gap-1 rounded-2xl border bg-card p-4 hover:border-primary/40">
                   <Furigana text={c.pattern} className="font-medium" />
-                  <span className="text-sm text-muted-foreground">{c.note_vi}</span>
+                  {/* Notes quote Japanese with furigana markup, like the explanations. */}
+                  <RichText source={c.note_vi} className="text-sm text-muted-foreground" />
                 </Link>
               </li>
             ))}

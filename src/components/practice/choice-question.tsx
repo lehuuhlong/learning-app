@@ -2,6 +2,7 @@
 
 import { Check, X } from "lucide-react";
 
+import { RichText } from "@/components/content/rich-text";
 import { Furigana } from "@/components/japanese/furigana";
 import { MONDAI_LABELS, type PracticeQuestion, type QuestionView } from "@/lib/content/questions";
 import { cn } from "@/lib/utils";
@@ -106,7 +107,8 @@ export function ChoiceQuestion({
                 ? "Chính xác!"
                 : `Chưa đúng. Đáp án là ${practice.answer + 1}.`}
           </p>
-          <p className="mt-1 text-foreground/90">{practice.explanation_vi}</p>
+          {/* Explanations quote Japanese with furigana markup, like the rest of the content. */}
+          <RichText source={practice.explanation_vi} className="mt-1 text-foreground/90" />
         </div>
       )}
     </fieldset>

@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n1-yue-ni",
+    "pattern": "〜ゆえ(に) / 〜ゆえの",
+    "meaning_vi": "Vì …, do …",
+    "formation": "V / A thể thường / A な (である) / N (の / である) + ゆえ(に) / ゆえの + N",
+    "explanation_md": "Cách nói **lý do, nguyên nhân trong văn viết, trang trọng**: {若|わか}さ**ゆえに**、{失敗|しっぱい}も {多|おお}かった (Vì còn trẻ nên cũng thất bại nhiều).\n\n**ゆえの + N**: N do (nguyên nhân) gây ra: {貧|まず}しさ**ゆえの** {苦労|くろう}.",
+    "nuance_md": "Văn viết, cổ. Hay gặp trong luận văn, văn chương: それゆえ(に) = vì vậy. Gần nghĩa ため(に).",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {正直|しょうじき}で ある ゆえに、{損|そん}を する ことも ある。",
+        "vi": "Vì quá thật thà nên anh ấy cũng có lúc chịu thiệt."
+      },
+      {
+        "ja": "{親|おや}が {子|こ}に {厳|きび}しいのは、{愛|あい}ゆえの ことだ。",
+        "vi": "Cha mẹ nghiêm khắc với con là vì tình yêu."
+      },
+      {
+        "ja": "{少数|しょうすう}{意見|いけん}で ある ゆえ、{無視|むし}して よいと いう ことには ならない。",
+        "vi": "Không thể vì là ý kiến thiểu số mà được phép bỏ qua."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-tame-cause",
+        "pattern": "〜ため(に) (nguyên nhân)",
+        "note_vi": "ため là lý do trong văn viết thông thường; ゆえ cổ và trang trọng hơn."
+      },
+      {
+        "slug": "n1-koto-tote",
+        "pattern": "〜こととて",
+        "note_vi": "こととて đi với lời xin lỗi; ゆえ là lý do trung tính trong văn viết."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{有名人|ゆうめいじん}で ある（　）、{彼|かれ}は {自由|じゆう}に {外|そと}を {歩|ある}けない。",
+        "options": [
+          "ゆえに",
+          "ゆえの",
+          "なりに",
+          "ごとき"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vì là người nổi tiếng nên không thể tự do đi ngoài đường: であるゆえに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}の {厳|きび}しい {言葉|ことば}は、{部下|ぶか}への {期待|きたい}（　）ものだ。",
+        "options": [
+          "ながらの",
+          "めいた",
+          "ゆえの",
+          "ゆえに"
+        ],
+        "answer": 2,
+        "explanation_vi": "ゆえの + danh từ: lời nghiêm khắc xuất phát từ kỳ vọng."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{我思|われおも}う、（　）{我|われ}あり。",
+        "options": [
+          "たる",
+          "ゆえに",
+          "ゆえの",
+          "ならでは"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu nổi tiếng của Descartes: 我思う、ゆえに我あり (Tôi tư duy, nên tôi tồn tại)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{専門家|せんもんか}で ある ＿＿＿ ＿＿＿ ★ ＿＿＿ ことも ある。",
+        "options": [
+          "{素人|しろうと}なら {気|き}づく",
+          "{見落|みお}とす",
+          "ゆえに、",
+          "{基本的|きほんてき}な {点|てん}を"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 専門家である ゆえに、素人なら気づく 基本的な点を 見落とす こともある (Chính vì là chuyên gia nên đôi khi lại bỏ sót những điểm cơ bản mà người ngoài nghề nhận ra). Ô ★ là 基本的な点を.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-ukete",
+    "pattern": "〜を受けて",
+    "meaning_vi": "Tiếp nhận …, trước (sự việc) …, dựa trên …",
+    "formation": "N + を受けて / を受け",
+    "explanation_md": "**Tiếp nhận một sự việc, kết quả, yêu cầu rồi hành động tương ứng**: {台風|たいふう}の {接近|せっきん}**を受けて**、{学校|がっこう}は {休校|きゅうこう}を {決|き}めた (Trước việc bão đến gần, nhà trường quyết định cho nghỉ học).",
+    "nuance_md": "Hay dùng trong tin tức. N thường là: 結果, 判決, 要望, 事故, 報告, 決定, 指摘.",
+    "examples": [
+      {
+        "ja": "{住民|じゅうみん}の {要望|ようぼう}を {受|う}けて、{市|し}は {公園|こうえん}を {整備|せいび}した。",
+        "vi": "Đáp ứng nguyện vọng của người dân, thành phố đã chỉnh trang công viên."
+      },
+      {
+        "ja": "{調査|ちょうさ}{結果|けっか}を {受|う}け、{会社|かいしゃ}は {製品|せいひん}の {回収|かいしゅう}を {始|はじ}めた。",
+        "vi": "Dựa trên kết quả điều tra, công ty bắt đầu thu hồi sản phẩm."
+      },
+      {
+        "ja": "{事故|じこ}を {受|う}けて、{安全|あんぜん}{基準|きじゅん}が {見直|みなお}された。",
+        "vi": "Sau vụ tai nạn, tiêu chuẩn an toàn đã được xem xét lại."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-ni-kotaete",
+        "pattern": "〜にこたえて",
+        "note_vi": "にこたえて là “đáp lại (kỳ vọng, yêu cầu)”; を受けて là “tiếp nhận (sự việc) rồi phản ứng”, rộng hơn."
+      },
+      {
+        "slug": "n2-wo-keiki-ni",
+        "pattern": "〜を契機に",
+        "note_vi": "を契機に là “nhân dịp, làm bước ngoặt”; を受けて là phản ứng trực tiếp với sự việc."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{円安|えんやす}の {進行|しんこう}（　）、{多|おお}くの {企業|きぎょう}が {値上|ねあ}げを {発表|はっぴょう}した。",
+        "options": [
+          "を {限|かぎ}りに",
+          "を {受|う}けて",
+          "を {押|お}して",
+          "を よそに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Trước tình trạng đồng yên yếu đi, nhiều doanh nghiệp công bố tăng giá: を受けて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{選挙|せんきょ}の {結果|けっか}を {受|う}けて、（　）。",
+        "options": [
+          "{選挙|せんきょ}に {行|い}こう",
+          "{選挙|せんきょ}は {明日|あした}だ",
+          "{選挙|せんきょ}を {受|う}けた",
+          "{首相|しゅしょう}は {辞任|じにん}を {表明|ひょうめい}した"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là phản ứng trước kết quả bầu cử."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{専門家|せんもんか}の {指摘|してき}を（　）、{計画|けいかく}は {大幅|おおはば}に {修正|しゅうせい}された。",
+        "options": [
+          "{受|う}けて",
+          "{押|お}して",
+          "{禁|きん}じ{得|え}ず",
+          "{限|かぎ}りに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tiếp thu chỉ trích của chuyên gia, kế hoạch được sửa nhiều."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{大雪|おおゆき}{警報|けいほう}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {決|き}めた。",
+        "options": [
+          "{受|う}けて、",
+          "{発令|はつれい}を",
+          "{鉄道|てつどう}{会社|がいしゃ}は",
+          "{運転|うんてん}{見合|みあ}わせを"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 大雪警報の 発令を 受けて、鉄道会社は 運転見合わせを 決めた (Trước cảnh báo tuyết lớn, công ty đường sắt quyết định tạm ngừng chạy tàu). Ô ★ là 鉄道会社は.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-oshite",
+    "pattern": "〜を押して",
+    "meaning_vi": "Bất chấp …, cố vượt qua …",
+    "formation": "N + を押して",
+    "explanation_md": "**Biết rõ có trở ngại (bệnh tật, phản đối…) nhưng vẫn cố làm**: {彼|かれ}は {高熱|こうねつ}**を押して** {試合|しあい}に {出場|しゅつじょう}した (Anh ấy bất chấp sốt cao vẫn ra sân thi đấu).",
+    "nuance_md": "N thường là: 病気, けが, 反対, 危険, 無理. Chủ ngữ tự mình vượt qua khó khăn của bản thân.",
+    "examples": [
+      {
+        "ja": "{祖父|そふ}は {病|やまい}を {押|お}して、{孫|まご}の {結婚式|けっこんしき}に {出席|しゅっせき}した。",
+        "vi": "Ông tôi bất chấp bệnh tật vẫn dự đám cưới cháu."
+      },
+      {
+        "ja": "{家族|かぞく}の {反対|はんたい}を {押|お}して、{彼女|かのじょ}は {留学|りゅうがく}した。",
+        "vi": "Bất chấp gia đình phản đối, cô ấy đi du học."
+      },
+      {
+        "ja": "{無理|むり}を {押|お}して {働|はたら}き{続|つづ}けた {結果|けっか}、{倒|たお}れて しまった。",
+        "vi": "Cố quá sức làm việc liên tục, kết quả là ngã bệnh."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-wo-mono-tomo-sezu",
+        "pattern": "〜をものともせず",
+        "note_vi": "をものともせず là “không hề nao núng trước” (khen ngợi); を押して là “biết khó mà vẫn cố”."
+      },
+      {
+        "slug": "n1-wo-yoso-ni",
+        "pattern": "〜をよそに",
+        "note_vi": "をよそに là “mặc kệ (lo lắng, phản đối của người khác)”; を押して thường là khó khăn của bản thân."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{監督|かんとく}は {足|あし}の {怪我|けが}（　）、{最後|さいご}まで {指揮|しき}を {執|と}った。",
+        "options": [
+          "を {皮切|かわき}りに",
+          "を {限|かぎ}りに",
+          "を {押|お}して",
+          "を {受|う}けて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Bất chấp vết thương ở chân vẫn chỉ đạo đến cùng: を押して."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{周囲|しゅうい}の {反対|はんたい}を {押|お}して、（　）。",
+        "options": [
+          "{彼|かれ}は {会社|かいしゃ}を {辞|や}めて {起業|きぎょう}した",
+          "{彼|かれ}は {会社|かいしゃ}に {残|のこ}る ことに した",
+          "{周囲|しゅうい}は {彼|かれ}に {賛成|さんせい}した",
+          "{反対|はんたい}を やめた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Biết bị phản đối nhưng vẫn làm: nghỉ việc để khởi nghiệp."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{社長|しゃちょう}は {体調|たいちょう}{不良|ふりょう}を（　）{記者会見|きしゃかいけん}に {臨|のぞ}んだ。",
+        "options": [
+          "{受|う}けて",
+          "よそに",
+          "もって",
+          "{押|お}して"
+        ],
+        "answer": 3,
+        "explanation_vi": "Bất chấp không khỏe, giám đốc vẫn ra họp báo."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼女|かのじょ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {出|で}かけた。",
+        "options": [
+          "{医者|いしゃ}の",
+          "{押|お}して",
+          "{止|と}めるのを",
+          "{取材|しゅざい}に"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 彼女は 医者の 止めるのを 押して 取材に 出かけた (Bất chấp bác sĩ ngăn, cô ấy vẫn đi lấy tin). Ô ★ là 押して.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-kagiri-ni",
+    "pattern": "〜を限りに",
+    "meaning_vi": "Kể từ … (là chấm dứt); hết mức …",
+    "formation": "N (thời điểm) + を限りに; 声を限りに",
+    "explanation_md": "1. **Lấy thời điểm N làm mốc cuối cùng**, sau đó chấm dứt: {今日|きょう}**を限りに** たばこを やめる (Kể từ hôm nay sẽ bỏ thuốc).\n2. Cụm cố định **{声|こえ}を{限|かぎ}りに**: hét hết sức, gào hết cỡ.",
+    "nuance_md": "N thời điểm: 今日, 本日, 今月, 今年度. Hay dùng trong thông báo kết thúc, giải nghệ.",
+    "examples": [
+      {
+        "ja": "{本日|ほんじつ}を {限|かぎ}りに、この {店|みせ}は {閉店|へいてん}いたします。",
+        "vi": "Kể từ hôm nay, cửa hàng này sẽ đóng cửa."
+      },
+      {
+        "ja": "{彼|かれ}は {今季|こんき}を {限|かぎ}りに {現役|げんえき}を {引退|いんたい}する。",
+        "vi": "Anh ấy sẽ giải nghệ sau mùa giải này."
+      },
+      {
+        "ja": "{子|こ}どもたちは {声|こえ}を {限|かぎ}りに {応援|おうえん}した。",
+        "vi": "Bọn trẻ cổ vũ hết cỡ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-wo-motte",
+        "pattern": "〜をもって",
+        "note_vi": "本日をもって cũng là mốc kết thúc, trang trọng hơn trong thông báo; を限りに hay đi với quyết tâm chấm dứt."
+      },
+      {
+        "slug": "n1-wo-kawakiri-ni",
+        "pattern": "〜を皮切りに",
+        "note_vi": "を皮切りに là mốc bắt đầu; を限りに là mốc kết thúc."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今月|こんげつ}（　）、この サービスの {提供|ていきょう}を {終了|しゅうりょう}いたします。",
+        "options": [
+          "を {限|かぎ}りに",
+          "を {皮切|かわき}りに",
+          "を {受|う}けて",
+          "を {押|お}して"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mốc kết thúc: hết tháng này ngừng cung cấp dịch vụ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{遭難者|そうなんしゃ}は {助|たす}けを {求|もと}めて、{声|こえ}を（　）{叫|さけ}んだ。",
+        "options": [
+          "もって",
+          "{押|お}して",
+          "{限|かぎ}りに",
+          "{皮切|かわき}りに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cụm cố định 声を限りに: hét hết sức."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今日|きょう}を {限|かぎ}りに、（　）。",
+        "options": [
+          "{甘|あま}い ものが {好|す}きだった",
+          "もう {二度|にど}と {甘|あま}い ものは {食|た}べない",
+          "{毎日|まいにち} {甘|あま}い ものを {食|た}べた",
+          "{昨日|きのう} {甘|あま}い ものを {食|た}べた"
+        ],
+        "answer": 1,
+        "explanation_vi": "を限りに + quyết tâm chấm dứt từ nay về sau."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{人気|にんき}{番組|ばんぐみ}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {発表|はっぴょう}した。",
+        "options": [
+          "{今年度|こんねんど}を",
+          "{降板|こうばん}すると",
+          "{司会者|しかいしゃ}は",
+          "{限|かぎ}りに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 人気番組の 司会者は 今年度を 限りに 降板すると 発表した (MC chương trình nổi tiếng thông báo sẽ rời chương trình sau năm tài khóa này). Ô ★ là 限りに.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-kawakiri-ni",
+    "pattern": "〜を皮切りに(して) / 〜を皮切りとして",
+    "meaning_vi": "Mở đầu bằng …, bắt đầu từ … (rồi lan rộng)",
+    "formation": "N + を皮切りに(して) / を皮切りとして",
+    "explanation_md": "**Lấy N làm điểm khởi đầu**, sau đó sự việc liên tiếp phát triển, mở rộng: {東京|とうきょう}**を皮切りに**、{全国|ぜんこく}{十都市|じゅうとし}で コンサートを {行|おこな}う (Mở đầu ở Tokyo, tổ chức hòa nhạc ở mười thành phố khắp nước).",
+    "nuance_md": "Vế sau là chuỗi sự việc tiếp nối, lan rộng. Hay dùng cho lưu diễn, triển lãm, chuỗi cửa hàng, phát ngôn liên tiếp.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}の {発言|はつげん}を {皮切|かわき}りに、{会議|かいぎ}では {次々|つぎつぎ}と {反対|はんたい}{意見|いけん}が {出|で}た。",
+        "vi": "Mở đầu bằng phát biểu của anh ấy, trong cuộc họp lần lượt có ý kiến phản đối."
+      },
+      {
+        "ja": "{駅前|えきまえ}{店|てん}を {皮切|かわき}りに、その {会社|かいしゃ}は {次々|つぎつぎ}と {店舗|てんぽ}を {増|ふ}やした。",
+        "vi": "Bắt đầu từ cửa hàng trước ga, công ty đó liên tục mở thêm cửa hàng."
+      },
+      {
+        "ja": "{大阪|おおさか}{公演|こうえん}を {皮切|かわき}りとして、{全国|ぜんこく}ツアーが {始|はじ}まった。",
+        "vi": "Mở màn bằng buổi diễn ở Osaka, chuyến lưu diễn toàn quốc bắt đầu."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wo-hajime",
+        "pattern": "〜をはじめ",
+        "note_vi": "をはじめ là nêu ví dụ tiêu biểu (A, B, C…); を皮切りに là điểm khởi đầu theo thời gian, sau đó lan rộng."
+      },
+      {
+        "slug": "n2-wo-keiki-ni",
+        "pattern": "〜を契機に",
+        "note_vi": "を契機に là nhân dịp có thay đổi; を皮切りに là sự việc đầu tiên trong một chuỗi."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{北海道|ほっかいどう}（　）、{桜|さくら}の {名所|めいしょ}を {巡|めぐ}る {旅|たび}が {始|はじ}まった。",
+        "options": [
+          "を よそに",
+          "を {皮切|かわき}りに",
+          "を {限|かぎ}りに",
+          "を {押|お}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Mở đầu từ Hokkaido rồi đi tiếp: を皮切りに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{一人|ひとり}の {社員|しゃいん}の {告発|こくはつ}を {皮切|かわき}りに、（　）。",
+        "options": [
+          "{会社|かいしゃ}は {何|なに}も {変|か}わらなかった",
+          "その {社員|しゃいん}は {辞|や}めた",
+          "{告発|こくはつ}は {一度|いちど}だけ だった",
+          "{会社|かいしゃ}の {不正|ふせい}が {次々|つぎつぎ}と {明|あき}らかに なった"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là chuỗi sự việc tiếp nối: sai phạm lần lượt bị phơi bày."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{来月|らいげつ}の {横浜|よこはま}{展|てん}を（　）、この {展覧会|てんらんかい}は {全国|ぜんこく}を {巡回|じゅんかい}する。",
+        "options": [
+          "{皮切|かわき}りに",
+          "{限|かぎ}りに",
+          "{押|お}して",
+          "{受|う}けて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mở màn bằng triển lãm ở Yokohama, sau đó đi khắp nước."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{新製品|しんせいひん}は ＿＿＿ ＿＿＿ ★ ＿＿＿ される {予定|よてい}だ。",
+        "options": [
+          "{販売|はんばい}を {皮切|かわき}りに、",
+          "{日本|にほん}での",
+          "アジア{各国|かっこく}でも",
+          "{発売|はつばい}"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 新製品は 日本での 販売を皮切りに、アジア各国でも 発売 される予定だ (Sản phẩm mới bắt đầu bán ở Nhật rồi sẽ ra mắt cả ở các nước châu Á). Ô ★ là アジア各国でも.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-kinjienai",
+    "pattern": "〜を禁じ得ない",
+    "meaning_vi": "Không kìm được …, không thể không (cảm thấy) …",
+    "formation": "N (cảm xúc) + を禁じ得ない",
+    "explanation_md": "**Không thể ngăn được cảm xúc trào lên** khi chứng kiến sự việc: {被害者|ひがいしゃ}の {話|はなし}を {聞|き}いて、{涙|なみだ}**を禁じ得なかった** (Nghe chuyện của nạn nhân, tôi không cầm được nước mắt).\n\nN hay đi: {涙|なみだ}, {怒|いか}り, {同情|どうじょう}, {驚|おどろ}き, {失望|しつぼう}, {憤|いきどお}り.",
+    "nuance_md": "Rất trang trọng, văn viết. Chủ ngữ là người nói. Gần nghĩa ずにはいられない nhưng chỉ đi với danh từ cảm xúc.",
+    "examples": [
+      {
+        "ja": "{戦争|せんそう}の {写真|しゃしん}を {見|み}て、{怒|いか}りを {禁|きん}じ{得|え}なかった。",
+        "vi": "Xem những bức ảnh chiến tranh, tôi không kìm được cơn giận."
+      },
+      {
+        "ja": "{彼|かれ}の {不幸|ふこう}な {生|お}い{立|た}ちには、{同情|どうじょう}を {禁|きん}じ{得|え}ない。",
+        "vi": "Tôi không thể không cảm thông với hoàn cảnh xuất thân bất hạnh của anh ấy."
+      },
+      {
+        "ja": "{政府|せいふ}の {無責任|むせきにん}な {対応|たいおう}に、{失望|しつぼう}を {禁|きん}じ{得|え}ない。",
+        "vi": "Tôi không giấu nổi thất vọng trước cách ứng phó vô trách nhiệm của chính phủ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-zu-ni-wa-irarenai",
+        "pattern": "〜ずにはいられない",
+        "note_vi": "ずにはいられない gắn sau động từ, dùng cả văn nói; を禁じ得ない gắn sau danh từ cảm xúc, rất trang trọng."
+      },
+      {
+        "slug": "n2-te-naranai",
+        "pattern": "〜てならない",
+        "note_vi": "てならない là cảm xúc kéo dài tự nhiên; を禁じ得ない là cảm xúc trào lên trước một sự việc cụ thể."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{幼|おさな}い {子|こ}どもが {犠牲|ぎせい}に なった {事件|じけん}には、{憤|いきどお}り（　）。",
+        "options": [
+          "に {足|た}る",
+          "を {余儀|よぎ}なく される",
+          "を {禁|きん}じ{得|え}ない",
+          "に たえる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Không kìm được phẫn nộ: 憤りを禁じ得ない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{二十年|にじゅうねん}ぶりに {再会|さいかい}した {母|はは}と {娘|むすめ}の {姿|すがた}に、{涙|なみだ}を（　）。",
+        "options": [
+          "{禁|きん}じ{得|え}なかった",
+          "{余儀|よぎ}なく された",
+          "{皮切|かわき}りに した",
+          "{押|お}して いた"
+        ],
+        "answer": 0,
+        "explanation_vi": "Không cầm được nước mắt: 涙を禁じ得なかった."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あれほど {優秀|ゆうしゅう}な {彼|かれ}が {不合格|ふごうかく}とは、{驚|おどろ}き（　）。",
+        "options": [
+          "を {限|かぎ}りに する",
+          "を {受|う}けて いる",
+          "に かかって いる",
+          "を {禁|きん}じ{得|え}ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không giấu được sự ngạc nhiên."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{被災地|ひさいち}の ＿＿＿ ＿＿＿ ★ ＿＿＿ {禁|きん}じ{得|え}なかった。",
+        "options": [
+          "{惨状|さんじょう}を",
+          "{誰|だれ}もが",
+          "{目|ま}の {当|あ}たりに して、",
+          "{涙|なみだ}を"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 被災地の 惨状を 目の当たりにして、誰もが 涙を 禁じ得なかった (Tận mắt thấy cảnh tan hoang của vùng thiên tai, ai cũng không cầm được nước mắt). Ô ★ là 誰もが.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-motte",
+    "pattern": "〜をもって / 〜をもちまして",
+    "meaning_vi": "Bằng (phương tiện) …; vào lúc …, đến … (thì kết thúc)",
+    "formation": "N + をもって (をもちまして: lịch sự)",
+    "explanation_md": "1. **Phương tiện, cách thức** (trang trọng của で): {書面|しょめん}**をもって** お{知|し}らせします (Xin thông báo bằng văn bản).\n2. **Mốc thời gian kết thúc**: {本日|ほんじつ}**をもちまして**、{営業|えいぎょう}を {終了|しゅうりょう}いたします (Xin kết thúc kinh doanh vào hôm nay).",
+    "nuance_md": "Rất trang trọng, hay dùng trong thông báo, nghi lễ. Cũng gặp: 身をもって (bằng chính bản thân), 以上をもって (với những điều trên).",
+    "examples": [
+      {
+        "ja": "{合否|ごうひ}の {結果|けっか}は、{郵便|ゆうびん}を もって お{知|し}らせいたします。",
+        "vi": "Kết quả đỗ trượt sẽ được thông báo qua bưu điện."
+      },
+      {
+        "ja": "{以上|いじょう}を もちまして、{本日|ほんじつ}の {式|しき}を {終了|しゅうりょう}いたします。",
+        "vi": "Buổi lễ hôm nay xin được kết thúc tại đây."
+      },
+      {
+        "ja": "{彼|かれ}は {事故|じこ}の {恐|おそ}ろしさを {身|み}を もって {知|し}った。",
+        "vi": "Anh ấy đã tự mình trải qua sự đáng sợ của tai nạn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-wo-kagiri-ni",
+        "pattern": "〜を限りに",
+        "note_vi": "を限りに hay đi với quyết tâm chấm dứt; をもって là cách thông báo trang trọng (kết thúc, phương tiện)."
+      },
+      {
+        "slug": "n3-wo-tsuujite",
+        "pattern": "〜を通じて / 〜を通して",
+        "note_vi": "を通じて là “thông qua (trung gian)”; をもって là “bằng (phương tiện)” trang trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{三月|さんがつ}{三十一日|さんじゅういちにち}（　）、{当店|とうてん}は {閉店|へいてん}する ことと なりました。",
+        "options": [
+          "を もちまして",
+          "を {皮切|かわき}りに",
+          "を {押|お}して",
+          "を よそに"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thông báo trang trọng mốc kết thúc: をもちまして."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{選考|せんこう}{結果|けっか}は、{後日|ごじつ} {書面|しょめん}（　）ご{連絡|れんらく}いたします。",
+        "options": [
+          "を {禁|きん}じ{得|え}ず",
+          "を {受|う}けて",
+          "を もって",
+          "を {限|かぎ}りに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Phương tiện trang trọng: 書面をもって (bằng văn bản)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{親|おや}の ありがたさを、{一人暮|ひとりぐ}らしを {始|はじ}めて {身|み}を（　）{知|し}った。",
+        "options": [
+          "よそに",
+          "もって",
+          "{押|お}して",
+          "{限|かぎ}りに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Cụm cố định 身をもって: tự mình trải nghiệm."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{長年|ながねん}{勤|つと}めた {会社|かいしゃ}を ＿＿＿ ＿＿＿ ★ ＿＿＿ ことに なりました。",
+        "options": [
+          "もって",
+          "いただく",
+          "{今月末|こんげつまつ}を",
+          "{退職|たいしょく}させて"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 長年勤めた会社を 今月末を もって 退職させて いただく ことになりました (Tôi xin phép nghỉ việc ở công ty gắn bó nhiều năm vào cuối tháng này). Ô ★ là 退職させて.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-mono-tomo-sezu",
+    "pattern": "〜をものともせず(に)",
+    "meaning_vi": "Không hề nao núng trước …, bất chấp …",
+    "formation": "N + をものともせず(に)",
+    "explanation_md": "**Không hề sợ hãi, coi nhẹ khó khăn, nguy hiểm N mà dũng cảm tiến lên**: {彼|かれ}は {怪我|けが}**をものともせず**、{試合|しあい}に {勝|か}った (Anh ấy chẳng hề nao núng vì chấn thương và đã thắng trận).",
+    "nuance_md": "Mang ý khen ngợi, ngưỡng mộ. Dùng để miêu tả người khác, không dùng cho bản thân. N: 困難, 危険, 嵐, 逆境, 反対, 批判.",
+    "examples": [
+      {
+        "ja": "{登山隊|とざんたい}は {激|はげ}しい {吹雪|ふぶき}を ものとも せず、{山頂|さんちょう}を {目指|めざ}した。",
+        "vi": "Đoàn leo núi không hề nao núng trước bão tuyết dữ dội, tiến lên đỉnh."
+      },
+      {
+        "ja": "{彼女|かのじょ}は {障害|しょうがい}を ものとも せずに、{世界|せかい}で {活躍|かつやく}して いる。",
+        "vi": "Cô ấy không hề chùn bước trước khuyết tật, đang tỏa sáng trên thế giới."
+      },
+      {
+        "ja": "{周囲|しゅうい}の {批判|ひはん}を ものとも せず、{彼|かれ}は {自分|じぶん}の {道|みち}を {進|すす}んだ。",
+        "vi": "Chẳng màng chỉ trích xung quanh, anh ấy đi con đường của mình."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n1-wo-oshite",
+        "pattern": "〜を押して",
+        "note_vi": "を押して là “biết khó mà vẫn cố” (bệnh tật của bản thân); をものともせず là “không hề nao núng”, mang ý khen."
+      },
+      {
+        "slug": "n2-mo-kamawazu",
+        "pattern": "〜もかまわず",
+        "note_vi": "もかまわず là “chẳng để ý (ánh mắt người khác)”, thường hơi chê; をものともせず là khen."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{救助隊|きゅうじょたい}は {余震|よしん}の {危険|きけん}（　）、{生存者|せいぞんしゃ}の {捜索|そうさく}を {続|つづ}けた。",
+        "options": [
+          "を {限|かぎ}りに",
+          "を ものとも せず",
+          "を {禁|きん}じ{得|え}ず",
+          "を {余儀|よぎ}なく され"
+        ],
+        "answer": 1,
+        "explanation_vi": "Không hề nao núng trước nguy cơ dư chấn: をものともせず (khen ngợi)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}は {度重|たびかさ}なる {失敗|しっぱい}を ものとも せず、（　）。",
+        "options": [
+          "すぐに {諦|あきら}めて しまった",
+          "{失敗|しっぱい}を {恐|おそ}れて {何|なに}も しなかった",
+          "{失敗|しっぱい}の {理由|りゆう}を {説明|せつめい}した",
+          "{挑戦|ちょうせん}を {続|つづ}けて {成功|せいこう}した"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là hành động dũng cảm tiến lên: tiếp tục thử thách và thành công."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "その {選手|せんしゅ}は {観客|かんきゃく}の ブーイングを（　）、{見事|みごと}な {演技|えんぎ}を {見|み}せた。",
+        "options": [
+          "ものとも せず",
+          "{禁|きん}じ{得|え}ず",
+          "{皮切|かわき}りに",
+          "{受|う}けて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chẳng hề nao núng trước tiếng la ó, thể hiện màn trình diễn xuất sắc."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{小|ちい}さな {漁船|ぎょせん}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {帰|かえ}って きた。",
+        "options": [
+          "{波|なみ}を",
+          "{荒|あら}れ{狂|くる}う",
+          "ものとも せず",
+          "{無事|ぶじ} {港|みなと}に"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 小さな漁船は 荒れ狂う 波を ものともせず 無事港に 帰ってきた (Chiếc thuyền đánh cá nhỏ chẳng hề nao núng trước sóng dữ, đã về cảng an toàn). Ô ★ là ものともせず.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-yoginaku-sareru",
+    "pattern": "〜を余儀なくされる / 〜を余儀なくさせる",
+    "meaning_vi": "Buộc phải …, bị bắt buộc phải …",
+    "formation": "N (する động từ) + を余儀なくされる / を余儀なくさせる",
+    "explanation_md": "**Vì hoàn cảnh bất khả kháng nên buộc phải làm điều không mong muốn**: {台風|たいふう}の ため、{旅行|りょこう}は {中止|ちゅうし}**を余儀なくされた** (Vì bão, chuyến đi buộc phải hủy).\n\n**N1 は N2 に N3 を余儀なくさせる**: N1 (nguyên nhân) buộc N2 phải N3.",
+    "nuance_md": "Văn viết, tin tức. N là danh từ hành động: 中止, 変更, 延期, 撤退, 入院, 避難, 閉鎖.",
+    "examples": [
+      {
+        "ja": "{工場|こうじょう}の {火災|かさい}で、{生産|せいさん}の {停止|ていし}を {余儀|よぎ}なく された。",
+        "vi": "Vì cháy nhà máy, buộc phải ngừng sản xuất."
+      },
+      {
+        "ja": "{彼|かれ}は {怪我|けが}の ため、{長期|ちょうき}{入院|にゅういん}を {余儀|よぎ}なく された。",
+        "vi": "Vì chấn thương, anh ấy buộc phải nằm viện dài ngày."
+      },
+      {
+        "ja": "{急激|きゅうげき}な {円高|えんだか}が、{多|おお}くの {企業|きぎょう}に {海外|かいがい}{移転|いてん}を {余儀|よぎ}なく させた。",
+        "vi": "Đồng yên tăng giá đột ngột buộc nhiều doanh nghiệp phải chuyển ra nước ngoài."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-zaru-wo-enai",
+        "pattern": "〜ざるを得ない",
+        "note_vi": "ざるを得ない gắn sau động từ, dùng cả văn nói; を余儀なくされる gắn sau danh từ hành động, văn viết."
+      },
+      {
+        "slug": "n3-saserareru",
+        "pattern": "〜(さ)せられる",
+        "note_vi": "させられる là bị ai đó bắt làm; を余儀なくされる là do hoàn cảnh bất khả kháng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{大雨|おおあめ}の {影響|えいきょう}で、{住民|じゅうみん}は {避難|ひなん}（　）。",
+        "options": [
+          "を ものとも しなかった",
+          "を {皮切|かわき}りに した",
+          "を {余儀|よぎ}なく された",
+          "を {禁|きん}じ{得|え}なかった"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vì mưa lớn, người dân buộc phải sơ tán."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{業績|ぎょうせき}{悪化|あっか}は、その {会社|かいしゃ}に {大幅|おおはば}な {人員|じんいん}{削減|さくげん}を（　）。",
+        "options": [
+          "{余儀|よぎ}なく させた",
+          "{余儀|よぎ}なく された",
+          "{禁|きん}じ{得|え}なかった",
+          "ものとも しなかった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Chủ ngữ là nguyên nhân (業績悪化) → 余儀なくさせた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{選手|せんしゅ}の {相次|あいつ}ぐ {怪我|けが}で、チームは {戦術|せんじゅつ}の {変更|へんこう}を（　）。",
+        "options": [
+          "{余儀|よぎ}なく させた",
+          "{押|お}して いた",
+          "{限|かぎ}りに した",
+          "{余儀|よぎ}なく された"
+        ],
+        "answer": 3,
+        "explanation_vi": "Chủ ngữ là đội (bị ảnh hưởng) → 余儀なくされた."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{資金|しきん}{不足|ぶそく}の ため、＿＿＿ ＿＿＿ ★ ＿＿＿ された。",
+        "options": [
+          "その {研究|けんきゅう}{計画|けいかく}は",
+          "{中断|ちゅうだん}を",
+          "{途中|とちゅう}で",
+          "{余儀|よぎ}なく"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 資金不足のため、その研究計画は 途中で 中断を 余儀なく された (Vì thiếu vốn, kế hoạch nghiên cứu đó buộc phải dừng giữa chừng). Ô ★ là 中断を.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n1-wo-yoso-ni",
+    "pattern": "〜をよそに",
+    "meaning_vi": "Mặc kệ …, bất chấp (lo lắng, phản đối của người khác)",
+    "formation": "N + をよそに",
+    "explanation_md": "**Không để tâm đến (lo lắng, kỳ vọng, phản đối) của người xung quanh**, cứ làm theo ý mình: {親|おや}の {心配|しんぱい}**をよそに**、{息子|むすこ}は {毎晩|まいばん} {遊|あそ}び{歩|ある}いて いる (Mặc kệ bố mẹ lo lắng, con trai đêm nào cũng đi chơi).",
+    "nuance_md": "Mang ý phê phán nhẹ. N: 心配, 期待, 反対, 批判, 不安, 騒ぎ. Chủ thể thường là ngôi thứ ba.",
+    "examples": [
+      {
+        "ja": "{住民|じゅうみん}の {反対|はんたい}を よそに、{工事|こうじ}は {進|すす}められた。",
+        "vi": "Mặc kệ người dân phản đối, công trình vẫn được tiến hành."
+      },
+      {
+        "ja": "{周|まわ}りの {騒|さわ}ぎを よそに、{赤|あか}ちゃんは すやすや {眠|ねむ}って いる。",
+        "vi": "Mặc kệ ồn ào xung quanh, em bé vẫn ngủ ngon lành."
+      },
+      {
+        "ja": "{世間|せけん}の {期待|きたい}を よそに、{新製品|しんせいひん}は {全|まった}く {売|う}れなかった。",
+        "vi": "Trái với kỳ vọng của mọi người, sản phẩm mới chẳng bán được."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n2-mo-kamawazu",
+        "pattern": "〜もかまわず",
+        "note_vi": "もかまわず là “chẳng để ý (người khác nghĩ gì)”, chủ yếu với hành vi; をよそに nhấn mạnh sự tương phản với cảm xúc của người xung quanh."
+      },
+      {
+        "slug": "n1-wo-mono-tomo-sezu",
+        "pattern": "〜をものともせず",
+        "note_vi": "をものともせず là khen “không nao núng trước khó khăn”; をよそに là “mặc kệ người khác” (hơi chê)."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{家族|かぞく}の {心配|しんぱい}（　）、{彼|かれ}は {一人|ひとり}で {冬山|ふゆやま}に {登|のぼ}った。",
+        "options": [
+          "を よそに",
+          "を {受|う}けて",
+          "を {皮切|かわき}りに",
+          "を もって"
+        ],
+        "answer": 0,
+        "explanation_vi": "Mặc kệ gia đình lo lắng: をよそに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "ファンの {期待|きたい}を よそに、（　）。",
+        "options": [
+          "ファンは {喜|よろこ}んだ",
+          "{期待|きたい}どおりの {結果|けっか}だった",
+          "チームは {初戦|しょせん}で {敗退|はいたい}した",
+          "チームは {優勝|ゆうしょう}を {果|は}たした"
+        ],
+        "answer": 2,
+        "explanation_vi": "Vế sau trái với kỳ vọng của người hâm mộ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{試験|しけん}を {明日|あした}に {控|ひか}えた {弟|おとうと}は、{母|はは}の {小言|こごと}を（　）{漫画|まんが}を {読|よ}んで いる。",
+        "options": [
+          "{限|かぎ}りに",
+          "よそに",
+          "{押|お}して",
+          "{受|う}けて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Mặc kệ mẹ cằn nhằn, cậu em vẫn đọc truyện tranh."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{政府|せいふ}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {踏|ふ}み{切|き}った。",
+        "options": [
+          "{強|つよ}い {反対|はんたい}を",
+          "{増税|ぞうぜい}に",
+          "{国民|こくみん}の",
+          "よそに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 政府は 国民の 強い反対を よそに 増税に 踏み切った (Chính phủ mặc kệ sự phản đối mạnh mẽ của người dân, quyết định tăng thuế). Ô ★ là よそに.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

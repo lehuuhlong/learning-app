@@ -1,0 +1,922 @@
+[
+  {
+    "slug": "n3-wake-ga-nai",
+    "pattern": "〜わけがない",
+    "meaning_vi": "Không đời nào …, làm gì có chuyện …",
+    "formation": "V / A い thường + わけがない; A な + な + わけがない; N + の / な + わけがない",
+    "explanation_md": "**〜わけがない** **phủ định hoàn toàn** khả năng của một việc, dựa trên lý lẽ của người nói: あんなに {練習|れんしゅう}した {彼|かれ}が {負|ま}ける**わけがない** (Người đã luyện tập nhiều như anh ấy thì không đời nào thua).",
+    "nuance_md": "Văn nói: 〜わけない. Nghĩa gần 〜はずがない; わけがない cảm tính, mạnh hơn một chút. Đừng nhầm với 〜わけではない (không hẳn là).",
+    "examples": [
+      {
+        "ja": "こんな {難|むずか}しい {問題|もんだい}、{子|こ}どもに わかる わけが ない。",
+        "vi": "Bài khó thế này, trẻ con làm sao mà hiểu được."
+      },
+      {
+        "ja": "{彼|かれ}が {嘘|うそ}を つく わけが ない。{正直|しょうじき}な {人|ひと}だから。",
+        "vi": "Anh ấy không đời nào nói dối. Vì anh ấy là người thật thà."
+      },
+      {
+        "ja": "{一日|いちにち}で {全部|ぜんぶ} {覚|おぼ}えられる わけが ないよ。",
+        "vi": "Làm gì có chuyện thuộc hết trong một ngày."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wake-dewa-nai",
+        "pattern": "〜わけではない",
+        "note_vi": "わけではない phủ định một phần (không hẳn là); わけがない phủ định hoàn toàn (không đời nào)."
+      },
+      {
+        "slug": "n3-hazu-ga-nai",
+        "pattern": "〜はずがない",
+        "note_vi": "はずがない dựa trên căn cứ khách quan hơn; わけがない mang cảm xúc của người nói mạnh hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} {遊|あそ}んで ばかり いる {彼|かれ}が {試験|しけん}に {合格|ごうかく}する（　）。",
+        "options": [
+          "ことに して いる",
+          "ことに なって いる",
+          "わけがない",
+          "わけだ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Phủ định hoàn toàn khả năng: không đời nào đỗ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あの {店|みせ}の ケーキが まずい（　）。いつも {行列|ぎょうれつ}が できて いるんだから。",
+        "options": [
+          "わけがない",
+          "はずだった",
+          "ことはない",
+          "ものだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Căn cứ: lúc nào cũng xếp hàng, nên không đời nào dở."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}が そんな {簡単|かんたん}な ことを {知|し}らない（　）。",
+        "options": [
+          "わけにはいかない",
+          "ことだ",
+          "べきだ",
+          "わけがない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Không đời nào cô ấy lại không biết chuyện đơn giản như vậy."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{一度|いちど}も ＿＿＿ ★ ＿＿＿ ＿＿＿ わけがない。",
+        "options": [
+          "{人|ひと}が",
+          "いない",
+          "{勝|か}てる",
+          "{練習|れんしゅう}して"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 一度も 練習して いない 人が 勝てる わけがない (Người chưa luyện tập lần nào thì không đời nào thắng được). Ô ★ là いない.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-wake-ni-wa-ikanai",
+    "pattern": "〜わけにはいかない",
+    "meaning_vi": "Không thể … (vì đạo lý, hoàn cảnh)",
+    "formation": "V る + わけにはいかない; V ない + わけにはいかない",
+    "explanation_md": "**V る + わけにはいかない**: về khả năng thì làm được, nhưng **vì trách nhiệm, đạo lý hay hoàn cảnh nên không thể làm**: {明日|あした} {試験|しけん}が ある から、{遊|あそ}びに {行|い}く**わけにはいかない** (Mai có thi nên không thể đi chơi được).\n\n**V ない + わけにはいかない**: **không thể không làm**, buộc phải làm: {上司|じょうし}の {頼|たの}みだから、{引|ひ}き{受|う}けない**わけにはいかない** (không thể không nhận lời).",
+    "nuance_md": "Khác 〜できない (không có khả năng). わけにはいかない nói về lý do xã hội, tâm lý. Văn nói: 〜わけにはいかないんです.",
+    "examples": [
+      {
+        "ja": "{大事|だいじ}な {会議|かいぎ}が ある から、{休|やす}む わけには いかない。",
+        "vi": "Có cuộc họp quan trọng nên không thể nghỉ được."
+      },
+      {
+        "ja": "{車|くるま}で {来|き}た ので、お{酒|さけ}を {飲|の}む わけには いかない。",
+        "vi": "Vì đi ô tô đến nên không thể uống rượu."
+      },
+      {
+        "ja": "{先生|せんせい}に {頼|たの}まれたら、{手伝|てつだ}わない わけには いかない。",
+        "vi": "Đã được thầy nhờ thì không thể không giúp."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-potential",
+        "pattern": "V える / V られる",
+        "note_vi": "Thể khả năng nói về năng lực; わけにはいかない nói về việc không được phép làm vì hoàn cảnh hay đạo lý."
+      },
+      {
+        "slug": "n3-wake-ga-nai",
+        "pattern": "〜わけがない",
+        "note_vi": "わけがない là “không đời nào xảy ra”; わけにはいかない là “không thể làm (dù làm được)”."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{友達|ともだち}の {秘密|ひみつ}だから、{誰|だれ}にも {話|はな}す（　）。",
+        "options": [
+          "わけには いかない",
+          "わけでは ない",
+          "わけだ",
+          "ものだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Vì là bí mật của bạn nên không thể kể với ai (lý do đạo lý)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{熱|ねつ}が あるが、{今日|きょう}は {大切|たいせつ}な {試合|しあい}なので {休|やす}む わけには（　）。",
+        "options": [
+          "できない",
+          "しない",
+          "いかない",
+          "ならない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Cấu trúc cố định: わけには いかない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{部長|ぶちょう}に {誘|さそ}われたので、{飲|の}み{会|かい}に（　）わけには いかない。",
+        "options": [
+          "{行|い}こう",
+          "{行|い}かない",
+          "{行|い}く",
+          "{行|い}った"
+        ],
+        "answer": 1,
+        "explanation_vi": "Được trưởng phòng mời nên không thể không đi: 行かない わけには いかない."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "みんなが ＿＿＿ ＿＿＿ ★ ＿＿＿ いかない。",
+        "options": [
+          "{私|わたし}だけ",
+          "わけには",
+          "{待|ま}って いるので",
+          "{帰|かえ}る"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: みんなが 待って いるので 私だけ 帰る わけには いかない (Mọi người đang chờ nên mình tôi không thể về được). Ô ★ là 帰る.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-koto-wa-nai",
+    "pattern": "〜ことはない",
+    "meaning_vi": "Không cần phải …",
+    "formation": "V る + ことはない",
+    "explanation_md": "**V る + ことはない** dùng để **khuyên, trấn an** rằng việc đó **không cần thiết**: {心配|しんぱい}する**ことはない**よ (Không cần lo đâu).",
+    "nuance_md": "Thường nói với người ngang hàng hoặc dưới mình. Gần nghĩa 〜なくてもいい nhưng mang sắc thái động viên hơn. Đừng nhầm với 〜ないことはない (không phải là không …).",
+    "examples": [
+      {
+        "ja": "{小|ちい}さな ミスだから、そんなに {謝|あやま}る ことは ないよ。",
+        "vi": "Lỗi nhỏ thôi, không cần xin lỗi nhiều thế đâu."
+      },
+      {
+        "ja": "{電話|でんわ}で {済|す}む から、わざわざ {来|く}る ことは ない。",
+        "vi": "Gọi điện là xong, không cần cất công đến."
+      },
+      {
+        "ja": "{失敗|しっぱい}しても、{諦|あきら}める ことは ない。",
+        "vi": "Dù thất bại cũng không cần bỏ cuộc."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-nai-koto-wa-nai",
+        "pattern": "〜ないことはない",
+        "note_vi": "ないことはない là “không phải là không” (vẫn có khả năng); ことはない là “không cần phải”."
+      },
+      {
+        "slug": "n4-temo-kamawanai",
+        "pattern": "〜てもかまわない",
+        "note_vi": "てもかまわない là cho phép; ことはない là khuyên rằng không cần làm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "まだ {時間|じかん}は ある から、{急|いそ}ぐ（　）。",
+        "options": [
+          "ものだ",
+          "ことは ない",
+          "ことに した",
+          "ことだ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Còn thời gian nên không cần vội."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "あなたが {悪|わる}い わけじゃ ない から、{泣|な}く（　）よ。",
+        "options": [
+          "わけが ない",
+          "べきだ",
+          "はずだ",
+          "ことは ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "An ủi: không cần phải khóc."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{駅|えき}まで {近|ちか}いから、タクシーに（　）ことは ない。",
+        "options": [
+          "{乗|の}る",
+          "{乗|の}ろう",
+          "{乗|の}った",
+          "{乗|の}って"
+        ],
+        "answer": 0,
+        "explanation_vi": "Động từ thể từ điển + ことはない: 乗る ことは ない (không cần đi taxi)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{答|こた}えが ＿＿＿ ＿＿＿ ★ ＿＿＿ ことは ない。",
+        "options": [
+          "いても",
+          "{間違|まちが}って",
+          "{何|なに}も",
+          "{恥|は}ずかしがる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 答えが 間違って いても 何も 恥ずかしがる ことは ない (Dù câu trả lời sai cũng chẳng có gì phải xấu hổ). Ô ★ là 何も.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-koto-ni-shite-iru",
+    "pattern": "〜ことにしている",
+    "meaning_vi": "Có thói quen (tự đặt ra) …",
+    "formation": "V る / V ない + ことにしている",
+    "explanation_md": "**〜ことにしている** nói về **quy tắc, thói quen do chính mình quyết định và duy trì**: {毎朝|まいあさ} {三十分|さんじゅっぷん} {歩|ある}く**ことにしている** (Tôi đặt cho mình thói quen mỗi sáng đi bộ 30 phút).",
+    "nuance_md": "Phát triển từ 〜ことにする (quyết định) ở N4. Khác 〜ことになっている: ことになっている là quy định do người khác, tổ chức đặt ra.",
+    "examples": [
+      {
+        "ja": "{寝|ね}る {前|まえ}は スマホを {見|み}ない ことに して いる。",
+        "vi": "Tôi có nguyên tắc không xem điện thoại trước khi ngủ."
+      },
+      {
+        "ja": "{週末|しゅうまつ}は {家族|かぞく}と {過|す}ごす ことに して いる。",
+        "vi": "Cuối tuần tôi luôn dành thời gian cho gia đình."
+      },
+      {
+        "ja": "{健康|けんこう}の ために、エレベーターを {使|つか}わない ことに して いる。",
+        "vi": "Vì sức khỏe, tôi tự đặt ra lệ không dùng thang máy."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-ni-natte-iru",
+        "pattern": "〜ことになっている",
+        "note_vi": "ことになっている là quy định từ bên ngoài; ことにしている là thói quen do mình tự quyết."
+      },
+      {
+        "slug": "n4-koto-ni-suru",
+        "pattern": "V ことにする",
+        "note_vi": "ことにする là quyết định một lần; ことにしている là duy trì quyết định đó thành thói quen."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{私|わたし}は {太|ふと}らない ように、{自分|じぶん}で {決|き}めて {夜|よる} {九時|くじ}{以降|いこう}は {食|た}べない（　）。",
+        "options": [
+          "ことは ない",
+          "わけが ない",
+          "ことに して いる",
+          "ことに なって いる"
+        ],
+        "answer": 2,
+        "explanation_vi": "Thói quen tự đặt ra để không béo: ことに して いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会社|かいしゃ}の {規則|きそく}では なく、{自分|じぶん}で {決|き}めて {毎朝|まいあさ} {七時|しちじ}に {出社|しゅっしゃ}する ことに（　）。",
+        "options": [
+          "して いる",
+          "なって いる",
+          "あって いる",
+          "いって いる"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tự mình quyết, không phải quy định công ty: ことに して いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{借|か}りた お{金|かね}は すぐ（　）ことに して いる。",
+        "options": [
+          "{返|かえ}した",
+          "{返|かえ}して",
+          "{返|かえ}そう",
+          "{返|かえ}す"
+        ],
+        "answer": 3,
+        "explanation_vi": "Động từ thể từ điển + ことにしている: すぐ 返す ことに して いる (luôn trả ngay)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{私|わたし}は ＿＿＿ ＿＿＿ ★ ＿＿＿ して いる。",
+        "options": [
+          "{一日|いちにち}に",
+          "{運動|うんどう}する",
+          "{一回|いっかい}",
+          "ことに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 私は 一日に 一回 運動する ことに して いる (Tôi đặt thói quen mỗi ngày vận động một lần). Ô ★ là 運動する.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-koto-ni-natte-iru",
+    "pattern": "〜ことになっている",
+    "meaning_vi": "Theo quy định thì …; đã được sắp xếp là …",
+    "formation": "V る / V ない + ことになっている",
+    "explanation_md": "**〜ことになっている** nói về **quy định, nội quy hay kế hoạch đã được quyết định** (không phải do riêng người nói): この {寮|りょう}では {十時|じゅうじ}{以降|いこう}、{外出|がいしゅつ}しない**ことになっている** (Ký túc xá này quy định sau 10 giờ không được ra ngoài).",
+    "nuance_md": "Cũng dùng cho lịch trình đã định: {来週|らいしゅう}、{社長|しゃちょう}と {会|あ}う**ことになっている**. Phát triển từ 〜ことになる (N4).",
+    "examples": [
+      {
+        "ja": "この {会社|かいしゃ}では {毎朝|まいあさ} {朝礼|ちょうれい}を する ことに なって いる。",
+        "vi": "Ở công ty này theo quy định mỗi sáng có buổi chào cờ (họp đầu ngày)."
+      },
+      {
+        "ja": "{図書館|としょかん}の {本|ほん}は {二週間|にしゅうかん}{以内|いない}に {返|かえ}す ことに なって いる。",
+        "vi": "Sách thư viện theo quy định phải trả trong vòng hai tuần."
+      },
+      {
+        "ja": "{明日|あした}の {午後|ごご}、{部長|ぶちょう}と {会|あ}う ことに なって います。",
+        "vi": "Chiều mai tôi đã được xếp lịch gặp trưởng phòng."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-ni-shite-iru",
+        "pattern": "〜ことにしている",
+        "note_vi": "ことにしている là thói quen mình tự đặt; ことになっている là quy định hay kế hoạch do người khác, tổ chức quyết."
+      },
+      {
+        "slug": "n4-koto-ni-naru",
+        "pattern": "V ことになる",
+        "note_vi": "ことになる là việc đã được quyết định (một lần); ことになっている là quy định đang có hiệu lực."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{規則|きそく}で、{教室|きょうしつ}では {食事|しょくじ}を しない（　）。",
+        "options": [
+          "ことに なって いる",
+          "ことに して いる",
+          "ことは ない",
+          "わけが ない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Theo quy tắc (規則で): ことに なって いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本|にほん}では、{家|いえ}に {入|はい}る {前|まえ}に {靴|くつ}を {脱|ぬ}ぐ ことに（　）。",
+        "options": [
+          "なって おく",
+          "なって みる",
+          "なって いる",
+          "なって ある"
+        ],
+        "answer": 2,
+        "explanation_vi": "Phong tục, quy ước chung; dạng cố định là ことに なって いる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{次|つぎ}の {会議|かいぎ}は {十日|とおか}に（　）ことに なって います。",
+        "options": [
+          "{行|おこな}われよう",
+          "{行|おこな}われる",
+          "{行|おこな}われた",
+          "{行|おこな}われて"
+        ],
+        "answer": 1,
+        "explanation_vi": "Động từ thể từ điển + ことになっている: 行われる ことに なって います (theo lịch sẽ diễn ra)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この アパートでは ＿＿＿ ＿＿＿ ★ ＿＿＿ なって いる。",
+        "options": [
+          "{飼|か}っては",
+          "ことに",
+          "ペットを",
+          "いけない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: この アパートでは ペットを 飼っては いけない ことに なって いる (Căn hộ này quy định không được nuôi thú cưng). Ô ★ là いけない.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-koto-da",
+    "pattern": "〜ことだ",
+    "meaning_vi": "Nên …, tốt nhất là … (lời khuyên)",
+    "formation": "V る / V ない + ことだ",
+    "explanation_md": "**〜ことだ** là **lời khuyên** rằng cách tốt nhất là làm (hoặc không làm) điều gì: {上手|じょうず}に なりたければ、{毎日|まいにち} {練習|れんしゅう}する**ことだ** (Muốn giỏi thì tốt nhất là luyện tập mỗi ngày).",
+    "nuance_md": "Người trên nói với người dưới, hoặc lời khuyên chung. Không dùng với cấp trên. Gần nghĩa 〜ほうがいい nhưng mạnh, dứt khoát hơn.",
+    "examples": [
+      {
+        "ja": "{風邪|かぜ}を {早|はや}く {治|なお}したいなら、ゆっくり {休|やす}む ことだ。",
+        "vi": "Muốn khỏi cảm nhanh thì tốt nhất là nghỉ ngơi cho kỹ."
+      },
+      {
+        "ja": "{人|ひと}の {悪口|わるぐち}は {言|い}わない ことだ。",
+        "vi": "Tốt nhất là đừng nói xấu người khác."
+      },
+      {
+        "ja": "{試験|しけん}に {合格|ごうかく}したければ、{過去問|かこもん}を {何度|なんど}も {解|と}く ことだ。",
+        "vi": "Muốn đỗ kỳ thi thì nên giải đề cũ nhiều lần."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-beki-da",
+        "pattern": "〜べきだ",
+        "note_vi": "べきだ là nghĩa vụ, đạo lý (lẽ ra phải); ことだ là lời khuyên thực tế cho người nghe."
+      },
+      {
+        "slug": "n3-mono-da",
+        "pattern": "〜ものだ",
+        "note_vi": "ものだ là lẽ thường, bản chất chung; ことだ là lời khuyên cụ thể."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{日本語|にほんご}が {上手|じょうず}に なりたければ、{日本人|にほんじん}と たくさん {話|はな}す（　）。",
+        "options": [
+          "はずが ない",
+          "ことだ",
+          "ことに なって いる",
+          "わけが ない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Lời khuyên: tốt nhất là nói chuyện nhiều với người Nhật."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{失敗|しっぱい}を {恐|おそ}れずに、まず やって みる（　）。",
+        "options": [
+          "ことは ない",
+          "わけでは ない",
+          "はずだった",
+          "ことだ"
+        ],
+        "answer": 3,
+        "explanation_vi": "Lời khuyên: hãy cứ thử làm trước đã."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{体|からだ}を {壊|こわ}したくなければ、{無理|むり}を（　）ことだ。",
+        "options": [
+          "しない",
+          "した",
+          "して",
+          "しよう"
+        ],
+        "answer": 0,
+        "explanation_vi": "Thể ない + ことだ: 無理を しない ことだ (tốt nhất là đừng gắng quá sức)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{知|し}らない ＿＿＿ ＿＿＿ ★ ＿＿＿ ことだ。",
+        "options": [
+          "メールの",
+          "{人|ひと}から {来|き}た",
+          "リンクは",
+          "{開|ひら}かない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 知らない 人から 来た メールの リンクは 開かない ことだ (Tốt nhất đừng mở đường link trong email của người lạ). Ô ★ là リンクは.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-mono-da",
+    "pattern": "〜ものだ",
+    "meaning_vi": "Vốn dĩ là …; hồi đó thường hay …; nên …",
+    "formation": "V / A thường + ものだ; V た + ものだ (hồi tưởng)",
+    "explanation_md": "**〜ものだ** có ba cách dùng chính.\n\n1. **Bản chất, lẽ thường**: {人|ひと}は {変|か}わる**ものだ** (Con người vốn dĩ thay đổi).\n2. **Hồi tưởng** (V た + ものだ): {子|こ}どもの ころ、よく この {川|かわ}で {泳|およ}いだ**ものだ** (Hồi nhỏ tôi hay bơi ở con sông này).\n3. **Lời khuyên theo lẽ thường**: {約束|やくそく}は {守|まも}る**ものだ** (Hứa thì phải giữ).",
+    "nuance_md": "Phủ định của nghĩa 3: 〜ものではない (không nên): {人|ひと}の {悪口|わるぐち}を {言|い}う**ものではない**. Văn nói: 〜もんだ.",
+    "examples": [
+      {
+        "ja": "{時間|じかん}が {経|た}つのは {早|はや}い ものだ。",
+        "vi": "Thời gian trôi qua vốn thật nhanh."
+      },
+      {
+        "ja": "{学生|がくせい}の ころは、よく {徹夜|てつや}で {遊|あそ}んだ ものだ。",
+        "vi": "Hồi sinh viên, tôi hay chơi thâu đêm."
+      },
+      {
+        "ja": "{目上|めうえ}の {人|ひと}には {敬語|けいご}を {使|つか}う ものだ。",
+        "vi": "Với người trên thì nên dùng kính ngữ."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-da",
+        "pattern": "〜ことだ",
+        "note_vi": "ことだ là lời khuyên cụ thể cho người nghe; ものだ là lẽ thường, quy tắc chung của xã hội."
+      },
+      {
+        "slug": "n3-beki-da",
+        "pattern": "〜べきだ",
+        "note_vi": "べきだ là ý kiến, phán đoán của người nói; ものだ là chuẩn mực chung ai cũng công nhận."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{小学生|しょうがくせい}の ころは、{毎日|まいにち} {暗|くら}く なるまで {外|そと}で {遊|あそ}んだ（　）。",
+        "options": [
+          "わけが ない",
+          "ことに して いる",
+          "ものだ",
+          "ことだ"
+        ],
+        "answer": 2,
+        "explanation_vi": "Hồi tưởng việc hay làm trong quá khứ: V た + ものだ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{人|ひと}の {話|はなし}は {最後|さいご}まで {聞|き}く（　）。",
+        "options": [
+          "ものだ",
+          "わけだ",
+          "はずが ない",
+          "はずだった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Lẽ thường, phép lịch sự chung: 聞く ものだ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{夜中|よなか}に {大|おお}きな {声|こえ}で {騒|さわ}ぐ（　）。",
+        "options": [
+          "ものだった",
+          "ものに なる",
+          "ものが ある",
+          "ものでは ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Phủ định theo lẽ thường: không nên làm ồn lúc nửa đêm: ものでは ない."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{子|こ}どもの ころは ＿＿＿ ＿＿＿ ★ ＿＿＿ ものだ。",
+        "options": [
+          "{夏休|なつやす}みに",
+          "{祖母|そぼ}の {家|いえ}へ",
+          "よく",
+          "{行|い}った"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 子どもの ころは 夏休みに よく 祖母の 家へ 行った ものだ (Hồi nhỏ mỗi kỳ nghỉ hè tôi hay về nhà bà). Ô ★ là 祖母の 家へ.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-beki-da",
+    "pattern": "〜べきだ / 〜べきではない",
+    "meaning_vi": "Nên …, phải … / Không nên …",
+    "formation": "V る + べきだ (する → するべき / すべき); A い → A くあるべきだ; N / A な + であるべきだ",
+    "explanation_md": "**〜べきだ** nêu **ý kiến của người nói về điều đúng đắn, nên làm** theo đạo lý hay trách nhiệm: {自分|じぶん}の {間違|まちが}いは {認|みと}める**べきだ** (Nên thừa nhận sai lầm của mình).\n\n**〜べきではない**: không nên: {子|こ}どもの {前|まえ}で タバコを {吸|す}う**べきではない**.",
+    "nuance_md": "Phủ định là べきではない, không nói “V ない べきだ”. する thường thành すべき. Mạnh hơn 〜ほうがいい; với người trên nên tránh dùng trực tiếp. べきだった: lẽ ra nên (hối tiếc).",
+    "examples": [
+      {
+        "ja": "{学生|がくせい}は もっと {本|ほん}を {読|よ}む べきだ。",
+        "vi": "Học sinh nên đọc sách nhiều hơn."
+      },
+      {
+        "ja": "{約束|やくそく}の {時間|じかん}に {遅|おく}れる べきでは ない。",
+        "vi": "Không nên đến muộn giờ hẹn."
+      },
+      {
+        "ja": "あの とき、{本当|ほんとう}の ことを {言|い}う べきだった。",
+        "vi": "Lúc đó lẽ ra tôi nên nói sự thật."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-da",
+        "pattern": "〜ことだ",
+        "note_vi": "ことだ là lời khuyên thực tế; べきだ là phán đoán đạo lý, nghĩa vụ."
+      },
+      {
+        "slug": "n5-nakereba-narimasen",
+        "pattern": "V なければなりません",
+        "note_vi": "なければならない là bắt buộc (quy định, hoàn cảnh); べきだ là ý kiến của người nói về điều đúng."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{悪|わる}い ことを したら、すぐに {謝|あやま}る（　）。",
+        "options": [
+          "べきだ",
+          "わけだ",
+          "ことは ない",
+          "はずが ない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Phán đoán đạo lý: làm sai thì nên xin lỗi ngay."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{人|ひと}の {物|もの}を {勝手|かって}に {使|つか}う（　）。",
+        "options": [
+          "べきに なる",
+          "べきが ない",
+          "べきでは ない",
+          "べきだった"
+        ],
+        "answer": 2,
+        "explanation_vi": "Không nên: dạng phủ định là べきでは ない."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{困|こま}って いる {人|ひと}が いたら、（　）べきだ。",
+        "options": [
+          "{助|たす}けた",
+          "{助|たす}ける",
+          "{助|たす}けて",
+          "{助|たす}けない"
+        ],
+        "answer": 1,
+        "explanation_vi": "Động từ thể từ điển + べき: 助ける べきだ (phủ định phải là べきでは ない)."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{試験|しけん}の {前|まえ}に ＿＿＿ ＿＿＿ ★ ＿＿＿ と {後悔|こうかい}した。",
+        "options": [
+          "{勉強|べんきょう}",
+          "べきだった",
+          "もっと",
+          "する"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 試験の 前に もっと 勉強 する べきだった と 後悔した (Tôi hối hận vì lẽ ra trước kỳ thi nên học nhiều hơn). Ô ★ là する.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-hazu-ga-nai",
+    "pattern": "〜はずがない",
+    "meaning_vi": "Không thể nào …",
+    "formation": "V / A い thường + はずがない; A な + な + はずがない; N + の + はずがない",
+    "explanation_md": "**〜はずがない** khẳng định **dựa trên căn cứ** rằng một việc **không thể nào xảy ra**: {鍵|かぎ}を かけた から、{誰|だれ}も {入|はい}れる**はずがない** (Đã khóa cửa rồi nên không thể nào có ai vào được).",
+    "nuance_md": "Là phủ định mạnh của 〜はずだ (N4). Gần nghĩa 〜わけがない. Khác 〜ないはずだ (chắc là không), mức độ chắc chắn thấp hơn はずがない.",
+    "examples": [
+      {
+        "ja": "{彼|かれ}は {今|いま} {大阪|おおさか}に いる。ここに いる はずが ない。",
+        "vi": "Anh ấy hiện đang ở Osaka. Không thể nào ở đây được."
+      },
+      {
+        "ja": "あんなに {優|やさ}しい {人|ひと}が そんな ことを する はずが ない。",
+        "vi": "Người hiền như vậy không thể nào làm chuyện đó."
+      },
+      {
+        "ja": "{昨日|きのう} {買|か}った ばかりの {時計|とけい}が {壊|こわ}れる はずが ない。",
+        "vi": "Đồng hồ vừa mua hôm qua không thể nào hỏng được."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-hazu-da",
+        "pattern": "〜はずだ",
+        "note_vi": "はずだ là chắc chắn là có; はずがない là chắc chắn là không thể."
+      },
+      {
+        "slug": "n3-wake-ga-nai",
+        "pattern": "〜わけがない",
+        "note_vi": "わけがない mang cảm xúc mạnh hơn; はずがない dựa vào căn cứ, lý lẽ."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼女|かのじょ}は {日本語|にほんご}を {一度|いちど}も {勉強|べんきょう}した ことが ない。{日本語|にほんご}の {新聞|しんぶん}が {読|よ}める（　）。",
+        "options": [
+          "ものだ",
+          "はずが ない",
+          "はずだ",
+          "べきだ"
+        ],
+        "answer": 1,
+        "explanation_vi": "Căn cứ: chưa từng học tiếng Nhật nên không thể nào đọc được báo tiếng Nhật."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {店|みせ}は {日曜日|にちようび}は {休|やす}みだ から、{開|あ}いて いる（　）。",
+        "options": [
+          "はずだった",
+          "ことに して いる",
+          "ものだ",
+          "はずが ない"
+        ],
+        "answer": 3,
+        "explanation_vi": "Chủ nhật nghỉ nên không thể nào đang mở cửa."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{真面目|まじめ}な {彼|かれ}が {授業|じゅぎょう}を サボる（　）。",
+        "options": [
+          "はずが ない",
+          "はずだ",
+          "ことだ",
+          "べきだ"
+        ],
+        "answer": 0,
+        "explanation_vi": "Người nghiêm túc như anh ấy không thể nào trốn học."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "さっき ＿＿＿ ＿＿＿ ★ ＿＿＿ はずが ない。",
+        "options": [
+          "{話|はな}した",
+          "{電話|でんわ}で",
+          "{彼|かれ}が",
+          "{病気|びょうき}の"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: さっき 電話で 話した 彼が 病気の はずが ない (Anh ấy vừa nói chuyện điện thoại lúc nãy, không thể nào đang ốm). Ô ★ là 彼が.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-hazu-datta",
+    "pattern": "〜はずだった",
+    "meaning_vi": "Lẽ ra là …, theo dự định thì …",
+    "formation": "V / A thường + はずだった; A な + な + はずだった; N + の + はずだった",
+    "explanation_md": "**〜はずだった** nói về **điều lẽ ra đã xảy ra theo dự tính, nhưng thực tế lại khác**: {電車|でんしゃ}は {九時|くじ}に {着|つ}く**はずだった**が、{事故|じこ}で {遅|おく}れた (Tàu lẽ ra đến lúc 9 giờ nhưng bị trễ do tai nạn).",
+    "nuance_md": "Thường kèm のに hoặc が, mang cảm giác tiếc nuối, bất ngờ. 〜はずではなかった: không ngờ lại thành ra thế này (こんな はずでは なかった).",
+    "examples": [
+      {
+        "ja": "{今日|きょう}は {休|やす}みの はずだったが、{急|きゅう}に {仕事|しごと}が {入|はい}った。",
+        "vi": "Hôm nay lẽ ra được nghỉ nhưng đột nhiên có việc."
+      },
+      {
+        "ja": "{荷物|にもつ}は {昨日|きのう} {届|とど}く はずだったのに、まだ {来|こ}ない。",
+        "vi": "Hành lý lẽ ra đến hôm qua, vậy mà vẫn chưa tới."
+      },
+      {
+        "ja": "こんな はずでは なかった。",
+        "vi": "Không ngờ lại ra nông nỗi này."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-hazu-da",
+        "pattern": "〜はずだ",
+        "note_vi": "はずだ là dự đoán hiện tại; はずだった là dự đoán trong quá khứ nhưng không thành."
+      },
+      {
+        "slug": "n4-yotei-da",
+        "pattern": "〜予定だ",
+        "note_vi": "予定だ là kế hoạch; はずだった nhấn vào việc kế hoạch, dự đoán đã không thành."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{会議|かいぎ}は {三時|さんじ}に {終|お}わる（　）が、{五時|ごじ}まで {続|つづ}いた。",
+        "options": [
+          "べきでは ない",
+          "ことに して いる",
+          "はずだった",
+          "はずが ない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Lẽ ra kết thúc lúc 3 giờ nhưng kéo dài đến 5 giờ."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}も {来|く}る はずだった（　）、{結局|けっきょく} {来|こ}なかった。",
+        "options": [
+          "のに",
+          "ので",
+          "から",
+          "ために"
+        ],
+        "answer": 0,
+        "explanation_vi": "Trái với dự tính: はずだった のに."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{今日|きょう}は {晴|は}れる（　）のに、{朝|あさ}から ずっと {雨|あめ}だ。",
+        "options": [
+          "はずが ない",
+          "わけが ない",
+          "ことだ",
+          "はずだった"
+        ],
+        "answer": 3,
+        "explanation_vi": "Lẽ ra trời nắng (theo dự báo) mà từ sáng toàn mưa."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{昨日|きのう}、{友達|ともだち}と ＿＿＿ ＿＿＿ ★ ＿＿＿ {彼女|かのじょ}が {風邪|かぜ}を ひいて しまった。",
+        "options": [
+          "{映画|えいが}を",
+          "はずだった",
+          "{見|み}に {行|い}く",
+          "のに"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 昨日、友達と 映画を 見に 行く はずだった のに 彼女が 風邪を ひいて しまった (Hôm qua lẽ ra đi xem phim với bạn, vậy mà cô ấy bị cảm). Ô ★ là はずだった.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]

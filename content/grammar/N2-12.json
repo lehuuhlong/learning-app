@@ -1,0 +1,370 @@
+[
+  {
+    "slug": "n2-wake-dakara",
+    "pattern": "〜わけだから",
+    "meaning_vi": "Vì (sự thật là) … nên đương nhiên",
+    "formation": "V / A thể thường / A な な / N な / N である + わけだから",
+    "explanation_md": "Nêu **sự thật, lý do mà ai cũng thấy rõ**, rồi dẫn tới **kết luận đương nhiên** (nghĩa vụ, phán đoán): {十年|じゅうねん}も {日本|にほん}に {住|す}んで いる**わけだから**、{日本語|にほんご}が {上手|じょうず}なのは {当然|とうぜん}だ (Đã sống ở Nhật những mười năm thì giỏi tiếng Nhật là đương nhiên).\n\nVế sau hay có: 〜は{当然|とうぜん}だ, 〜べきだ, 〜はずだ, 〜なければならない.",
+    "nuance_md": "Khác わけだ (thảo nào): わけだから dùng sự thật làm tiền đề để lập luận. Gần nghĩa のだから.",
+    "examples": [
+      {
+        "ja": "{自分|じぶん}で {選|えら}んだ {道|みち}な わけだから、{最後|さいご}まで {頑張|がんば}る べきだ。",
+        "vi": "Con đường tự mình chọn thì phải cố gắng đến cùng."
+      },
+      {
+        "ja": "{三人|さんにん}で {分|わ}ける わけだから、{一人|ひとり} {千円|せんえん}ずつに なる。",
+        "vi": "Chia cho ba người thì mỗi người một nghìn yên."
+      },
+      {
+        "ja": "{彼|かれ}は プロな わけだから、{失敗|しっぱい}は {許|ゆる}されない。",
+        "vi": "Anh ấy là dân chuyên nghiệp nên không được phép thất bại."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-wake-da",
+        "pattern": "〜わけだ",
+        "note_vi": "わけだ là “thảo nào, hóa ra” (kết luận); わけだから là dùng sự thật làm tiền đề để lập luận."
+      },
+      {
+        "slug": "n2-kara-ni-wa",
+        "pattern": "〜からには",
+        "note_vi": "からには là “một khi đã” (quyết tâm); わけだから nhấn mạnh sự thật hiển nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{毎日|まいにち} {練習|れんしゅう}して いる（　）、{上手|じょうず}に なるのは {当然|とうぜん}だ。",
+        "options": [
+          "わけだから",
+          "わけでは ない",
+          "わけが ない",
+          "わけには いかない"
+        ],
+        "answer": 0,
+        "explanation_vi": "Ngày nào cũng luyện tập thì giỏi lên là đương nhiên: 練習しているわけだから."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{君|きみ}が {言|い}い{出|だ}した わけだから、（　）。",
+        "options": [
+          "{誰|だれ}が {言|い}い{出|だ}したか わからない",
+          "{君|きみ}は {言|い}って いない",
+          "{君|きみ}が {責任|せきにん}を {持|も}つ べきだ",
+          "{君|きみ}は {関係|かんけい}ない"
+        ],
+        "answer": 2,
+        "explanation_vi": "Chính cậu đề xuất nên cậu phải chịu trách nhiệm: vế sau là kết luận đương nhiên."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{二人|ふたり}は {同|おな}じ {大学|だいがく}の {出身|しゅっしん}な（　）、{話|はなし}が {合|あ}う はずだ。",
+        "options": [
+          "わけに",
+          "わけだから",
+          "わけでは",
+          "わけが"
+        ],
+        "answer": 1,
+        "explanation_vi": "N な + わけだから: cùng trường đại học nên chắc hợp chuyện."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{一度|いちど} {引|ひ}き{受|う}けた ＿＿＿ ★ ＿＿＿ ＿＿＿ べきだ。",
+        "options": [
+          "{最後|さいご}まで やる",
+          "わけだから、",
+          "{投|な}げ{出|だ}さずに",
+          "{途中|とちゅう}で"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 一度引き受けた わけだから、途中で 投げ出さずに 最後までやる べきだ (Đã nhận lời thì nên làm đến cùng, không bỏ giữa chừng). Ô ★ là 途中で.",
+        "meta": {
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-koto-ni-naru",
+    "pattern": "〜ことになる (tổng kết)",
+    "meaning_vi": "Tức là …, rốt cuộc là … (kết luận, quy đổi)",
+    "formation": "V thể thường + ことになる",
+    "explanation_md": "Dùng để **tổng kết, diễn đạt lại sự việc theo một cách nhìn khác** (tính toán, kết luận): {毎日|まいにち} {一時間|いちじかん} {勉強|べんきょう}すれば、{一年|いちねん}で {三百六十五時間|さんびゃくろくじゅうごじかん} {勉強|べんきょう}した**ことになる** (Mỗi ngày học một tiếng thì một năm tức là đã học 365 tiếng).\n\nCũng dùng để nói **kết quả tất yếu**: {今|いま} {出|で}ないと、{遅刻|ちこく}する**ことになる** (Không đi bây giờ thì rốt cuộc sẽ muộn).",
+    "nuance_md": "Khác ことになる ở N4 (được quyết định là …). Dạng ことになっている là quy định (N3).",
+    "examples": [
+      {
+        "ja": "{三年|さんねん} {住|す}んで いるから、もう {千日|せんにち} {以上|いじょう} ここに いる ことに なる。",
+        "vi": "Đã sống ba năm thì tức là đã ở đây hơn một nghìn ngày."
+      },
+      {
+        "ja": "{今|いま} {諦|あきら}めたら、{今|いま}までの {努力|どりょく}が {無駄|むだ}に なる ことに なる。",
+        "vi": "Nếu bỏ cuộc bây giờ thì rốt cuộc mọi nỗ lực đến nay sẽ thành vô ích."
+      },
+      {
+        "ja": "{彼|かれ}が {来|こ}なかったと いう ことは、{約束|やくそく}を {忘|わす}れた ことに なる。",
+        "vi": "Anh ấy không đến tức là đã quên cuộc hẹn."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-koto-ni-naru",
+        "pattern": "V ことに なる",
+        "note_vi": "N4: “được quyết định là …” (quyết định khách quan); N2: “tức là, rốt cuộc là …” (tổng kết)."
+      },
+      {
+        "slug": "n3-to-iu-koto-da",
+        "pattern": "〜ということだ",
+        "note_vi": "ということだ là truyền đạt hoặc kết luận “nghĩa là”; ことになる nhấn mạnh việc quy đổi, kết quả tất yếu."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{一日|いちにち} {十個|じゅっこ}ずつ {覚|おぼ}えれば、{一|いっ}か{月|げつ}で {三百個|さんびゃっこ} {覚|おぼ}える（　）。",
+        "options": [
+          "ことだ",
+          "ことに なる",
+          "ことに する",
+          "ことか"
+        ],
+        "answer": 1,
+        "explanation_vi": "Quy đổi: mỗi ngày 10 từ thì một tháng tức là 300 từ: 覚えることになる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{片道|かたみち} {二時間|にじかん}なら、{往復|おうふく}で {四時間|よじかん}も {電車|でんしゃ}に {乗|の}って いる（　）。",
+        "options": [
+          "ことに した",
+          "ことに しよう",
+          "ことか",
+          "ことに なる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Một chiều hai tiếng thì khứ hồi tức là ngồi tàu bốn tiếng: ことになる."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{彼|かれ}が {犯人|はんにん}なら、{彼|かれ}の {話|はなし}は {全部|ぜんぶ} {嘘|うそ}だった（　）。",
+        "options": [
+          "ことに なる",
+          "ことに した",
+          "ことに しよう",
+          "ことか"
+        ],
+        "answer": 0,
+        "explanation_vi": "Kết luận rút ra: nếu hắn là thủ phạm thì tức là toàn bộ lời hắn nói là dối."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "この まま ＿＿＿ ＿＿＿ ★ ＿＿＿ なる。",
+        "options": [
+          "{降|ふ}らないと、",
+          "{雨|あめ}が",
+          "{水不足|みずぶそく}に",
+          "{苦|くる}しむ ことに"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: このまま 雨が 降らないと、水不足に 苦しむことに なる (Cứ không mưa thế này thì rốt cuộc sẽ khổ vì thiếu nước). Ô ★ là 水不足に.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-to-mieru",
+    "pattern": "〜とみえる / 〜とみえて",
+    "meaning_vi": "Có vẻ như … (suy đoán từ quan sát)",
+    "formation": "V / A thể thường / A な (だ) / N (だ) + とみえる / とみえて",
+    "explanation_md": "Người nói **suy đoán dựa trên những gì quan sát được** (thường là hành động, trạng thái của người khác): {彼|かれ}は {疲|つか}れて いる**とみえて**、{授業中|じゅぎょうちゅう}ずっと {寝|ね}て いた (Có vẻ anh ấy mệt, suốt giờ học cứ ngủ).\n\n**〜とみえて** + căn cứ quan sát ở vế sau; **〜とみえる** đứng cuối câu.",
+    "nuance_md": "Văn viết, hơi cứng. Gần nghĩa らしい, ようだ. Viết bằng kanji: と{見|み}える.",
+    "examples": [
+      {
+        "ja": "{山田|やまだ}さんは {機嫌|きげん}が いい とみえて、{鼻歌|はなうた}を {歌|うた}って いる。",
+        "vi": "Có vẻ anh Yamada đang vui, đang ngân nga hát."
+      },
+      {
+        "ja": "{昨夜|ゆうべ}は {雨|あめ}が {降|ふ}った とみえる。{道|みち}が {濡|ぬ}れて いる。",
+        "vi": "Có vẻ tối qua trời mưa. Đường ướt cả."
+      },
+      {
+        "ja": "{息子|むすこ}は {試験|しけん}が {心配|しんぱい}だ とみえて、{夜遅|よるおそ}くまで {勉強|べんきょう}して いる。",
+        "vi": "Có vẻ con trai lo về kỳ thi, học đến tận khuya."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-rashii",
+        "pattern": "〜らしい",
+        "note_vi": "らしい dùng rộng (nghe nói, suy đoán); とみえる suy đoán dựa trên quan sát trực tiếp, văn viết."
+      },
+      {
+        "slug": "n4-you-da-mitai-da",
+        "pattern": "〜ようだ / 〜みたいだ",
+        "note_vi": "ようだ là suy đoán chung; とみえて hay đi kèm căn cứ quan sát ở vế sau."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{部長|ぶちょう}は {急|いそ}いで いる（　）、{挨拶|あいさつ}も せずに {出|で}て {行|い}った。",
+        "options": [
+          "と みたら",
+          "と みても",
+          "と みえて",
+          "と みると"
+        ],
+        "answer": 2,
+        "explanation_vi": "Có vẻ trưởng phòng đang vội, chẳng chào ai đã đi: 急いでいるとみえて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{冷蔵庫|れいぞうこ}が {空|から}だ。{誰|だれ}かが {全部|ぜんぶ} {食|た}べて しまった（　）。",
+        "options": [
+          "と みえる",
+          "と みえて",
+          "と みせる",
+          "と みられて"
+        ],
+        "answer": 0,
+        "explanation_vi": "Đứng cuối câu dùng とみえる: có vẻ ai đó đã ăn hết rồi."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{犬|いぬ}は お{腹|なか}が すいて いる とみえて、（　）。",
+        "options": [
+          "{全然|ぜんぜん} {食|た}べない",
+          "{犬|いぬ}に {餌|えさ}を やろう",
+          "{犬|いぬ}は {元気|げんき}だろうか",
+          "しきりに {餌|えさ}を ほしがって いる"
+        ],
+        "answer": 3,
+        "explanation_vi": "Vế sau là căn cứ quan sát được: con chó cứ đòi ăn mãi."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{彼女|かのじょ}は ＿＿＿ ★ ＿＿＿ ＿＿＿ {笑|わら}って いた。",
+        "options": [
+          "と みえて、",
+          "{嬉|うれ}しかった",
+          "{一日中|いちにちじゅう}",
+          "よほど"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 彼女は よほど 嬉しかった とみえて、一日中 笑っていた (Có vẻ cô ấy vui lắm, cười suốt cả ngày). Ô ★ là 嬉しかった.",
+        "meta": {
+          "order": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n2-mono-to-suru",
+    "pattern": "〜ものとする",
+    "meaning_vi": "Được quy định là …; coi như … (văn bản)",
+    "formation": "V thể thường + ものとする; 〜ものとして",
+    "explanation_md": "Dùng trong **văn bản quy định, hợp đồng, luật** để nêu **quy tắc, cách hiểu chính thức**: {会費|かいひ}は {毎月|まいつき} {末日|まつじつ}までに {支払|しはら}う**ものとする** (Hội phí được quy định là nộp trước ngày cuối mỗi tháng).\n\n**〜ものとして**: coi như, giả định: {全員|ぜんいん} {賛成|さんせい}した**ものとして**、{話|はなし}を {進|すす}める (Coi như mọi người đều tán thành, tiếp tục câu chuyện).",
+    "nuance_md": "Gần như chỉ xuất hiện trong văn bản pháp lý, quy chế, hợp đồng. Khác ものだ (bản chất, chân lý).",
+    "examples": [
+      {
+        "ja": "{本契約|ほんけいやく}は {一年間|いちねんかん} {有効|ゆうこう}な ものと する。",
+        "vi": "Hợp đồng này có hiệu lực trong một năm."
+      },
+      {
+        "ja": "{申込書|もうしこみしょ}に {不備|ふび}が ある {場合|ばあい}は、{受|う}け{付|つ}けない ものと する。",
+        "vi": "Trường hợp đơn đăng ký có thiếu sót sẽ không được tiếp nhận."
+      },
+      {
+        "ja": "{返事|へんじ}が ない {場合|ばあい}は、{欠席|けっせき}する ものと して {扱|あつか}います。",
+        "vi": "Nếu không có trả lời sẽ được xem như vắng mặt."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-koto-ni-natte-iru",
+        "pattern": "〜ことになっている",
+        "note_vi": "ことになっている là quy định nói chung (dùng cả trong hội thoại); ものとする là văn bản pháp lý, hợp đồng."
+      },
+      {
+        "slug": "n3-mono-da",
+        "pattern": "〜ものだ",
+        "note_vi": "ものだ là nêu bản chất, chân lý; ものとする là quy định chính thức."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "（{規約|きやく}）{会員|かいいん}は、{住所|じゅうしょ}が {変|か}わった {場合|ばあい}、すぐに {届|とど}け{出|で}る（　）。",
+        "options": [
+          "ものと する",
+          "ものか",
+          "ものだから",
+          "ものの"
+        ],
+        "answer": 0,
+        "explanation_vi": "Điều khoản quy định: hội viên đổi địa chỉ thì phải báo ngay: 届け出るものとする."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{期限|きげん}を {過|す}ぎた {申|もう}し{込|こ}みは、{無効|むこう}と（　）ものと する。",
+        "options": [
+          "なれ",
+          "なって",
+          "なる",
+          "なろう"
+        ],
+        "answer": 2,
+        "explanation_vi": "V thể thường + ものとする: 無効となるものとする (đơn quá hạn bị coi là vô hiệu)."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{全員|ぜんいん}が {内容|ないよう}を {理解|りかい}した ものと して、（　）。",
+        "options": [
+          "もう {一度|いちど} {説明|せつめい}して ください",
+          "{次|つぎ}の {説明|せつめい}に {進|すす}みます",
+          "{理解|りかい}して いません",
+          "{理解|りかい}しましたか"
+        ],
+        "answer": 1,
+        "explanation_vi": "ものとして = coi như: coi như mọi người đã hiểu, chuyển sang phần tiếp theo."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{本|ほん}サービスの {利用料|りようりょう}は、＿＿＿ ＿＿＿ ★ ＿＿＿ ものと する。",
+        "options": [
+          "{月|つき}の",
+          "{支払|しはら}う",
+          "{利用|りよう}した",
+          "{翌月末|よくげつまつ}までに"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 本サービスの利用料は、利用した 月の 翌月末までに 支払う ものとする (Phí sử dụng dịch vụ được quy định là thanh toán trước cuối tháng sau tháng sử dụng). Ô ★ là 翌月末までに.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  }
+]

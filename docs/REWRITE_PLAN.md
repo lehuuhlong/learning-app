@@ -1,6 +1,6 @@
 # Kế hoạch viết lại web học tiếng Nhật (v2)
 
-> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; từ vựng và kanji đủ N5 → N1, ngữ pháp/đọc/nghe/thi thử mới có N5. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì.
+> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; từ vựng, kanji, ngữ pháp, đọc, nghe và thi thử đủ N5 → N1. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì.
 
 ## 0. Tóm tắt
 
@@ -93,7 +93,7 @@ Thời gian, số câu và điểm đỗ nên lưu thành **cấu hình** lấy 
 | TTS | Bản đầu: giọng đọc tiếng Nhật của trình duyệt (Web Speech API), chỉnh được tốc độ | Bài nghe và đề thi đọc lời thoại bằng giọng máy. Cột `audio_path` có sẵn để thay bằng audio tạo trước (Azure, Google Cloud hoặc VOICEVOX) |
 | Đa ngôn ngữ | Từ điển chuỗi có kiểu trong `src/i18n` (không dùng `next-intl`) | Chỉ tiếng Việt ở bản đầu, URL không có tiền tố ngôn ngữ. Thêm tiếng Anh: thêm tệp thoả `Messages`, rồi mới cân nhắc thư viện và tiền tố `/en` |
 | Kiểm thử | Vitest (logic: SRS, chấm điểm, kana), Playwright (luồng chính), test RLS bằng 2 tài khoản | GitHub Actions chạy lint, typecheck, test, build cho mỗi PR |
-| Theo dõi | Bảng chi phí AI trong `/admin` (đã có). Sentry, analytics: chưa cài | |
+| Theo dõi | Bảng chi phí AI trong `/admin`. Sentry cho lỗi máy chủ và trình duyệt, bật bằng `NEXT_PUBLIC_SENTRY_DSN`, đã lược bỏ dữ liệu cá nhân. Analytics: chưa cài | |
 | Hosting | Vercel (vùng `sin1`) + Supabase vùng Singapore | Gần người dùng Việt Nam |
 
 ### 4.2 Cấu trúc thư mục
@@ -269,7 +269,7 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 - [x] RLS trên mọi bảng, có test tự động bằng 2 tài khoản khác nhau (pgTAP, `supabase/tests`).
 - [x] Vai trò ở bảng chỉ server ghi được. Mọi trang và action trong `admin/` đều kiểm tra quyền ở DAL. (Chưa có gói cước.)
 - [x] Endpoint AI bắt buộc đăng nhập, có hạn mức, giới hạn độ dài và trần ngân sách.
-- [ ] Captcha khi đăng ký (Supabase Auth hỗ trợ Turnstile/hCaptcha). Giới hạn tần suất cho các action ghi dữ liệu. *(Chưa làm; Supabase Auth đã có giới hạn tần suất mặc định.)*
+- [x] Captcha Cloudflare Turnstile ở đăng ký, đăng nhập và quên mật khẩu, Supabase Auth kiểm tra token (bật bằng `NEXT_PUBLIC_TURNSTILE_SITE_KEY` + secret trong Supabase). Giới hạn tần suất: dùng mặc định của Supabase Auth; các action ghi dữ liệu khác chưa có giới hạn riêng.
 - [x] Secret chỉ để trong biến môi trường. Có `.env.example`. Service role key không bao giờ xuống trình duyệt.
 
 **Pháp lý:**
@@ -279,7 +279,7 @@ Có hai lựa chọn rẻ hơn, nhưng chỉ nên chuyển sau khi đo chất l�
 **Vận hành:**
 - [ ] Supabase gói trả phí cho môi trường production (khoảng 25 USD/tháng, kiểm tra giá hiện hành). Gói miễn phí tự tạm dừng project khi lâu không có truy cập và không có backup đầy đủ.
 - [ ] Tách hai môi trường dev và prod (hai project Supabase). Preview deploy cho mỗi PR.
-- [ ] Sentry, theo dõi uptime. *(Bảng chi phí AI đã có ở `/admin`.)*
+- [x] Sentry theo dõi lỗi (mã lỗi hiện trên trang lỗi để đối chiếu). *(Theo dõi uptime chưa có; bảng chi phí AI ở `/admin`.)*
 
 ## 8. Lộ trình
 
@@ -362,23 +362,22 @@ Cập nhật ngày 14/12/2026.
 | Cấp | Từ vựng | Kanji | Ngữ pháp, đọc, nghe, thi thử |
 |---|---|---|---|
 | N5 | 740 | 79 | 40 mẫu, 10 bài đọc, 10 bài nghe, 1 đề |
-| N4 | 648 | 166 | chưa có |
-| N3 | 2.068 | 367 | chưa có |
-| N2 | 1.713 | 367 | chưa có |
-| N1 | 2.680 | 1.232 | chưa có |
+| N4 | 648 | 166 | 56 mẫu, 15 bài đọc, 10 bài nghe, 1 đề (85 câu) |
+| N3 | 2.068 | 367 | 113 mẫu, 15 bài đọc, 11 bài nghe, 1 đề (102 câu) |
+| N2 | 1.713 | 367 | 114 mẫu, 15 bài đọc, 13 bài nghe, 1 đề (99 câu) |
+| N1 | 2.680 | 1.232 | 111 mẫu, 15 bài đọc, 15 bài nghe, 1 đề (98 câu) |
 
 Danh sách từ theo cấp lấy từ danh sách JLPT của Jonathan Waller, đối chiếu với JMdict; nghĩa tiếng
 Việt và âm Hán Việt được soạn trong `content/sources/vocab` và `content/sources/kanji` (xem
 `content/README.md`). 381 từ N5 soạn tay đầu tiên có câu ví dụ và chủ đề; 7.468 từ còn lại **chưa có
-câu ví dụ và mẹo nhớ**. Ngữ pháp, đọc, nghe và đề thi thử N4 → N1 không có nguồn mở dùng được, cần
-soạn mới (bằng `npm run content:generate` khi chủ dự án đồng ý chi phí API). Đã có sẵn danh sách
-nguồn cho ngữ pháp (N4 56 mẫu, N3 113, N2 114, N1 111), 15 bài đọc và 15 bài nghe mỗi cấp N4 → N1
-trong `content/sources/`, và khung đề thi thử N4 → N1 (`scripts/content/lib/mock-blueprints.ts`:
-N4 85 câu, N3 102, N2 99, N1 98) để soạn mỗi đề bằng một lệnh.
+câu ví dụ và mẹo nhớ** (soạn được bằng `npm run content:generate` khi chủ dự án đồng ý chi phí API).
+Ngữ pháp, đọc, nghe và đề thi thử N4 → N1 không có nguồn mở dùng được nên được soạn tay theo danh
+sách nguồn trong `content/sources/` và khung đề `scripts/content/lib/mock-blueprints.ts`, rồi qua QA
+của trình nạp (furigana mọi kanji, số phương án, đáp án, bản dịch tiếng Việt). Phần này chưa có người
+thứ hai đọc soát.
 
 **Chưa làm (cố ý để sau hoặc cần chủ dự án quyết):**
-- Soạn ngữ pháp, đọc, nghe, đề thi thử N4 → N1 và câu ví dụ cho từ vựng (xem trên).
-- Captcha khi đăng ký; Sentry và analytics.
+- Câu ví dụ cho 7.468 từ và mẹo nhớ kanji (xem trên); người đọc soát nội dung ngữ pháp, đọc, nghe, đề N4 → N1.
+- Analytics, theo dõi uptime.
 - Audio tạo sẵn thay cho giọng đọc trình duyệt.
-- Giấy phép cho mã nguồn (chưa có tệp `LICENSE`).
 - Gói Premium, bảng xếp hạng, chạy offline hoàn toàn, giao diện tiếng Anh.

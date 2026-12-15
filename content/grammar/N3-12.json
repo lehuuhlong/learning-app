@@ -1,0 +1,278 @@
+[
+  {
+    "slug": "n3-saserareru",
+    "pattern": "〜(さ)せられる",
+    "meaning_vi": "Bị bắt làm … (bị động sai khiến)",
+    "formation": "Nhóm 1: V ない bỏ ない + せられる / される; Nhóm 2: V + させられる; する → させられる; 来る → 来させられる",
+    "explanation_md": "**Thể bị động sai khiến** diễn tả việc **bị người khác bắt làm điều mình không muốn**: {子|こ}どもの ころ、{母|はは}に {野菜|やさい}を {食|た}べ**させられた** (Hồi nhỏ tôi bị mẹ bắt ăn rau).\n\nCấu trúc: **Người bị bắt は + người bắt に + việc を + V (さ)せられる**.",
+    "nuance_md": "Nhóm 1 thường rút gọn: {待|ま}たせられる → {待|ま}たされる, {飲|の}ませられる → {飲|の}まされる (trừ động từ đuôi す: {話|はな}させられる). Cũng dùng cho cảm xúc tự nhiên bị khơi dậy: {考|かんが}えさせられる (khiến phải suy ngẫm).",
+    "examples": [
+      {
+        "ja": "{部長|ぶちょう}に {遅|おそ}くまで {残業|ざんぎょう}させられた。",
+        "vi": "Tôi bị trưởng phòng bắt tăng ca đến muộn."
+      },
+      {
+        "ja": "{駅|えき}で {友達|ともだち}に {一時間|いちじかん}も {待|ま}たされた。",
+        "vi": "Tôi bị bạn bắt chờ ở ga những một tiếng."
+      },
+      {
+        "ja": "この {映画|えいが}には {色々|いろいろ}と {考|かんが}えさせられた。",
+        "vi": "Bộ phim này khiến tôi phải suy ngẫm nhiều điều."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-causative",
+        "pattern": "V させる (sai khiến)",
+        "note_vi": "させる là bắt ai làm (góc nhìn người bắt); させられる là bị bắt làm (góc nhìn người bị bắt)."
+      },
+      {
+        "slug": "n4-passive",
+        "pattern": "V られる (bị động)",
+        "note_vi": "Bị động là bị ai làm gì mình; bị động sai khiến là bị ai bắt mình làm."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{子|こ}どもの ころ、{母|はは}に {毎日|まいにち} ピアノを {練習|れんしゅう}（　）。",
+        "options": [
+          "させられた",
+          "させた",
+          "された",
+          "して もらった"
+        ],
+        "answer": 0,
+        "explanation_vi": "Bị bắt luyện tập (không muốn): 練習させられた."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{昨夜|ゆうべ}、{先輩|せんぱい}に お{酒|さけ}を たくさん（　）、{今朝|けさ}は {頭|あたま}が {痛|いた}い。",
+        "options": [
+          "{飲|の}まれて",
+          "{飲|の}んで くれて",
+          "{飲|の}まされて",
+          "{飲|の}ませて"
+        ],
+        "answer": 2,
+        "explanation_vi": "Bị đàn anh ép uống nên sáng nay đau đầu. Nhóm 1 rút gọn: 飲ませられて → 飲まされて."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{私|わたし}は {先生|せんせい}（　）{作文|さくぶん}を {書|か}き{直|なお}させられた。",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "が"
+        ],
+        "answer": 1,
+        "explanation_vi": "Người bắt đi với に: 先生に 書き直させられた."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{昨日|きのう}は ＿＿＿ ＿＿＿ ★ ＿＿＿ {疲|つか}れた。",
+        "options": [
+          "{部屋|へや}の",
+          "させられて",
+          "{母|はは}に",
+          "{片付|かたづ}けを"
+        ],
+        "answer": 3,
+        "explanation_vi": "Câu đúng: 昨日は 母に 部屋の 片付けを させられて 疲れた (Hôm qua bị mẹ bắt dọn phòng nên mệt). Ô ★ là 片付けを.",
+        "meta": {
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-keigo-special",
+    "pattern": "Kính ngữ đặc biệt",
+    "meaning_vi": "Động từ tôn kính và khiêm nhường đặc biệt",
+    "formation": "いらっしゃる / 召し上がる / おっしゃる / ご覧になる / なさる; 参る / 申す / いただく / 拝見する / いたす / 伺う",
+    "explanation_md": "Một số động từ có **dạng kính ngữ riêng**, không theo quy tắc お〜になる / お〜する.\n\n**Tôn kính** (nâng người khác): {行|い}く・{来|く}る・いる → **いらっしゃる**; {食|た}べる・{飲|の}む → **{召|め}し{上|あ}がる**; {言|い}う → **おっしゃる**; {見|み}る → **ご{覧|らん}に なる**; する → **なさる**.\n\n**Khiêm nhường** (hạ mình): {行|い}く・{来|く}る → **{参|まい}る**; {言|い}う → **{申|もう}す**; {食|た}べる・もらう → **いただく**; {見|み}る → **{拝見|はいけん}する**; する → **いたす**; {訪|たず}ねる・{聞|き}く → **{伺|うかが}う**.",
+    "nuance_md": "いらっしゃる, おっしゃる, なさる chia ます thành いらっしゃいます, おっしゃいます, なさいます (không phải いらっしゃります). Không dùng tôn kính ngữ cho hành động của chính mình.",
+    "examples": [
+      {
+        "ja": "{社長|しゃちょう}は {今|いま}、{会議室|かいぎしつ}に いらっしゃいます。",
+        "vi": "Giám đốc hiện đang ở phòng họp."
+      },
+      {
+        "ja": "どうぞ、{冷|さ}めない うちに {召|め}し{上|あ}がって ください。",
+        "vi": "Xin mời dùng khi còn nóng."
+      },
+      {
+        "ja": "{明日|あした}、{私|わたし}が そちらに {伺|うかが}います。",
+        "vi": "Ngày mai tôi sẽ đến chỗ anh."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n4-o-ni-narimasu",
+        "pattern": "お〜になります",
+        "note_vi": "お〜になります là quy tắc tôn kính chung; một số động từ có dạng riêng như いらっしゃる, 召し上がる."
+      },
+      {
+        "slug": "n4-o-shimasu",
+        "pattern": "お〜します",
+        "note_vi": "お〜します là quy tắc khiêm nhường chung; một số động từ có dạng riêng như 参る, 申す, 伺う."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "{先生|せんせい}は {何|なん}と（　）か。",
+        "options": [
+          "いたしました",
+          "おっしゃいました",
+          "{申|もう}しました",
+          "{参|まい}りました"
+        ],
+        "answer": 1,
+        "explanation_vi": "Tôn kính ngữ của 言う cho thầy: おっしゃいました."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "はじめまして。{私|わたし}は {田中|たなか}と（　）。",
+        "options": [
+          "おっしゃいます",
+          "いらっしゃいます",
+          "なさいます",
+          "{申|もう}します"
+        ],
+        "answer": 3,
+        "explanation_vi": "Khiêm nhường khi tự giới thiệu: 田中と 申します."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "お{客様|きゃくさま}、こちらの {資料|しりょう}を（　）ください。",
+        "options": [
+          "ご{覧|らん}に なって",
+          "{拝見|はいけん}して",
+          "{参|まい}って",
+          "{申|もう}して"
+        ],
+        "answer": 0,
+        "explanation_vi": "Tôn kính của 見る cho khách: ご覧に なって ください."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "{部長|ぶちょう}、＿＿＿ ＿＿＿ ★ ＿＿＿ か。",
+        "options": [
+          "パーティーには",
+          "{明日|あした}の",
+          "{何時|なんじ}ごろ",
+          "いらっしゃいます"
+        ],
+        "answer": 2,
+        "explanation_vi": "Câu đúng: 部長、明日の パーティーには 何時ごろ いらっしゃいます か (Trưởng phòng, mai anh đến bữa tiệc khoảng mấy giờ ạ?). Ô ★ là 何時ごろ.",
+        "meta": {
+          "order": [
+            1,
+            0,
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "n3-koto-rule",
+    "pattern": "〜こと (quy định viết)",
+    "meaning_vi": "Phải … / Không được … (nội quy, chỉ thị viết)",
+    "formation": "V る / V ない + こと",
+    "explanation_md": "**V る / V ない + こと** đặt ở **cuối câu** trong **nội quy, hướng dẫn, thông báo viết** để chỉ thị: {提出|ていしゅつ}は {金曜日|きんようび}までの**こと** (Hạn nộp là thứ Sáu). {図書館|としょかん}では {飲食|いんしょく}しない**こと** (Không ăn uống trong thư viện).",
+    "nuance_md": "Mang tính văn viết, ra lệnh từ trên xuống (giáo viên, nhà trường, công ty). Trong lời nói dùng 〜ように / 〜て ください.",
+    "examples": [
+      {
+        "ja": "{試験中|しけんちゅう}は {辞書|じしょ}を {使|つか}わない こと。",
+        "vi": "Trong giờ thi không được dùng từ điển."
+      },
+      {
+        "ja": "{集合時間|しゅうごうじかん}に {遅|おく}れない こと。",
+        "vi": "Không được đến muộn giờ tập trung."
+      },
+      {
+        "ja": "レポートは A4 の {紙|かみ}に {書|か}く こと。",
+        "vi": "Báo cáo phải viết trên giấy A4."
+      }
+    ],
+    "confusables": [
+      {
+        "slug": "n3-you-ni-instruction",
+        "pattern": "〜ように (chỉ thị)",
+        "note_vi": "ように dùng cả văn nói và viết; こと chủ yếu trong văn bản nội quy."
+      },
+      {
+        "slug": "n3-koto-da",
+        "pattern": "〜ことだ",
+        "note_vi": "ことだ là lời khuyên; こと ở cuối câu là chỉ thị, quy định."
+      }
+    ],
+    "exercises": [
+      {
+        "mondai_type": "grammar_form",
+        "stem": "【{注意|ちゅうい}】{教室|きょうしつ}の {窓|まど}は、{帰|かえ}る {前|まえ}に {必|かなら}ず {閉|し}める（　）。",
+        "options": [
+          "わけ",
+          "はず",
+          "こと",
+          "もの"
+        ],
+        "answer": 2,
+        "explanation_vi": "Nội quy viết: 閉める こと."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "【{規則|きそく}】{寮|りょう}の {中|なか}で タバコを（　）こと。",
+        "options": [
+          "{吸|す}わない",
+          "{吸|す}う",
+          "{吸|す}った",
+          "{吸|す}って"
+        ],
+        "answer": 0,
+        "explanation_vi": "Cấm: V ない + こと."
+      },
+      {
+        "mondai_type": "grammar_form",
+        "stem": "この {文|ぶん}が いちばん よく {使|つか}われる {場面|ばめん}は どれですか。「{廊下|ろうか}を {走|はし}らない こと。」",
+        "options": [
+          "{友達|ともだち}との {会話|かいわ}",
+          "{家族|かぞく}への {手紙|てがみ}",
+          "{日記|にっき}",
+          "{学校|がっこう}の {張|は}り{紙|がみ}"
+        ],
+        "answer": 3,
+        "explanation_vi": "Cách nói này dùng trong văn bản nội quy, như tờ dán ở trường."
+      },
+      {
+        "mondai_type": "sentence_order",
+        "stem": "【お{知|し}らせ】{明日|あした}は ＿＿＿ ＿＿＿ ★ ＿＿＿ こと。",
+        "options": [
+          "{午前|ごぜん}{八時|はちじ}までに",
+          "{集合|しゅうごう}",
+          "{体育館|たいいくかん}に",
+          "する"
+        ],
+        "answer": 1,
+        "explanation_vi": "Câu đúng: 明日は 午前八時までに 体育館に 集合 する こと (Ngày mai phải tập trung tại nhà thể chất trước 8 giờ sáng). Ô ★ là 集合.",
+        "meta": {
+          "order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      }
+    ]
+  }
+]
