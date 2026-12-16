@@ -1,6 +1,6 @@
 # Kế hoạch viết lại web học tiếng Nhật (v2)
 
-> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; từ vựng, kanji, ngữ pháp, đọc, nghe và thi thử đủ N5 → N1. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì.
+> Lập ngày 14/12/2026. Trạng thái: **code đủ 6 giai đoạn**; từ vựng, kanji, ngữ pháp, đọc, nghe và thi thử đủ N5 → N1. Xem [mục 12](#12-trạng-thái-triển-khai) để biết đã làm gì và còn gì. Kế hoạch tiếp theo, thay cho mục 8 và 11: [ROADMAP.md](ROADMAP.md).
 
 ## 0. Tóm tắt
 
