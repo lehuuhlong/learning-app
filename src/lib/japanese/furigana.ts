@@ -41,6 +41,44 @@ export function readingOf(markup: string): string {
     .join("");
 }
 
+const KANA_RUN = /[ぁ-ゖァ-ヺー]+/gu;
+
+/** Katakana to hiragana by code point, leaving "ー" and everything else as is. */
+function hiragana(text: string): string {
+  return text.replace(/[ァ-ヶ]/gu, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+}
+
+function escapeRegExp(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+/**
+ * Splits a headword and its whole reading so the reading sits over the kanji only:
+ * 食べる/たべる → 食(た) + べる. Kana in the headword must appear in the reading at the same
+ * places; when they do not line up, the whole headword carries the whole reading.
+ */
+export function alignReading(headword: string, reading: string): RubySegment[] {
+  const runs: { text: string; kana: boolean }[] = [];
+  let last = 0;
+  for (const match of headword.matchAll(KANA_RUN)) {
+    const index = match.index ?? 0;
+    if (index > last) runs.push({ text: headword.slice(last, index), kana: false });
+    runs.push({ text: match[0], kana: true });
+    last = index + match[0].length;
+  }
+  if (last < headword.length) runs.push({ text: headword.slice(last), kana: false });
+
+  if (runs.every((r) => r.kana)) return [{ text: headword }];
+  if (runs.length === 1) return [{ text: headword, ruby: reading }];
+
+  const pattern = runs.map((r) => (r.kana ? escapeRegExp(hiragana(r.text)) : "(.+?)")).join("");
+  const match = new RegExp(`^${pattern}$`, "u").exec(hiragana(reading));
+  if (!match) return [{ text: headword, ruby: reading }];
+
+  let group = 1;
+  return runs.map((r) => (r.kana ? { text: r.text } : { text: r.text, ruby: match[group++] }));
+}
+
 /** True if the markup is well formed (every brace belongs to a `{base|reading}` pair). */
 export function isValidFurigana(markup: string): boolean {
   const withoutPairs = markup.replace(PATTERN, "");

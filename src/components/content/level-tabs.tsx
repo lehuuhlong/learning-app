@@ -16,7 +16,7 @@ export function LevelTabs({
 }) {
   const items: (JlptLevel | undefined)[] = includeAll ? [undefined, ...LEVELS] : [...LEVELS];
   return (
-    <nav aria-label="Chọn cấp độ" className="flex flex-wrap gap-2">
+    <nav aria-label="Chọn cấp độ" className="flex flex-wrap gap-1.5 sm:gap-2">
       {items.map((level) => {
         const active = level === current;
         return (
@@ -25,7 +25,7 @@ export function LevelTabs({
             href={hrefFor(level)}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "rounded-full border px-4 py-1.5 text-sm font-medium transition-colors hover:bg-accent",
+              "inline-flex h-10 items-center rounded-full border bg-card px-3 text-sm font-medium outline-none transition-colors hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 sm:px-4",
               active && "border-primary bg-primary text-primary-foreground hover:bg-primary",
             )}
           >

@@ -1,5 +1,5 @@
-import { BookOpen, Flame, Languages, PenLine, Repeat, Sparkles } from "lucide-react";
-import type { Metadata } from "next";
+import { ArrowRight, BookOpen, CircleCheck, Flame, Headphones, Languages, Layers, PenLine, Repeat, Sparkles } from "lucide-react";
+import type { Metadata, Route } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
@@ -78,9 +78,17 @@ async function Dashboard() {
               ? `Thêm ${summary.dueToday - summary.dueNow} thẻ sẽ đến hạn trong 24 giờ tới.`
               : "Ôn đều mỗi ngày để không bị dồn thẻ."}
           </p>
-          <Button asChild size="xl" disabled={summary.dueNow === 0} variant={summary.dueNow ? "default" : "outline"}>
-            <Link href="/review">{summary.dueNow ? "Ôn tập ngay" : "Không có thẻ đến hạn"}</Link>
-          </Button>
+          {summary.dueNow > 0 ? (
+            <Button asChild size="xl">
+              <Link href="/review">
+                Ôn tập ngay <ArrowRight aria-hidden />
+              </Link>
+            </Button>
+          ) : (
+            <p className="flex min-h-11 items-center gap-2 rounded-lg bg-success/10 px-4 text-sm font-medium text-success">
+              <CircleCheck className="size-5 shrink-0" aria-hidden /> Đã ôn hết thẻ đến hạn
+            </p>
+          )}
         </section>
 
         <section className="grid gap-4 rounded-3xl border bg-card p-6">
@@ -91,20 +99,54 @@ async function Dashboard() {
             <span className="text-4xl font-bold tabular-nums">{newLeft}</span>{" "}
             <span className="text-muted-foreground">thẻ mới còn lại hôm nay</span>
           </p>
-          <div className="grid grid-cols-2 gap-2">
-            <Button asChild size="xl" variant="secondary">
-              <Link href={`/review?learn=words&level=${level}`}>
-                <Languages aria-hidden /> Từ vựng
-              </Link>
-            </Button>
-            <Button asChild size="xl" variant="secondary">
-              <Link href={`/review?learn=kanji&level=${level}`}>
-                <PenLine aria-hidden /> Kanji
-              </Link>
-            </Button>
-          </div>
+          {newLeft > 0 ? (
+            <div className="grid grid-cols-2 gap-2">
+              {/* Reviews come first; once they are done, learning new cards becomes the main action. */}
+              <Button asChild size="xl" variant={summary.dueNow > 0 ? "secondary" : "default"}>
+                <Link href={`/review?learn=words&level=${level}`}>
+                  <Languages aria-hidden /> Từ vựng
+                </Link>
+              </Button>
+              <Button asChild size="xl" variant="secondary">
+                <Link href={`/review?learn=kanji&level=${level}`}>
+                  <PenLine aria-hidden /> Kanji
+                </Link>
+              </Button>
+            </div>
+          ) : (
+            <p className="flex min-h-11 items-center gap-2 rounded-lg bg-success/10 px-4 text-sm font-medium text-success">
+              <CircleCheck className="size-5 shrink-0" aria-hidden /> Đủ thẻ mới cho hôm nay
+            </p>
+          )}
         </section>
       </div>
+
+      <section aria-labelledby="more" className="grid gap-3">
+        <h2 id="more" className="font-semibold">Học thêm một chút</h2>
+        <ul className="grid gap-3 sm:grid-cols-3">
+          {[
+            { href: `/grammar?level=${level}`, icon: Layers, title: "Một mẫu ngữ pháp", body: `Ngữ pháp ${level} kèm bài tập` },
+            { href: `/reading?level=${level}`, icon: BookOpen, title: "Một bài đọc ngắn", body: "Chạm vào từ để tra nghĩa" },
+            { href: `/listening?level=${level}`, icon: Headphones, title: "Một bài nghe", body: "Nghe, trả lời rồi xem lời thoại" },
+          ].map(({ href, icon: Icon, title, body }) => (
+            <li key={href}>
+              <Link
+                href={href as Route}
+                className="group flex h-full items-center gap-3 rounded-2xl border bg-card p-4 outline-none transition-colors hover:border-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
+              >
+                <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-secondary text-secondary-foreground">
+                  <Icon className="size-5" aria-hidden />
+                </span>
+                <span className="grid min-w-0 flex-1">
+                  <span className="font-medium">{title}</span>
+                  <span className="text-sm text-muted-foreground">{body}</span>
+                </span>
+                <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:text-primary motion-safe:group-hover:translate-x-0.5" aria-hidden />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section aria-labelledby="week" className="grid gap-4 rounded-3xl border bg-card p-6">
         <div className="flex items-center justify-between">

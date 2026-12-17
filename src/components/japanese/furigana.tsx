@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 
-import { parseFurigana } from "@/lib/japanese/furigana";
+import { alignReading, parseFurigana } from "@/lib/japanese/furigana";
 import { cn } from "@/lib/utils";
 
 /** Renders furigana markup `{漢字|かんじ}` as <ruby>. `__x__` is underlined (JLPT target word). */
@@ -41,18 +41,19 @@ export function Furigana({
   );
 }
 
-/** A headword with its reading above when the two differ. */
+/** A headword with its reading over the kanji only (食べる → 食 with た, then べる). */
 export function WordRuby({ headword, reading, className }: { headword: string; reading: string; className?: string }) {
-  const same = headword === reading;
   return (
     <span lang="ja" className={cn("jp", className)}>
-      {same ? (
-        headword
-      ) : (
-        <ruby>
-          {headword}
-          <rt>{reading}</rt>
-        </ruby>
+      {alignReading(headword, reading).map((seg, i) =>
+        seg.ruby ? (
+          <ruby key={i}>
+            {seg.text}
+            <rt>{seg.ruby}</rt>
+          </ruby>
+        ) : (
+          <Fragment key={i}>{seg.text}</Fragment>
+        ),
       )}
     </span>
   );

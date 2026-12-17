@@ -1,4 +1,4 @@
-import { ChevronLeft, ChevronRight, Search } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import type { Metadata, Route } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -66,7 +66,7 @@ async function Results({ searchParams }: { searchParams: PageProps<"/vocab">["se
           </Button>
         </form>
         {topics.length > 0 && (
-          <div className="flex flex-wrap gap-2" aria-label="Chủ đề">
+          <nav className="flex flex-wrap gap-2" aria-label="Chủ đề">
             {topics.map((t) => {
               const active = filters.topic === t;
               return (
@@ -74,13 +74,14 @@ async function Results({ searchParams }: { searchParams: PageProps<"/vocab">["se
                   key={t}
                   href={hrefWith(filters, { topic: active ? undefined : t, page: 1 })}
                   aria-current={active ? "true" : undefined}
-                  className={`rounded-md border px-2.5 py-1 text-xs transition-colors hover:bg-accent ${active ? "border-shu bg-shu/10 text-shu" : "text-muted-foreground"}`}
+                  className={`inline-flex h-8 items-center gap-1 rounded-full border px-3 text-sm outline-none transition-colors hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 ${active ? "border-primary/40 bg-secondary font-medium text-secondary-foreground" : "text-muted-foreground"}`}
                 >
+                  {active && <Check className="size-3.5" aria-hidden />}
                   {topicLabel(t)}
                 </Link>
               );
             })}
-          </div>
+          </nav>
         )}
       </div>
 
@@ -94,19 +95,17 @@ async function Results({ searchParams }: { searchParams: PageProps<"/vocab">["se
           Không tìm thấy từ nào. Thử từ khóa khác nhé.
         </p>
       ) : (
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-3">
           {items.map((w) => (
             <li key={w.id}>
               <Link
                 href={`/vocab/${w.slug}`}
-                className="flex h-full items-start justify-between gap-3 rounded-xl border bg-card p-4 transition-colors hover:border-primary/40 hover:bg-accent/40"
+                className="relative flex h-full flex-col gap-1 rounded-xl border bg-card p-3 outline-none transition-colors hover:border-primary/40 hover:bg-accent/40 focus-visible:ring-3 focus-visible:ring-ring/50 sm:p-4"
               >
-                <div className="grid min-w-0 gap-1">
-                  <WordRuby headword={w.headword} reading={w.reading} className="text-xl font-medium" />
-                  <p className="truncate text-sm">{w.meaning_vi}</p>
-                  {w.han_viet && <p className="text-xs font-medium tracking-wide text-shu">{w.han_viet}</p>}
-                </div>
-                <LevelBadge level={w.jlpt_level} />
+                {!filters.level && <LevelBadge level={w.jlpt_level} className="absolute top-3 right-3 sm:top-4 sm:right-4" />}
+                <WordRuby headword={w.headword} reading={w.reading} className={`text-xl font-medium ${filters.level ? "" : "pr-9"}`} />
+                <p className="line-clamp-2 text-sm">{w.meaning_vi}</p>
+                {w.han_viet && <p className="mt-auto text-xs font-medium tracking-wide text-shu">{w.han_viet}</p>}
               </Link>
             </li>
           ))}

@@ -36,7 +36,7 @@ export function OnboardingForm({ displayName, level }: { displayName: string; le
           {PACES.map((p) => (
             <label
               key={p.value}
-              className="flex cursor-pointer items-start gap-3 rounded-xl border bg-background p-3 has-checked:border-primary has-checked:bg-primary/5"
+              className="flex cursor-pointer items-start gap-3 rounded-xl border bg-background p-3 transition-colors hover:bg-accent/40 has-checked:border-primary has-checked:bg-secondary has-checked:ring-1 has-checked:ring-primary has-focus-visible:ring-3 has-focus-visible:ring-ring/50"
             >
               <input type="radio" name="dailyNewCards" value={p.value} defaultChecked={p.value === 10} className="mt-1 accent-primary" />
               <span className="grid">
