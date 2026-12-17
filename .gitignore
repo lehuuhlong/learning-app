@@ -33,3 +33,6 @@ supabase/.env
 /content/.work
 
 .vercel
+
+# personal Claude Code settings (the rest of .claude/ is shared)
+.claude/settings.local.json

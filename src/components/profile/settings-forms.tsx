@@ -109,7 +109,7 @@ export function SettingsForm({ values }: { values: SettingsValues }) {
             {SPEECH_RATES.map((r) => (
               <label
                 key={r.value}
-                className="cursor-pointer rounded-full border px-3 py-1.5 text-sm has-checked:border-primary has-checked:bg-primary has-checked:text-primary-foreground has-focus-visible:ring-[3px] has-focus-visible:ring-ring/50"
+                className="inline-flex h-10 cursor-pointer items-center rounded-full border bg-card px-4 text-sm transition-colors hover:bg-accent has-checked:border-primary has-checked:bg-primary has-checked:hover:bg-primary has-checked:text-primary-foreground has-focus-visible:ring-[3px] has-focus-visible:ring-ring/50"
               >
                 <input
                   type="radio"
@@ -143,7 +143,7 @@ export function SettingsForm({ values }: { values: SettingsValues }) {
 
       <div className="grid gap-3 border-t pt-6">
         <FormAlert error={state.error} success={state.success} />
-        <SubmitButton size="lg" pendingText="Đang lưu…" className="justify-self-start">
+        <SubmitButton size="xl" pendingText="Đang lưu…" className="justify-self-start">
           Lưu cài đặt
         </SubmitButton>
       </div>
@@ -160,7 +160,7 @@ export function ChangePasswordForm() {
         <Field id="confirm" name="confirm" type="password" label="Nhập lại mật khẩu" autoComplete="new-password" minLength={8} required />
       </div>
       <FormAlert error={state.error} success={state.success} />
-      <SubmitButton variant="outline" pendingText="Đang đổi…" className="justify-self-start">
+      <SubmitButton size="xl" variant="outline" pendingText="Đang đổi…" className="justify-self-start">
         Đổi mật khẩu
       </SubmitButton>
     </form>
@@ -172,7 +172,7 @@ export function DeleteAccountDialog() {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button variant="destructive" className="justify-self-start">
+        <Button variant="destructive" size="lg" className="justify-self-start">
           Xóa tài khoản
         </Button>
       </DialogTrigger>

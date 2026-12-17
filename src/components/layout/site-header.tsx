@@ -18,7 +18,7 @@ async function UserArea() {
         <Button asChild variant="ghost" size="lg" className="hidden sm:inline-flex">
           <Link href="/login">{t.common.signIn}</Link>
         </Button>
-        <Button asChild size="lg">
+        <Button asChild size="lg" className="h-10 px-4 sm:h-9 sm:px-3">
           <Link href="/register">{t.common.signUp}</Link>
         </Button>
       </div>
@@ -42,7 +42,7 @@ export function SiteHeader() {
         <NavLinks />
         <div className="ml-auto flex items-center gap-1">
           <ThemeToggle />
-          <Suspense fallback={<div className="size-9 rounded-full bg-muted" aria-hidden />}>
+          <Suspense fallback={<div className="h-10 w-20 rounded-lg bg-muted sm:h-9" aria-hidden />}>
             <UserArea />
           </Suspense>
         </div>

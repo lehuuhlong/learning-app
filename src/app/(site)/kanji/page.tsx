@@ -31,15 +31,15 @@ async function KanjiGrid({ searchParams }: { searchParams: PageProps<"/kanji">["
           Kanji cấp {level} đang được biên soạn. Bạn quay lại sau nhé!
         </p>
       ) : (
-        <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8">
+        <ul className="grid grid-cols-4 gap-2 sm:gap-3 md:grid-cols-6 lg:grid-cols-8">
           {items.map((k) => (
             <li key={k.character}>
               <Link
                 href={`/kanji/${encodeURIComponent(k.character)}`}
-                className="grid aspect-square place-items-center content-center gap-1 rounded-xl border bg-card p-2 text-center transition-colors hover:border-primary/40 hover:bg-accent/40"
+                className="grid aspect-square place-items-center content-center gap-1 rounded-xl border bg-card p-1.5 text-center outline-none transition-colors hover:border-primary/40 hover:bg-accent/40 focus-visible:ring-3 focus-visible:ring-ring/50 sm:p-2"
               >
                 <span lang="ja" className="jp text-3xl sm:text-4xl">{k.character}</span>
-                <span className="line-clamp-1 text-[11px] font-semibold tracking-wide text-shu">{k.han_viet[0]}</span>
+                <span className="line-clamp-1 text-xs font-semibold tracking-wide text-shu">{k.han_viet[0]}</span>
               </Link>
             </li>
           ))}
