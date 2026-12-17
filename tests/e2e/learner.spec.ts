@@ -57,6 +57,12 @@ test("a new learner studies words, earns a badge and sees progress", async ({ pa
 });
 
 test("a completed lesson counts once", async ({ page }) => {
+  const open = new Map<import("@playwright/test").Request, number>();
+  page.on("request", (r) => open.set(r, Date.now()));
+  page.on("requestfinished", (r) => open.delete(r));
+  page.on("requestfailed", (r) => open.delete(r));
+  const log: string[] = [];
+  page.on("request", (r) => log.push(`${Date.now() % 100000} ${r.method()} ${r.url()} ${JSON.stringify(r.headers()["next-router-prefetch"] ?? r.headers()["rsc"] ?? "")}`));
   const { userId } = await signUp(page);
   const db = adminDb();
   const { data: grammar } = await db
@@ -75,7 +81,14 @@ test("a completed lesson counts once", async ({ page }) => {
     const count = await groups.count();
     for (let i = 0; i < count; i++) await groups.nth(i).getByRole("radio").first().click();
     await expect(page.getByText(/Đúng \d+\/\d+ câu/)).toBeVisible();
-    await page.waitForLoadState("networkidle");
+    log.length = 0;
+    try {
+      await page.waitForLoadState("networkidle", { timeout: 8000 });
+    } catch (e) {
+      console.log("DEBUG round", round, "pending:", [...open.entries()].map(([r, t]) => `${r.method()} ${r.url()} ${Date.now() - t}ms`));
+      console.log("DEBUG requests after result:\n" + log.slice(0, 80).join("\n"));
+      throw e;
+    }
   }
   const { data: activity } = await db.from("daily_activity").select("lessons").eq("user_id", userId);
   expect(activity?.reduce((n, r) => n + r.lessons, 0)).toBe(1);
