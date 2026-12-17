@@ -41,20 +41,36 @@ export function Furigana({
   );
 }
 
-/** A headword with its reading over the kanji only (食べる → 食 with た, then べる). */
+/**
+ * A headword with its reading over the kanji only (食べる → 食 with た, then べる). Split ruby
+ * would be read out as "食たべる", so assistive technology gets the word and its reading whole.
+ */
 export function WordRuby({ headword, reading, className }: { headword: string; reading: string; className?: string }) {
+  const segments = alignReading(headword, reading);
+  if (segments.every((seg) => !seg.ruby)) {
+    return (
+      <span lang="ja" className={cn("jp", className)}>
+        {headword}
+      </span>
+    );
+  }
   return (
     <span lang="ja" className={cn("jp", className)}>
-      {alignReading(headword, reading).map((seg, i) =>
-        seg.ruby ? (
-          <ruby key={i}>
-            {seg.text}
-            <rt>{seg.ruby}</rt>
-          </ruby>
-        ) : (
-          <Fragment key={i}>{seg.text}</Fragment>
-        ),
-      )}
+      <span aria-hidden>
+        {segments.map((seg, i) =>
+          seg.ruby ? (
+            <ruby key={i}>
+              {seg.text}
+              <rt>{seg.ruby}</rt>
+            </ruby>
+          ) : (
+            <Fragment key={i}>{seg.text}</Fragment>
+          ),
+        )}
+      </span>
+      <span className="sr-only">
+        {headword} {reading}
+      </span>
     </span>
   );
 }
