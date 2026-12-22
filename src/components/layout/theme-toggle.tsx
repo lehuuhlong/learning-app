@@ -18,7 +18,7 @@ export function ThemeToggle() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" aria-label={t.common.theme.toggle}>
+        <Button variant="ghost" size="icon-lg" aria-label={t.common.theme.toggle}>
           <Sun className="size-5 dark:hidden" aria-hidden />
           <Moon className="hidden size-5 dark:block" aria-hidden />
         </Button>

@@ -227,7 +227,17 @@ Indigo ink and a vermilion seal on warm paper: a restrained palette with one act
 
 Single-column, centred content on a 4px spacing grid (Tailwind's scale). The marketing and app shell use a max-w-6xl (72rem) container with 16px (24px at sm) gutters; reading and lesson pages narrow to max-w-3xl (48rem); focused forms narrow to 25rem. Sections are separated by 56–64px of vertical space (py-14 / py-16), with more space above a heading than below it.
 
-Breakpoints are Tailwind defaults (sm 640, md 768, lg 1024, xl 1280). Desktop navigation appears at lg; below lg a five-tab bottom navigation (Hôm nay, Ôn tập, Từ vựng, Ngữ pháp, Thêm) takes over. Grids step from one column to two at sm and three to five at lg. The auth pages split into a photo panel and a form column at lg, collapsing to a 176–256px photo band above the form on smaller screens.
+Breakpoints are Tailwind defaults (sm 640, md 768, lg 1024, xl 1280). Desktop navigation appears at lg; below lg a five-tab bottom navigation (Hôm nay, Trò chơi, Ôn tập, Từ vựng, Thêm) takes over. Grids step from one column to two at sm and three to five at lg. The auth pages split into a photo panel and a form column at lg, collapsing to a 176–256px photo band above the form on smaller screens.
+
+## The Festival
+
+The game street (`/games`), the landing hero, the player card on Hôm nay and the lantern strip on Hồ sơ are a second world: a Japanese night festival (縁日). It is where the learner plays; every study page keeps the calm paper above.
+
+- **Scope:** `.festival-sky` with `.dark`, night indigo in both themes. Festival colours (`lantern`, `glow`, `paper`, `ink`, `wood`, `night-deep`) never appear outside it, except on a stall front.
+- **Type:** Dela Gothic One (`--font-festival`) for Vietnamese titles only. Kanji on lanterns, signs and cards stay in Noto Sans JP, where small strokes are legible.
+- **Shapes:** wooden signs and stall fronts have thick `wood` borders and tight corners, unlike the soft cards of the study pages.
+- **Actions:** `glow` for the main action on the sky, `lantern` red on a paper sign. This is the one exception to the Seal Rule.
+- **Motion:** answers and wins may bounce, shake or burst; nothing else does, and all of it stops under reduced motion.
 
 ## Elevation & Depth
 
@@ -235,7 +245,7 @@ Flat by default. Depth comes from tonal layering (card white on washi paper, pap
 
 ### Shadow Vocabulary
 - **Seal lift** (`box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)`; Tailwind shadow-sm): the logo seal and occasional resting cards.
-- **Hero lift** (`box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)`; Tailwind shadow-lg): the landing hero flashcard only.
+- **Hero lift** (`box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)`; Tailwind shadow-lg): the review flashcard on the landing page only.
 
 ### Named Rules
 **The Hairline Rule.** Separate with a 1px border or a tonal step before reaching for a shadow. A shadow is for an object that sits on the page, never for a section.
@@ -252,6 +262,7 @@ Soft and calm: wide radii, thin borders, nearly flat, with the action colour doi
 - **Shape:** gently rounded (0.75rem).
 - **Primary:** Ai Indigo fill with paper-white text. Default height 32px with 10px padding; the `xl` size (44px tall, 20px padding, 16px text) is the standard for page-level and form actions.
 - **Hover / Focus:** fill drops to 80% on hover; focus shows an indigo border plus a 3px ring at 50% alpha; pressed buttons nudge down 1px. Disabled sits at 50% opacity.
+- **Touch:** on coarse pointers every size below `xl` gets an invisible hit area of about 44px, so compact toolbars keep their look and stay easy to tap. Any other tappable element (chips, tabs, list cards) is at least 40px tall.
 - **Outline:** paper ground, hairline border, muted fill on hover. Used for Google sign-in and secondary actions.
 - **Ghost:** no fill until hover; the theme toggle and header sign-in link.
 - **Secondary:** Ai Indigo Mist fill, used on the indigo call-to-action band.
@@ -276,7 +287,7 @@ Soft and calm: wide radii, thin borders, nearly flat, with the action colour doi
 
 ### Navigation
 - **Desktop (lg+):** text links in 14px medium Faded Ink, 8px × 12px padding, 0.6rem radius; hover and the current page take a Shu Blush fill with Sumi Ink text.
-- **Mobile:** fixed bottom bar of five icon-over-label tabs (11px labels); the active tab turns Ai Indigo; "Thêm" opens a sheet with the remaining sections.
+- **Mobile:** fixed bottom bar of five icon-over-label tabs (12px labels, 56px tall); the current tab's icon sits in an Ai Indigo Mist pill and its label turns Ai Indigo, so the state never rests on colour alone. "Thêm" opens a sheet with the remaining sections and is marked current while one of them is open. The bar is hidden while a mock test is being taken.
 - **Header:** sticky, 64px, translucent paper with backdrop blur and a bottom hairline; logo left, theme toggle and account on the right.
 
 ### Flashcard (signature)

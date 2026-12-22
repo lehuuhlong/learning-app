@@ -16,7 +16,9 @@ export async function AskAiSlot({ context, itemLabel, next }: { context: AiConte
   // The API key can be added without a rebuild: never bake the "disabled" state into a prerender.
   await connection();
   const config = aiConfig();
-  const user = config.enabled ? await getSessionUser() : null;
+  // Without the assistant there is nothing to offer: no section rather than a dead panel.
+  if (!config.enabled) return null;
+  const user = await getSessionUser();
   const [turns, used] = user
     ? await Promise.all([getAiThread(user.id, context), getAiRequestsToday(user.id)])
     : [[], 0];
@@ -25,7 +27,7 @@ export async function AskAiSlot({ context, itemLabel, next }: { context: AiConte
     <AskAiPanel
       context={context}
       itemLabel={itemLabel}
-      enabled={config.enabled}
+      enabled
       signedIn={Boolean(user)}
       loginHref={`/login?next=${encodeURIComponent(next)}` as Route}
       initialTurns={turns}

@@ -73,9 +73,11 @@ test("a completed lesson counts once", async ({ page }) => {
     const groups = page.getByRole("radiogroup");
     await groups.first().waitFor();
     const count = await groups.count();
+    // Not "networkidle": Chrome refreshes cached prefetches in the background and never reports them done.
+    const saved = page.waitForResponse((r) => r.request().method() === "POST" && r.url().includes("/grammar/"));
     for (let i = 0; i < count; i++) await groups.nth(i).getByRole("radio").first().click();
     await expect(page.getByText(/Đúng \d+\/\d+ câu/)).toBeVisible();
-    await page.waitForLoadState("networkidle");
+    expect((await saved).ok()).toBe(true);
   }
   const { data: activity } = await db.from("daily_activity").select("lessons").eq("user_id", userId);
   expect(activity?.reduce((n, r) => n + r.lessons, 0)).toBe(1);

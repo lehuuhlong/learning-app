@@ -4,6 +4,7 @@ Web học tiếng Nhật miễn phí cho người Việt, luyện thi JLPT từ 
 ngắt quãng (FSRS), **phố trò chơi** với sáu trò học từ theo chủ đề, ngữ pháp có bài tập, đọc hiểu, nghe hiểu, đề thi thử tính giờ và "Hỏi AI".
 
 Kế hoạch và các quyết định thiết kế: [`docs/REWRITE_PLAN.md`](docs/REWRITE_PLAN.md).
+Kế hoạch phát triển tiếp theo (ra mắt, mùa thi 7/2027): [`docs/ROADMAP.md`](docs/ROADMAP.md).
 Triển khai production: [`docs/DEPLOY.md`](docs/DEPLOY.md).
 Soạn và nạp nội dung: [`content/README.md`](content/README.md).
 

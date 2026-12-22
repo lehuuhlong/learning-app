@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Clock, Languages } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronDown, Clock, Languages } from "lucide-react";
 import type { Route } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -47,8 +47,8 @@ export function PassageDetail({ passage: p, speechRate }: { passage: ReadingPass
     <article className="grid gap-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <header className="grid gap-4 rounded-3xl border bg-card p-6 sm:p-8">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
+        <div className="flex items-start justify-between gap-2">
+          <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 gap-y-1.5 pt-1 text-sm text-muted-foreground">
             <LevelBadge level={p.jlpt_level} />
             <span>{formatLabel(p.kind, p.format)}</span>
             <span className="inline-flex items-center gap-1">
@@ -89,10 +89,11 @@ export function PassageDetail({ passage: p, speechRate }: { passage: ReadingPass
 
       {p.translation_vi && (
         <details className="group rounded-2xl border bg-card">
-          <summary className="flex cursor-pointer list-none items-center gap-2 p-5 font-semibold [&::-webkit-details-marker]:hidden">
+          <summary className="grid cursor-pointer list-none grid-cols-[auto_1fr_auto] items-center gap-x-2 gap-y-0.5 rounded-2xl p-5 font-semibold outline-none focus-visible:ring-3 focus-visible:ring-ring/50 [&::-webkit-details-marker]:hidden">
             <Languages className="size-5 text-primary" aria-hidden />
             Xem bản dịch tiếng Việt
-            <span className="ml-auto text-sm font-normal text-muted-foreground group-open:hidden">Nên làm bài trước</span>
+            <ChevronDown className="size-5 text-muted-foreground transition-transform group-open:rotate-180" aria-hidden />
+            <span className="col-start-2 text-sm font-normal text-muted-foreground group-open:hidden">Nên làm bài trước rồi mới xem</span>
           </summary>
           <div className="border-t px-5 pt-4 pb-5">
             <RichText source={p.translation_vi} className="text-foreground/90" />

@@ -3,11 +3,14 @@ import type { ComponentProps, ReactNode } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
+import { PasswordInput } from "./password-input";
+
 export function Field({
   label,
   hint,
   id,
   aside,
+  type,
   ...props
 }: ComponentProps<typeof Input> & { label: string; hint?: string; id: string; aside?: ReactNode }) {
   const hintId = hint ? `${id}-hint` : undefined;
@@ -17,7 +20,11 @@ export function Field({
         <Label htmlFor={id}>{label}</Label>
         {aside}
       </div>
-      <Input id={id} aria-describedby={hintId} {...props} />
+      {type === "password" ? (
+        <PasswordInput id={id} aria-describedby={hintId} {...props} />
+      ) : (
+        <Input id={id} type={type} aria-describedby={hintId} {...props} />
+      )}
       {hint && (
         <p id={hintId} className="text-xs text-muted-foreground">
           {hint}

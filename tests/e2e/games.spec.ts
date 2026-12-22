@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 import { shortMeaning } from "@/lib/games/round";
+import { alignReading } from "@/lib/japanese/furigana";
 
 import { a11yViolations, adminDb, expectNoHorizontalOverflow, signUp, watchErrors } from "./helpers";
 
@@ -166,8 +167,8 @@ test("a guest plays the other stalls to the end", async ({ page }) => {
   // Turn every card over once, then match what was seen.
   const text = new Map<number, string>();
   const card = (n: number) => page.getByRole("button", { name: new RegExp(`^Lá ${n}[,:]`) });
-  // A Japanese card reads as the word followed by its furigana.
-  const face = (w: Word) => (w.headword === w.reading ? w.headword : w.headword + w.reading);
+  // A Japanese card reads as the word with its furigana after each kanji part.
+  const face = (w: Word) => (alignReading(w.headword, w.reading).map((s) => s.text + (s.ruby ?? "")).join(""));
   const read = async (n: number) => (await card(n).textContent())!.replace(/^Lá \d+: /, "").replace(", đã ghép", "");
   for (let n = 1; n <= 12; n += 2) {
     for (const k of [n, n + 1]) {

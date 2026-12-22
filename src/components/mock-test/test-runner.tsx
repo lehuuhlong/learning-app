@@ -175,16 +175,16 @@ export function TestRunner({
           <span className="sr-only" aria-live="assertive">
             {remaining !== null && remaining <= 60 ? "Còn 1 phút" : low ? "Còn 5 phút" : ""}
           </span>
-          <span className="text-sm text-muted-foreground">
+          <span className="hidden text-sm text-muted-foreground sm:inline">
             Đã làm {questions.length - unanswered}/{questions.length}
           </span>
           <SaveStatus state={saveState} />
-          <Button className="ml-auto" onClick={() => setConfirming(true)} disabled={pending}>
+          <Button size="lg" className="ml-auto" onClick={() => setConfirming(true)} disabled={pending}>
             {pending && <Loader2 className="animate-spin" aria-hidden />}
             {isLast ? "Nộp bài" : "Nộp phần này"}
           </Button>
         </div>
-        <nav aria-label="Danh sách câu hỏi" className="flex gap-1 overflow-x-auto pb-1">
+        <nav aria-label="Danh sách câu hỏi" className="-mx-1 flex gap-2 overflow-x-auto px-1 py-1">
           {questions.map((q, i) => {
             const done = answers[q.id] !== undefined;
             return (
@@ -192,7 +192,7 @@ export function TestRunner({
                 key={q.id}
                 href={`#mq-${q.id}`}
                 className={cn(
-                  "grid size-8 shrink-0 place-items-center rounded-md border text-xs tabular-nums",
+                  "grid size-9 shrink-0 place-items-center rounded-lg border text-sm tabular-nums outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50",
                   done ? "border-primary bg-primary text-primary-foreground" : "hover:bg-accent",
                 )}
                 aria-label={`Câu ${i + 1}${done ? ", đã trả lời" : ", chưa trả lời"}`}

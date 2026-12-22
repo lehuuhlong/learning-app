@@ -16,6 +16,10 @@ import { ReviewSession } from "./review-session";
  * Cards a session will really contain: the server caps the request at what is left of today's
  * new-card limit, so the button must not promise more.
  */
+
+const pill =
+  "inline-flex h-10 items-center rounded-full border bg-card px-4 text-sm font-medium outline-none transition-colors hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50";
+
 export function sessionSize(chosen: number, remaining: number): number {
   return Math.max(0, Math.min(chosen, remaining));
 }
@@ -78,8 +82,8 @@ export function LearnNew({
               onClick={() => setLevel(l)}
               aria-pressed={level === l}
               className={cn(
-                "rounded-full border px-4 py-1.5 text-sm font-medium",
-                level === l && "border-primary bg-primary text-primary-foreground",
+                pill,
+                level === l && "border-primary bg-primary text-primary-foreground hover:bg-primary",
               )}
             >
               {l}
@@ -98,8 +102,9 @@ export function LearnNew({
               onClick={() => setCount(n)}
               aria-pressed={count === n}
               className={cn(
-                "rounded-full border px-4 py-1.5 text-sm font-medium disabled:opacity-40",
-                count === n && "border-primary bg-primary text-primary-foreground",
+                pill,
+                "min-w-12 justify-center disabled:pointer-events-none disabled:opacity-40",
+                count === n && "border-primary bg-primary text-primary-foreground hover:bg-primary",
               )}
             >
               {n}

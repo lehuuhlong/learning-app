@@ -7,7 +7,8 @@ const PAGES = [
   { path: "/games", heading: "Phố trò chơi" },
   { path: "/games/taiko?level=N4&theme=nature", heading: "Trống taiko" },
   { path: "/vocab", heading: "Từ vựng" },
-  { path: "/vocab/taberu", heading: /食べる/ },
+  // Furigana sits on the kanji only: 食(た)べる.
+  { path: "/vocab/taberu", heading: /食 ?た ?べる/ },
   { path: "/kanji", heading: "Kanji" },
   { path: "/kanji/%E9%A3%9F", heading: /食/ },
   { path: "/grammar", heading: "Ngữ pháp" },
@@ -52,7 +53,7 @@ test.describe("public pages", () => {
     await page.goto("/vocab");
     await page.getByRole("searchbox").fill("taberu");
     await page.getByRole("searchbox").press("Enter");
-    await expect(page.getByRole("link", { name: /食べる/ }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /食 ?た ?べる/ }).first()).toBeVisible();
   });
 
   test("a guest can do a grammar exercise and is asked to sign in to save", async ({ page }) => {

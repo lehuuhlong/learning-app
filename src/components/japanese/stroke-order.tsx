@@ -20,8 +20,8 @@ export function StrokeOrder({ strokes, character }: { strokes: string[]; charact
   if (strokes.length === 0) return null;
 
   return (
-    <figure className="grid gap-2">
-      <div className="relative aspect-square w-full max-w-64 rounded-2xl border bg-card">
+    <figure className="grid w-full max-w-64 content-start justify-self-center gap-2 sm:w-64 sm:justify-self-start">
+      <div className="relative aspect-square w-full rounded-2xl border bg-card">
         <svg
           key={run}
           viewBox="0 0 109 109"
@@ -69,13 +69,13 @@ export function StrokeOrder({ strokes, character }: { strokes: string[]; charact
         </svg>
       </div>
       <figcaption className="flex items-center gap-2 text-sm text-muted-foreground">
-        {strokes.length} nét
+        <span className="mr-auto">{strokes.length} nét</span>
         {!reduced && (
           <>
             <Button
               type="button"
-              variant="ghost"
-              size="icon-sm"
+              variant="outline"
+              size="icon-lg"
               onClick={() => setPaused((p) => !p)}
               aria-label={paused ? "Tiếp tục" : "Tạm dừng"}
             >
@@ -83,8 +83,8 @@ export function StrokeOrder({ strokes, character }: { strokes: string[]; charact
             </Button>
             <Button
               type="button"
-              variant="ghost"
-              size="icon-sm"
+              variant="outline"
+              size="icon-lg"
               onClick={() => {
                 setPaused(false);
                 setRun((r) => r + 1);

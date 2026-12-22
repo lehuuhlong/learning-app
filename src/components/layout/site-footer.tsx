@@ -21,10 +21,10 @@ export function SiteFooter() {
           </p>
         </div>
         <nav aria-label="Liên kết cuối trang">
-          <ul className="flex flex-wrap gap-x-4 gap-y-2">
+          <ul className="-my-1 flex flex-wrap gap-x-4">
             {LINKS.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="hover:text-foreground hover:underline">
+                <Link href={l.href} className="inline-flex min-h-8 items-center hover:text-foreground hover:underline">
                   {l.label}
                 </Link>
               </li>
