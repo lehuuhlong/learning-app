@@ -6,15 +6,19 @@ import { Suspense } from "react";
 import { BadgeGrid } from "@/components/badges/badge-grid";
 import { Container } from "@/components/content/page-header";
 import { LevelBadge } from "@/components/content/level-badge";
+import { Lantern } from "@/components/games/lantern";
 import { ActivityHeatmap } from "@/components/profile/activity-heatmap";
 import { CardStates } from "@/components/profile/card-states";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { getLevelCounts } from "@/lib/content/queries";
-import { getActivity } from "@/lib/dal/activity";
+import { getActivity, getTotalXp } from "@/lib/dal/activity";
 import { requireUser } from "@/lib/dal/auth";
 import { getBadges } from "@/lib/dal/badges";
+import { getGameRecords } from "@/lib/dal/games";
 import { getProgress } from "@/lib/dal/progress";
+import { starsByTheme, THEMES } from "@/lib/games/catalog";
+import { playerLevel } from "@/lib/games/player";
 import { LEVELS } from "@/lib/levels";
 
 export const metadata: Metadata = { title: "Hồ sơ", robots: { index: false } };
@@ -58,12 +62,17 @@ function Meter({ label, done, total }: { label: string; done: number; total: num
 async function ProfileContent() {
   const user = await requireUser("/profile");
   const tz = user.profile.timezone;
-  const [activity, progress, counts, badges] = await Promise.all([
+  const [activity, progress, counts, badges, totalXp, records] = await Promise.all([
     getActivity(user.id, tz),
     getProgress(),
     getLevelCounts(),
     getBadges(user.id),
+    getTotalXp(user.id),
+    getGameRecords(user.id),
   ]);
+  const player = playerLevel(totalXp);
+  const stars = records.reduce((sum, r) => sum + r.stars, 0);
+  const lanterns = starsByTheme(records);
   const earned = badges.filter((b) => b.earned).length;
   const name = user.profile.display_name ?? user.email?.split("@")[0] ?? "Bạn";
   const mature = progress.byType.word.mature + progress.byType.kanji.mature + progress.byType.grammar.mature;
@@ -91,6 +100,9 @@ async function ProfileContent() {
               )}
               <span>Tham gia tháng {joined.format(new Date(user.profile.created_at))}</span>
             </p>
+            <p className="text-sm font-medium text-shu">
+              Cấp {player.level}, {player.title.toLowerCase()}
+            </p>
           </div>
         </div>
         <Button asChild variant="outline">
@@ -101,7 +113,7 @@ async function ProfileContent() {
       </div>
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-        <Stat label="Tổng XP" value={activity.totalXp.toLocaleString("vi-VN")} />
+        <Stat label="Tổng XP" value={totalXp.toLocaleString("vi-VN")} hint={`Còn ${player.needed - player.into} XP nữa lên cấp ${player.level + 1}`} />
         <Stat label="Chuỗi hiện tại" value={`${activity.streak.current} ngày`} hint={`Dài nhất: ${activity.streak.longest} ngày`} />
         <Stat label="Số ngày đã học" value={activity.activeDays.toLocaleString("vi-VN")} />
         <Stat label="Thẻ thuộc lâu" value={mature.toLocaleString("vi-VN")} hint="nhớ ổn định từ 3 tuần" />
@@ -110,6 +122,34 @@ async function ProfileContent() {
       <Panel title="Hoạt động">
         <ActivityHeatmap days={activity.days} today={activity.today} weeks={26} />
       </Panel>
+
+      <section aria-labelledby="street" className="dark festival-sky grid gap-5 rounded-3xl p-6 text-paper">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="street" className="text-xl" style={{ fontFamily: "var(--font-festival)" }}>
+            Phố trò chơi
+          </h2>
+          <p className="text-sm">
+            <span className="font-semibold text-glow">{stars} sao</span> ở mọi cấp độ
+          </p>
+        </div>
+        <ul className="grid grid-cols-5 gap-y-4 sm:grid-cols-8 lg:flex lg:justify-between">
+          {THEMES.map((theme) => (
+            <li key={theme.key} className="grid content-start justify-items-center gap-1 border-t-2 border-paper/40 text-center lg:flex-1">
+              <Lantern theme={theme} stars={lanterns.get(theme.key) ?? 0} />
+              <span className="text-xs leading-tight">
+                {theme.name}
+                <span className="sr-only">: {lanterns.get(theme.key) ?? 0} sao</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="text-sm text-paper/90">
+          {stars === 0 ? "Chưa có đèn nào sáng. " : "Đèn càng nhiều sao càng sáng. "}
+          <Link href="/games" className="font-semibold text-glow underline underline-offset-4">
+            Vào phố trò chơi
+          </Link>
+        </p>
+      </section>
 
       <Panel title={`Huy hiệu · ${earned}/${badges.length}`}>
         <BadgeGrid badges={badges} />

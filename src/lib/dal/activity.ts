@@ -3,7 +3,7 @@ import "server-only";
 import { addDays, computeStreak, localDay } from "@/lib/dates";
 import { createClient } from "@/lib/supabase/server";
 
-export type DayActivity = { day: string; xp: number; reviews: number; new_cards: number; lessons: number };
+export type DayActivity = { day: string; xp: number; reviews: number; new_cards: number; lessons: number; games: number };
 
 export async function getActivity(userId: string, timezone: string) {
   const supabase = await createClient();
@@ -11,7 +11,7 @@ export async function getActivity(userId: string, timezone: string) {
   const since = addDays(today, -400);
   const { data, error } = await supabase
     .from("daily_activity")
-    .select("day, xp, reviews, new_cards, lessons")
+    .select("day, xp, reviews, new_cards, lessons, games")
     .eq("user_id", userId)
     .gte("day", since)
     .order("day");
@@ -23,7 +23,14 @@ export async function getActivity(userId: string, timezone: string) {
   const week: DayActivity[] = Array.from({ length: 7 }, (_, i) => {
     const day = addDays(today, i - 6);
     const r = byDay.get(day);
-    return { day, xp: r?.xp ?? 0, reviews: r?.reviews ?? 0, new_cards: r?.new_cards ?? 0, lessons: r?.lessons ?? 0 };
+    return {
+      day,
+      xp: r?.xp ?? 0,
+      reviews: r?.reviews ?? 0,
+      new_cards: r?.new_cards ?? 0,
+      lessons: r?.lessons ?? 0,
+      games: r?.games ?? 0,
+    };
   });
   const totalXp = rows.reduce((sum, r) => sum + r.xp, 0);
   return { today, streak, week, totalXp, activeDays: active.length, days: rows };

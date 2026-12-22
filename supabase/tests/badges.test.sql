@@ -2,7 +2,7 @@
 -- another learner's; badges are stored by the server only.
 begin;
 create extension if not exists pgtap with schema extensions;
-select plan(9);
+select plan(11);
 
 insert into auth.users (id, email, raw_user_meta_data) values
   ('00000000-0000-0000-0000-0000000000b1', 'b1@test.local', '{"name":"B1"}'),
@@ -24,7 +24,14 @@ select '00000000-0000-0000-0000-0000000000b1', id, case slug when 'bdg-1' then 2
        case slug when 'bdg-1' then 30 else 0 end
   from public.words where slug in ('bdg-1', 'bdg-2');
 
+update public.daily_activity set games = 4 where user_id = '00000000-0000-0000-0000-0000000000b1' and day = '2026-03-01';
+insert into public.game_records (user_id, game, theme, jlpt_level, stars) values
+  ('00000000-0000-0000-0000-0000000000b1', 'taiko', 'food', 'N5', 3),
+  ('00000000-0000-0000-0000-0000000000b1', 'cards', 'food', 'N5', 2);
+
 reset role;
+select is((public.badge_stats('00000000-0000-0000-0000-0000000000b1') ->> 'games')::int, 4, 'counts games played');
+select is((public.badge_stats('00000000-0000-0000-0000-0000000000b1') ->> 'stars')::int, 5, 'adds up stars');
 select is((public.badge_stats('00000000-0000-0000-0000-0000000000b1') ->> 'reviews')::int, 22, 'counts reviews and new cards');
 select is((public.badge_stats('00000000-0000-0000-0000-0000000000b1') ->> 'longest_streak')::int, 3, 'finds the longest run of days');
 select is((public.badge_stats('00000000-0000-0000-0000-0000000000b1') ->> 'words')::int, 1, 'counts only studied words');

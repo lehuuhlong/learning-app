@@ -1,7 +1,7 @@
 # Longtime
 
 Web học tiếng Nhật miễn phí cho người Việt, luyện thi JLPT từ N5 đến N1: từ vựng và kanji ôn tập
-ngắt quãng (FSRS), ngữ pháp có bài tập, đọc hiểu, nghe hiểu, đề thi thử tính giờ và "Hỏi AI".
+ngắt quãng (FSRS), **phố trò chơi** với sáu trò học từ theo chủ đề, ngữ pháp có bài tập, đọc hiểu, nghe hiểu, đề thi thử tính giờ và "Hỏi AI".
 
 Kế hoạch và các quyết định thiết kế: [`docs/REWRITE_PLAN.md`](docs/REWRITE_PLAN.md).
 Triển khai production: [`docs/DEPLOY.md`](docs/DEPLOY.md).
@@ -64,10 +64,11 @@ src/
     (auth)/            đăng nhập, đăng ký, quên mật khẩu
     api/ai/ask/        stream "Hỏi AI"
     icon.tsx, opengraph-image.tsx, manifest.ts, sitemap.ts, robots.ts
-  components/          UI theo module (review, practice, passages, mock-test, admin, badges…)
+  components/          UI theo module (games, review, practice, passages, mock-test, admin, badges…)
   lib/
     dal/               Data Access Layer: mọi truy vấn dữ liệu người dùng và kiểm tra quyền
     content/           schema nội dung, QA, truy vấn công khai có cache
+    games/             danh mục trò chơi và chủ đề, chọn từ, tạo câu hỏi, cấp người chơi
     srs/  lessons/  mock-tests/  admin/  profile/   Server Actions theo module
     ai/                cấu hình, prompt, hạn mức và chi phí của "Hỏi AI"
     supabase/          client server, browser, public (anon) và admin (service role)
@@ -75,19 +76,33 @@ src/
   i18n/                chuỗi giao diện dùng chung (tiếng Việt)
   proxy.ts             làm mới session, chuyển hướng trang cần đăng nhập
 supabase/
-  migrations/          schema, RLS, hàm SQL (submit_review, complete_lesson, submit_mock_test, badge_stats…)
+  migrations/          schema, RLS, hàm SQL (submit_review, complete_lesson, submit_mock_test, record_game, badge_stats…)
   tests/               pgTAP
 content/               nội dung tiếng Việt (JSON) và danh sách nguồn cho pipeline AI
 scripts/content/       nạp nội dung, soạn bằng Claude
 tests/e2e/             Playwright
 ```
 
+## Phố trò chơi
+
+`/games` có sáu gian hàng (vớt cá vàng, trống taiko, bắn bia, đập daruma, lật bài, pháo hoa), mỗi gian
+luyện cùng một nhóm từ theo một cách khác. Đèn lồng là chủ đề; đèn sáng dần theo số sao đã giành được.
+
+- Thêm trò: khai báo trong `src/lib/games/catalog.ts`, tạo câu hỏi trong `questions.ts`, vẽ sân chơi trong
+  `src/components/games/play/` rồi nối vào `game-room.tsx`. Không đổi `key` đã dùng: kết quả lưu theo key.
+- Thêm chủ đề: gom các `topics` của từ vựng (`src/lib/content/labels.ts`). Chủ đề có dưới 12 từ hợp với một
+  gian ở một cấp thì gian đó tự đóng; muốn mở, thêm dòng vào `content/sources/vocab/N?.topics.txt`, chạy
+  `npm run content:lists -- build` rồi nạp lại.
+- Từ trả lời sai được nhớ trên máy (localStorage) và ván sau hỏi lại. Sao và XP lưu qua `record_game()`,
+  tối đa 100 XP từ trò chơi mỗi ngày.
+
 ## Nguyên tắc
 
 - Quyền được kiểm tra ở DAL và RLS, không dựa vào `proxy.ts`. Vai trò nằm trong bảng `user_roles`
   mà chỉ server ghi được.
 - XP, điểm thi, huy hiệu chỉ được ghi qua hàm SQL gọi bằng service role từ Server Actions; trình
-  duyệt không gửi điểm.
+  duyệt không gửi điểm. Ngoại lệ là trò chơi: trình duyệt chấm từng từ, nên server kiểm tra từ có thuộc
+  chủ đề và giới hạn XP mỗi ngày.
 - Đáp án đề thi thử không bao giờ gửi xuống trình duyệt trước khi nộp bài.
 - `SUPABASE_SECRET_KEY` và `ANTHROPIC_API_KEY` chỉ dùng phía server.
 

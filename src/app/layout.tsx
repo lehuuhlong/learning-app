@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Be_Vietnam_Pro, Noto_Sans_JP } from "next/font/google";
+import { Be_Vietnam_Pro, Dela_Gothic_One, Noto_Sans_JP } from "next/font/google";
 
 import { OfflineBanner } from "@/components/layout/offline-banner";
 import { ThemeProvider } from "@/components/providers/theme-provider";
@@ -19,6 +19,15 @@ const beVietnam = Be_Vietnam_Pro({
 const notoJp = Noto_Sans_JP({
   subsets: ["latin"],
   variable: "--font-noto-jp",
+  display: "swap",
+  preload: false,
+});
+
+// Signs and titles of the game street. Not needed for most pages, so do not preload.
+const dela = Dela_Gothic_One({
+  subsets: ["latin", "vietnamese"],
+  weight: "400",
+  variable: "--font-dela",
   display: "swap",
   preload: false,
 });
@@ -50,7 +59,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="vi" suppressHydrationWarning className={`${beVietnam.variable} ${notoJp.variable}`}>
+    <html lang="vi" suppressHydrationWarning className={`${beVietnam.variable} ${notoJp.variable} ${dela.variable}`}>
       <body className="min-h-dvh antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <OfflineBanner />

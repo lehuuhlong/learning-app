@@ -16,6 +16,7 @@
  * Both build and kanji also merge what the AI pipeline wrote later for these items: example
  * sentences and topics (content/sources/vocab/N?.examples*.json) and kanji mnemonics
  * (content/sources/kanji/N?.mnemonics*.json). See scripts/content/lib/extras.ts.
+ * Topics checked by hand (content/sources/vocab/N?.topics.txt) win over the pipeline's.
  *   npm run content:lists -- kanji-sheet --level N3
  *       Prints the kanji of a level that have no Vietnamese layer yet, with readings and English.
  *
@@ -33,7 +34,7 @@ import { toHiragana } from "wanakana";
 import { kanjiViSchema, wordSchema, type WordContent } from "../../src/lib/content/schema";
 import { isKanjiChar } from "../../src/lib/japanese/chars";
 
-import { readKanjiMnemonics, readWordExtras, wordKey } from "./lib/extras";
+import { readKanjiMnemonics, readWordExtras, readWordTopics, wordKey } from "./lib/extras";
 import { loadOpenKanji, type Level } from "./lib/open-data";
 
 const ROOT = process.cwd();
@@ -498,6 +499,7 @@ function build() {
     const words: WordContent[] = [];
     const review: string[] = [];
     const extras = readWordExtras(level);
+    const topics = readWordTopics(level);
     const dropped: string[] = [];
     for (const r of rows) {
       const l = vi.get(r);
@@ -515,7 +517,7 @@ function build() {
           meaning_vi: l.meaning,
           han_viet: l.hanViet ?? guess.hv,
           examples: extra?.examples ?? [],
-          topics: extra?.topics ?? [],
+          topics: topics.get(wordKey(r)) ?? extra?.topics ?? [],
         }),
       );
     }

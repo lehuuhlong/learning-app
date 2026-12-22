@@ -74,3 +74,24 @@ export function readKanjiMnemonics(level: Level): Map<string, string> {
   }
   return out;
 }
+
+/**
+ * Hand-checked topics of a level (content/sources/vocab/N3.topics.txt) by "headword|reading".
+ * Lines are `headword|reading ;; topic,topic`; lines starting with # are comments.
+ */
+export function readWordTopics(level: Level, dir = VOCAB_SRC_DIR): Map<string, string[]> {
+  const out = new Map<string, string[]>();
+  const file = path.join(dir, `${level}.topics.txt`);
+  if (!existsSync(file)) return out;
+  for (const [i, line] of readFileSync(file, "utf8").split("\n").entries()) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const [key = "", list = ""] = line.split(";;").map((p) => p.trim());
+    const topics = list.split(",").map((t) => t.trim());
+    const unknown = topics.filter((t) => !(t in TOPIC_LABELS));
+    if (!key.includes("|") || unknown.length) {
+      throw new Error(`${level}.topics.txt:${i + 1}: ${unknown.length ? `chủ đề lạ "${unknown.join(", ")}"` : "thiếu headword|reading"}`);
+    }
+    out.set(key, topics);
+  }
+  return out;
+}

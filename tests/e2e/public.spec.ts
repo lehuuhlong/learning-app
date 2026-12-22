@@ -4,6 +4,8 @@ import { a11yViolations, expectNoHorizontalOverflow, watchErrors } from "./helpe
 
 const PAGES = [
   { path: "/", heading: /tiếng Nhật/ },
+  { path: "/games", heading: "Phố trò chơi" },
+  { path: "/games/taiko?level=N4&theme=nature", heading: "Trống taiko" },
   { path: "/vocab", heading: "Từ vựng" },
   { path: "/vocab/taberu", heading: /食べる/ },
   { path: "/kanji", heading: "Kanji" },
@@ -39,7 +41,7 @@ test.describe("public pages", () => {
 
   test("dark mode is accessible", async ({ page }) => {
     await page.emulateMedia({ colorScheme: "dark" });
-    for (const path of ["/", "/vocab/taberu", "/grammar"]) {
+    for (const path of ["/", "/games", "/vocab/taberu", "/grammar"]) {
       await page.goto(path);
       await page.getByRole("heading", { level: 1 }).first().waitFor();
       expect(await a11yViolations(page), path).toEqual([]);

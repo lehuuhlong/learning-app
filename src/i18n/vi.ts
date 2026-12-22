@@ -5,6 +5,7 @@
 export const vi = {
   nav: {
     today: "Hôm nay",
+    games: "Trò chơi",
     review: "Ôn tập",
     vocab: "Từ vựng",
     kanji: "Kanji",

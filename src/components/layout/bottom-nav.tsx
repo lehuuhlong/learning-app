@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarCheck, Languages, Layers, Menu, Repeat } from "lucide-react";
+import { CalendarCheck, Gamepad2, Languages, Menu, Repeat } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Suspense, useState } from "react";
@@ -13,9 +13,9 @@ import { LEARN_NAV, isActive } from "./nav-items";
 
 const TABS = [
   { href: "/today", label: t.nav.today, icon: CalendarCheck },
+  { href: "/games", label: t.nav.games, icon: Gamepad2 },
   { href: "/review", label: t.nav.review, icon: Repeat },
   { href: "/vocab", label: t.nav.vocab, icon: Languages },
-  { href: "/grammar", label: t.nav.grammar, icon: Layers },
 ] as const;
 
 function Tabs({ pathname }: { pathname: string | null }) {

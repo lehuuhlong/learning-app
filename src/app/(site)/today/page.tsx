@@ -1,15 +1,19 @@
-import { BookOpen, Flame, Languages, PenLine, Repeat, Sparkles } from "lucide-react";
+import { BookOpen, Languages, PenLine, Repeat } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 
 import { Container } from "@/components/content/page-header";
+import { PlayerCard, Quests, StallOfTheDay } from "@/components/games/player-card";
 import { Button } from "@/components/ui/button";
 import { getLevelCounts } from "@/lib/content/queries";
-import { getActivity } from "@/lib/dal/activity";
+import { getActivity, getTotalXp } from "@/lib/dal/activity";
 import { requireUser } from "@/lib/dal/auth";
 import { getSrsSummary } from "@/lib/dal/srs";
+import { GAMES, MIN_THEME_WORDS, pickOfTheDay, THEMES } from "@/lib/games/catalog";
+import { dailyQuests, playerLevel } from "@/lib/games/player";
+import { getThemeCounts } from "@/lib/games/words";
 import { LEVEL_INFO } from "@/lib/levels";
 
 export const metadata: Metadata = { title: "Hôm nay", robots: { index: false } };
@@ -29,11 +33,15 @@ async function Dashboard() {
 
   const tz = user.profile.timezone;
   const level = user.profile.target_level ?? "N5";
-  const [summary, activity, counts] = await Promise.all([
+  const [summary, activity, counts, totalXp, themeCounts] = await Promise.all([
     getSrsSummary(user.id, tz, user.profile.daily_new_cards),
     getActivity(user.id, tz),
     getLevelCounts(),
+    getTotalXp(user.id),
+    getThemeCounts(level),
   ]);
+  // Suggest only themes open at every stall.
+  const openThemes = THEMES.filter((t) => GAMES.every((g) => (themeCounts[t.key]?.[g.key] ?? 0) >= MIN_THEME_WORDS)).map((t) => t.key);
   const hour = Number(new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: tz }).format(new Date()));
   const newLeft = Math.max(0, summary.newLimit - summary.newToday);
   const maxXp = Math.max(30, ...activity.week.map((d) => d.xp));
@@ -41,27 +49,17 @@ async function Dashboard() {
 
   return (
     <div className="grid gap-6">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <p className="text-sm text-muted-foreground">{greeting(hour)},</p>
-          <h1 className="text-3xl font-bold tracking-tight">{name}</h1>
-        </div>
-        <div className="flex gap-3">
-          <div className="flex items-center gap-2 rounded-2xl border bg-card px-4 py-2">
-            <Flame className="size-5 text-shu" aria-hidden />
-            <div className="grid leading-tight">
-              <span className="text-lg font-bold tabular-nums">{activity.streak.current}</span>
-              <span className="text-xs text-muted-foreground">ngày liên tiếp</span>
-            </div>
-          </div>
-          <div className="flex items-center gap-2 rounded-2xl border bg-card px-4 py-2">
-            <Sparkles className="size-5 text-primary" aria-hidden />
-            <div className="grid leading-tight">
-              <span className="text-lg font-bold tabular-nums">{summary.xpToday}</span>
-              <span className="text-xs text-muted-foreground">XP hôm nay</span>
-            </div>
-          </div>
-        </div>
+      <PlayerCard
+        greeting={greeting(hour)}
+        name={name}
+        player={playerLevel(totalXp)}
+        streak={activity.streak.current}
+        xpToday={summary.xpToday}
+      />
+
+      <div className="grid gap-4 md:grid-cols-2">
+        <Quests quests={dailyQuests(activity.week.at(-1)!)} />
+        <StallOfTheDay {...pickOfTheDay(activity.today, openThemes)} level={level} />
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
@@ -85,7 +83,7 @@ async function Dashboard() {
 
         <section className="grid gap-4 rounded-3xl border bg-card p-6">
           <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-            <BookOpen className="size-4" aria-hidden /> Học mới · mục tiêu {level}
+            <BookOpen className="size-4" aria-hidden /> Học mới, mục tiêu {level}
           </div>
           <p>
             <span className="text-4xl font-bold tabular-nums">{newLeft}</span>{" "}
@@ -141,7 +139,7 @@ async function Dashboard() {
             <p className="text-xs text-muted-foreground">đã thuộc</p>
           </div>
           <div>
-            <p className="text-2xl font-bold tabular-nums">{activity.totalXp}</p>
+            <p className="text-2xl font-bold tabular-nums">{totalXp}</p>
             <p className="text-xs text-muted-foreground">tổng XP</p>
           </div>
         </div>

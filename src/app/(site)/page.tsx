@@ -1,5 +1,4 @@
 import {
-  ArrowRight,
   BookOpenText,
   Brain,
   FileCheck2,
@@ -12,14 +11,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 
+import { GoldfishDemo } from "@/components/games/goldfish-demo";
+import { Lantern } from "@/components/games/lantern";
+import { Stall } from "@/components/games/stall";
 import { AccountDeletedNotice } from "@/components/profile/account-deleted-notice";
 import { Button } from "@/components/ui/button";
 import { t } from "@/i18n";
+import { GAMES, playHref, THEMES } from "@/lib/games/catalog";
 import { LEVELS, LEVEL_INFO } from "@/lib/levels";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `${site.name}: Học tiếng Nhật và luyện thi JLPT miễn phí` },
+  title: { absolute: `${site.name}: Học tiếng Nhật qua trò chơi, luyện thi JLPT miễn phí` },
 };
 
 const FEATURES = [
@@ -55,85 +58,63 @@ const FEATURES = [
   },
 ] as const;
 
-function HeroCard() {
-  return (
-    <div className="relative mx-auto w-full max-w-sm" aria-hidden>
-      <div className="absolute -inset-2 -z-10 rotate-3 rounded-3xl bg-shu/10 sm:-inset-4" />
-      <div className="rounded-3xl border bg-card p-6 shadow-lg">
-        <div className="flex items-center justify-between text-xs text-muted-foreground">
-          <span className="rounded-full bg-level-n2/15 px-2 py-0.5 font-medium text-level-n2">N2</span>
-          <span>Ôn lại sau 9 ngày</span>
-        </div>
-        <div className="py-8 text-center">
-          <p lang="ja" className="jp text-5xl font-medium">
-            <ruby>
-              継続<rt>けいぞく</rt>
-            </ruby>
-          </p>
-          <p className="mt-4 text-sm font-semibold tracking-wide text-shu">KẾ TỤC</p>
-          <p className="mt-1 text-lg">sự tiếp tục, duy trì liên tục</p>
-        </div>
-        <p lang="ja" className="jp rounded-xl bg-muted px-4 py-3 text-sm">
-          <ruby>
-            継続<rt>けいぞく</rt>
-          </ruby>
-          は
-          <ruby>
-            力<rt>ちから</rt>
-          </ruby>
-          なり。
-          <span lang="vi" className="mt-1 block font-sans text-muted-foreground">
-            Kiên trì là sức mạnh.
-          </span>
-        </p>
-        <div className="mt-4 grid grid-cols-4 gap-2 text-center text-xs">
-          {[
-            ["Quên", "bg-destructive/10 text-destructive"],
-            ["Khó", "bg-warning/15 text-warning-ink"],
-            ["Nhớ", "bg-success/15 text-success"],
-            ["Dễ", "bg-primary/10 text-primary"],
-          ].map(([label, cls]) => (
-            <span key={label} className={`rounded-lg py-2 font-medium ${cls}`}>
-              {label}
-            </span>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export default function HomePage() {
   return (
     <>
       <Suspense fallback={null}>
         <AccountDeletedNotice />
       </Suspense>
-      <section className="mx-auto grid max-w-6xl items-center gap-12 overflow-x-clip px-4 pt-12 pb-16 sm:px-6 md:grid-cols-2 md:pt-20">
-        <div className="grid gap-6">
-          <p className="inline-flex w-fit items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
-            <Sparkles className="size-3.5 text-shu" aria-hidden />
-            Miễn phí hoàn toàn, không quảng cáo
-          </p>
-          <h1 className="text-4xl leading-tight font-bold tracking-tight text-balance sm:text-5xl">
-            Học tiếng Nhật <span className="text-shu">bền bỉ</span>, từ N5 đến N1
-          </h1>
-          <p className="max-w-prose text-lg text-muted-foreground text-pretty">
-            Từ vựng, kanji, ngữ pháp, đọc hiểu, nghe hiểu và đề thi thử JLPT, giải thích bằng tiếng
-            Việt. Mỗi ngày một ít, {site.name} nhắc bạn ôn đúng lúc để nhớ thật lâu.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <Button asChild size="xl">
-              <Link href="/register">
-                {t.common.startFree} <ArrowRight aria-hidden />
+      <section className="dark festival-sky overflow-x-clip">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 pt-10 pb-16 sm:px-6 lg:grid-cols-[1fr_30rem] lg:items-center lg:gap-16 lg:pt-14">
+          <div className="grid gap-6 text-paper">
+            <div aria-hidden className="flex w-fit gap-1 border-t-2 border-paper/40">
+              {THEMES.slice(1, 6).map((theme, i) => (
+                <Lantern key={theme.key} theme={theme} stars={[18, 9, 14, 0, 6][i]!} />
+              ))}
+            </div>
+            <h1 className="text-4xl leading-[1.2] text-balance sm:text-5xl" style={{ fontFamily: "var(--font-festival)" }}>
+              Học tiếng Nhật như đi chơi hội đêm
+            </h1>
+            <p className="max-w-prose text-lg text-paper/90 text-pretty">
+              Sáu trò chơi giúp bạn nhớ từ vựng theo chủ đề, từ N5 đến N1. {site.name} nhắc bạn ôn đúng lúc sắp
+              quên, kèm ngữ pháp, đọc, nghe và đề thi thử. Miễn phí hoàn toàn, không quảng cáo.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/games"
+                className="inline-flex h-12 items-center rounded-md bg-glow px-6 font-semibold text-ink outline-none hover:bg-[#ffd27a] focus-visible:ring-4 focus-visible:ring-paper"
+              >
+                Vào phố trò chơi
               </Link>
-            </Button>
-            <Button asChild size="xl" variant="outline">
-              <Link href="/vocab">Xem thử từ vựng</Link>
-            </Button>
+              <Link
+                href="/register"
+                className="inline-flex h-12 items-center rounded-md border-2 border-paper/70 px-6 font-semibold outline-none hover:bg-paper/10 focus-visible:ring-4 focus-visible:ring-glow"
+              >
+                Tạo tài khoản miễn phí
+              </Link>
+            </div>
+          </div>
+          <div role="region" aria-label="Chơi thử trò vớt cá vàng">
+            <GoldfishDemo />
           </div>
         </div>
-        <HeroCard />
+      </section>
+
+      <section aria-labelledby="stalls" className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+        <h2 id="stalls" className="text-2xl font-semibold tracking-tight">
+          Mỗi gian hàng, một cách nhớ
+        </h2>
+        <p className="mt-2 max-w-prose text-muted-foreground">
+          Gặp lại một từ bằng mắt, bằng tai, bằng âm Hán Việt rồi tự tay ghép cách đọc thì khó mà quên. Từ nào bạn
+          trả lời sai, ván sau sẽ hỏi lại.
+        </p>
+        <ul className="mt-8 grid gap-x-5 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+          {GAMES.map((game) => (
+            <li key={game.key}>
+              <Stall game={game} href={playHref(game.key)} />
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section aria-labelledby="levels" className="border-y bg-card/50">
@@ -161,7 +142,7 @@ export default function HomePage() {
 
       <section aria-labelledby="features" className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <h2 id="features" className="text-2xl font-semibold tracking-tight">
-          Mọi thứ bạn cần để đỗ JLPT
+          Chơi xong, học tiếp cho kỳ thi
         </h2>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURES.map(({ icon: Icon, title, body }) => (
@@ -192,7 +173,7 @@ export default function HomePage() {
           </div>
           <Button asChild size="xl" variant="secondary">
             <Link href="/register">
-              {t.common.startFree} <ArrowRight aria-hidden />
+              {t.common.startFree}
             </Link>
           </Button>
         </div>

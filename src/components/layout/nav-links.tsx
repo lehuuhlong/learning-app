@@ -6,9 +6,9 @@ import { Suspense } from "react";
 
 import { cn } from "@/lib/utils";
 
-import { LEARN_NAV, TODAY_NAV, isActive, type NavItem } from "./nav-items";
+import { GAMES_NAV, LEARN_NAV, TODAY_NAV, isActive, type NavItem } from "./nav-items";
 
-const ITEMS: NavItem[] = [TODAY_NAV, ...LEARN_NAV];
+const ITEMS: NavItem[] = [TODAY_NAV, GAMES_NAV, ...LEARN_NAV];
 
 function Links({ pathname }: { pathname: string | null }) {
   return (
@@ -21,7 +21,7 @@ function Links({ pathname }: { pathname: string | null }) {
               href={item.href}
               aria-current={active ? "page" : undefined}
               className={cn(
-                "rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-foreground",
+                "rounded-md px-2.5 py-2 text-sm whitespace-nowrap font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-foreground",
                 active && "bg-accent text-foreground",
               )}
             >

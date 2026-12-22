@@ -47,6 +47,17 @@
   --color-seq-3: var(--seq-3);
   --color-seq-4: var(--seq-4);
 
+  /* Festival night: fixed colours, the same in light and dark mode. */
+  --font-festival: var(--font-dela), var(--font-be-vietnam), sans-serif;
+  --color-night: #171c42;
+  --color-night-deep: #0d1030;
+  --color-lantern: #d63a22;
+  --color-glow: #ffc247;
+  --color-water: #17607b;
+  --color-paper: #fff6e0;
+  --color-ink: #2b1a14;
+  --color-wood: #6b4027;
+
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -233,5 +244,163 @@
 @keyframes stroke-draw {
   to {
     stroke-dashoffset: 0;
+  }
+}
+
+/* Festival street and the games. Motion only answers a player, except the fish and the chosen lantern. */
+.festival-sky {
+  background:
+    radial-gradient(60rem 22rem at 50% 100%, rgb(214 58 34 / 0.22), transparent 70%),
+    linear-gradient(var(--color-night-deep), var(--color-night) 60%);
+}
+
+.awning {
+  /* "round" fits a whole number of stripe pairs, and the scallops share their tile. */
+  background: linear-gradient(90deg, var(--stall) 50%, var(--color-paper) 50%) left top / 4rem 100% round;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 0.95rem) no-repeat,
+    radial-gradient(25% 100% at 25% 0, #000 97%, transparent) left bottom / 4rem 1rem round no-repeat,
+    radial-gradient(25% 100% at 75% 0, #000 97%, transparent) left bottom / 4rem 1rem round no-repeat;
+}
+
+.lantern-ribs {
+  background-image: repeating-linear-gradient(transparent 0 7px, rgb(0 0 0 / 0.16) 7px 8px);
+}
+
+@keyframes lantern-sway {
+  from {
+    rotate: -4deg;
+  }
+  to {
+    rotate: 4deg;
+  }
+}
+
+.pond {
+  container-type: inline-size;
+  background:
+    radial-gradient(40% 30% at 25% 20%, rgb(255 255 255 / 0.12), transparent),
+    radial-gradient(50% 30% at 75% 70%, rgb(255 255 255 / 0.1), transparent),
+    linear-gradient(#1d7390, #0f4a61);
+}
+
+.fish {
+  translate: calc((100cqw - 100%) * var(--x));
+}
+
+.fish-swim {
+  animation: fish-swim var(--lap) linear var(--start) infinite;
+}
+
+.fish-swim .fish-body {
+  animation: fish-turn var(--lap) linear var(--start) infinite;
+}
+
+.pond:has(.fish:hover, .fish:focus-visible) .fish-swim:is(:hover, :focus-visible),
+.pond:has(.fish:hover, .fish:focus-visible) .fish-swim:is(:hover, :focus-visible) .fish-body,
+.pond[data-still="true"] .fish-swim,
+.pond[data-still="true"] .fish-swim .fish-body {
+  animation-play-state: paused;
+}
+
+@keyframes fish-swim {
+  0%,
+  100% {
+    translate: 0;
+  }
+  47%,
+  50% {
+    translate: calc(100cqw - 100%);
+  }
+  97% {
+    translate: 0;
+  }
+}
+
+@keyframes fish-turn {
+  0%,
+  47% {
+    scale: 1 1;
+  }
+  50%,
+  97% {
+    scale: -1 1;
+  }
+  100% {
+    scale: 1 1;
+  }
+}
+
+@keyframes game-pop {
+  40% {
+    scale: 1.12;
+  }
+}
+
+@keyframes game-shake {
+  20%,
+  60% {
+    translate: -6px;
+  }
+  40%,
+  80% {
+    translate: 6px;
+  }
+}
+
+@keyframes game-fall {
+  to {
+    rotate: 82deg;
+    translate: 20% 40%;
+    opacity: 0;
+  }
+}
+
+@keyframes beat-bar {
+  to {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes block-out {
+  55% {
+    height: 1rem;
+    translate: 9rem -0.5rem;
+    rotate: 14deg;
+    opacity: 1;
+  }
+  65%,
+  100% {
+    translate: 11rem 0;
+    opacity: 0;
+  }
+  100% {
+    height: 0;
+  }
+}
+
+@keyframes spark {
+  from {
+    transform: rotate(var(--a)) translateY(-0.25rem) scale(0.4);
+    opacity: 1;
+  }
+  to {
+    transform: rotate(var(--a)) translateY(calc(var(--r) * -1)) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes star-in {
+  from {
+    scale: 0;
+    rotate: -90deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fish-swim,
+  .fish-swim .fish-body,
+  .game-motion {
+    animation: none !important;
   }
 }

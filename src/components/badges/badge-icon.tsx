@@ -5,9 +5,11 @@ import {
   ClipboardCheck,
   Flame,
   Footprints,
+  Gamepad2,
   Headphones,
   NotebookPen,
   Repeat,
+  Star,
   Trophy,
   type LucideIcon,
 } from "lucide-react";
@@ -26,6 +28,8 @@ const ICONS: Record<Exclude<Icon, "kanji">, LucideIcon> = {
   listening: Headphones,
   exam: ClipboardCheck,
   trophy: Trophy,
+  game: Gamepad2,
+  star: Star,
 };
 
 /** A badge's symbol; kanji badges use the character 字 rather than a pictogram. */
