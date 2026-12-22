@@ -74,7 +74,7 @@ export function formatLabel(kind: PassageKind, format: string) {
 
 /** Practice passages; mock-test passages ("mock" format) are only shown inside a test. */
 export async function listPassages(kind: PassageKind, level: JlptLevel): Promise<PassageListItem[]> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "passages");
   const db = createPublicClient();

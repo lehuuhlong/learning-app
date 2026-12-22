@@ -35,6 +35,10 @@ export function toGameWord(row: Row): GameWord | null {
   };
 }
 
+function isPlayableEntry(w: GameWord | null): w is GameWord {
+  return w !== null && !/[〜～]/.test(w.headword);
+}
+
 async function fetchWords(level: JlptLevel, theme: ThemeKey): Promise<GameWord[]> {
   const topics = getTheme(theme)?.topics;
   const db = createPublicClient();
@@ -44,7 +48,28 @@ async function fetchWords(level: JlptLevel, theme: ThemeKey): Promise<GameWord[]
     if (topics) query = query.overlaps("topics", [...topics]);
     const { data, error } = await query.order("id").range(from, from + PAGE - 1);
     if (error) throw error;
-    out.push(...data.map(toGameWord).filter((w): w is GameWord => w !== null && !/[〜～]/.test(w.headword)));
+    out.push(...data.map(toGameWord).filter(isPlayableEntry));
+    if (data.length < PAGE) return out;
+  }
+}
+
+/** Every word of a level with its topics, in as few requests as the page size allows. */
+async function fetchLevel(level: JlptLevel): Promise<{ word: GameWord; topics: string[] }[]> {
+  const db = createPublicClient();
+  const out: { word: GameWord; topics: string[] }[] = [];
+  for (let from = 0; ; from += PAGE) {
+    const { data, error } = await db
+      .from("words")
+      .select(`${GAME_WORD_COLUMNS}, topics`)
+      .eq("status", "published")
+      .eq("jlpt_level", level)
+      .order("id")
+      .range(from, from + PAGE - 1);
+    if (error) throw error;
+    for (const row of data) {
+      const word = toGameWord(row);
+      if (isPlayableEntry(word)) out.push({ word, topics: row.topics });
+    }
     if (data.length < PAGE) return out;
   }
 }
@@ -53,22 +78,22 @@ export type ThemeCounts = Partial<Record<ThemeKey, Record<GameKey, number>>>;
 
 /** How many words of each theme every stall can use at a level. */
 export async function getThemeCounts(level: JlptLevel): Promise<ThemeCounts> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "words");
 
-  const entries = await Promise.all(
-    THEMES.filter((t) => t.key !== "mine").map(async (t) => {
-      const words = await fetchWords(level, t.key);
-      const counts = Object.fromEntries(GAMES.map((g) => [g.key, words.filter((w) => playable(g.key, w)).length]));
-      return [t.key, counts as Record<GameKey, number>] as const;
-    }),
-  );
+  // One query per theme would hit the small database with 14 at once: read the level, count here.
+  const words = await fetchLevel(level);
+  const entries = THEMES.filter((t) => t.key !== "mine").map((t) => {
+    const inTheme = t.topics ? words.filter((w) => w.topics.some((topic) => t.topics!.includes(topic))) : words;
+    const counts = Object.fromEntries(GAMES.map((g) => [g.key, inTheme.filter((w) => playable(g.key, w.word)).length]));
+    return [t.key, counts as Record<GameKey, number>] as const;
+  });
   return Object.fromEntries(entries);
 }
 
 async function getSlice(level: JlptLevel, theme: ThemeKey, game: GameKey, slice: number, of: number): Promise<GameWord[]> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "words");
 

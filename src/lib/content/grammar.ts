@@ -34,7 +34,7 @@ export type GrammarDetail = GrammarListItem & {
 const LIST_COLUMNS = "id, slug, pattern, meaning_vi, jlpt_level, position";
 
 export async function listGrammar(level: JlptLevel): Promise<GrammarListItem[]> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "grammar");
   const db = createPublicClient();

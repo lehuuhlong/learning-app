@@ -2,7 +2,7 @@ import "server-only";
 
 import { cacheLife, cacheTag } from "next/cache";
 
-import type { JlptLevel } from "@/lib/levels";
+import { LEVELS, type JlptLevel } from "@/lib/levels";
 import { likePattern, normalizeSearch } from "@/lib/search";
 import type { Json } from "@/lib/supabase/database.types";
 import { createPublicClient } from "@/lib/supabase/public";
@@ -56,16 +56,31 @@ function asExamples(value: Json): Example[] {
   return Array.isArray(value) ? (value as Example[]).filter((e) => e && typeof e.ja === "string") : [];
 }
 
-export async function listWords(params: {
-  level?: JlptLevel;
-  q?: string;
-  topic?: string;
-  page?: number;
-}): Promise<{ items: WordListItem[]; total: number }> {
+type WordFilters = { level?: JlptLevel; q?: string; topic?: string; page?: number };
+type WordPage = { items: WordListItem[]; total: number };
+
+export async function listWords(params: WordFilters): Promise<WordPage> {
+  const { level, topic, page = 1 } = params;
+  const q = params.q ? normalizeSearch(params.q) : "";
+  return q ? searchWords({ level, topic, page, q }) : browseWords({ level, topic, page });
+}
+
+async function browseWords(params: WordFilters): Promise<WordPage> {
+  "use cache: remote";
+  cacheLife("hours");
+  cacheTag("content", "words");
+  return fetchWordPage(params);
+}
+
+/** Search terms are nearly all different, so they are not worth a place in the shared cache. */
+async function searchWords(params: WordFilters): Promise<WordPage> {
   "use cache";
   cacheLife("hours");
   cacheTag("content", "words");
+  return fetchWordPage(params);
+}
 
+async function fetchWordPage(params: WordFilters): Promise<WordPage> {
   const page = Math.max(1, params.page ?? 1);
   const from = (page - 1) * WORDS_PAGE_SIZE;
   let query = createPublicClient()
@@ -74,8 +89,7 @@ export async function listWords(params: {
     .eq("status", "published");
   if (params.level) query = query.eq("jlpt_level", params.level);
   if (params.topic) query = query.contains("topics", [params.topic]);
-  const q = params.q ? normalizeSearch(params.q) : "";
-  if (q) query = query.ilike("search_text", likePattern(q));
+  if (params.q) query = query.ilike("search_text", likePattern(params.q));
   const { data, count, error } = await query
     // The enum runs N5 → N1, so ascending puts beginner words first under "Tất cả".
     .order("jlpt_level", { ascending: true })
@@ -86,15 +100,20 @@ export async function listWords(params: {
 }
 
 export async function listTopics(level?: JlptLevel): Promise<string[]> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "words");
-  let query = createPublicClient().from("words").select("topics").eq("status", "published");
-  if (level) query = query.eq("jlpt_level", level);
-  const { data, error } = await query.limit(5000);
-  if (error) throw error;
+  const db = createPublicClient();
   const counts = new Map<string, number>();
-  for (const row of data ?? []) for (const t of row.topics) counts.set(t, (counts.get(t) ?? 0) + 1);
+  // The API returns at most 1,000 rows however many are asked for.
+  for (let from = 0; ; from += 1000) {
+    let query = db.from("words").select("topics").eq("status", "published").not("topics", "eq", "{}");
+    if (level) query = query.eq("jlpt_level", level);
+    const { data, error } = await query.order("id").range(from, from + 999);
+    if (error) throw error;
+    for (const row of data) for (const t of row.topics) counts.set(t, (counts.get(t) ?? 0) + 1);
+    if (data.length < 1000) break;
+  }
   return [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => t);
 }
 
@@ -157,7 +176,7 @@ export async function lookupWord(text: string): Promise<WordListItem[]> {
 }
 
 export async function listKanji(level: JlptLevel): Promise<KanjiListItem[]> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "kanji");
   const { data, error } = await createPublicClient()
@@ -203,24 +222,25 @@ export async function getKanji(character: string): Promise<KanjiDetail | null> {
   return { ...k, words };
 }
 
-export type LevelCounts = Record<JlptLevel, { words: number; kanji: number; grammar: number }>;
+export type LevelCount = { words: number; kanji: number; grammar: number };
+export type LevelCounts = Record<JlptLevel, LevelCount>;
 
-export async function getLevelCounts(): Promise<LevelCounts> {
-  "use cache";
+export async function getLevelCount(level: JlptLevel): Promise<LevelCount> {
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content");
   const db = createPublicClient();
-  const levels: JlptLevel[] = ["N5", "N4", "N3", "N2", "N1"];
-  const out = {} as LevelCounts;
-  await Promise.all(
-    levels.map(async (level) => {
-      const [w, k, g] = await Promise.all([
-        db.from("words").select("id", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
-        db.from("kanji").select("character", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
-        db.from("grammar_points").select("id", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
-      ]);
-      out[level] = { words: w.count ?? 0, kanji: k.count ?? 0, grammar: g.count ?? 0 };
-    }),
-  );
-  return out;
+  const [w, k, g] = await Promise.all([
+    db.from("words").select("id", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
+    db.from("kanji").select("character", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
+    db.from("grammar_points").select("id", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
+  ]);
+  // Throwing keeps a failed count out of the shared cache.
+  for (const { error } of [w, k, g]) if (error) throw error;
+  return { words: w.count ?? 0, kanji: k.count ?? 0, grammar: g.count ?? 0 };
+}
+
+export async function getLevelCounts(): Promise<LevelCounts> {
+  const entries = await Promise.all(LEVELS.map(async (level) => [level, await getLevelCount(level)] as const));
+  return Object.fromEntries(entries) as LevelCounts;
 }

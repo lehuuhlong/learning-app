@@ -80,7 +80,7 @@ function toMeta(row: MockRow): MockTestMeta {
 const META_COLUMNS = "id, slug, jlpt_level, title, description, sections, scoring";
 
 export async function listMockTests(level: JlptLevel): Promise<MockTestMeta[]> {
-  "use cache";
+  "use cache: remote";
   cacheLife("hours");
   cacheTag("content", "mock-tests");
   const { data, error } = await createPublicClient()

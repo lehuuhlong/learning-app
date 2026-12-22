@@ -7,7 +7,7 @@ import { Suspense } from "react";
 import { Container } from "@/components/content/page-header";
 import { PlayerCard, Quests, StallOfTheDay } from "@/components/games/player-card";
 import { Button } from "@/components/ui/button";
-import { getLevelCounts } from "@/lib/content/queries";
+import { getLevelCount } from "@/lib/content/queries";
 import { getActivity, getTotalXp } from "@/lib/dal/activity";
 import { requireUser } from "@/lib/dal/auth";
 import { getSrsSummary } from "@/lib/dal/srs";
@@ -36,7 +36,7 @@ async function Dashboard() {
   const [summary, activity, counts, totalXp, themeCounts] = await Promise.all([
     getSrsSummary(user.id, tz, user.profile.daily_new_cards),
     getActivity(user.id, tz),
-    getLevelCounts(),
+    getLevelCount(level),
     getTotalXp(user.id),
     getThemeCounts(level),
   ]);
@@ -186,7 +186,7 @@ async function Dashboard() {
           </div>
         </div>
         <p className="text-sm text-muted-foreground">
-          Cấp {level}: {counts[level].words} từ vựng, {counts[level].kanji} kanji, {counts[level].grammar} mẫu ngữ pháp. {LEVEL_INFO[level].summary}.
+          Cấp {level}: {counts.words} từ vựng, {counts.kanji} kanji, {counts.grammar} mẫu ngữ pháp. {LEVEL_INFO[level].summary}.
         </p>
       </section>
     </div>

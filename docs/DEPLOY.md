@@ -47,6 +47,9 @@ SUPABASE_SECRET_KEY=<secret key> \
 npm run content:load
 ```
 
+Danh sách và số đếm nội dung được lưu ở bộ nhớ đệm chung của Vercel, nên nội dung nạp bằng lệnh này có
+thể mất khoảng một giờ mới hiện trên trang đang chạy. Sửa trong trang quản trị thì hiện ngay.
+
 Lệnh in số mục đã nạp và số mục bị gắn cờ QA. Chạy lại sau mỗi lần thêm nội dung; mục đã sửa
 trong trang quản trị được giữ nguyên.
 
