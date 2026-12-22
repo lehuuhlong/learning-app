@@ -135,6 +135,8 @@ where user_id = (select id from auth.users where email = '<email của bạn>');
 - [ ] Sentry nhận lỗi: trong DevTools → Console của trang thật, chạy
       `setTimeout(() => { throw new Error("thu-sentry") })`; issue "thu-sentry" hiện trong Sentry sau
       vài phút, URL không có tham số, không có IP. Xoá issue đó sau khi xem.
+- [ ] `/games`: chơi hết một ván ở một chủ đề, sao hiện trên gian hàng và đèn sáng lên. Đèn lồng chỉ có
+      Tổng hợp nghĩa là chưa chạy lại `npm run content:load`.
 - [ ] Học vài từ ở `/review`, thấy thông báo huy hiệu "Bước đầu tiên"; `/profile` có tiến độ.
 - [ ] "Hỏi AI" trả lời (nếu đã đặt khoá); `/admin` hiện chi phí trong ngày.
 - [ ] `/sources` ghi giấy phép MIT (mã) và CC BY-SA 4.0 (nội dung).

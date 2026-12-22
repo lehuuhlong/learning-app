@@ -343,7 +343,7 @@ Các câu hỏi dưới đây đã được trả lời; kết quả ghi ở [m�
 
 ## 12. Trạng thái triển khai
 
-Cập nhật ngày 14/12/2026.
+Cập nhật ngày 22/12/2026.
 
 **Đã xong (code):**
 
@@ -355,7 +355,8 @@ Cập nhật ngày 14/12/2026.
 | 3. Ngữ pháp | Bài học, bài tập chọn đáp án và sắp xếp ★, đưa mẫu vào SRS, "Hỏi AI" có hạn mức theo người và trần ngân sách ngày |
 | 4. Đọc hiểu & Nghe | Trình đọc (bật/tắt furigana, chạm để tra), trình nghe (giọng máy, chỉnh tốc độ, ẩn/hiện lời thoại), câu hỏi có giải thích |
 | 5. Thi thử | Đề theo cấu trúc từng cấp, bấm giờ từng phần, tự lưu, chấm theo phần và điểm liệt, xem lại có giải thích, lịch sử điểm; đáp án không xuống trình duyệt trước khi nộp |
-| 6. Hoàn thiện | Huy hiệu (19 loại), icon và manifest PWA, báo mất mạng và tự gửi lại thao tác, sitemap, robots, ảnh xem trước khi chia sẻ, URL chuẩn, trang 404 tiếng Việt, trang nguồn dữ liệu, quyền riêng tư, điều khoản, kiểm tra WCAG 2.1 AA bằng axe trong E2E (sáng, tối, màn hình điện thoại) |
+| 6. Hoàn thiện | Huy hiệu (23 loại), icon và manifest PWA, báo mất mạng và tự gửi lại thao tác, sitemap, robots, ảnh xem trước khi chia sẻ, URL chuẩn, trang 404 tiếng Việt, trang nguồn dữ liệu, quyền riêng tư, điều khoản, kiểm tra WCAG 2.1 AA bằng axe trong E2E (sáng, tối, màn hình điện thoại) |
+| 7. Học qua trò chơi | Phố trò chơi `/games`: sáu trò (vớt cá vàng, trống taiko, bắn bia, đập daruma, lật bài, pháo hoa), 14 nhóm chủ đề và bộ thẻ của người học, N5 → N1; sao, cấp người chơi, nhiệm vụ hằng ngày, huy hiệu; trang chủ, Hôm nay và Hồ sơ theo chủ đề hội đêm; khách chơi được không cần tài khoản |
 
 **Nội dung hiện có (đã qua QA, đang xuất bản):**
 
@@ -369,7 +370,8 @@ Cập nhật ngày 14/12/2026.
 
 Danh sách từ theo cấp lấy từ danh sách JLPT của Jonathan Waller, đối chiếu với JMdict; nghĩa tiếng
 Việt và âm Hán Việt được soạn trong `content/sources/vocab` và `content/sources/kanji` (xem
-`content/README.md`). 381 từ N5 soạn tay đầu tiên có câu ví dụ và chủ đề; 7.468 từ còn lại **chưa có
+`content/README.md`). Chủ đề của từ được xếp bằng quy tắc theo nghĩa và chữ Hán rồi lọc tay; những từ trừu tượng chưa có chủ đề
+nhưng vẫn xuất hiện ở chủ đề "Tổng hợp". 381 từ N5 soạn tay đầu tiên có câu ví dụ; 7.468 từ còn lại **chưa có
 câu ví dụ và mẹo nhớ** (soạn được bằng `npm run content:generate` khi chủ dự án đồng ý chi phí API).
 Ngữ pháp, đọc, nghe và đề thi thử N4 → N1 không có nguồn mở dùng được nên được soạn tay theo danh
 sách nguồn trong `content/sources/` và khung đề `scripts/content/lib/mock-blueprints.ts`, rồi qua QA

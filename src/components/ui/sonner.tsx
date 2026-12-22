@@ -34,6 +34,8 @@ const Toaster = ({ ...props }: ToasterProps) => {
           "--normal-text": "var(--popover-foreground)",
           "--normal-border": "var(--border)",
           "--border-radius": "var(--radius)",
+          // Sonner's own green is 4.3:1 on its tint; the theme's is above 4.5:1.
+          "--success-text": "var(--success)",
         } as React.CSSProperties
       }
       toastOptions={{

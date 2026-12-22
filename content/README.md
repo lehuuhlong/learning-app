@@ -84,7 +84,10 @@ và từ loại với JMdict. Lớp tiếng Việt viết tay trong các tệp d
 3. Kanji ngoài danh sách JLPT cần âm Hán Việt thì thêm vào `sources/kanji/extra.txt`
    (`字 ;; ÂM1,ÂM2 ;; nghĩa`). Lớp tiếng Việt của kanji N3→N1 nằm ở `sources/kanji/N?.txt`,
    chuyển sang `kanji/N?.json` bằng `npm run content:lists -- kanji`.
-4. `npm run content:lists -- build --review` ghi `words/N?.json` (N5: `N5-02.json`), in số từ đã có
+4. Chủ đề của từ nằm ở `sources/vocab/N?.topics.txt`, mỗi dòng `cách viết|cách đọc ;; chủ đề,chủ đề`
+   (mã chủ đề trong `src/lib/content/labels.ts`). Phố trò chơi và bộ lọc ở `/vocab` dùng các chủ đề này.
+   Đừng sửa `topics` thẳng trong `words/N?.json`: lần `build` sau sẽ ghi đè.
+5. `npm run content:lists -- build --review` ghi `words/N?.json` (N5: `N5-02.json`), in số từ đã có
    nghĩa của mỗi cấp, kanji còn thiếu âm Hán Việt và các âm được đoán từ kanji nhiều âm để soát lại.
 
 Các từ này chưa có câu ví dụ và mẹo nhớ (QA chỉ cảnh báo). Vài kanji không có âm Hán Việt

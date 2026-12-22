@@ -39,8 +39,8 @@ export default function PrivacyPage() {
           furigana.
         </li>
         <li>
-          <strong>Tiến độ học:</strong> thẻ ôn tập và lịch sử ôn, bài đã học, điểm bài tập, bài thi thử và kết quả, điểm kinh nghiệm và
-          chuỗi ngày học.
+          <strong>Tiến độ học:</strong> thẻ ôn tập và lịch sử ôn, bài đã học, điểm bài tập, bài thi thử và kết quả, kết quả trò
+          chơi (sao, số ván), điểm kinh nghiệm và chuỗi ngày học.
         </li>
         <li>
           <strong>Hỏi AI:</strong> câu hỏi bạn gửi và câu trả lời, để bạn xem lại cuộc trò chuyện; cùng số lượt hỏi mỗi ngày để giới hạn
@@ -53,8 +53,8 @@ export default function PrivacyPage() {
 
       <h2>2. Cookie và bộ nhớ trình duyệt</h2>
       <p>
-        Chúng tôi chỉ dùng cookie cần thiết để giữ bạn đăng nhập. Một vài tùy chọn hiển thị (giao diện sáng hay tối, bật tắt furigana)
-        được lưu trong bộ nhớ của trình duyệt trên máy bạn và không gửi đi đâu. Không có cookie quảng cáo hay phân tích. Bước xác minh
+        Chúng tôi chỉ dùng cookie cần thiết để giữ bạn đăng nhập. Một vài tùy chọn hiển thị (giao diện sáng hay tối, bật tắt furigana,
+        âm thanh trò chơi) và các từ bạn đã gặp trong trò chơi được lưu trong bộ nhớ của trình duyệt trên máy bạn và không gửi đi đâu. Không có cookie quảng cáo hay phân tích. Bước xác minh
         chống spam (mục 4) chỉ chạy trên trang đăng ký, đăng nhập và quên mật khẩu.
       </p>
 

@@ -227,7 +227,17 @@ Indigo ink and a vermilion seal on warm paper: a restrained palette with one act
 
 Single-column, centred content on a 4px spacing grid (Tailwind's scale). The marketing and app shell use a max-w-6xl (72rem) container with 16px (24px at sm) gutters; reading and lesson pages narrow to max-w-3xl (48rem); focused forms narrow to 25rem. Sections are separated by 56–64px of vertical space (py-14 / py-16), with more space above a heading than below it.
 
-Breakpoints are Tailwind defaults (sm 640, md 768, lg 1024, xl 1280). Desktop navigation appears at lg; below lg a five-tab bottom navigation (Hôm nay, Ôn tập, Từ vựng, Ngữ pháp, Thêm) takes over. Grids step from one column to two at sm and three to five at lg. The auth pages split into a photo panel and a form column at lg, collapsing to a 176–256px photo band above the form on smaller screens.
+Breakpoints are Tailwind defaults (sm 640, md 768, lg 1024, xl 1280). Desktop navigation appears at lg; below lg a five-tab bottom navigation (Hôm nay, Trò chơi, Ôn tập, Từ vựng, Thêm) takes over. Grids step from one column to two at sm and three to five at lg. The auth pages split into a photo panel and a form column at lg, collapsing to a 176–256px photo band above the form on smaller screens.
+
+## The Festival
+
+The game street (`/games`), the landing hero, the player card on Hôm nay and the lantern strip on Hồ sơ are a second world: a Japanese night festival (縁日). It is where the learner plays; every study page keeps the calm paper above.
+
+- **Scope:** `.festival-sky` with `.dark`, night indigo in both themes. Festival colours (`lantern`, `glow`, `paper`, `ink`, `wood`, `night-deep`) never appear outside it, except on a stall front.
+- **Type:** Dela Gothic One (`--font-festival`) for Vietnamese titles only. Kanji on lanterns, signs and cards stay in Noto Sans JP, where small strokes are legible.
+- **Shapes:** wooden signs and stall fronts have thick `wood` borders and tight corners, unlike the soft cards of the study pages.
+- **Actions:** `glow` for the main action on the sky, `lantern` red on a paper sign. This is the one exception to the Seal Rule.
+- **Motion:** answers and wins may bounce, shake or burst; nothing else does, and all of it stops under reduced motion.
 
 ## Elevation & Depth
 
@@ -235,7 +245,7 @@ Flat by default. Depth comes from tonal layering (card white on washi paper, pap
 
 ### Shadow Vocabulary
 - **Seal lift** (`box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)`; Tailwind shadow-sm): the logo seal and occasional resting cards.
-- **Hero lift** (`box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)`; Tailwind shadow-lg): the landing hero flashcard only.
+- **Hero lift** (`box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)`; Tailwind shadow-lg): the review flashcard on the landing page only.
 
 ### Named Rules
 **The Hairline Rule.** Separate with a 1px border or a tonal step before reaching for a shadow. A shadow is for an object that sits on the page, never for a section.

@@ -49,14 +49,28 @@ export type Database = {
                   ]
                 },"daily_activity": {
                   Row: {
-                    "correct": number,"day": string,"lessons": number,"new_cards": number,"reviews": number,"study_seconds": number,"user_id": string,"xp": number
+                    "correct": number,"day": string,"game_xp": number,"games": number,"lessons": number,"new_cards": number,"reviews": number,"study_seconds": number,"user_id": string,"xp": number
                   }
                   ComputedFields: never
                   Insert: {
-                    "correct"?: number,"day": string,"lessons"?: number,"new_cards"?: number,"reviews"?: number,"study_seconds"?: number,"user_id": string,"xp"?: number
+                    "correct"?: number,"day": string,"game_xp"?: number,"games"?: number,"lessons"?: number,"new_cards"?: number,"reviews"?: number,"study_seconds"?: number,"user_id": string,"xp"?: number
                   }
                   Update: {
-                    "correct"?: number,"day"?: string,"lessons"?: number,"new_cards"?: number,"reviews"?: number,"study_seconds"?: number,"user_id"?: string,"xp"?: number
+                    "correct"?: number,"day"?: string,"game_xp"?: number,"games"?: number,"lessons"?: number,"new_cards"?: number,"reviews"?: number,"study_seconds"?: number,"user_id"?: string,"xp"?: number
+                  }
+                  Relationships: [
+                    
+                  ]
+                },"game_records": {
+                  Row: {
+                    "best_combo": number,"best_correct": number,"game": string,"jlpt_level": Database["public"]['Enums']["jlpt_level"],"plays": number,"stars": number,"theme": string,"updated_at": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "best_combo"?: number,"best_correct"?: number,"game": string,"jlpt_level": Database["public"]['Enums']["jlpt_level"],"plays"?: number,"stars"?: number,"theme": string,"updated_at"?: string,"user_id": string
+                  }
+                  Update: {
+                    "best_combo"?: number,"best_correct"?: number,"game"?: string,"jlpt_level"?: Database["public"]['Enums']["jlpt_level"],"plays"?: number,"stars"?: number,"theme"?: string,"updated_at"?: string,"user_id"?: string
                   }
                   Relationships: [
                     
@@ -400,6 +414,9 @@ isOneToOne: false
                            },
 "record_activity":
 { Args: { "p_correct"?: number,"p_count"?: number,"p_day": string,"p_kind": string,"p_seconds"?: number,"p_user_id": string }; Returns: number
+                           },
+"record_game":
+{ Args: { "p_combo": number,"p_correct": number,"p_day": string,"p_game": string,"p_level": Database["public"]['Enums']["jlpt_level"],"p_seconds": number,"p_theme": string,"p_total": number,"p_user_id": string }; Returns: Json
                            },
 "search_normalize":
 { Args: { "input": string }; Returns: string

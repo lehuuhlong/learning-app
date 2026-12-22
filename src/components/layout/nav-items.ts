@@ -3,6 +3,7 @@ import {
   BookOpenText,
   CalendarCheck,
   FileCheck2,
+  Gamepad2,
   Headphones,
   Languages,
   Layers,
@@ -24,6 +25,8 @@ export const LEARN_NAV: NavItem[] = [
 ];
 
 export const TODAY_NAV: NavItem = { href: "/today", label: t.nav.today, icon: CalendarCheck };
+
+export const GAMES_NAV: NavItem = { href: "/games", label: t.nav.games, icon: Gamepad2 };
 
 export function isActive(pathname: string, href: string): boolean {
   return pathname === href || pathname.startsWith(`${href}/`);

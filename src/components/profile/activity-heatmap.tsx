@@ -53,7 +53,9 @@ export function ActivityHeatmap({
           ))}
           {columns.map((week, w) => {
             const first = week[0]!;
-            const showMonth = w === 0 || first.day.slice(5, 7) !== columns[w - 1]![0]!.day.slice(5, 7);
+            const month = (i: number) => columns[i]?.[0]?.day.slice(5, 7);
+            // The first label needs three columns of room before the next month's.
+            const showMonth = w === 0 ? month(2) === month(0) : month(w) !== month(w - 1);
             return [
               <div key={`m-${first.day}`} aria-hidden className="h-4 w-3.5 overflow-visible whitespace-nowrap text-[10px] text-muted-foreground">
                 {showMonth ? monthFormat.format(new Date(`${first.day}T00:00:00Z`)) : ""}

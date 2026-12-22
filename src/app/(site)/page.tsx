@@ -3,7 +3,6 @@ import {
   BookOpenText,
   Brain,
   FileCheck2,
-  HandHeart,
   Headphones,
   Layers,
   PenLine,
@@ -14,15 +13,19 @@ import type { Metadata, Route } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 
+import { GoldfishDemo } from "@/components/games/goldfish-demo";
+import { Lantern } from "@/components/games/lantern";
+import { Stall } from "@/components/games/stall";
 import { HeroCard } from "@/components/home/hero-card";
 import { BandAction, GuestBandAction, GuestHeroActions, HeroActions } from "@/components/home/start-actions";
 import { AccountDeletedNotice } from "@/components/profile/account-deleted-notice";
 import { getLevelCounts, type LevelCounts } from "@/lib/content/queries";
+import { GAMES, playHref, THEMES } from "@/lib/games/catalog";
 import { LEVELS, LEVEL_INFO } from "@/lib/levels";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `${site.name}: Học tiếng Nhật và luyện thi JLPT miễn phí` },
+  title: { absolute: `${site.name}: Học tiếng Nhật qua trò chơi, luyện thi JLPT miễn phí` },
 };
 
 const FEATURES: { icon: LucideIcon; title: string; body: string; href: Route }[] = [
@@ -96,10 +99,10 @@ function ContentStats({ counts }: { counts: LevelCounts }) {
   ];
   if (items.every((i) => i.value === 0)) return null;
   return (
-    <dl className="grid max-w-md grid-cols-3 gap-4 border-t pt-6">
+    <dl className="grid max-w-md grid-cols-3 gap-4 border-t border-paper/30 pt-6">
       {items.map(({ value, label }) => (
         <div key={label} className="flex flex-col-reverse gap-0.5">
-          <dt className="text-sm text-muted-foreground">{label}</dt>
+          <dt className="text-sm text-paper/85">{label}</dt>
           <dd className="text-2xl font-bold tracking-tight tabular-nums">{number.format(value)}</dd>
         </div>
       ))}
@@ -125,51 +128,76 @@ export default async function HomePage() {
         <AccountDeletedNotice />
       </Suspense>
 
-      <section className="mx-auto grid max-w-6xl items-center gap-12 overflow-x-clip px-4 pt-10 pb-16 sm:px-6 md:grid-cols-2 md:pt-20 md:pb-20">
-        <div className="grid gap-6">
-          <p className="inline-flex w-fit items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
-            <HandHeart className="size-3.5 text-shu" aria-hidden />
-            Miễn phí hoàn toàn, không quảng cáo
-          </p>
-          <h1 className="text-4xl leading-tight font-bold tracking-tight text-balance sm:text-5xl">
-            Học tiếng Nhật <span className="whitespace-nowrap text-shu">bền bỉ</span>, từ N5 đến N1
-          </h1>
-          <p className="max-w-prose text-lg text-pretty text-muted-foreground">
-            Từ vựng, kanji, ngữ pháp, đọc hiểu, nghe hiểu và đề thi thử JLPT, giải thích bằng tiếng
-            Việt. Mỗi ngày một ít, {site.name} nhắc bạn ôn đúng lúc để nhớ thật lâu.
-          </p>
-          <Suspense fallback={<GuestHeroActions />}>
-            <HeroActions />
-          </Suspense>
-          <ContentStats counts={counts} />
+      <section className="dark festival-sky overflow-x-clip">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 pt-10 pb-16 sm:px-6 lg:grid-cols-[1fr_30rem] lg:items-center lg:gap-16 lg:pt-14">
+          <div className="grid gap-6 text-paper">
+            <div aria-hidden className="flex w-fit gap-1 border-t-2 border-paper/40">
+              {THEMES.slice(1, 6).map((theme, i) => (
+                <Lantern key={theme.key} theme={theme} stars={[18, 9, 14, 0, 6][i]!} />
+              ))}
+            </div>
+            <h1 className="text-4xl leading-[1.2] text-balance sm:text-5xl" style={{ fontFamily: "var(--font-festival)" }}>
+              Học tiếng Nhật như đi chơi hội đêm
+            </h1>
+            <p className="max-w-prose text-lg text-pretty text-paper/90">
+              Sáu trò chơi giúp bạn nhớ từ vựng theo chủ đề, từ N5 đến N1. {site.name} nhắc bạn ôn đúng lúc sắp
+              quên, kèm ngữ pháp, đọc, nghe và đề thi thử. Miễn phí hoàn toàn, không quảng cáo.
+            </p>
+            <Suspense fallback={<GuestHeroActions />}>
+              <HeroActions />
+            </Suspense>
+            <ContentStats counts={counts} />
+          </div>
+          <div role="region" aria-label="Chơi thử trò vớt cá vàng">
+            <GoldfishDemo />
+          </div>
         </div>
-        <HeroCard />
       </section>
 
-      <section aria-labelledby="daily" className="border-y bg-card/50">
-        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-          <h2 id="daily" className="text-2xl font-semibold tracking-tight">
-            Mỗi ngày 15 phút, nhớ thật lâu
-          </h2>
-          <p className="mt-2 max-w-prose text-muted-foreground">
-            Không cần ngồi học hàng giờ. {site.name} chia việc học thành một nhịp nhỏ, đều đặn mỗi ngày.
-          </p>
-          <ol className="mt-8 grid gap-6 md:grid-cols-3">
-            {STEPS.map(({ title, body }, i) => (
-              <li key={title} className="flex gap-4">
-                <span
-                  aria-hidden
-                  className="grid size-9 shrink-0 place-items-center rounded-full bg-secondary text-sm font-bold text-secondary-foreground tabular-nums"
-                >
-                  {i + 1}
-                </span>
-                <div>
-                  <h3 className="font-semibold">{title}</h3>
-                  <p className="mt-1 text-sm text-muted-foreground">{body}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+      <section aria-labelledby="stalls" className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+        <h2 id="stalls" className="text-2xl font-semibold tracking-tight">
+          Mỗi gian hàng, một cách nhớ
+        </h2>
+        <p className="mt-2 max-w-prose text-muted-foreground">
+          Gặp lại một từ bằng mắt, bằng tai, bằng âm Hán Việt rồi tự tay ghép cách đọc thì khó mà quên. Từ nào bạn
+          trả lời sai, ván sau sẽ hỏi lại.
+        </p>
+        <ul className="mt-8 grid gap-x-5 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+          {GAMES.map((game) => (
+            <li key={game.key}>
+              <Stall game={game} href={playHref(game.key)} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="daily" className="overflow-x-clip border-y bg-card/50">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 sm:px-6 md:grid-cols-2">
+          <div>
+            <h2 id="daily" className="text-2xl font-semibold tracking-tight">
+              Mỗi ngày 15 phút, nhớ thật lâu
+            </h2>
+            <p className="mt-2 max-w-prose text-muted-foreground">
+              Không cần ngồi học hàng giờ. {site.name} chia việc học thành một nhịp nhỏ, đều đặn mỗi ngày.
+            </p>
+            <ol className="mt-8 grid gap-6">
+              {STEPS.map(({ title, body }, i) => (
+                <li key={title} className="flex gap-4">
+                  <span
+                    aria-hidden
+                    className="grid size-9 shrink-0 place-items-center rounded-full bg-secondary text-sm font-bold text-secondary-foreground tabular-nums"
+                  >
+                    {i + 1}
+                  </span>
+                  <div>
+                    <h3 className="font-semibold">{title}</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">{body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <HeroCard />
         </div>
       </section>
 
@@ -226,7 +254,7 @@ export default async function HomePage() {
 
       <section aria-labelledby="features" className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <h2 id="features" className="text-2xl font-semibold tracking-tight">
-          Mọi thứ bạn cần để đỗ JLPT
+          Chơi xong, học tiếp cho kỳ thi
         </h2>
         <ul className="mt-8 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
           {FEATURES.map(({ icon: Icon, title, body, href }) => (

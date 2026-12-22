@@ -13,6 +13,8 @@ export const badgeStatsSchema = z.object({
   listening: z.number(),
   mock_tests: z.number(),
   mock_passed: z.number(),
+  games: z.number(),
+  stars: z.number(),
 });
 export type BadgeStats = z.infer<typeof badgeStatsSchema>;
 
@@ -28,9 +30,11 @@ export const EMPTY_STATS: BadgeStats = {
   listening: 0,
   mock_tests: 0,
   mock_passed: 0,
+  games: 0,
+  stars: 0,
 };
 
-export type BadgeIcon = "footprints" | "flame" | "repeat" | "book" | "kanji" | "brain" | "grammar" | "reading" | "listening" | "exam" | "trophy";
+export type BadgeIcon = "footprints" | "flame" | "repeat" | "book" | "kanji" | "brain" | "grammar" | "reading" | "listening" | "exam" | "trophy" | "game" | "star";
 
 export type Badge = {
   key: string;
@@ -65,6 +69,10 @@ export const BADGES: readonly Badge[] = [
   { key: "listening-10", name: "Đôi tai thính", description: "Hoàn thành 10 bài nghe hiểu.", icon: "listening", stat: "listening", goal: 10 },
   { key: "mock-first", name: "Vào phòng thi", description: "Nộp bài thi thử đầu tiên.", icon: "exam", stat: "mock_tests", goal: 1 },
   { key: "mock-passed", name: "Đỗ thi thử", description: "Đạt điểm đỗ một đề thi thử.", icon: "trophy", stat: "mock_passed", goal: 1 },
+  { key: "games-1", name: "Khách dạo phố", description: "Chơi xong ván trò chơi đầu tiên.", icon: "game", stat: "games", goal: 1 },
+  { key: "games-50", name: "Khách quen", description: "Chơi xong 50 ván trò chơi.", icon: "game", stat: "games", goal: 50 },
+  { key: "stars-18", name: "Thắp đèn", description: "Gom 18 sao ở phố trò chơi.", icon: "star", stat: "stars", goal: 18 },
+  { key: "stars-100", name: "Phố sáng đèn", description: "Gom 100 sao ở phố trò chơi.", icon: "star", stat: "stars", goal: 100 },
 ];
 
 const BY_KEY = new Map(BADGES.map((b) => [b.key, b]));

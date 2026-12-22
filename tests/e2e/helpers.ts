@@ -50,11 +50,17 @@ export async function signUp(page: Page, name = "Người học"): Promise<{ ema
  *
  * After a client-side navigation the URL changes before the new page's metadata streams in, and
  * for that moment the document has no <title>. Waiting for a title audits the settled page; a page
- * that never gets one still fails here.
+ * that never gets one still fails here. A Server Action that refreshes the page swaps the title the
+ * same way, possibly mid-audit: then the settled page is audited again in full.
  */
 export async function a11yViolations(page: Page): Promise<string[]> {
   await expect(page, "the page has a <title>").toHaveTitle(/\S/);
-  const result = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+  const audit = () => new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+  let result = await audit();
+  if (result.violations.some((v) => v.id === "document-title")) {
+    await expect(page, "the page has a <title>").toHaveTitle(/\S/);
+    result = await audit();
+  }
   return result.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.map((n) => n.target.join(" ")).slice(0, 3).join(", ")}`);
 }
 

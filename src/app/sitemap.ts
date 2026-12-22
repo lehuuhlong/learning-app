@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { cacheLife, cacheTag } from "next/cache";
 import { connection } from "next/server";
 
+import { GAMES } from "@/lib/games/catalog";
 import { site } from "@/lib/site";
 import { createPublicClient } from "@/lib/supabase/public";
 
@@ -55,7 +56,7 @@ async function entries(): Promise<MetadataRoute.Sitemap> {
     all("mock_tests", "slug", (r) => `/mock-test/${r.slug}`),
   ]);
 
-  const sections = ["", "/vocab", "/kanji", "/grammar", "/reading", "/listening", "/mock-test"].map((path) => ({
+  const sections = ["", "/games", ...GAMES.map((g) => `/games/${g.key}`), "/vocab", "/kanji", "/grammar", "/reading", "/listening", "/mock-test"].map((path) => ({
     url: `${site.url}${path}`,
     changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.8,
