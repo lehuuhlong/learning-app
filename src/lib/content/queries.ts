@@ -227,7 +227,6 @@ export type LevelCounts = Record<JlptLevel, LevelCount>;
 
 export async function getLevelCount(level: JlptLevel): Promise<LevelCount> {
   "use cache: remote";
-  cacheLife("hours");
   cacheTag("content");
   const db = createPublicClient();
   const [w, k, g] = await Promise.all([
@@ -235,8 +234,9 @@ export async function getLevelCount(level: JlptLevel): Promise<LevelCount> {
     db.from("kanji").select("character", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
     db.from("grammar_points").select("id", { count: "exact", head: true }).eq("status", "published").eq("jlpt_level", level),
   ]);
-  // Throwing keeps a failed count out of the shared cache.
-  for (const { error } of [w, k, g]) if (error) throw error;
+  // Pages hide a zero count, so a failure (or a build with no database) must not break them: try again soon.
+  if (w.error || k.error || g.error) cacheLife("minutes");
+  else cacheLife("hours");
   return { words: w.count ?? 0, kanji: k.count ?? 0, grammar: g.count ?? 0 };
 }
 
