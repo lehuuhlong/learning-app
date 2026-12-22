@@ -88,8 +88,9 @@ nội dung form và IP (xem `src/lib/observability/sentry.ts`).
 
 ## 5. Vercel
 
-- [ ] 1. Import repo, framework Next.js. **Settings → Functions → Region**: `sin1` (Singapore), cùng vùng
-   với Supabase.
+- [ ] 1. Import repo, framework Next.js. Vùng chạy đã đặt sẵn là `sin1` (Singapore) trong `vercel.json`, cùng vùng
+  với Supabase. Nếu Supabase ở vùng khác thì đổi cho khớp: máy chủ và database khác châu lục làm mỗi trang
+  chậm thêm 1 đến 2 giây.
 - [ ] 2. Biến môi trường (Production, và Preview nếu dùng project Supabase riêng cho preview):
 
    | Biến | Giá trị |
