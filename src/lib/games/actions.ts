@@ -100,21 +100,22 @@ export async function reviewMissedWords(input: number[]): Promise<{ ok: true; ad
   if (!user) return { ok: false, error: "Bạn cần đăng nhập để lưu thẻ ôn tập." };
 
   const supabase = await createClient();
-  const { data: owned, error } = await supabase
-    .from("srs_cards")
-    .select("word_id")
-    .eq("user_id", user.id)
-    .in("word_id", parsed.data);
-  if (error) return { ok: false, error: "Không lưu được thẻ. Vui lòng thử lại." };
-  const have = new Set(owned.map((c) => c.word_id));
-  const fresh = [...new Set(parsed.data)].filter((id) => !have.has(id));
-  if (fresh.length > 0) {
-    const { error: insertError } = await supabase
-      .from("srs_cards")
-      .insert(fresh.map((id) => ({ user_id: user.id, word_id: id })));
-    // 23505: another tab added one of them a moment ago.
-    if (insertError && insertError.code !== "23505") return { ok: false, error: "Không lưu được thẻ. Vui lòng thử lại." };
+  const ids = [...new Set(parsed.data)];
+  // One word added by another tab in between fails the whole insert (23505), so look again and retry.
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const { data: owned, error } = await supabase.from("srs_cards").select("word_id").eq("user_id", user.id).in("word_id", ids);
+    if (error) break;
+    const have = new Set(owned.map((c) => c.word_id));
+    const fresh = ids.filter((id) => !have.has(id));
+    const { error: insertError } =
+      fresh.length > 0
+        ? await supabase.from("srs_cards").insert(fresh.map((id) => ({ user_id: user.id, word_id: id })))
+        : { error: null };
+    if (!insertError) {
+      updateTag(`srs:${user.id}`);
+      return { ok: true, added: fresh.length };
+    }
+    if (insertError.code !== "23505") break;
   }
-  updateTag(`srs:${user.id}`);
-  return { ok: true, added: fresh.length };
+  return { ok: false, error: "Không lưu được thẻ. Vui lòng thử lại." };
 }

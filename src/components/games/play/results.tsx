@@ -134,7 +134,7 @@ export function Results({
           <h3 className="font-semibold">{missed.length > 0 ? `${missed.length} từ cần xem lại` : "Bạn đã nhớ hết các từ này"}</h3>
           {signedIn && missed.length > 0 && <SaveMissed words={missed} />}
         </div>
-        {missed.length > 0 && <p className="text-sm">Ván sau của chủ đề này sẽ hỏi lại chúng.</p>}
+        {missed.length > 0 && <p className="text-sm">Bấm “Chơi ván nữa” để gặp lại các từ này.</p>}
         <ul className="divide-y divide-ink/15">
           {[...answers].sort((a, b) => Number(a.ok) - Number(b.ok)).map(({ word, ok }) => (
             <li key={word.id} className="flex items-center gap-3 py-2">

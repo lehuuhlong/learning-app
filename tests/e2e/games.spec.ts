@@ -91,6 +91,35 @@ test("missed words go into the review deck, which then opens its own lantern", a
   await expect(page.getByText(/ít nhất 6 từ N5/).first()).toBeVisible();
 });
 
+test("missed words come back when a learner plays again, even in the biggest theme", async ({ page }) => {
+  await signUp(page);
+  await page.goto("/games/taiko?level=N1&theme=mix");
+  await start(page);
+  const play = async () => {
+    const asked: string[] = [];
+    const missed: string[] = [];
+    for (let i = 0; i < 10; i++) {
+      await expect(progress(page)).toHaveAttribute("aria-valuenow", String(i));
+      const label = (await page.getByRole("group", { name: new RegExp(`^Câu ${i + 1}:`) }).getAttribute("aria-label"))!;
+      const headword = label.replace(/^Câu \d+: /, "").split(" có nghĩa là ")[0]!;
+      asked.push(headword);
+      await page.keyboard.press("f");
+      await expect(progress(page)).toHaveAttribute("aria-valuenow", String(i + 1));
+      if (await page.getByText("Chưa đúng", { exact: true }).isVisible()) {
+        missed.push(headword);
+        await page.getByRole("button", { name: "Tiếp tục" }).click();
+      } else await expect(page.getByText("Đúng rồi")).toBeHidden();
+    }
+    return { asked, missed };
+  };
+  const first = await play();
+  expect(first.missed).toHaveLength(5);
+  // Saving refreshes the page, which deals another part of the theme's words.
+  await expect(page.getByText(/^\+\d+ XP$/)).toBeVisible();
+  await done(page).click();
+  expect((await play()).asked).toEqual(expect.arrayContaining(first.missed));
+});
+
 test("a guest plays the other stalls to the end", async ({ page }) => {
   test.setTimeout(120_000);
   const errors = watchErrors(page);

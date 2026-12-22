@@ -89,6 +89,8 @@ export function GameRoom({
   const [answers, setAnswers] = useState<Answer[]>([]);
   const [saved, setSaved] = useState<FinishResult | null>(null);
   const [saving, startSaving] = useTransition();
+  /** Words missed in this visit. Saving a round refreshes the page, and `words` may then be another part of a big theme. */
+  const [missed, setMissed] = useState<GameWord[]>([]);
   const startedAt = useRef(0);
   const seconds = useRef(0);
 
@@ -103,7 +105,9 @@ export function GameRoom({
   const loginHref: Route = `/login?next=${encodeURIComponent(playHref(game.key, theme.key, level))}`;
 
   function start() {
-    const chosen = pickRound(words, parseMemory(memory), Math.min(game.size, words.length));
+    const inTheme = new Set(words.map((w) => w.id));
+    const choice = [...words, ...missed.filter((w) => !inTheme.has(w.id))];
+    const chosen = pickRound(choice, parseMemory(memory), Math.min(game.size, choice.length));
     setRound({ no: (round?.no ?? 0) + 1, size: chosen.length, draw: drawRound(game.key, chosen, pool) });
     setAnswers([]);
     setSaved(null);
@@ -127,7 +131,9 @@ export function GameRoom({
   }
 
   function finish() {
-    seconds.current = Math.min(3600, (Date.now() - startedAt.current) / 1000);
+    seconds.current = Math.min(3600, Math.max(0, (Date.now() - startedAt.current) / 1000));
+    const wrong = answers.filter((a) => !a.ok).map((a) => a.word);
+    setMissed((prev) => [...prev.filter((w) => !wrong.some((x) => x.id === w.id)), ...wrong]);
     setMemory(JSON.stringify(remember(parseMemory(memory), answers.map((a) => ({ id: a.word.id, ok: a.ok })))));
     setPhase("done");
     if (sound) playEffect("finish");

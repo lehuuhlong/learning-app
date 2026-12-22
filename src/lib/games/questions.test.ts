@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { choiceQuestions, deal, hanVietQuestions, spellQuestions, taikoQuestions } from "./questions";
+import { choiceQuestions, deal, hanVietQuestions, isPair, spellQuestions, taikoQuestions } from "./questions";
 import type { GameWord } from "./round";
 
 const words: GameWord[] = Array.from({ length: 24 }, (_, i) => ({
@@ -34,6 +34,16 @@ describe("questions", () => {
     const beats = taikoQuestions(round, words);
     expect(beats.filter((b) => b.truth)).toHaveLength(5);
     for (const b of beats) expect(b.truth).toBe(b.shown === b.word);
+  });
+
+  it("pairs a word with any card showing its meaning, never two cards of one side", () => {
+    const a = { ...words[0]!, meaning: "cho, tặng" };
+    const b = { ...words[1]!, meaning: "cho, tặng (cho mình)" };
+    const card = (w: GameWord, side: "ja" | "vi") => ({ key: `${w.id}-${side}`, word: w, side });
+    expect(isPair(card(a, "ja"), card(a, "vi"))).toBe(true);
+    expect(isPair(card(b, "vi"), card(a, "ja"))).toBe(true);
+    expect(isPair(card(a, "vi"), card(b, "vi"))).toBe(false);
+    expect(isPair(card(a, "ja"), card(words[2]!, "vi"))).toBe(false);
   });
 
   it("deals two cards per word and tiles that spell the reading", () => {

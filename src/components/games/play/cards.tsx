@@ -4,7 +4,7 @@ import { useEffect, useEffectEvent, useState } from "react";
 
 import { WordRuby } from "@/components/japanese/furigana";
 import { hasJapaneseVoices, speakJapanese } from "@/components/japanese/speech";
-import type { Card } from "@/lib/games/questions";
+import { isPair, type Card } from "@/lib/games/questions";
 import { shortMeaning } from "@/lib/games/round";
 import { cn } from "@/lib/utils";
 
@@ -12,11 +12,10 @@ import { playEffect } from "./sound";
 import type { StageProps } from "./stage";
 
 const text = (c: Card) => (c.side === "ja" ? `${c.word.headword}, đọc là ${c.word.reading}` : shortMeaning(c.word.meaning));
-const partner = (card: Card) => `${card.word.id}-${card.side === "ja" ? "vi" : "ja"}`;
 
 export function Cards({ deck, onAnswer, onFinish, sound, speechRate }: StageProps & { deck: Card[] }) {
   const [open, setOpen] = useState<string[]>([]);
-  const [matched, setMatched] = useState<number[]>([]);
+  const [matched, setMatched] = useState<string[]>([]);
   const [seen, setSeen] = useState<string[]>([]);
   const [missed, setMissed] = useState<number[]>([]);
   const [turns, setTurns] = useState(0);
@@ -24,7 +23,7 @@ export function Cards({ deck, onAnswer, onFinish, sound, speechRate }: StageProp
   const pairs = deck.length / 2;
 
   function flip(card: Card) {
-    if (open.includes(card.key) || matched.includes(card.word.id)) return;
+    if (open.includes(card.key) || matched.includes(card.key)) return;
     if (sound) playEffect("tap");
     if (card.side === "ja" && sound && hasJapaneseVoices()) speakJapanese(card.word.reading, { rate: speechRate });
     setSeen([...seen, card.key]);
@@ -36,14 +35,15 @@ export function Cards({ deck, onAnswer, onFinish, sound, speechRate }: StageProp
     }
     const first = deck.find((c) => c.key === open[0])!;
     setTurns(turns + 1);
-    const pair = first.word.id === card.word.id;
+    const pair = isPair(first, card);
     setSaid(`${text(card)}. ${pair ? "Khớp cặp." : "Không khớp."}`);
     setOpen(pair ? [] : [first.key, card.key]);
     if (pair) {
-      setMatched([...matched, card.word.id]);
-      onAnswer(card.word, !missed.includes(card.word.id));
+      const { word } = first.side === "ja" ? first : card;
+      setMatched([...matched, first.key, card.key]);
+      onAnswer(word, !missed.includes(word.id));
       if (sound) playEffect("right");
-    } else if (seen.includes(partner(first))) {
+    } else if (deck.some((c) => isPair(first, c) && seen.includes(c.key) && !matched.includes(c.key))) {
       // The other half had been turned over before: this one was forgotten, not unlucky.
       if (!missed.includes(first.word.id)) setMissed([...missed, first.word.id]);
     }
@@ -55,7 +55,7 @@ export function Cards({ deck, onAnswer, onFinish, sound, speechRate }: StageProp
     const timer = setTimeout(() => setOpen([]), 1400);
     return () => clearTimeout(timer);
   }, [open]);
-  const done = matched.length === pairs;
+  const done = matched.length === deck.length;
   useEffect(() => {
     if (!done) return;
     const timer = setTimeout(() => finish(), 1100);
@@ -65,11 +65,11 @@ export function Cards({ deck, onAnswer, onFinish, sound, speechRate }: StageProp
   return (
     <div className="grid gap-4">
       <p className="text-center text-sm text-paper/90">
-        Đã ghép {matched.length}/{pairs} cặp trong {turns} lượt lật.
+        Đã ghép {matched.length / 2}/{pairs} cặp trong {turns} lượt lật.
       </p>
       <ul className="grid grid-cols-3 gap-2.5 sm:grid-cols-4 sm:gap-3">
         {deck.map((card, i) => {
-          const isMatched = matched.includes(card.word.id);
+          const isMatched = matched.includes(card.key);
           const up = isMatched || open.includes(card.key);
           return (
             <li key={card.key} className="perspective-midrange">

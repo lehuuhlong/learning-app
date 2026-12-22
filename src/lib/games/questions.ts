@@ -1,4 +1,4 @@
-import { distractors, kanaTiles, shuffle, type GameWord } from "./round";
+import { distractors, kanaTiles, shortMeaning, shuffle, type GameWord } from "./round";
 
 /** Everything random about a round is drawn when it starts, so a stage only has to show it. */
 
@@ -71,4 +71,9 @@ export function deal(words: readonly GameWord[], random: Random = Math.random): 
     ]),
     random,
   );
+}
+
+/** A word card and a meaning card that fit. Two words may read the same in Vietnamese: either card is right. */
+export function isPair(a: Card, b: Card): boolean {
+  return a.side !== b.side && shortMeaning(a.word.meaning) === shortMeaning(b.word.meaning);
 }
