@@ -98,7 +98,7 @@ export function LoginForm() {
         autoComplete="current-password"
         required
         aside={
-          <Link href="/forgot-password" className="text-xs text-primary hover:underline">
+          <Link href="/forgot-password" className="-my-1 inline-flex min-h-8 items-center text-sm font-medium text-primary hover:underline">
             {t.auth.forgotPassword}
           </Link>
         }

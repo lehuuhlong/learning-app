@@ -162,6 +162,10 @@
     font-feature-settings: "palt" 0;
     line-break: strict;
   }
+  /* Keep the base characters together when the reading is wider, instead of spacing them out. */
+  ruby {
+    ruby-align: center;
+  }
   ruby rt {
     font-size: 0.5em;
     font-weight: 400;

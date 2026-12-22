@@ -2,7 +2,7 @@ import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
+import { Suspense, type ReactNode } from "react";
 
 import { AskAiSkeleton, AskAiSlot } from "@/components/ai/ask-ai-slot";
 import { LevelBadge } from "@/components/content/level-badge";
@@ -33,12 +33,12 @@ export async function generateMetadata({ params }: PageProps<"/kanji/[character]
   return { title, description, alternates: { canonical: path }, openGraph: pageOpenGraph(title, description, path) };
 }
 
-function Readings({ label, values }: { label: string; values: string[] }) {
+function Readings({ label, values }: { label: ReactNode; values: string[] }) {
   if (values.length === 0) return null;
   return (
     <div className="grid gap-1">
       <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd lang="ja" className="jp flex flex-wrap gap-2 text-lg">
+      <dd lang="ja" className="jp flex flex-wrap content-start items-start gap-2 text-lg">
         {values.map((v) => (
           <span key={v} className="rounded-md bg-muted px-2 py-0.5">
             {v}
@@ -77,8 +77,8 @@ async function KanjiView({ params }: { params: PageProps<"/kanji/[character]">["
           <p className="text-lg font-semibold tracking-wide text-shu">{k.han_viet.join(" · ")}</p>
           <p className="text-xl">{k.meaning_vi}</p>
           <dl className="grid gap-3 sm:grid-cols-2">
-            <Readings label="Âm On (音読み)" values={k.onyomi} />
-            <Readings label="Âm Kun (訓読み)" values={k.kunyomi} />
+            <Readings label={<>Âm On (<span lang="ja">音読み</span>)</>} values={k.onyomi} />
+            <Readings label={<>Âm Kun (<span lang="ja">訓読み</span>)</>} values={k.kunyomi} />
           </dl>
           {k.mnemonic_vi && (
             <p className="rounded-xl border border-shu/30 bg-shu/5 p-3 text-sm">

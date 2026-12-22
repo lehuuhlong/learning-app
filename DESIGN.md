@@ -252,6 +252,7 @@ Soft and calm: wide radii, thin borders, nearly flat, with the action colour doi
 - **Shape:** gently rounded (0.75rem).
 - **Primary:** Ai Indigo fill with paper-white text. Default height 32px with 10px padding; the `xl` size (44px tall, 20px padding, 16px text) is the standard for page-level and form actions.
 - **Hover / Focus:** fill drops to 80% on hover; focus shows an indigo border plus a 3px ring at 50% alpha; pressed buttons nudge down 1px. Disabled sits at 50% opacity.
+- **Touch:** on coarse pointers every size below `xl` gets an invisible hit area of about 44px, so compact toolbars keep their look and stay easy to tap. Any other tappable element (chips, tabs, list cards) is at least 40px tall.
 - **Outline:** paper ground, hairline border, muted fill on hover. Used for Google sign-in and secondary actions.
 - **Ghost:** no fill until hover; the theme toggle and header sign-in link.
 - **Secondary:** Ai Indigo Mist fill, used on the indigo call-to-action band.
@@ -276,7 +277,7 @@ Soft and calm: wide radii, thin borders, nearly flat, with the action colour doi
 
 ### Navigation
 - **Desktop (lg+):** text links in 14px medium Faded Ink, 8px × 12px padding, 0.6rem radius; hover and the current page take a Shu Blush fill with Sumi Ink text.
-- **Mobile:** fixed bottom bar of five icon-over-label tabs (11px labels); the active tab turns Ai Indigo; "Thêm" opens a sheet with the remaining sections.
+- **Mobile:** fixed bottom bar of five icon-over-label tabs (12px labels, 56px tall); the current tab's icon sits in an Ai Indigo Mist pill and its label turns Ai Indigo, so the state never rests on colour alone. "Thêm" opens a sheet with the remaining sections and is marked current while one of them is open. The bar is hidden while a mock test is being taken.
 - **Header:** sticky, 64px, translucent paper with backdrop blur and a bottom hairline; logo left, theme toggle and account on the right.
 
 ### Flashcard (signature)

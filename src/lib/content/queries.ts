@@ -77,7 +77,8 @@ export async function listWords(params: {
   const q = params.q ? normalizeSearch(params.q) : "";
   if (q) query = query.ilike("search_text", likePattern(q));
   const { data, count, error } = await query
-    .order("jlpt_level", { ascending: false })
+    // The enum runs N5 → N1, so ascending puts beginner words first under "Tất cả".
+    .order("jlpt_level", { ascending: true })
     .order("position")
     .range(from, from + WORDS_PAGE_SIZE - 1);
   if (error) throw error;

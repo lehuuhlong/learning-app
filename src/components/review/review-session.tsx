@@ -17,10 +17,10 @@ import { cn } from "@/lib/utils";
 import { CardBack, CardFront, promptFor } from "./review-card-face";
 
 const GRADE_UI: Record<Grade, { label: string; key: string; className: string }> = {
-  [Rating.Again]: { label: "Quên", key: "1", className: "border-destructive/40 text-destructive hover:bg-destructive/10" },
-  [Rating.Hard]: { label: "Khó", key: "2", className: "border-warning/50 text-warning-ink hover:bg-warning/10" },
-  [Rating.Good]: { label: "Nhớ", key: "3", className: "border-success/50 text-success hover:bg-success/10" },
-  [Rating.Easy]: { label: "Dễ", key: "4", className: "border-primary/40 text-primary hover:bg-primary/10" },
+  [Rating.Again]: { label: "Quên", key: "1", className: "bg-destructive/10 text-destructive hover:bg-destructive/20 hover:text-destructive dark:hover:bg-destructive/20" },
+  [Rating.Hard]: { label: "Khó", key: "2", className: "bg-warning/15 text-warning-ink hover:bg-warning/25 hover:text-warning-ink dark:hover:bg-warning/25" },
+  [Rating.Good]: { label: "Nhớ", key: "3", className: "bg-success/15 text-success hover:bg-success/25 hover:text-success dark:hover:bg-success/25" },
+  [Rating.Easy]: { label: "Dễ", key: "4", className: "bg-primary/10 text-primary hover:bg-primary/20 hover:text-primary dark:hover:bg-primary/20" },
 };
 
 /** A card comes back in this session if it is due again within this window. */
@@ -175,13 +175,15 @@ export function ReviewSession({
           {GRADES.map((g) => (
             <Button
               key={g}
-              variant="outline"
+              variant="ghost"
               onClick={() => rate(g)}
-              className={cn("h-auto flex-col gap-0.5 py-3", GRADE_UI[g].className)}
+              className={cn("h-auto min-h-16 flex-col gap-0.5 rounded-xl py-3", GRADE_UI[g].className)}
             >
               <span className="text-base font-semibold">{GRADE_UI[g].label}</span>
-              <span className="text-xs opacity-80">{previews ? formatInterval(previews[g]) : ""}</span>
-              <kbd className="hidden text-[10px] opacity-60 sm:block">{GRADE_UI[g].key}</kbd>
+              <span className="text-xs font-normal tabular-nums">{previews ? formatInterval(previews[g]) : ""}</span>
+              <kbd className="mt-0.5 hidden rounded border border-current/25 px-1.5 font-sans text-xs leading-4 font-normal sm:block">
+                {GRADE_UI[g].key}
+              </kbd>
             </Button>
           ))}
         </div>
